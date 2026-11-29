@@ -1,0 +1,76 @@
+created_at,dataset,author,downloads,likes,tags
+2026-11-29T21:21:27Z,Kaiyue/T2I-ReasonBench,Kaiyue,0,0,task_categories:text-to-image; language:en; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2508.17472; region:us; b…
+2026-11-29T21:22:28Z,TheWizardaaps/android-ai-prompts-and-amoled-specs,TheWizardaaps,0,0,task_categories:text-to-image; task_categories:text-to-video; task_categories:image-to-video; language:en; license:mit; size_categories:n<1K; region:us; prompt-engineering; ai-photography; text-to-vi…
+2026-11-29T21:23:21Z,Nason/cms-dmepos-supplier-services-database,Nason,0,0,license:other; region:us
+2026-11-29T21:25:43Z,ue2627-ir-gir/medir-rag-runs,ue2627-ir-gir,0,0,region:us; information-retrieval; bioasq; pubmed
+2026-11-29T21:26:34Z,nihad21/local-dataset,nihad21,0,0,task_categories:robotics; language:en; license:apache-2.0; region:us; reachy_mini_community_moves
+2026-11-29T21:30:12Z,Nason/cms-dmepos-directory-database,Nason,0,0,license:other; region:us
+2026-11-29T21:30:52Z,stefanocarrera/kic_D_test_cpp_Qwen3-8B_t0.5_g6_run0,stefanocarrera,0,0,region:us
+2026-11-29T21:31:49Z,foliokestrel/folio-linebreak-images,foliokestrel,0,0,task_categories:image-to-text; language:de; license:apache-2.0; size_categories:n<1K; format:parquet; modality:document; modality:image; modality:text; library:datasets; library:pandas; library:polar…
+2026-11-29T21:31:58Z,stefanocarrera/kic_D_train_cpp_Qwen3-8B_t0.5_g6_run0,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T21:32:11Z,jetstone/jetstone-enterprise-2.0-general-use,jetstone,0,0,task_categories:text-generation; language:en; license:other; modality:text; region:us; text; general; gutenberg; wikipedia; fineweb
+2026-11-29T21:32:45Z,exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench,exergynet,0,0,task_categories:question-answering; language:en; license:apache-2.0; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; benchmark; longmemeval…
+2026-11-29T21:34:30Z,Nason/cms-dmepos-market-database,Nason,0,0,license:other; region:us
+2026-11-29T21:34:42Z,hinsonan/omni-depth-coco,hinsonan,0,0,region:us
+2026-11-29T21:34:47Z,mrzenin/Kaelis-Only,mrzenin,0,0,region:us
+2026-11-29T21:35:48Z,g1n0st/30661c9279653dea1f3bf9c742baeb92815c611d,g1n0st,0,0,region:us
+2026-11-29T21:36:38Z,JoaoZaokk/nvidia-nemotron-mirror-06,JoaoZaokk,0,0,region:us
+2026-11-29T21:36:40Z,JoaoZaokk/nvidia-nemotron-mirror-11,JoaoZaokk,0,0,region:us
+2026-11-29T21:36:53Z,g1n0st/066961ec7303f41626a9ee6b33ec62c436dd934d,g1n0st,0,0,region:us
+2026-11-29T21:37:42Z,JoaoZaokk/nvidia-nemotron-mirror-09,JoaoZaokk,0,0,region:us
+2026-11-29T21:41:40Z,gplsi/DBpediaOntoTrain-for-TaxonomyDiscovery-MatOnto-Top10,gplsi,0,0,license:apache-2.0; region:us
+2026-11-29T21:42:44Z,PardonMyAi/hiring-cayla-ridley-growth-lead,PardonMyAi,0,0,license:cc-by-4.0; region:us; hiring; candidate; growth; prediction-markets; ai-startups; job-seeker
+2026-11-29T21:43:25Z,Nason/cms-dmepos-fees-2026-database,Nason,0,0,license:other; region:us
+2026-11-29T21:43:31Z,AiSelectOnline/ai-api-prices,AiSelectOnline,0,1,license:mit; region:us; llm; ai-pricing; api-costs; openai; anthropic; gemini; deepseek; benchmarking; inference
+2026-11-29T21:44:25Z,gplsi/DBpediaOntoTrain-for-TaxonomyDiscovery-OBI-Top10,gplsi,0,0,license:apache-2.0; region:us
+2026-11-29T21:45:35Z,g1n0st/7e03d563c50e157d55f2fab99f06e9a4a93fe60a,g1n0st,0,0,region:us
+2026-11-29T21:46:09Z,Nason/cms-dmepos-jurisdiction-database,Nason,0,0,license:other; region:us
+2026-11-29T21:46:26Z,RKB109/support-routing-ml-20261129-dataset,RKB109,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; synthetic; applied-machine-learning; evaluation; text-classification; zero-shot-classification; s…
+2026-11-29T21:47:56Z,yeast127/curtaincall,yeast127,0,0,region:us
+2026-11-29T21:48:07Z,gplsi/DBpediaOntoTrain-for-TaxonomyDiscovery-MatOnto-Full,gplsi,0,0,license:apache-2.0; region:us
+2026-11-29T21:48:55Z,adityavardhansharma/EchoScribbler-dataset,adityavardhansharma,0,0,region:us
+2026-11-29T21:49:34Z,Nason/cms-dmepos-program-database,Nason,0,0,license:other; region:us
+2026-11-29T21:49:35Z,stefanocarrera/kic_D_test_cpp_Qwen3-8B_t0.5_g7_run0,stefanocarrera,0,0,region:us
+2026-11-29T21:50:44Z,stefanocarrera/kic_D_train_cpp_Qwen3-8B_t0.5_g7_run0,stefanocarrera,0,0,region:us
+2026-11-29T21:52:28Z,MrDomirr/math-reasoning-ru-en,MrDomirr,0,0,license:cc-by-4.0; region:us
+2026-11-29T21:52:42Z,xzwj-1699/scope-fusionanns-deep1b,xzwj-1699,0,0,region:us
+2026-11-29T21:54:09Z,andyzhang-dg/fillionaire-vault-measurements,andyzhang-dg,0,0,license:cc0-1.0; size_categories:n<1K; region:us; estimation; fermi; games; education; money; volume
+2026-11-29T21:55:47Z,neppord/wikipedia-Qwen3.8-Flash-Next,neppord,0,0,region:us
+2026-11-29T21:56:23Z,gimlak/european-football-home-advantage-club-exclusions,gimlak,0,0,language:en; license:cc0-1.0; size_categories:n<1K; region:us; football; sports; sensitivity-analysis
+2026-11-29T21:57:24Z,probative-growth/us-law-firm-live-audit-2026-11,probative-growth,0,0,language:en; license:cc-by-4.0; region:us; legal-marketing; law-firms; structured-data; ai-crawlers; spanish-access; public-records
+2026-11-29T21:57:43Z,helen9975/robocommons-rollouts,helen9975,0,0,license:cc-by-4.0; region:us; robotics; manipulation; evaluation
+2026-11-29T21:58:37Z,Gggghy888uhgg/Ffgg,Gggghy888uhgg,0,0,region:us
+2026-11-29T21:59:01Z,Gggghy888uhgg/Y,Gggghy888uhgg,0,0,region:us
+2026-11-29T21:59:09Z,flekschas/mcp-web-large-state-interface-experiments,flekschas,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:po…
+2026-11-29T21:59:43Z,Liuyuan103/shapes-gemma4-12b-it-G,Liuyuan103,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-11-29T22:01:38Z,croguana/xnli-hr-eval,croguana,0,0,task_categories:text-classification; language:hr; license:cc-by-nc-4.0; size_categories:1K<n<10K; region:us; croatian; evaluation; translated; not-for-training
+2026-11-29T22:01:50Z,croguana/truthfulqa-hr-eval,croguana,0,0,task_categories:question-answering; language:hr; license:apache-2.0; size_categories:n<1K; region:us; croatian; evaluation; translated; not-for-training
+2026-11-29T22:01:59Z,croguana/mmlu-hr-eval,croguana,0,0,task_categories:multiple-choice; language:hr; license:mit; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-11-29T22:03:41Z,Serisly/ecommerce-brand-app-stack-sample,Serisly,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; modality:tabular; region:us; ecommerce; shopify; woocommerce; b2b; saas; tabular
+2026-11-29T22:04:43Z,Serisly/b2b-podcast-sponsors-dataset-sample,Serisly,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; modality:audio; modality:tabular; region:us; podcasts; advertising; b2b; saas; audio; tabular
+2026-11-29T22:05:34Z,g1n0st/0418d7424a0fa81c0e835fab547e145e0335e157,g1n0st,0,0,region:us
+2026-11-29T22:05:41Z,Serisly/uk-companies-house-pdf-financials-sample,Serisly,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; modality:tabular; region:us; finance; uk; companies-house; balance-sheet; pdf-extraction; tabular
+2026-11-29T22:06:05Z,Serisly/us-state-dot-bid-tabs-unit-prices-sample,Serisly,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; modality:tabular; region:us; construction; infrastructure; dot; procurement; pricing; tabular
+2026-11-29T22:06:24Z,Tonic/unified-drone-acoustic-cuas-v2,Tonic,0,0,task_categories:audio-classification; license:other; size_categories:100K<n<1M; format:parquet; modality:audio; modality:image; modality:text; library:datasets; library:dask; library:polars; library:…
+2026-11-29T22:06:25Z,Jwuthrich/piily-dataset,Jwuthrich,0,0,task_categories:token-classification; language:en; language:fr; language:es; language:de; language:it; language:pt; license:cc-by-4.0; size_categories:10K<n<100K; region:us; pii; privacy; synthetic;…
+2026-11-29T22:06:37Z,Serisly/us-deq-data-center-air-permits-sample,Serisly,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; modality:tabular; region:us; energy; data-centers; environmental; permits; air-quality; tabular
+2026-11-29T22:07:40Z,Zd21EDSA123/Annoy-PyEdu-Rs,Zd21EDSA123,0,0,region:us
+2026-11-29T22:07:40Z,KokunoYumeto/mathematics-research-results,KokunoYumeto,0,0,task_categories:text-generation; task_categories:question-answering; language:en; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library…
+2026-11-29T22:07:40Z,Zd21EDSA123/Annoy-PyEdu-Rs-Raw,Zd21EDSA123,0,0,region:us
+2026-11-29T22:07:41Z,liuferet114/Annoy-PyEdu-Rs,liuferet114,0,0,region:us
+2026-11-29T22:08:12Z,liuferet114/Annoy-PyEdu-Rs-Raw,liuferet114,0,0,region:us
+2026-11-29T22:08:52Z,wannabeyourfriend-hf/agentswe-parity-experiments,wannabeyourfriend-hf,0,0,region:us
+2026-11-29T22:09:41Z,stefanocarrera/kic_D_test_cpp_Qwen3-8B_t0.5_g8_run0,stefanocarrera,0,0,region:us
+2026-11-29T22:10:47Z,stefanocarrera/kic_D_train_cpp_Qwen3-8B_t0.5_g8_run0,stefanocarrera,0,0,region:us
+2026-11-29T22:12:42Z,PureOne/haeryxune,PureOne,0,0,language:en; size_categories:n<1K; region:us; experimental-design; optimal-recovery; recursive-self-improvement; mathematics; reproducibility
+2026-11-29T22:12:51Z,jonsandmann/portugal-fire,jonsandmann,0,0,license:other; region:us
+2026-11-29T22:13:55Z,jonsandmann/hospital-quality,jonsandmann,0,0,license:other; region:us
+2026-11-29T22:14:07Z,g1n0st/b73fc86edad00bb5f6dc226106a834ac0b3e5ee3,g1n0st,0,0,region:us
+2026-11-29T22:14:37Z,jonsandmann/house-prices-poster,jonsandmann,0,0,license:other; region:us
+2026-11-29T22:14:56Z,mlkbsalah/dialogsum-sft-subset,mlkbsalah,0,0,region:us
+2026-11-29T22:15:04Z,jonsandmann/retail-one-number,jonsandmann,0,0,license:other; size_categories:10K<n<100K; modality:tabular; modality:text; region:us
+2026-11-29T22:15:48Z,jonsandmann/weather-ledger,jonsandmann,0,0,license:other; size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-11-29T22:15:49Z,rag1234/record-test_20261129_141346,rag1234,0,0,task_categories:robotics; license:apache-2.0; modality:video; region:us; LeRobot
+2026-11-29T22:17:36Z,g1n0st/856617f7ce57801b02b12635a434ef3e37689051,g1n0st,0,0,region:us
+2026-11-29T22:19:00Z,slava-research/calvin-traces-01,slava-research,0,0,task_categories:robotics; region:us
+2026-11-29T22:19:36Z,g1n0st/513c4548917bc5b0dce593923536182c12e94224,g1n0st,0,0,region:us
