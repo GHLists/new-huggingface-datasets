@@ -1,0 +1,51 @@
+created_at,dataset,author,downloads,likes,tags
+2026-11-29T03:20:37Z,g1n0st/0483eb2074fef5b00efb09299286d20605b844ba,g1n0st,0,0,region:us
+2026-11-29T03:20:49Z,vivicc1121/d2026112707064549605108-12,vivicc1121,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-11-29T03:21:53Z,hgaimo/d20261127070610e6f13180-11,hgaimo,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-11-29T03:25:39Z,HaseebDev/pharmacy_rx_questions1,HaseebDev,0,0,task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:10K<n<100K; region:us; synthetic; synthetic-data; workflow-records; b2b; healthcare; privacy-safe
+2026-11-29T03:26:06Z,ANWERFATEHY/best-images-resized-captioned-latents,ANWERFATEHY,0,0,license:apache-2.0; region:us
+2026-11-29T03:26:57Z,ghariba-shorts/zimage-sample-run,ghariba-shorts,0,0,region:us
+2026-11-29T03:29:11Z,LESSONED/olist-analytics-marts,LESSONED,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-11-29T03:30:08Z,g1n0st/0f2a6a00cd458a13707c5cb1f11b98cfd85f0404,g1n0st,0,0,region:us
+2026-11-29T03:31:32Z,stefanocarrera/kic_D_test_python_Qwen3-8B_t0.5_g5_run2,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T03:32:30Z,stefanocarrera/kic_D_train_python_Qwen3-8B_t0.5_g5_run2,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T03:33:16Z,Uninolu/s2s3d-paper-figures-metrics,Uninolu,0,0,modality:3d; region:us; 3d; research
+2026-11-29T03:34:41Z,JoaoZaokk/nvidia-nemotron-mirror-01,JoaoZaokk,0,0,region:us
+2026-11-29T03:34:49Z,JoaoZaokk/nvidia-nemotron-mirror-02,JoaoZaokk,0,0,region:us
+2026-11-29T03:34:51Z,JoaoZaokk/nvidia-nemotron-mirror-03,JoaoZaokk,0,0,size_categories:10M<n<100M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-11-29T03:36:10Z,Youssef838/arabic-islamic-book-266,Youssef838,0,0,task_categories:image-to-text; task_categories:text-generation; language:ar; license:other; size_categories:n<1K; format:json; modality:document; modality:tabular; modality:text; library:datasets; li…
+2026-11-29T03:39:35Z,larsbackup/wam_carla_collect,larsbackup,0,0,region:us
+2026-11-29T03:39:36Z,larsbackup/wam_carla_e7,larsbackup,0,0,region:us
+2026-11-29T03:40:23Z,siddharthmb/2026.TA.experiments.base_vs_adapter_circuit_trace,siddharthmb,0,0,source_datasets:lmsys/lmsys-chat-1m; language:en; region:us; interpretability; transcoder-adapters; attribution-graphs
+2026-11-29T03:40:30Z,pointcept-bot/pc2-relay-wb2-i16-w09,pointcept-bot,0,0,region:us
+2026-11-29T03:43:39Z,g1n0st/4b7095daac1de7a46cf9f62d7d79dc8e66846925,g1n0st,0,0,region:us
+2026-11-29T03:46:11Z,DSA1DSAD1D/Annoy-PyEdu-Rs-Raw,DSA1DSAD1D,0,0,region:us
+2026-11-29T03:46:11Z,DSA1DSAD1D/Annoy-PyEdu-Rs,DSA1DSAD1D,0,0,region:us
+2026-11-29T03:46:42Z,lishendizao/openclose-assets-data,lishendizao,0,0,license:cc-by-4.0; modality:3d; region:us
+2026-11-29T03:49:31Z,stefanocarrera/kic_D_test_python_Qwen3-8B_t0.5_g6_run2,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T03:50:32Z,siddharthmb/2026.TA.tc8192_agree_diverge_scale_headline_2026-10f_ft_graphs,siddharthmb,0,0,arxiv:2602.20904; region:us; interpretability; circuit-tracing; attribution-graphs; transcoder-adapters; gemma-2-2b
+2026-11-29T03:50:39Z,stefanocarrera/kic_D_train_python_Qwen3-8B_t0.5_g6_run2,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T03:52:32Z,Chennzi/orbit-e2e-assets-20261129,Chennzi,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-11-29T03:53:21Z,Tacox-Dev/Wikipedia_dataset,Tacox-Dev,0,0,license:mit; region:us
+2026-11-29T03:53:25Z,GamrGamez/Bin,GamrGamez,0,0,size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-11-29T03:56:41Z,g1n0st/67b95a583a3c1827bc51d505d24a4a781ef1d160,g1n0st,0,0,region:us
+2026-11-29T03:57:12Z,Gofinge/pc2-relay-wb2-i16-w23,Gofinge,0,0,region:us
+2026-11-29T03:57:52Z,ViuAI/Murli_TTS_Dataset,ViuAI,0,0,task_categories:text-to-speech; language:hi; language:en; license:apache-2.0; region:us
+2026-11-29T04:01:55Z,kokoclm99/d2026112707063977f9345a-12,kokoclm99,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-11-29T04:03:14Z,dsixteen/Niji_1_Woman-control-captions,dsixteen,0,0,modality:image; region:us
+2026-11-29T04:03:48Z,SOTAagi2030/Annoy-PyEdu-Rs,SOTAagi2030,0,0,region:us
+2026-11-29T04:03:49Z,SOTAagi2030/Annoy-PyEdu-Rs-Raw,SOTAagi2030,0,0,region:us
+2026-11-29T04:04:51Z,chhatramani/Nepal_Legal_Acts_Regulation_Corpus,chhatramani,0,0,task_categories:text-generation; task_categories:fill-mask; language:ne; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; l…
+2026-11-29T04:06:54Z,JoaoZaokk/nvidia-nemotron-mirror-04,JoaoZaokk,0,0,region:us
+2026-11-29T04:06:59Z,JoaoZaokk/nvidia-nemotron-mirror-05,JoaoZaokk,0,0,size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T04:07:18Z,stefanocarrera/kic_D_test_python_Qwen3-8B_t0.5_g7_run2,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T04:07:34Z,kokoai179/d20261127070631d413e095-12,kokoai179,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-11-29T04:08:27Z,stefanocarrera/kic_D_train_python_Qwen3-8B_t0.5_g7_run2,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T04:10:12Z,g1n0st/5ccd7af2360699a7866ad99670a962234b74a02f,g1n0st,0,0,region:us
+2026-11-29T04:14:05Z,aio-toolathlon-rsi/Annoy-PyEdu-Rs,aio-toolathlon-rsi,0,0,region:us
+2026-11-29T04:14:06Z,aio-toolathlon-rsi/Annoy-PyEdu-Rs-Raw,aio-toolathlon-rsi,0,0,region:us
+2026-11-29T04:16:11Z,osmosis-benchmarkuser1/Annoy-PyEdu-Rs,osmosis-benchmarkuser1,0,0,region:us
+2026-11-29T04:16:11Z,osmosis-benchmarkuser1/Annoy-PyEdu-Rs-Raw,osmosis-benchmarkuser1,0,0,region:us
+2026-11-29T04:17:23Z,DUYMTA/NCKH,DUYMTA,0,0,region:us
+2026-11-29T04:17:32Z,ghanaopenai/ghana-mt-corpus-coverage,ghanaopenai,0,0,task_categories:translation; license:cc-by-nc-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; reg…
+2026-11-29T04:18:57Z,Him3l/Alzheimer_MRI,Him3l,0,0,task_categories:image-classification; language:en; license:apache-2.0; size_categories:1K<n<10K; region:us; medical
