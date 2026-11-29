@@ -1,0 +1,63 @@
+created_at,dataset,author,downloads,likes,tags
+2026-11-29T00:22:09Z,tng4480/rc-det-small,tng4480,0,0,task_categories:object-detection; region:us; robotics; simulation; yolo-pose
+2026-11-29T00:24:45Z,busy-machines/rc-det-bench-washer-v2,busy-machines,0,0,task_categories:object-detection; task_categories:keypoint-detection; license:agpl-3.0; region:us; robotics; simulation; yolo-pose; reality-check
+2026-11-29T00:24:45Z,busy-machines/rc-det-bench-nut-v1,busy-machines,0,0,task_categories:object-detection; task_categories:keypoint-detection; license:agpl-3.0; region:us; robotics; simulation; yolo-pose; reality-check
+2026-11-29T00:24:52Z,busy-machines/rc-det-bench-border-v1,busy-machines,0,0,task_categories:object-detection; task_categories:keypoint-detection; license:agpl-3.0; region:us; robotics; simulation; yolo-pose; reality-check
+2026-11-29T00:24:58Z,busy-machines/rc-det-nut-v1,busy-machines,0,0,task_categories:object-detection; task_categories:keypoint-detection; license:agpl-3.0; region:us; robotics; simulation; yolo-pose; reality-check
+2026-11-29T00:25:05Z,busy-machines/rc-det-bench-washer-v1,busy-machines,0,0,task_categories:object-detection; task_categories:keypoint-detection; license:agpl-3.0; region:us; robotics; simulation; yolo-pose; reality-check
+2026-11-29T00:25:05Z,busy-machines/rc-det-washer-v1,busy-machines,0,0,task_categories:object-detection; task_categories:keypoint-detection; license:agpl-3.0; region:us; robotics; simulation; yolo-pose; reality-check
+2026-11-29T00:25:10Z,busy-machines/rc-det-border-v1,busy-machines,0,0,task_categories:object-detection; task_categories:keypoint-detection; license:agpl-3.0; region:us; robotics; simulation; yolo-pose; reality-check
+2026-11-29T00:25:18Z,busy-machines/rc-det-hard-v1,busy-machines,0,0,task_categories:object-detection; task_categories:keypoint-detection; license:agpl-3.0; region:us; robotics; simulation; yolo-pose; reality-check
+2026-11-29T00:25:22Z,osmosis-benchmarkuser1/Annoy-PyEdu-Rs-Raw,osmosis-benchmarkuser1,0,0,region:us
+2026-11-29T00:25:22Z,osmosis-benchmarkuser1/Annoy-PyEdu-Rs,osmosis-benchmarkuser1,0,0,region:us
+2026-11-29T00:25:39Z,bibabooo/SpatialProbe-Bench,bibabooo,0,0,region:us
+2026-11-29T00:26:19Z,StonyBrook-CVLab/omnigf-annotations,StonyBrook-CVLab,0,0,license:cc-by-nc-4.0; arxiv:2605.26399; region:us; gaze-following; gaze-target-estimation; semantic-gaze; computer-vision
+2026-11-29T00:26:55Z,v391ai/d202611270706228a34ea93-9,v391ai,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-11-29T00:27:06Z,boseemccormick3540/glade,boseemccormick3540,0,0,region:us
+2026-11-29T00:29:00Z,stefanocarrera/kic_D_test_python_Qwen3-8B_t0.5_g5_run1,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T00:29:29Z,lyanthonymarks1234/spica,lyanthonymarks1234,0,0,region:us
+2026-11-29T00:29:45Z,stefanocarrera/kic_D_train_python_Qwen3-8B_t0.5_g5_run1,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T00:31:09Z,singhlmarlenenhamiltonjw0/meteor,singhlmarlenenhamiltonjw0,0,0,region:us
+2026-11-29T00:31:24Z,DisproofAILab/unicraft-robodojo-pilot,DisproofAILab,0,0,size_categories:1K<n<10K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-11-29T00:32:24Z,ridemaur/TeamGeorge,ridemaur,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-11-29T00:32:51Z,menonmancuso20103/hydrofoil,menonmancuso20103,0,0,region:us
+2026-11-29T00:34:35Z,adityakulkarni745889/rice,adityakulkarni745889,0,0,region:us
+2026-11-29T00:36:09Z,Yibux/audiocfg-listen-pilot-a,Yibux,0,0,task_categories:text-to-audio; license:cc-by-sa-4.0; size_categories:n<1K; format:audiofolder; modality:audio; modality:text; library:datasets; library:mlcroissant; region:us; music; classifier-free-…
+2026-11-29T00:36:50Z,Grasshopper4242/hopper-site-index,Grasshopper4242,0,0,task_categories:other; license:apache-2.0; size_categories:n<1K; region:us; hopper; browser-automation; site-navigation-index; mcp; ed25519-signed
+2026-11-29T00:37:05Z,dexpoint/trajectory-20261128-163313-8abc6199,dexpoint,0,0,task_categories:robotics; license:other; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; dexterous-manipulation; trajectory; rgb-d
+2026-11-29T00:38:05Z,v1nayh3g/nrx-a6-moose-3d-thermal,v1nayh3g,0,0,task_categories:tabular-regression; license:lgpl-2.1; region:us; physics; nuclear-engineering; finite-element; moose; petsc; sciml; surrogate-modeling; uncertainty-quantification
+2026-11-29T00:38:10Z,bakerkathleenrose1118538/spitzer,bakerkathleenrose1118538,0,0,region:us
+2026-11-29T00:38:35Z,aSsadASD1/Annoy-PyEdu-Rs,aSsadASD1,0,0,region:us
+2026-11-29T00:38:35Z,ASD121SAD/Annoy-PyEdu-Rs,ASD121SAD,0,0,region:us
+2026-11-29T00:38:35Z,aSsadASD1/Annoy-PyEdu-Rs-Raw,aSsadASD1,0,0,region:us
+2026-11-29T00:38:36Z,ASD121SAD/Annoy-PyEdu-Rs-Raw,ASD121SAD,0,0,region:us
+2026-11-29T00:40:53Z,siddharthmb/2026.TA.tc8192_biology_examples_headline_2026-10f_ft_graphs,siddharthmb,0,0,arxiv:2602.20904; region:us; interpretability; circuit-tracing; attribution-graphs; transcoder-adapters; gemma-2-2b
+2026-11-29T00:41:31Z,MRBSTUDIO/AmodalDrive,MRBSTUDIO,0,0,license:apache-2.0; region:us
+2026-11-29T00:42:00Z,siddharthmb/2026.TA.tc8192_biology_examples_headline_2026-10g_graphs,siddharthmb,0,0,arxiv:2602.20904; region:us; interpretability; circuit-tracing; attribution-graphs; transcoder-adapters; gemma-2-2b
+2026-11-29T00:43:51Z,amirmai/gym-assets,amirmai,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-11-29T00:45:21Z,nyleeaa0503/Annoy-PyEdu-Rs,nyleeaa0503,0,0,region:us
+2026-11-29T00:45:24Z,nyleeaa0503/Annoy-PyEdu-Rs-Raw,nyleeaa0503,0,0,region:us
+2026-11-29T00:47:24Z,stefanocarrera/kic_D_test_python_Qwen3-8B_t0.5_g6_run1,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T00:48:23Z,stefanocarrera/kic_D_train_python_Qwen3-8B_t0.5_g6_run1,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T00:51:05Z,mc2722/rc-sim-custom-2-merged,mc2722,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; LeRobot; reality-check
+2026-11-29T00:52:48Z,ego0op/ingot-metal,ego0op,0,0,task_categories:text-generation; language:code; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:m…
+2026-11-29T00:53:23Z,YilunKuang/metaworld-window-open-3view,YilunKuang,0,0,license:cc-by-4.0; region:us; jepa-agent
+2026-11-29T00:55:51Z,huzaifa7294/matrix-studio-media,huzaifa7294,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-11-29T00:57:29Z,ridemaur/TeamGeorgeExtra,ridemaur,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-11-29T00:57:54Z,Nroluk/lune-stickman-videos,Nroluk,0,0,region:us
+2026-11-29T00:58:43Z,vivicc1121/d2026112707064549605108-10,vivicc1121,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-11-29T00:59:45Z,pointcept-bot/pc2-relay-wb2-i16-w06,pointcept-bot,0,0,region:us
+2026-11-29T01:00:36Z,Barry-Menglong-Yao/Ameli,Barry-Menglong-Yao,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; arxiv:2305.14725; region:us; multimodal; entity-linking; multimodal-entity-linking; attributes; e-commerce; product-reviews
+2026-11-29T01:03:23Z,mariicuadros/aio-code-canonical-public-v6,mariicuadros,0,0,region:us
+2026-11-29T01:04:06Z,yanxiaodong/Annoy-PyEdu-Rs,yanxiaodong,0,0,region:us
+2026-11-29T01:04:07Z,yanxiaodong/Annoy-PyEdu-Rs-Raw,yanxiaodong,0,0,region:us
+2026-11-29T01:05:20Z,stefanocarrera/kic_D_test_python_Qwen3-8B_t0.5_g7_run1,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T01:06:18Z,stefanocarrera/kic_D_train_python_Qwen3-8B_t0.5_g7_run1,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T01:08:56Z,Alissonerdx/PlatosKey-H3-Calibration-Dataset,Alissonerdx,0,0,language:en; language:zh; language:es; language:pt; language:fr; language:de; language:ja; language:ko; language:ru; language:ar; language:hi; language:it; language:tr; language:pl; language:vi; lang…
+2026-11-29T01:09:05Z,KiT2026/dt-model-refs,KiT2026,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-11-29T01:10:35Z,BusyHands/busyhands,BusyHands,0,0,task_categories:robotics; task_categories:video-classification; license:other; size_categories:n<1K; region:us; hands; hand-tracking; manipulation; household-tasks; mediapipe
+2026-11-29T01:15:57Z,a1o/ltd-spec-catalogue,a1o,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T01:16:12Z,escapebirdy/franka_peg_cam012_baseframe,escapebirdy,0,0,region:us
+2026-11-29T01:16:32Z,Gofinge/pc2-relay-wb2-i16-w20,Gofinge,0,0,region:us
+2026-11-29T01:16:43Z,kokoai179/d20261127070631d413e095-10,kokoai179,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-11-29T01:16:46Z,tanmayakash/polymer_reaction_decision,tanmayakash,0,0,language:en; size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; chemistry; polymer; decision-model; unsloth; co…
