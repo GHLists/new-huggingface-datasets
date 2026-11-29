@@ -1,0 +1,85 @@
+created_at,dataset,author,downloads,likes,tags
+2026-11-29T19:20:19Z,Nordinegb/nl-poetry-archive,Nordinegb,0,0,region:us
+2026-11-29T19:20:24Z,mapalocal/google-maps-bars-restaurants-spain-cities,mapalocal,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; region:us; spain; google-maps; restaurants; bars; local-business; cities
+2026-11-29T19:20:50Z,mapalocal/seo-web-design-agency-pages-spain-cities,mapalocal,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; region:us; spain; seo; web-design; agencies; marketing; pricing
+2026-11-29T19:21:39Z,rsvb/32,rsvb,0,0,license:cc0-1.0; size_categories:100M<n<1B; format:parquet; modality:tabular; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-11-29T19:21:43Z,lewtun/pr-figures,lewtun,0,0,region:us; figures
+2026-11-29T19:22:34Z,julienwuthrich-anthropic/piily-dataset,julienwuthrich-anthropic,0,0,task_categories:token-classification; language:en; language:fr; language:es; language:de; language:it; language:pt; license:cc-by-4.0; size_categories:10K<n<100K; region:us; pii; privacy; synthetic;…
+2026-11-29T19:22:54Z,domdabomb42/BaseballInsights,domdabomb42,0,0,modality:image; region:us
+2026-11-29T19:23:09Z,Halaalradio/Nuuraaniyyaa,Halaalradio,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-11-29T19:23:30Z,yellowcandle/vincy-transcribe,yellowcandle,0,0,region:us
+2026-11-29T19:23:49Z,SRL-ETHZ/Ego_Clumsy,SRL-ETHZ,0,0,region:us
+2026-11-29T19:26:28Z,stefanocarrera/kic_D_results_agg,stefanocarrera,0,0,region:us
+2026-11-29T19:29:10Z,cidcodes/dakshina-romanized-bitext,cidcodes,0,0,task_categories:sentence-similarity; task_categories:translation; language:bn; language:gu; language:hi; language:kn; language:ml; language:mr; language:pa; language:sd; language:si; language:ta; lan…
+2026-11-29T19:29:57Z,sddsdf44/Annoy-PyEdu-Rs,sddsdf44,0,0,region:us
+2026-11-29T19:29:58Z,sddsdf44/Annoy-PyEdu-Rs-Raw,sddsdf44,0,0,region:us
+2026-11-29T19:29:58Z,sad1csa21dsa/Annoy-PyEdu-Rs,sad1csa21dsa,0,0,region:us
+2026-11-29T19:29:59Z,sad1csa21dsa/Annoy-PyEdu-Rs-Raw,sad1csa21dsa,0,0,region:us
+2026-11-29T19:31:42Z,IO-AIR/arenabuild,IO-AIR,0,0,task_categories:text-generation; task_categories:question-answering; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissa…
+2026-11-29T19:31:48Z,tavellacpagroup/2026-us-bonus-tax-prior-iso-amt-credit-benchmark,tavellacpagroup,0,0,task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-11-29T19:34:02Z,Zia-Data-Labs/ZiaSyntheticRoboticGraspShowcase,Zia-Data-Labs,0,0,task_categories:robotics; license:cc-by-nc-4.0; size_categories:100K<n<1M; format:csv; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us;…
+2026-11-29T19:35:04Z,stefanocarrera/kic_D_test_cpp_Qwen3-8B_t0.5_g0_run0,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T19:36:13Z,stefanocarrera/kic_D_train_cpp_Qwen3-8B_t0.5_g0_run0,stefanocarrera,0,0,size_categories:n<1K; modality:text; region:us
+2026-11-29T19:36:17Z,siddharthmb/2026.TA.experiments.biology_planning_and_arithmetic,siddharthmb,0,0,language:en; region:us; transcoder-adapters; attribution-graphs; interpretability
+2026-11-29T19:36:44Z,MichalGurin/eu-remittance-notes-iso20022,MichalGurin,0,0,region:us
+2026-11-29T19:37:20Z,junaid008/pak_air_quality,junaid008,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:10K<n<100K; modality:tabular; region:us; pakistan; pakdata; tabular; air-quality; pollution; smog; pm2.5; time-seri…
+2026-11-29T19:38:30Z,junaid008/pak_census_districts,junaid008,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:n<1K; modality:tabular; region:us; pakistan; pakdata; tabular; census; demographics; literacy; geography
+2026-11-29T19:38:35Z,junaid008/pak_cities,junaid008,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; pakistan; pakdata; tabular; geography; cities; population; geonames
+2026-11-29T19:38:41Z,junaid008/pak_crops,junaid008,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:tabular; region:us; pakistan; pakdata; tabular; agriculture; crops; faostat; food-security
+2026-11-29T19:38:46Z,junaid008/pak_earthquakes,junaid008,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; modality:tabular; region:us; pakistan; pakdata; tabular; earthquakes; seismology; geoscience; usgs
+2026-11-29T19:38:51Z,junaid008/pak_economy,junaid008,0,0,task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; pakistan; pakdata; tabular; economics; world-bank; time-series; development
+2026-11-29T19:38:57Z,junaid008/pak_floods_2022,junaid008,0,0,task_categories:tabular-regression; language:en; license:cc-by-sa-4.0; size_categories:n<1K; modality:tabular; region:us; pakistan; pakdata; tabular; floods; disaster; climate; satellite; humanitarian
+2026-11-29T19:39:11Z,junaid008/pak_weather,junaid008,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:10K<n<100K; modality:tabular; region:us; pakistan; pakdata; tabular; climate; weather; time-series; era5
+2026-11-29T19:41:05Z,manasrpandya/vqa-runs,manasrpandya,0,0,size_categories:n<1K; modality:tabular; region:us
+2026-11-29T19:41:38Z,g1n0st/465d7834c8856e6064f2716f68fa58e91a806214,g1n0st,0,0,region:us
+2026-11-29T19:42:29Z,Goar-hf-test/mensajes-clientes-es-4-categorias,Goar-hf-test,0,0,region:us
+2026-11-29T19:43:24Z,croguana/baba-s-kolacima,croguana,0,0,task_categories:translation; task_categories:text-generation; language:hr; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; croatian; idiom; translation; evaluation; meaning-vs-form
+2026-11-29T19:45:16Z,Matizero1/nai-tpms-mechanics-v2,Matizero1,0,0,task_categories:tabular-regression; task_categories:other; license:mit; size_categories:10K<n<100K; region:us; physics; materials-science; metamaterials; tpms; homogenization; finite-element-method;…
+2026-11-29T19:48:07Z,PIPSH/pearlhash-blocks,PIPSH,0,0,region:us
+2026-11-29T19:49:28Z,stefanocarrera/kic_D_test_python_Qwen3-8B_t0.5_g8_run0_metrics,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T19:52:02Z,w-ahmad/bella,w-ahmad,0,0,region:us
+2026-11-29T19:52:04Z,sejzu0123/b839ad7b-ebf4-48cd-8ca8-bc02a1071d32,sejzu0123,0,0,region:us
+2026-11-29T19:53:32Z,sejzu0123/c285930b-8052-44c0-b5f6-f676ea1e5e3c,sejzu0123,0,0,region:us
+2026-11-29T19:54:05Z,kaichen-z/PAGE4D,kaichen-z,0,0,license:other; size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-11-29T19:54:09Z,stefanocarrera/kic_D_test_cpp_Qwen3-8B_t0.5_g1_run0,stefanocarrera,0,0,region:us
+2026-11-29T19:55:16Z,siddharthmb/2026.TA.tc8192_biology_addition_headline_2026-10g_graphs,siddharthmb,0,0,modality:text; arxiv:2602.20904; region:us; interpretability; circuit-tracing; attribution-graphs; transcoder-adapters; gemma-2-2b
+2026-11-29T19:55:25Z,stefanocarrera/kic_D_train_cpp_Qwen3-8B_t0.5_g1_run0,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T19:56:02Z,SportsReflector/open-ar-sports-telemetry-spec-2026,SportsReflector,0,0,task_categories:tabular-classification; task_categories:object-detection; task_categories:keypoint-detection; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; sports; sports-analytics…
+2026-11-29T19:56:25Z,amessa/mesh-keda-characters,amessa,0,0,region:us
+2026-11-29T19:57:19Z,bloomsirenix/skynet-distill-v1,bloomsirenix,0,0,region:us
+2026-11-29T19:57:47Z,TheochemUI/gpridge-paper,TheochemUI,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2611.20591; region:us; chemistry; gaussian-process; sad…
+2026-11-29T19:57:57Z,zemanium/fervo-project-red-monthly,zemanium,0,0,task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2026-11-29T19:58:28Z,SSholokhov/mira-dataset-120,SSholokhov,0,0,region:us
+2026-11-29T19:58:40Z,zemanium/fervo-project-red-forecast,zemanium,0,0,task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2026-11-29T19:59:09Z,zemanium/nevada-geothermal-plant-output,zemanium,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; geothermal; nevada; electricity; power-plants; measured
+2026-11-29T19:59:13Z,Paraphern/rugsnare-mcp-contract-drift,Paraphern,0,0,license:apache-2.0; size_categories:n<1K; region:us; mcp; model-context-protocol; schema-drift; regression-testing
+2026-11-29T19:59:26Z,burkialisher5/Ormuri_Supervised_Learning_Dataset,burkialisher5,0,0,license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-29T19:59:49Z,Liuyuan103/shapes-gemma4-12b-it-F-v2,Liuyuan103,0,0,region:us
+2026-11-29T19:59:56Z,zemanium/nevada-geothermal-field-temperature,zemanium,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; geothermal; nevada; temperature; thermal-decline; derived
+2026-11-29T20:00:12Z,zemanium/geothermal-lcoe-cases,zemanium,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; geothermal; lcoe; geophires; simulated
+2026-11-29T20:01:58Z,Cheurteen/bonsai2-subbit-training-probe,Cheurteen,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; quantization; quantization-aware-training; sub-bit; ternary-weights; mixture-of-experts; low-bit-llm;…
+2026-11-29T20:02:07Z,SuneetM/false-heal-benchmark,SuneetM,0,0,task_categories:other; language:en; license:mit; size_categories:n<1K; region:us; software-testing; test-automation; self-healing-tests; web-locators; llm-evaluation; software-engineering; benchmark
+2026-11-29T20:02:44Z,sdsffs5/Annoy-PyEdu-Rs,sdsffs5,0,0,region:us
+2026-11-29T20:02:45Z,sdsffs5/Annoy-PyEdu-Rs-Raw,sdsffs5,0,0,region:us
+2026-11-29T20:02:59Z,Cheurteen/bonsai2-ternary-weight-editing,Cheurteen,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; quantization; ternary-weights; weight-editing; low-bit-llm; mixture-of-experts; model-editing; behavi…
+2026-11-29T20:03:47Z,dfsfsdg5657/Annoy-PyEdu-Rs,dfsfsdg5657,0,0,region:us
+2026-11-29T20:03:50Z,dfsfsdg5657/Annoy-PyEdu-Rs-Raw,dfsfsdg5657,0,0,region:us
+2026-11-29T20:03:59Z,safafa34235/Annoy-PyEdu-Rs,safafa34235,0,0,region:us
+2026-11-29T20:04:02Z,Cheurteen/bonsai2-ternary-serving-8gb,Cheurteen,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; quantization; ternary-weights; mixture-of-experts; inference; serving; bit-exact; benchmark; consumer…
+2026-11-29T20:04:03Z,safafa34235/Annoy-PyEdu-Rs-Raw,safafa34235,0,0,region:us
+2026-11-29T20:04:16Z,ADSCZX12D/Annoy-PyEdu-Rs,ADSCZX12D,0,0,region:us
+2026-11-29T20:04:16Z,ADSCZX12D/Annoy-PyEdu-Rs-Raw,ADSCZX12D,0,0,region:us
+2026-11-29T20:05:07Z,eadxm/Kestrel-Arch-Online,eadxm,0,0,region:us
+2026-11-29T20:06:08Z,jospertor10/iabd,jospertor10,0,0,license:cc-by-nc-4.0; region:us
+2026-11-29T20:06:21Z,11-47/AGA_FWI_Combined_Dataset,11-47,0,0,license:apache-2.0; region:us
+2026-11-29T20:08:25Z,MeisterFaultier/PsychCare-DE-Reasoning-Sample,MeisterFaultier,0,0,task_categories:text-generation; task_categories:question-answering; task_categories:text-classification; language:de; license:cc-by-nc-4.0; size_categories:n<1K; region:us; healthcare; psychiatry; n…
+2026-11-29T20:09:21Z,afdasfaa/Annoy-PyEdu-Rs-Raw,afdasfaa,0,0,region:us
+2026-11-29T20:09:21Z,afdasfaa/Annoy-PyEdu-Rs,afdasfaa,0,0,region:us
+2026-11-29T20:09:24Z,werzza/werza,werzza,0,0,region:us
+2026-11-29T20:14:11Z,stefanocarrera/kic_D_test_cpp_Qwen3-8B_t0.5_g2_run0,stefanocarrera,0,0,region:us
+2026-11-29T20:14:22Z,SeaFill2025/ThoughtAtlas-71K,SeaFill2025,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:…
+2026-11-29T20:15:07Z,PureOne/Nyeolixa,PureOne,0,0,language:en; size_categories:n<1K; region:us; scene-flow; geometric-computing; computational-geometry; unbalanced-optimal-transport; numerical-analysis; convex-optimization; continuum-mechanics; fini…
+2026-11-29T20:15:22Z,tarekfurthy/trnr-v15-state,tarekfurthy,0,0,region:us
+2026-11-29T20:15:49Z,stefanocarrera/kic_D_train_cpp_Qwen3-8B_t0.5_g2_run0,stefanocarrera,0,0,region:us
+2026-11-29T20:16:18Z,g1n0st/f0b5625c81e8a7717d1f25027c8d1d5cdc022ed3,g1n0st,0,0,region:us
+2026-11-29T20:17:05Z,jasonanugrah/direct,jasonanugrah,0,0,region:us
