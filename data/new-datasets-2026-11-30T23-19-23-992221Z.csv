@@ -1,0 +1,41 @@
+created_at,dataset,author,downloads,likes,tags
+2026-11-30T22:23:03Z,stefanocarrera/kic_D_test_cpp_Qwen3-8B_t1.5_g3_run0,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-30T22:23:41Z,binzhango/neurips-2026-fastkvzip-trace,binzhango,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agent-traces; reproducibility
+2026-11-30T22:23:50Z,zoagames/intuition-agent-battles,zoagames,0,0,language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; games; ll…
+2026-11-30T22:24:52Z,stefanocarrera/kic_D_train_cpp_Qwen3-8B_t1.5_g3_run0,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-30T22:25:04Z,Doug5541-kg/Mood-Regulation-Audio-Reference-Catalog,Doug5541-kg,0,0,task_categories:audio-classification; license:cc-by-nc-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mood-reg…
+2026-11-30T22:27:53Z,leviuxe/plc-programming-exercises,leviuxe,0,0,language:en; language:es; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; plc; industrial-automat…
+2026-11-30T22:30:22Z,asfafagf45/Annoy-PyEdu-Rs,asfafagf45,0,0,region:us
+2026-11-30T22:30:23Z,asfafagf45/Annoy-PyEdu-Rs-Raw,asfafagf45,0,0,region:us
+2026-11-30T22:33:30Z,SOTAagi2030/Museum-Loan-Custody-Snapshot,SOTAagi2030,0,0,license:cc-by-4.0; region:us
+2026-11-30T22:38:02Z,kyndr/rgb-ela-prnu-real-fake-face-features,kyndr,0,0,region:us
+2026-11-30T22:39:33Z,dougalldeepmind/2026-11-30-mask-qwen36-0-da-tools-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:mask; model:qwen36_0_da_tools_15_a; mode:think
+2026-11-30T22:41:33Z,bitemporal/point-in-time-regulatory-samples,bitemporal,0,0,task_categories:tabular-classification; task_categories:time-series-forecasting; language:en; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datas…
+2026-11-30T22:42:55Z,FMA03/jp-wiki-knowledge-pack,FMA03,0,0,language:ja; license:cc-by-sa-4.0; region:us; wikipedia; japanese; knowledge-pack; retrieval; rag
+2026-11-30T22:43:00Z,pretty-voice/english-luganda-conversations,pretty-voice,0,0,region:us
+2026-11-30T22:43:24Z,davidheineman/mopd-encrypted-20261130-afeb0c39df09,davidheineman,0,0,region:us
+2026-11-30T22:43:24Z,davidheineman/mopd-encrypted-20261130-4381eb2892ed,davidheineman,0,0,region:us
+2026-11-30T22:45:55Z,davidheineman/mopd-encrypted-20261130-fd45ee1606cd,davidheineman,0,0,region:us
+2026-11-30T22:46:08Z,fabricioslv/omnimind-nanocarrier-upstream,fabricioslv,0,0,region:us
+2026-11-30T22:47:30Z,gustavocas775/datos-sinteticos-sistema-matricula,gustavocas775,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-11-30T22:49:30Z,fomofamily/fomo-trading-fee-with-code10-id,fomofamily,0,0,task_categories:tabular-classification; task_categories:question-answering; language:id; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; librar…
+2026-11-30T22:51:49Z,v1nayh3g/bcfl-gkws-50clients,v1nayh3g,0,0,task_categories:audio-classification; language:en; license:cc-by-4.0; size_categories:10K<n<100K; arxiv:1804.03209; region:us; federated-learning; blockchain; speech-commands; edge-computing; spectro…
+2026-11-30T22:52:52Z,OG7407/eval_so101_cube_bins_train_pose_fail_ep2,OG7407,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-11-30T22:53:01Z,otake-da/sidal-repro-results,otake-da,0,0,region:us
+2026-11-30T22:53:06Z,stefanocarrera/kic_D_test_cpp_Qwen3-8B_t1.5_g4_run0,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-30T22:54:07Z,davidheineman/mopd-encrypted-20261130-a50945d7615f,davidheineman,0,0,region:us
+2026-11-30T22:54:58Z,stefanocarrera/kic_D_train_cpp_Qwen3-8B_t1.5_g4_run0,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-30T22:55:22Z,davidheineman/mopd-encrypted-20261130-b7715c59a926,davidheineman,0,0,region:us
+2026-11-30T22:56:53Z,davidheineman/mopd-encrypted-20261130-7ee2efc89a5a,davidheineman,0,0,region:us
+2026-11-30T22:58:00Z,grablab/screwing_tab_base_merged,grablab,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-11-30T22:58:28Z,asterbraid/jqweave-frozen-data,asterbraid,0,0,task_categories:text-generation; language:en; license:cc-by-sa-4.0; size_categories:n<1K; modality:text; region:us; jq; json; code-generation; text-to-code; execution-verified; stackoverflow
+2026-11-30T22:58:32Z,SOTAagi2030/Library-Seed-Exchange-Allocations-February-2046,SOTAagi2030,0,0,task_categories:tabular-classification; license:cc-by-4.0; region:us
+2026-11-30T22:59:57Z,ssingh22/reddit-world-hypotheses,ssingh22,0,0,task_categories:text-classification; task_categories:text-generation; language:en; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; librar…
+2026-11-30T23:02:43Z,jlbaker361/bedroom-blip-captions,jlbaker361,0,0,size_categories:100K<n<1M; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-11-30T23:04:40Z,masterofaudio2077/storytelling-raw,masterofaudio2077,0,0,region:us
+2026-11-30T23:07:09Z,davidheineman/mopd-encrypted-20261130-cdbc81f62c07,davidheineman,0,0,region:us
+2026-11-30T23:07:22Z,binzhango/neurips-2026-affordsim-trace,binzhango,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; reproducibility; agent-traces
+2026-11-30T23:10:36Z,Abubakar17/swedish-grammar-scorer-data,Abubakar17,0,0,task_categories:text-classification; language:sv; license:other; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:ml…
+2026-11-30T23:10:49Z,JackWerber/ui-assets-cache-01,JackWerber,0,0,license:mit; region:us
+2026-11-30T23:16:40Z,pyeongga/Annoy-PyEdu-Rs,pyeongga,0,0,region:us
+2026-11-30T23:16:42Z,pyeongga/Annoy-PyEdu-Rs-Raw,pyeongga,0,0,region:us
