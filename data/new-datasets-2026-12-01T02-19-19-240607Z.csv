@@ -1,0 +1,58 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-01T01:22:09Z,OceanFish619/ancient-modern-pruna-off-450,OceanFish619,0,0,language:en; language:zh; size_categories:n<1K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; synthetic; image; text-to-image
+2026-12-01T01:23:59Z,jrmiller/sec-10k,jrmiller,0,0,task_categories:text-retrieval; task_ids:document-retrieval; annotations_creators:machine-generated; language_creators:found; multilinguality:monolingual; source_datasets:original; language:en; licen…
+2026-12-01T01:24:08Z,stefanocarrera/kic_D_test_cpp_Qwen3-8B_t1.5_g9_run0,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-01T01:26:00Z,stefanocarrera/kic_D_train_cpp_Qwen3-8B_t1.5_g9_run0,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-01T01:28:01Z,worst87/pod,worst87,0,0,region:us
+2026-12-01T01:28:12Z,KaiDecker/orca-reproduction-agent-trace,KaiDecker,0,0,task_categories:other; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-01T01:30:58Z,SOTAagi2030/Calibration-Lineage-Catalog-261,SOTAagi2030,0,0,region:us
+2026-12-01T01:31:54Z,g1n0st/f68a55db4e68969ad993d880cbb1998005faa96c,g1n0st,0,0,region:us
+2026-12-01T01:34:46Z,idearich123/pythia-fact-timeline,idearich123,0,0,language:en; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; interpretability; pythia; logit-lens
+2026-12-01T01:35:24Z,naavox/stringman_cleans_dream,naavox,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libra…
+2026-12-01T01:36:12Z,gong0907/captcha-ocr-finetune-data,gong0907,0,0,region:us
+2026-12-01T01:36:59Z,SOTAagi2030/Occultation-Capture-Handoff-264,SOTAagi2030,0,0,license:cc-by-4.0; region:us
+2026-12-01T01:37:59Z,quangduc/test_tar,quangduc,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-01T01:38:44Z,LieUr/dizzy-transformer-artifacts,LieUr,0,0,region:us
+2026-12-01T01:42:21Z,deepso7/oto-runs,deepso7,0,0,region:us
+2026-12-01T01:42:56Z,Raushankumarj/hls-vault,Raushankumarj,0,0,region:us
+2026-12-01T01:45:55Z,g1n0st/0cff7f8274d696958ec4ba9d8465df409e1d0dda,g1n0st,0,0,region:us
+2026-12-01T01:46:13Z,denght/edc-qiyuan-x1pro-quality-demo,denght,0,0,language:zh; language:en; license:cc-by-nc-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; embodied-…
+2026-12-01T01:48:31Z,johnhenderson11/selected_prompt,johnhenderson11,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-01T01:49:05Z,echu-vb/causalflow-t-cvd-repro,echu-vb,0,0,region:us
+2026-12-01T01:49:16Z,agianbig/medvlm-calib-results,agianbig,0,0,region:us
+2026-12-01T01:49:37Z,jamesnavinhill/omt-fig10-tmd-reproduction,jamesnavinhill,0,0,license:cc-by-nc-sa-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2606.02515; region:us; ml-inte…
+2026-12-01T01:52:58Z,aluzer/cafe-no-loading-videos,aluzer,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-01T01:54:01Z,stefanocarrera/kic_D_test_cpp_Qwen3-8B_t1.5_g10_run0,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-01T01:54:03Z,FialhoTKL/aedes-breeding-tiles,FialhoTKL,0,0,task_categories:object-detection; license:cc-by-nc-4.0; size_categories:n<1K; format:text; modality:image; modality:text; modality:geospatial; library:datasets; library:mlcroissant; region:us; aedes-…
+2026-12-01T01:56:50Z,stefanocarrera/kic_D_test_cpp_Qwen3-8B_t1.5_g0_run1,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-01T01:57:20Z,pitochu/companion-human-care-animal-dataset,pitochu,0,0,task_categories:image-classification; license:other; size_categories:100K<n<1M; region:us; image-classification; computer-vision; animal-classification; animal-recognition; animal-breed-classificatio…
+2026-12-01T01:57:28Z,bhuiyb1/mis752-bonus-one-question,bhuiyb1,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mis-752; bonus
+2026-12-01T01:58:57Z,stefanocarrera/kic_D_train_cpp_Qwen3-8B_t1.5_g0_run1,stefanocarrera,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-01T01:59:18Z,team-sobits/sobit_light_sim-pnp_tomato_trash-scripted-200ep,team-sobits,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-01T01:59:30Z,Kazzze/pregnancy-breeding-prompt-pack,Kazzze,0,0,license:cc-by-4.0; region:us; stable-diffusion; prompts; styles; wildcards; csv; style-grid; pony-diffusion; illustrious; noobai; nsfw; not-for-all-audiences
+2026-12-01T01:59:50Z,Kazzze/solo-prompt-pack,Kazzze,0,0,license:cc-by-4.0; region:us; stable-diffusion; prompts; styles; wildcards; csv; style-grid; pony-diffusion; illustrious; noobai; nsfw; not-for-all-audiences
+2026-12-01T02:00:08Z,Kazzze/transformation-prompt-pack,Kazzze,0,0,license:cc-by-4.0; region:us; stable-diffusion; prompts; styles; wildcards; csv; style-grid; pony-diffusion; illustrious; noobai; nsfw; not-for-all-audiences
+2026-12-01T02:00:26Z,Kazzze/wardrobe-prompt-pack,Kazzze,0,0,license:cc-by-4.0; region:us; stable-diffusion; prompts; styles; wildcards; csv; style-grid; pony-diffusion; illustrious; noobai; nsfw; not-for-all-audiences
+2026-12-01T02:00:28Z,Kazzze/yuri-prompt-pack,Kazzze,0,0,license:cc-by-4.0; region:us; stable-diffusion; prompts; styles; wildcards; csv; style-grid; pony-diffusion; illustrious; noobai; nsfw; not-for-all-audiences
+2026-12-01T02:00:49Z,team-sobits/sobit_light_sim-pnp_tomato_trash-scripted-200ep_raw,team-sobits,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; rosba…
+2026-12-01T02:01:55Z,g1n0st/18803b1db14886bcbc2432387b3912901a9c65fd,g1n0st,0,0,region:us
+2026-12-01T02:02:33Z,vietlicense/vietlicense-benchmark-codex-week-3-mx41xe6b,vietlicense,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:vi; language:en; license:mit; size_categories:1K<n<10K; region:us; microsoft-licensing; windows-11; office-365; softwa…
+2026-12-01T02:02:42Z,ASDASQE1E12/Annoy-PyEdu-Rs,ASDASQE1E12,0,0,region:us
+2026-12-01T02:02:43Z,ASDASQE1E12/Annoy-PyEdu-Rs-Raw,ASDASQE1E12,0,0,region:us
+2026-12-01T02:05:10Z,p-hoep/ascii-art-sve-10k,p-hoep,0,0,task_categories:text-generation; task_categories:text-classification; language:en; license:cc-by-nc-4.0; size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:tabular; modali…
+2026-12-01T02:07:16Z,qwqerqwrqrwqrq/Annoy-PyEdu-Rs,qwqerqwrqrwqrq,0,0,region:us
+2026-12-01T02:07:17Z,qwqerqwrqrwqrq/Annoy-PyEdu-Rs-Raw,qwqerqwrqrwqrq,0,0,region:us
+2026-12-01T02:07:28Z,mankindlabs/afri-imagenet-1m,mankindlabs,0,0,task_categories:image-classification; license:other; size_categories:n<1K; region:us
+2026-12-01T02:09:08Z,arkojit1/mj_pick_moving_red_cylinder,arkojit1,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:image; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; lib…
+2026-12-01T02:09:35Z,pilot4532/spectral-sparsification-fig2-repro,pilot4532,0,0,region:us
+2026-12-01T02:10:28Z,mcp-testing-jonli-nvidia/Annoy-PyEdu-Rs,mcp-testing-jonli-nvidia,0,0,region:us
+2026-12-01T02:10:29Z,mcp-testing-jonli-nvidia/Annoy-PyEdu-Rs-Raw,mcp-testing-jonli-nvidia,0,0,region:us
+2026-12-01T02:11:09Z,RoboCOIN/Agilex_Cobot_Magic_pick_banana_2,RoboCOIN,0,0,region:us
+2026-12-01T02:12:43Z,devcat33/ai-voice-agent-latency-pricing-2026,devcat33,0,0,task_categories:tabular-regression; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pa…
+2026-12-01T02:12:47Z,devcat33/self-hosted-n8n-queue-throughput-benchmarks,devcat33,0,0,task_categories:tabular-regression; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pa…
+2026-12-01T02:13:08Z,arutema47/FWL-ToPM-OOD,arutema47,0,0,task_categories:other; language:en; license:cc-by-nc-4.0; size_categories:n<1K; library:webdataset; arxiv:2611.07613; region:us; full-waveform-lidar; lidar; point-cloud; ghost-detection; out-of-distr…
+2026-12-01T02:13:29Z,riman-org/riman-ca-botalab-deserticola-plus-conditioner-inci-trust-study,riman-org,0,1,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; doi:10.57967/hf/12040; region:us; riman; incellderm; active-cream-ex; regulatory; descending-inci; cosmetic-formula…
+2026-12-01T02:13:34Z,ijgc1020/ultrathink-ats-direct-jobs-sample,ijgc1020,0,0,license:cc-by-nc-4.0; region:us
+2026-12-01T02:14:28Z,kdptop/amazon-kdp-market-reports,kdptop,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; li…
+2026-12-01T02:17:08Z,KaiDecker/rational-tuning-reproduction-agent-trace,KaiDecker,0,0,task_categories:other; language:zh; language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-01T02:18:02Z,FIT17/quantstar-calibration,FIT17,0,0,region:us
