@@ -1,0 +1,79 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-02T14:21:31Z,Aletelier/l7-cars-pub,Aletelier,0,0,region:us
+2026-12-02T14:22:01Z,Hfricke/sock_bowl_20261202_091918,Hfricke,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-02T14:22:40Z,Shadow0482/ad-voiceover-tts-by-model,Shadow0482,0,0,task_categories:text-to-speech; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region…
+2026-12-02T14:22:47Z,KSH1231/lama3_ksh_unslot_data,KSH1231,0,0,region:us
+2026-12-02T14:23:01Z,MaxNoichl/oa-atlas-assets,MaxNoichl,0,0,region:us
+2026-12-02T14:23:20Z,jac99/pl-massive-media,jac99,0,0,task_categories:text-classification; task_categories:token-classification; task_categories:text-generation; source_datasets:AmazonScience/massive; language:pl; license:cc-by-4.0; size_categories:1K<n…
+2026-12-02T14:23:28Z,Avinash077/lfl-tmp-test,Avinash077,0,0,region:us
+2026-12-02T14:23:57Z,Pix3lar/Reserve_Image,Pix3lar,0,0,modality:image; region:us
+2026-12-02T14:24:59Z,kokoclm99/d2026112707063977f9345a-28,kokoclm99,0,0,region:us
+2026-12-02T14:25:01Z,idempo10tny/senc-wsd-0212,idempo10tny,0,0,region:us
+2026-12-02T14:27:15Z,edgarmoreau/daogru-decors,edgarmoreau,0,0,license:other; modality:image; region:us; image; depth; 2.5d
+2026-12-02T14:27:43Z,patrickamadeus/srr-textcraft-qwen-q38-train,patrickamadeus,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-02T14:28:35Z,reactive-labs/sim-to-real-robotics,reactive-labs,0,0,license:apache-2.0; size_categories:n<1K; modality:3d; modality:text; library:datasets; library:harbor; library:mlcroissant; region:us; harbor; robotics; mujoco; sim-to-real; calibration; agents
+2026-12-02T14:29:58Z,dronefreak/MIT-BIH-Atrial-Fibrillation,dronefreak,0,0,task_categories:other; language:en; license:odc-by; size_categories:10K<n<100K; region:us; ecg; electrocardiogram; atrial-fibrillation; arrhythmia; holter; biosignals; time-series; physionet; wfdb
+2026-12-02T14:30:11Z,elsiddik/cowrie-honeypot-weekly-feed,elsiddik,0,0,task_categories:text-classification; language:en; license:other; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-02T14:30:29Z,anaaaaaa13421312/zenz-kana-slm-v3-assets,anaaaaaa13421312,0,0,language:ja; license:cc-by-sa-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; japanese; kata…
+2026-12-02T14:31:07Z,anaaaaaa13421312/zenz-kana-slm-v3-sft-ja,anaaaaaa13421312,0,0,language:ja; license:other; size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; japanese; katakana; morpheme-deli…
+2026-12-02T14:31:57Z,anaaaaaa13421312/zenz-kana-slm-v3-pretrain-shards,anaaaaaa13421312,0,0,region:us
+2026-12-02T14:35:31Z,zpyzpymax/FinDER,zpyzpymax,0,0,license:cc-by-nc-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2504.15800; region:us
+2026-12-02T14:35:33Z,sekoly/my-iso,sekoly,0,0,region:us
+2026-12-02T14:36:51Z,Ichigo369/dem-sr-dataset,Ichigo369,0,0,size_categories:10K<n<100K; format:imagefolder; modality:image; modality:geospatial; library:datasets; library:mlcroissant; region:us; dem; super-resolution; geospatial; satellite-imagery; sentinel-2…
+2026-12-02T14:37:10Z,cgraiff/us-walton-clean,cgraiff,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-02T14:38:18Z,scalingX/hardened-biomystery-harbor,scalingX,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; library:harbor; region:us; biology; bioinformatics; benchmark; harbor; agent-evaluation; llm-judge
+2026-12-02T14:38:39Z,ProCreations/nips26-repro-2607.09645-trace,ProCreations,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; neurips-2026; ml-intern-repro; agent-trace; gaussian-p…
+2026-12-02T14:38:58Z,borgos/cfe-forecast,borgos,0,0,license:apache-2.0; region:us
+2026-12-02T14:39:29Z,DataForGood/democracy-watch-projection-eval-corpus,DataForGood,0,1,language:fr; region:us
+2026-12-02T14:40:52Z,folkroom/living-traditions-v1,folkroom,0,0,task_categories:question-answering; task_categories:text-retrieval; task_categories:tabular-classification; language:en; license:cc-by-sa-4.0; size_categories:n<1K; region:us; cultural-heritage; inta…
+2026-12-02T14:40:53Z,jibaoyuan/GraSLA-LIBERO,jibaoyuan,0,0,region:us
+2026-12-02T14:41:10Z,Abdi1960/Batch,Abdi1960,0,0,size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-02T14:41:15Z,schronn/lab_test_v3_merged,schronn,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-02T14:41:49Z,internationalcall/official-numbers-for-callers-abroad,internationalcall,0,0,task_categories:table-question-answering; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; phone-numbers; government; banks; expats; internatio…
+2026-12-02T14:42:57Z,RoeeMeshulam/us-retail-deduction-codes,RoeeMeshulam,0,0,task_categories:text-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:tabular; region:us; retail; chargebacks; deductions; supply…
+2026-12-02T14:43:31Z,RanaGaber/ZEUBUC_corrupted_ARABART_14_15_BT_10e,RanaGaber,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-02T14:44:29Z,SOFTECKIY/CashGrabLaunch,SOFTECKIY,0,0,region:us
+2026-12-02T14:46:08Z,MartinaTurnet/tapecua-mapas,MartinaTurnet,0,0,region:us
+2026-12-02T14:46:12Z,danielgilo/fwdit-eval,danielgilo,0,0,license:other; arxiv:2306.04675; region:us; fwdit; evaluation; dinov2
+2026-12-02T14:47:37Z,RoboticsWithFra/so101_dropper_pilot,RoboticsWithFra,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-02T14:48:48Z,hvacbaseline/heat-pump-payback-index,hvacbaseline,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; energy; heat-pump;…
+2026-12-02T14:49:58Z,questoesmedpro/gabaritos-revalida-enamed-enare,questoesmedpro,0,0,language:pt; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; medical; medic…
+2026-12-02T14:50:05Z,seanlxh123/FusionTrack,seanlxh123,0,1,task_categories:object-detection; license:cc-by-nc-4.0; size_categories:100K<n<1M; region:us; uav; multi-object-tracking; object-detection; drone-vision
+2026-12-02T14:50:10Z,hellorobot/zh-common-sense-quality-labels,hellorobot,0,0,task_categories:text-classification; task_categories:text-generation; language:zh; license:cc-by-4.0; size_categories:10K<n<100K; region:us; chinese; data-quality; common-sense; distillation; labels
+2026-12-02T14:51:48Z,EriCop/D_llm2_run0_gen9_WXS_doc1000_synt64_SYNALL,EriCop,0,0,region:us
+2026-12-02T14:54:17Z,mardex11/wam-video-eval,mardex11,0,0,license:apache-2.0; region:us; robotics; world-action-model; video-prediction; simtoolreal
+2026-12-02T14:54:33Z,Liuyuan103/shapes-qwen3.8-27b-H-v3,Liuyuan103,0,0,region:us
+2026-12-02T14:54:46Z,arizzzzzz/sera-referensi,arizzzzzz,0,0,region:us
+2026-12-02T14:55:25Z,VANNTHORNG/phumi-kh-chord-data,VANNTHORNG,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-02T14:56:26Z,RandallAerin/Annoy-PyEdu-Rs,RandallAerin,0,0,region:us
+2026-12-02T14:56:27Z,RandallAerin/Annoy-PyEdu-Rs-Raw,RandallAerin,0,0,region:us
+2026-12-02T14:58:06Z,Alex8221/Sprites,Alex8221,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-02T14:58:08Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-02T14:58:08Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-02T14:58:46Z,ymhao/SCALE3D,ymhao,0,0,license:apache-2.0; region:us
+2026-12-02T14:59:31Z,mrtroydev/seven-herbal-plants-with-scientific-names,mrtroydev,0,0,task_categories:image-classification; license:cc-by-nc-sa-4.0; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; biology; plants; agriculture…
+2026-12-02T15:00:28Z,mrtroydev/seven-herbs-for-incremental-machine-learning,mrtroydev,0,0,task_categories:image-classification; license:cc-by-nc-sa-4.0; region:us; biology; plants; agriculture; computer vision; image classification
+2026-12-02T15:00:32Z,podsni/datahukum,podsni,0,0,language:id; license:other; region:us; legal; indonesian; law; regulations
+2026-12-02T15:00:51Z,mrtroydev/oriental-medicinal-herb-images,mrtroydev,0,0,task_categories:image-classification; license:cc-by-nc-sa-4.0; modality:image; region:us; agriculture; medicine; deep learning; image; image classification
+2026-12-02T15:01:52Z,mattduerrmeier/pareto-claim-repro,mattduerrmeier,0,0,license:mit; arxiv:2605.28911; region:us; ml-intern; pareto; political-neutrality; reproduction
+2026-12-02T15:02:02Z,mrtroydev/invasive-plants-vn-au-2026,mrtroydev,0,0,task_categories:image-classification; license:cc-by-4.0; modality:image; region:us; biology; plants; computer vision; classification; image
+2026-12-02T15:02:09Z,CheneyWong/scanned-tables-merged,CheneyWong,0,0,task_categories:image-to-text; task_categories:object-detection; language:en; language:zh; license:other; size_categories:1K<n<10K; format:parquet; modality:image; modality:text; library:datasets; li…
+2026-12-02T15:03:11Z,AsiaFlixPrime/AsiaFlixPrimeLibrary,AsiaFlixPrime,0,0,region:us
+2026-12-02T15:03:49Z,takeover359/Waymark-9B-Decision-Index,takeover359,0,0,region:us; evaluation; decision-index
+2026-12-02T15:04:00Z,charonorange/Annoy-PyEdu-Rs-Raw,charonorange,0,0,region:us
+2026-12-02T15:04:00Z,charonorange/Annoy-PyEdu-Rs,charonorange,0,0,region:us
+2026-12-02T15:04:07Z,lhz7891444/bj-arrival-review-2026,lhz7891444,0,0,region:us
+2026-12-02T15:05:01Z,patrickamadeus/srr-webshop-q38-train,patrickamadeus,0,0,region:us
+2026-12-02T15:06:04Z,trungtran22/ur3e_wrist_teleop,trungtran22,0,0,region:us
+2026-12-02T15:06:06Z,Duckets/hemp-agri-dataset,Duckets,0,0,language:en; license:apache-2.0; region:us; agriculture; cannabis; hemp; instruction-tuning
+2026-12-02T15:06:19Z,louis-shadow/ur10e_wuji_2_pipette_better,louis-shadow,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-02T15:09:31Z,mrtroydev/vietmediplant2025,mrtroydev,0,0,region:us
+2026-12-02T15:10:26Z,bravo-robots/g10-sam2-pick-and-place-mujoco,bravo-robots,0,0,language:es; license:mit; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robo…
+2026-12-02T15:10:42Z,SamiaLazib/Career-Guidance,SamiaLazib,0,0,license:mit; region:us
+2026-12-02T15:10:54Z,DataForGood/democracy-watch-projection-eval-results,DataForGood,0,0,region:us
+2026-12-02T15:11:00Z,thien2006/vn-public-service-legal-qa-100,thien2006,0,0,task_categories:question-answering; language:vi; license:cc-by-4.0; size_categories:n<1K; region:us; legal; vietnamese; rag; llm-evaluation
+2026-12-02T15:13:38Z,SAIFIINDUSTRIES/sft-2.1-mini,SAIFIINDUSTRIES,0,0,region:us
+2026-12-02T15:14:57Z,tklh123/bilim-jeoloji-cografya-2021-2026,tklh123,0,0,task_categories:text-retrieval; task_categories:summarization; language:tr; language:en; region:us; science; dergipark; doaj; arxiv; open-access; academic-papers
+2026-12-02T15:17:26Z,Samlib/zeroth-disfluency-synth,Samlib,0,0,region:us
+2026-12-02T15:17:34Z,tklh123/bilim-siber-guvenlik-robotik-2021-2026,tklh123,0,0,task_categories:text-retrieval; task_categories:summarization; language:tr; language:en; region:us; science; dergipark; doaj; arxiv; open-access; academic-papers
+2026-12-02T15:17:39Z,casperdesmo/min-koebmand-designs,casperdesmo,0,0,region:us
