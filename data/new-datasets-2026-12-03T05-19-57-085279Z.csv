@@ -1,0 +1,64 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-03T04:25:21Z,Karmane/nfl-game-results-betting-lines-weather-2015-2026,Karmane,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets…
+2026-12-03T04:25:41Z,yihanlu/ur7e-open-drawer,yihanlu,0,0,size_categories:n<1K; format:json; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-03T04:25:57Z,abodynasser22/swedish-grammaticality,abodynasser22,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-03T04:27:37Z,g1n0st/607396a1716743bc0e6b109cba7685aef9070be1,g1n0st,0,0,region:us
+2026-12-03T04:28:28Z,jdgxr9/so101_push_v1,jdgxr9,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-03T04:28:28Z,yihanlu/ur7e-close-drawer,yihanlu,0,0,size_categories:n<1K; format:json; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-03T04:28:43Z,g1n0st/378fcff555bc0191a1785abfa16491d11753ef0d,g1n0st,0,0,region:us
+2026-12-03T04:29:00Z,mimbres/pianocore-fluidsynth,mimbres,0,0,license:cc-by-nc-sa-4.0; size_categories:100K<n<1M; modality:audio; region:us; music; piano; audio; midi; music-transcription; score-alignment
+2026-12-03T04:29:08Z,rainbowrobotics/bobbin_20261202_1,rainbowrobotics,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-03T04:30:40Z,scalingX/paper-to-harbor,scalingX,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; region:us; harbor; bioinformatics; benchm…
+2026-12-03T04:31:31Z,OpenModel-Labs/Starburst-Data,OpenModel-Labs,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-03T04:33:44Z,howie92/Annoy-PyEdu-Rs,howie92,0,0,region:us
+2026-12-03T04:33:44Z,howie92/Annoy-PyEdu-Rs-Raw,howie92,0,0,region:us
+2026-12-03T04:38:10Z,SOTAagi2030/sqlnav-instruction-shards,SOTAagi2030,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; sql; text-to-sql; reinforcement-learn…
+2026-12-03T04:39:04Z,NoraResearchLab/heat-trend-south-africa,NoraResearchLab,0,0,region:us; nora-research-lab; climate-change; satellite; temperature; south-africa
+2026-12-03T04:39:54Z,g1n0st/aeea1df161291f4a7b1320e590b7563f5e8b127c,g1n0st,0,0,region:us
+2026-12-03T04:40:28Z,APOLLUWV/I-AM-THE-ANTICHRIST,APOLLUWV,0,0,region:us
+2026-12-03T04:41:24Z,Divyanshi90/finevidence-v1,Divyanshi90,0,1,task_categories:question-answering; task_categories:table-question-answering; language:en; license:other; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas;…
+2026-12-03T04:42:30Z,APOLLUWV/LOWEST-COMMON-DENOMINATOR,APOLLUWV,0,0,region:us
+2026-12-03T04:44:05Z,g1n0st/a545214e2de25f99b6ef5791930819587e41d024,g1n0st,0,0,region:us
+2026-12-03T04:44:05Z,riman-org/riman-ca-botalab-deserticola-shampoo-post-procedure-study,riman-org,0,1,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; doi:10.57967/hf/12091; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formu…
+2026-12-03T04:45:12Z,SathyarajMedipalli/rollout_smolvla_annotated_v1_object_pnp_D_20261202_204137,SathyarajMedipalli,0,0,region:us
+2026-12-03T04:45:47Z,joshualawson/ICBIN-COCO,joshualawson,0,0,license:cc-by-nc-4.0; region:us
+2026-12-03T04:46:38Z,riman-org/riman-ca-botalab-deserticola-shampoo-price-conversion-study,riman-org,0,1,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; doi:10.57967/hf/12090; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-03T04:48:16Z,Neurips-2026-MLIntern-Repro/shap-multiplicity-gmsc-values,Neurips-2026-MLIntern-Repro,0,0,license:mit; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; shap; explainability; xai;…
+2026-12-03T04:48:18Z,Malallah26/AMAR420_Malallah_Hello_World_20261202_204435,Malallah26,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-03T04:48:25Z,rainbowrobotics/bobbin_all_4,rainbowrobotics,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-03T04:49:37Z,riman-org/riman-ca-botalab-deserticola-shampoo-regulatory-study,riman-org,0,1,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; doi:10.57967/hf/12089; region:us; riman; incellderm; active-cream-ex; regulatory; descending-inci; cosmetic-formula…
+2026-12-03T04:50:02Z,LiberationLabs/larql-qwen3.5-27b-opus-distill-april2026,LiberationLabs,0,0,license:apache-2.0; region:us; larql; interpretability; qwen3.5
+2026-12-03T04:51:00Z,itcast666/qiyuan,itcast666,0,0,region:us
+2026-12-03T04:51:18Z,g1n0st/ca91c256f408937c373e29ee743b8f48acaf886f,g1n0st,0,0,region:us
+2026-12-03T04:51:39Z,Manoharb/gharwise-social,Manoharb,0,0,region:us
+2026-12-03T04:52:13Z,rtx12/UTKFace-Cropped,rtx12,0,0,license:mit; arxiv:1702.08423; region:us
+2026-12-03T04:52:24Z,ppJustin/micro,ppJustin,0,0,region:us
+2026-12-03T04:52:25Z,clavia-labs/agent-memory-benchmarks,clavia-labs,0,0,task_categories:question-answering; license:mit; region:us; agent-memory; benchmarks; trajectories; tardigrade
+2026-12-03T04:54:02Z,Gingiris/xiaohongshu-founder-ip,Gingiris,0,0,language:zh; language:en; license:mit; region:us; agent-skills; xiaohongshu; rednote; personal-branding; founder-content; content-marketing; content-operations
+2026-12-03T04:56:17Z,Excelsucks/tmp-kitchen-flf-test,Excelsucks,0,0,region:us
+2026-12-03T04:57:13Z,erumoct07/FlowerSpeciesKarachi,erumoct07,0,0,region:us
+2026-12-03T04:58:48Z,Mbltz/WormGPT,Mbltz,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; wo…
+2026-12-03T04:59:36Z,Miguelfeles/fixed-key-watermarks-responses,Miguelfeles,0,0,region:us
+2026-12-03T05:00:10Z,g1n0st/94f79e68f0b9f1f6dc2386eafc0782b1e9057b22,g1n0st,0,0,region:us
+2026-12-03T05:02:45Z,Qby-data1/PDT_dataset,Qby-data1,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-03T05:03:47Z,glasp/aiseolab-new-site-bot-requests,glasp,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ai-search; web-crawlers; gptbot; cla…
+2026-12-03T05:04:06Z,Nithish2410/v3_msmarco_parallelai_nemotron8b_top100_6intent_claim_degrade,Nithish2410,0,0,task_categories:text-retrieval; source_datasets:Nithish2410/v3_msmarco_parallelai_e5qwen7b_6intent_claim_degrade; language:en; size_categories:10K<n<100K; format:json; modality:text; library:datasets…
+2026-12-03T05:06:27Z,Xinrong123/franka_demo_1112,Xinrong123,0,0,language:en; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; library:lerobot; r…
+2026-12-03T05:06:59Z,wkh923/jepax-tianji-assets,wkh923,0,0,region:us
+2026-12-03T05:08:33Z,zohndai/encoder-dnn-logk,zohndai,0,0,license:mit; region:us
+2026-12-03T05:08:49Z,toolathlon-eval-05/Annoy-PyEdu-Rs-Raw,toolathlon-eval-05,0,0,region:us
+2026-12-03T05:08:49Z,toolathlon-eval-05/Annoy-PyEdu-Rs,toolathlon-eval-05,0,0,region:us
+2026-12-03T05:09:52Z,Confiatech/chatbatt-motion-frames,Confiatech,0,0,region:us
+2026-12-03T05:10:53Z,billyenrizky/muse-secret-review-reasoning,billyenrizky,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-03T05:11:01Z,g1n0st/cebc034bd11cf2d764e1420bd4171af526133686,g1n0st,0,0,region:us
+2026-12-03T05:11:10Z,ranjitraut/nepali-vla,ranjitraut,0,0,size_categories:n<1K; modality:text; region:us
+2026-12-03T05:11:54Z,Giliyoha/boker-tov-assets,Giliyoha,0,0,region:us
+2026-12-03T05:12:12Z,ztnp/my-data,ztnp,0,0,license:apache-2.0; region:us
+2026-12-03T05:13:53Z,efe-sync/34dce24782,efe-sync,0,0,license:other; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-03T05:13:54Z,williamcodes/self-recognition-bench,williamcodes,0,0,language:en; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; evaluation; benchmark;…
+2026-12-03T05:14:03Z,so101-team/pick_place_basic_v5,so101-team,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-03T05:15:17Z,Xinrong123/icl,Xinrong123,0,0,region:us
+2026-12-03T05:15:26Z,UncleanCode/neurips2026-repro-denseam,UncleanCode,0,0,region:us
+2026-12-03T05:16:15Z,kungfupanda12/knowwhen-phys-bench,kungfupanda12,0,0,task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:m…
+2026-12-03T05:18:11Z,At1uri/statistical-manifold-geodesic-benchmarks,At1uri,0,0,task_categories:tabular-regression; license:mit; size_categories:1K<n<10K; modality:tabular; region:us; information-geometry; fisher-rao; statistical-manifolds; natural-gradient; kl-divergence; bregm…
+2026-12-03T05:19:07Z,v391ai/d202611270706228a34ea93-35,v391ai,0,0,region:us
