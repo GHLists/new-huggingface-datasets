@@ -1,0 +1,98 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-04T18:18:56Z,Beijuka/uterine-fibroid-ultrasound-yolo,Beijuka,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:n<1K; format:text; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; medical; ultrasound; uterine-f…
+2026-12-04T18:19:35Z,Liuyuan103/shapes-qwen3.5-27b-H-v3,Liuyuan103,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T18:19:38Z,Cudecnik/Inkling-2-Mini-steering-activations,Cudecnik,0,0,region:us
+2026-12-04T18:20:07Z,xiabs/DesignX,xiabs,0,0,license:apache-2.0; region:us
+2026-12-04T18:20:08Z,open-gov-datasets/us-causes-of-death-by-state-1999-2017,open-gov-datasets,0,0,license:other; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:20:09Z,VitalCheffe/gold-desk-journal,VitalCheffe,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T18:20:23Z,dsfsf445/Annoy-PyEdu-Rs,dsfsf445,0,0,region:us
+2026-12-04T18:20:23Z,ASDSA12DAS/Annoy-PyEdu-Rs,ASDSA12DAS,0,0,region:us
+2026-12-04T18:20:30Z,ASDSA12DAS/Annoy-PyEdu-Rs-Raw,ASDSA12DAS,0,0,region:us
+2026-12-04T18:20:44Z,dsfsf445/Annoy-PyEdu-Rs-Raw,dsfsf445,0,0,region:us
+2026-12-04T18:20:51Z,open-gov-datasets/us-product-recalls-cpsc,open-gov-datasets,0,0,license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:20:56Z,open-gov-datasets/fda-food-recalls-2004-2026,open-gov-datasets,0,0,license:cc0-1.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:21:17Z,open-gov-datasets/fda-drug-recalls,open-gov-datasets,0,0,license:cc0-1.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:21:36Z,Appolinaire/fongbe-external-review,Appolinaire,0,0,license:other; size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T18:21:37Z,open-gov-datasets/us-vehicle-recalls-1966-2026,open-gov-datasets,0,0,license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:21:42Z,open-gov-datasets/world-country-stats-worldbank-wdi,open-gov-datasets,0,0,license:cc-by-4.0; size_categories:100K<n<1M; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:21:56Z,open-gov-datasets/usgs-earthquakes-m5-1950-present,open-gov-datasets,0,0,license:cc0-1.0; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:22:01Z,open-gov-datasets/usgs-earthquake-catalog-m45-1973-2026,open-gov-datasets,0,0,license:cc0-1.0; size_categories:100K<n<1M; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:22:07Z,open-gov-datasets/us-drug-poisoning-deaths-by-state,open-gov-datasets,0,0,license:other; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:22:10Z,open-gov-datasets/us-county-health-estimates-cdc-places,open-gov-datasets,0,0,license:other; size_categories:100K<n<1M; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:22:35Z,open-gov-datasets/us-city-place-health-estimates-cdc-places,open-gov-datasets,0,0,license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:23:06Z,open-gov-datasets/noaa-storm-events-2010-2026,open-gov-datasets,0,0,license:other; size_categories:1M<n<10M; format:csv; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:23:16Z,open-gov-datasets/openfema-disaster-declarations-1953-2026,open-gov-datasets,0,0,license:other; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:23:22Z,mihahad/fox-news-sitemap-links,mihahad,0,1,language:en; size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; news; urls; fox-news
+2026-12-04T18:23:56Z,open-gov-datasets/openfema-nfip-community-status-book,open-gov-datasets,0,0,license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:24:32Z,open-gov-datasets/openfema-hazard-mitigation-plan-statuses,open-gov-datasets,0,0,license:other; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:24:35Z,open-gov-datasets/openfema-mission-assignments,open-gov-datasets,0,0,license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:24:38Z,meilisearch/amazon-products,meilisearch,0,0,task_categories:text-retrieval; language:en; license:other; size_categories:1M<n<10M; format:parquet; modality:image; modality:tabular; modality:text; library:datasets; library:dask; library:polars;…
+2026-12-04T18:24:46Z,wasil11/Franka-FR3-Unity3d-Simulation-Ball-Pick-And-Place-v30,wasil11,0,0,size_categories:10K<n<100K; format:parquet; modality:image; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-04T18:25:16Z,open-gov-datasets/openfema-firefighter-grants,open-gov-datasets,0,0,license:other; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:25:17Z,lwaekfjlk/social-world-model-archive,lwaekfjlk,0,0,region:us
+2026-12-04T18:25:49Z,open-gov-datasets/openfema-emergency-management-performance-grants,open-gov-datasets,0,0,license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:25:53Z,open-gov-datasets/openfema-public-assistance-funded-projects,open-gov-datasets,0,0,license:other; size_categories:100K<n<1M; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; government
+2026-12-04T18:26:11Z,open-gov-datasets/us-railroad-accidents-1975-2026-fra-form-54,open-gov-datasets,0,0,license:other; region:us; open-data; government
+2026-12-04T18:26:25Z,open-gov-datasets/us-grade-crossing-incidents-1975-2026-fra-form-57,open-gov-datasets,0,0,license:other; region:us; open-data; government
+2026-12-04T18:26:37Z,open-gov-datasets/us-railroad-crossing-inventory-fra-form-71,open-gov-datasets,0,0,license:other; region:us; open-data; government
+2026-12-04T18:28:04Z,AdhyanshVerma/bhaskar-hindi-corpus,AdhyanshVerma,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T18:28:11Z,kshitijthakkar/nemotron-indic-specialized-1b,kshitijthakkar,0,0,region:us
+2026-12-04T18:28:23Z,galfibi/gulgula-reel-frames,galfibi,0,0,region:us
+2026-12-04T18:29:26Z,Louisdechampey/jdcdn,Louisdechampey,0,0,region:us
+2026-12-04T18:29:32Z,lyang430/cgscout-benchmark-200,lyang430,0,1,task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; coar…
+2026-12-04T18:31:22Z,Hisham-adem/lumiere-skin-duesseldorf-knowledge,Hisham-adem,0,0,task_categories:question-answering; task_categories:text-retrieval; language:de; language:en; language:ar; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:…
+2026-12-04T18:31:33Z,Marketnauta/tmp-audio-7f3k2,Marketnauta,0,0,region:us
+2026-12-04T18:31:54Z,Gggghy888uhgg/Hhduf,Gggghy888uhgg,0,0,region:us
+2026-12-04T18:32:13Z,Tamarillo/voice-deepfake-codecs-2026,Tamarillo,0,0,task_categories:audio-classification; language:en; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; libra…
+2026-12-04T18:35:40Z,g1n0st/1812d7df8ece9531725ab062544075be3f268764,g1n0st,0,0,region:us
+2026-12-04T18:36:39Z,kanaadlimaye/truth-as-compression-86m-inputs,kanaadlimaye,0,0,size_categories:100K<n<1M; format:text; modality:text; library:datasets; library:mlcroissant; region:us; arxiv:2603.11749; synthetic
+2026-12-04T18:36:41Z,kanaadlimaye/truth-as-compression-86m-trace,kanaadlimaye,0,0,region:us; arxiv:2603.11749
+2026-12-04T18:37:26Z,alecccdd/CM-prac,alecccdd,0,0,region:us
+2026-12-04T18:37:36Z,Lynicis/sophos-tr-dataset,Lynicis,0,0,language:tr; license:other; size_categories:n<1K; modality:text; region:us; philosophy; turkish; lexicon; dictionary; concepts; felsefe; sözlük
+2026-12-04T18:37:58Z,muacha/robotum-sim-dk1-bar-lift,muacha,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-04T18:39:15Z,muacha/robotum-sim-so101-bar-lift,muacha,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-04T18:39:34Z,asd1dsa/Annoy-PyEdu-Rs,asd1dsa,0,0,region:us
+2026-12-04T18:39:35Z,asd1dsa/Annoy-PyEdu-Rs-Raw,asd1dsa,0,0,region:us
+2026-12-04T18:39:52Z,asd1dsa21/Annoy-PyEdu-Rs,asd1dsa21,0,0,region:us
+2026-12-04T18:39:52Z,asd1dsa21/Annoy-PyEdu-Rs-Raw,asd1dsa21,0,0,region:us
+2026-12-04T18:41:03Z,muacha/robotum-sim-so101-peg-insertion,muacha,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-04T18:42:00Z,Clrmu/pi_0_5_20261205,Clrmu,0,0,region:us
+2026-12-04T18:42:20Z,AutoRLBench/armnet_q1-dsrl-c03-ep400-rep-c01-night,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-04T18:43:13Z,muacha/robotum-sim-so101-stack-cubes,muacha,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-04T18:47:03Z,rbtrprjkt/m12nut-tool-unfastenplus19_20261204_121149,rbtrprjkt,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-04T18:48:52Z,LearningToOptimize/portfolio-markowitz-synthetic-mof,LearningToOptimize,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; portfolio; markowitz; parametric-optimization; mathopt…
+2026-12-04T18:48:58Z,Agentic-Robotics-Group-28/Assignment-2,Agentic-Robotics-Group-28,0,1,region:us
+2026-12-04T18:49:04Z,LearningToOptimize/planararm-ik-diffopt-sensitivity-systems,LearningToOptimize,0,0,license:mit; region:us; robotics; inverse-kinematics; sensitivity; diffopt
+2026-12-04T18:50:49Z,nico248000000000/cybersecurity,nico248000000000,0,1,license:apache-2.0; region:us; cybersecurity; vulnerability-management; training-data
+2026-12-04T18:50:50Z,jyrrj/ncm-knowledge,jyrrj,0,0,region:us
+2026-12-04T18:51:30Z,dougalldeepmind/2026-12-04-am-qwen36-0-da-tools-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:agentic_misalignment; model:qwen36_0_da_tools_15_a; mode:think
+2026-12-04T18:52:20Z,dougalldeepmind/2026-12-04-am-qwen36-0-plain,dougalldeepmind,0,0,region:us; eval-run; eval:agentic_misalignment; model:qwen36_0_plain; mode:think
+2026-12-04T18:54:05Z,dougalldeepmind/2026-12-04-am-qwen36-0-da-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:agentic_misalignment; model:qwen36_0_da_15_a; mode:think
+2026-12-04T18:57:20Z,gomyway/halo-voice-training-data,gomyway,0,0,license:cc-by-4.0; region:us; halo; white-circle-halo; speech
+2026-12-04T18:57:40Z,SieloRobotics/rollout_dit_machine_tending_II_hil_02,SieloRobotics,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-04T18:58:12Z,somasekhar-dev/colourvoice-mini-progress,somasekhar-dev,0,0,license:other; region:us; keyword-spotting; speech-commands; embedded; tinyml; offline
+2026-12-04T18:58:32Z,Othocs/nosferatu-dracula-clipstral,Othocs,0,0,region:us
+2026-12-04T18:59:19Z,Harshik4344/Yes-No-Brain-Tumor,Harshik4344,0,0,region:us
+2026-12-04T18:59:44Z,Gggghy888uhgg/Duur,Gggghy888uhgg,0,0,region:us
+2026-12-04T18:59:58Z,Gggghy888uhgg/Rujrt,Gggghy888uhgg,0,0,region:us
+2026-12-04T19:00:41Z,Gggghy888uhgg/Hwjwjw,Gggghy888uhgg,0,0,region:us
+2026-12-04T19:01:01Z,cryptomarkets/crypto-exchange-listings,cryptomarkets,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; finance; cryptocur…
+2026-12-04T19:03:15Z,punyajain/proofcheck-bench,punyajain,0,0,task_categories:text-classification; language:en; license:other; size_categories:n<1K; region:us; math; process-supervision; error-detection; proof-checking; evaluation
+2026-12-04T19:03:24Z,Giliyoha/tmp-ep3-audio,Giliyoha,0,0,region:us
+2026-12-04T19:05:38Z,chathuka/items_raw_full,chathuka,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-04T19:06:12Z,chathuka/items_raw_lite,chathuka,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T19:06:51Z,m-folder/swedish-talbanken-synthetic-grammaticality,m-folder,0,0,task_categories:text-classification; language:sv; license:cc-by-sa-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; libra…
+2026-12-04T19:08:47Z,LongScribe/ai-transcription-pricing-benchmark-2026,LongScribe,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; benchmark; tra…
+2026-12-04T19:11:01Z,kmusieli/AURIC,kmusieli,0,1,license:cc-by-nc-4.0; region:us
+2026-12-04T19:11:01Z,mimorenoro/embedded_faqs_medicare,mimorenoro,0,0,size_categories:n<1K; format:csv; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T19:11:23Z,Ademan/pico-bnana-400k,Ademan,0,0,license:mit; region:us
+2026-12-04T19:12:52Z,Nobi12737/Muemeiei,Nobi12737,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-04T19:13:24Z,AutoRLBench/armnet_q1-dsrl-c01-ep400-rep-c03-night,AutoRLBench,0,0,region:us
+2026-12-04T19:13:37Z,data602-group3/Tables,data602-group3,0,0,region:us
+2026-12-04T19:15:31Z,Nobi12737/Meme,Nobi12737,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-04T19:15:44Z,g1n0st/5217abb3b90373e78fb4bb7c1ae6d56bfcb173fa,g1n0st,0,0,region:us
+2026-12-04T19:15:48Z,aldopieraccini/lis-vrma-1,aldopieraccini,0,0,region:us
+2026-12-04T19:16:42Z,dougalldeepmind/2026-12-04-dh-qwen36-0-da-tools-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_da_tools_15_a; mode:think
+2026-12-04T19:17:02Z,dougalldeepmind/2026-12-04-dh-qwen36-0-da-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_da_15_a; mode:think
+2026-12-04T19:17:19Z,Neurips-2026-MLIntern-Repro/neurips26-repro-2605.21317-craft-trace,Neurips-2026-MLIntern-Repro,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agent-trace; reproduction; neurips-2026
+2026-12-04T19:17:43Z,g1n0st/799089da959d771bf3f501c7ac889d02e93a9118,g1n0st,0,0,region:us
