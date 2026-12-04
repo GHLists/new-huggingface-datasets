@@ -1,0 +1,117 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-04T12:21:19Z,rxcui/hfmri,rxcui,0,0,region:us
+2026-12-04T12:22:46Z,earino/factory-fdic-de-novo-bank-failure-10y,earino,0,0,task_categories:tabular-classification; license:other; region:us
+2026-12-04T12:22:52Z,meilisearch/wikipedia,meilisearch,0,0,task_categories:text-retrieval; language:en; license:cc-by-sa-4.0; size_categories:1M<n<10M; region:us; search; benchmark; wikipedia; meilisearch
+2026-12-04T12:24:35Z,ITLL/glm-5.2-coding-and-debugging-traces,ITLL,0,0,task_categories:text-generation; annotations_creators:machine-generated; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; traces; code; agentic; tool-use; coding-agent; coding-age…
+2026-12-04T12:25:36Z,belztjti/0000,belztjti,0,0,size_categories:n<1K; format:parquet; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-04T12:25:44Z,meilisearch/bano,meilisearch,0,0,task_categories:text-retrieval; language:fr; license:odbl; size_categories:10M<n<100M; region:us; search; geosearch; addresses; geocoding; france; meilisearch
+2026-12-04T12:25:55Z,ODDLYCLEVER/eu-public-contract-awards-sample,ODDLYCLEVER,0,0,language:en; language:fr; language:de; language:es; language:it; language:pl; license:cc-by-4.0; size_categories:n<1K; region:us; public-procurement; tenders; ted; european-union; b2b; lead-generation
+2026-12-04T12:26:31Z,SpecStreamAI/clinical-trials-phase2-3-industry-sponsors-2026,SpecStreamAI,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:tabular; region:us; clinical-trials; clinicaltrials-gov; pharma; biotech; cro; drug-developm…
+2026-12-04T12:27:35Z,meilisearch/musicbrainz-songs,meilisearch,0,0,task_categories:text-retrieval; language:multilingual; license:cc-by-nc-sa-3.0; size_categories:10M<n<100M; region:us; search; music; ranking; meilisearch
+2026-12-04T12:28:22Z,enricollen/nostrano,enricollen,0,0,task_categories:text-retrieval; task_categories:text-ranking; task_categories:question-answering; task_ids:document-retrieval; language:it; license:cc-by-sa-4.0; license:cc-by-4.0; size_categories:10…
+2026-12-04T12:29:02Z,meilisearch/discogs-songs,meilisearch,0,0,task_categories:text-retrieval; language:multilingual; license:cc0-1.0; size_categories:100M<n<1B; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; lib…
+2026-12-04T12:31:55Z,earino/factory-austin-animal-adoption-90d,earino,0,0,task_categories:tabular-classification; license:other; size_categories:100K<n<1M; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; r…
+2026-12-04T12:32:05Z,Axisambisoniclab/Axis-spatial-3D,Axisambisoniclab,0,0,task_categories:text-to-audio; task_categories:audio-classification; task_categories:audio-to-audio; license:other; size_categories:1K<n<10K; modality:audio; region:us; audio; spatial-audio; ambisoni…
+2026-12-04T12:32:28Z,scalingX/life-science-SWE1.0,scalingX,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; modality:text; library:datasets; library:harbor; library:mlcroissant; region:us; repo2env; harbor; swe; lif…
+2026-12-04T12:32:30Z,SADSDGZX/Annoy-PyEdu-Rs-Raw,SADSDGZX,0,0,region:us
+2026-12-04T12:32:30Z,SADSDGZX/Annoy-PyEdu-Rs,SADSDGZX,0,0,region:us
+2026-12-04T12:32:34Z,Clemylia-STUDIO-AI/LunaGirls-data,Clemylia-STUDIO-AI,0,0,region:us
+2026-12-04T12:32:39Z,XZVDWTGG/Annoy-PyEdu-Rs,XZVDWTGG,0,0,region:us
+2026-12-04T12:32:39Z,XZVDWTGG/Annoy-PyEdu-Rs-Raw,XZVDWTGG,0,0,region:us
+2026-12-04T12:33:19Z,IntelligenceLab/mdot-traffic-videos,IntelligenceLab,0,0,language:en; size_categories:n<1K; modality:tabular; modality:text; modality:video; library:datasets; library:mlcroissant; region:us; video; transportation; traffic-monitoring; computer-vision
+2026-12-04T12:34:18Z,ODDLYCLEVER/career-site-jobs-salary-sample,ODDLYCLEVER,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; jobs; job-posting…
+2026-12-04T12:34:33Z,patrickamadeus/srr-textcraft-iwmmemo-s1-train,patrickamadeus,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T12:35:02Z,minhnguyent546/wheelhouse-staging,minhnguyent546,0,0,region:us
+2026-12-04T12:35:46Z,Dabujin/dream-no-27-looms-reverse-gravity,Dabujin,0,0,license:other; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; ai-generated; generative-art; dream; art
+2026-12-04T12:36:13Z,neppord/wikipedia-Qwen4-35B-A3B,neppord,0,0,task_categories:text-generation; task_categories:fill-mask; task_ids:language-modeling; task_ids:masked-language-modeling; language:ab; language:ace; language:ady; language:af; language:alt; language…
+2026-12-04T12:39:10Z,AIgenius1/mobo-persian-pretraining-dataset,AIgenius1,0,0,task_categories:text-generation; task_categories:fill-mask; language:fa; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; li…
+2026-12-04T12:40:02Z,pirxe/sim-ready-usd,pirxe,0,0,license:cc-by-4.0; region:us
+2026-12-04T12:40:49Z,MathBorgess/soc-triage-guardiao-v3,MathBorgess,0,0,task_categories:text-generation; language:pt; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; cybers…
+2026-12-04T12:41:24Z,meilisearch/arxiv-papers,meilisearch,0,0,task_categories:text-retrieval; task_categories:feature-extraction; language:en; license:other; size_categories:10K<n<100K; region:us; search; hybrid-search; embeddings; arxiv; research-papers; meili…
+2026-12-04T12:41:32Z,ASDSA12DAS/Annoy-PyEdu-Rs,ASDSA12DAS,0,0,region:us
+2026-12-04T12:41:33Z,ASDSA12DAS/Annoy-PyEdu-Rs-Raw,ASDSA12DAS,0,0,region:us
+2026-12-04T12:41:35Z,meilisearch/met-prints,meilisearch,0,0,task_categories:text-retrieval; language:en; language:multilingual; license:cc0-1.0; size_categories:1K<n<10K; format:json; modality:image; modality:tabular; modality:text; library:datasets; library:…
+2026-12-04T12:41:38Z,meilisearch/nasa-articles,meilisearch,0,0,task_categories:text-retrieval; language:en; license:other; size_categories:n<1K; format:json; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; libra…
+2026-12-04T12:41:40Z,meilisearch/recipes,meilisearch,0,0,task_categories:text-retrieval; language:en; license:gpl-2.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant…
+2026-12-04T12:42:34Z,raydeguchi/VocaDBSongs,raydeguchi,0,0,language:en; license:mit; size_categories:100K<n<1M; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; Music; Vocaloid
+2026-12-04T12:42:37Z,AutoRLBench/armnet_q1-rlt-c03-ep100-c03-day,AutoRLBench,0,0,region:us
+2026-12-04T12:42:38Z,adqfxad/Annoy-PyEdu-Rs,adqfxad,0,0,region:us
+2026-12-04T12:42:38Z,adqfxad/Annoy-PyEdu-Rs-Raw,adqfxad,0,0,region:us
+2026-12-04T12:45:23Z,Neurips-2026-MLIntern-Repro/trace-2602.05902-coreq,Neurips-2026-MLIntern-Repro,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T12:50:04Z,earino/factory-bsee-offshore-complex-inc,earino,0,0,task_categories:tabular-classification; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; re…
+2026-12-04T12:51:55Z,Azzindani/NO_LAWS_2612,Azzindani,0,0,task_categories:text-retrieval; task_categories:feature-extraction; task_categories:question-answering; language:no; language:nb; language:nn; license:other; size_categories:100K<n<1M; format:parquet…
+2026-12-04T12:55:40Z,MDworecki404/ZaryLOD2,MDworecki404,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-04T12:57:35Z,Moha296med/voice-studio-reference,Moha296med,0,0,region:us
+2026-12-04T12:57:57Z,MDworecki404/ZaryGeoJSON,MDworecki404,0,0,region:us
+2026-12-04T12:59:40Z,wefrgb/pump-fun-referral-code,wefrgb,0,0,task_categories:tabular-classification; language:en; license:mit; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-04T13:00:02Z,yousefkaram/lingobridge-data-curation-all,yousefkaram,0,0,region:us
+2026-12-04T13:00:31Z,gorse-io/recommender-system-benchmark,gorse-io,0,0,region:us
+2026-12-04T13:01:41Z,earino/factory-fmcsa-new-carrier-crash-24m,earino,0,0,task_categories:tabular-classification; license:other; size_categories:100K<n<1M; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; r…
+2026-12-04T13:01:53Z,wefrgb/fomo-referral-code,wefrgb,0,0,task_categories:tabular-classification; language:en; license:mit; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-04T13:02:00Z,Chars/anime-artbook-figure-galleries,Chars,0,0,task_categories:image-classification; task_categories:text-to-image; license:other; library:webdataset; region:us; anime; artbook; figure; imageset; webdataset; sqlite
+2026-12-04T13:03:42Z,SpecStreamAI/us-colleges-universities-ipeds-2026,SpecStreamAI,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; li…
+2026-12-04T13:04:04Z,wefrgb/fomo-app-referral-code,wefrgb,0,0,task_categories:tabular-classification; language:en; license:mit; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-04T13:05:00Z,latdiop-senegal/lat-diop-senegal-public-policy-chronology-2002-2026,latdiop-senegal,0,0,language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; lat-diop; senegal; pub…
+2026-12-04T13:05:22Z,Yvally/heretic-eval-reports,Yvally,0,0,language:en; language:fr; license:agpl-3.0; region:us; evaluation; heretic; abliterated
+2026-12-04T13:05:32Z,latdiop-senegal/senegal-public-finance-sport-governance-2014-2024,latdiop-senegal,0,0,language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:document; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sen…
+2026-12-04T13:06:05Z,wefrgb/padre-referral-code,wefrgb,0,0,task_categories:tabular-classification; language:en; license:mit; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-04T13:07:37Z,TNP-update/game-resources,TNP-update,0,0,region:us
+2026-12-04T13:08:01Z,GarethFW/Deceptive_Patterns_and_Inclusive_Experiences,GarethFW,0,0,license:mit; region:us
+2026-12-04T13:08:02Z,wefrgb/axiom-referral-code,wefrgb,0,0,task_categories:tabular-classification; language:en; license:mit; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-04T13:08:43Z,N1Andy/chex-ehrxqa-kaggle-v2,N1Andy,0,0,region:us
+2026-12-04T13:10:00Z,wefrgb/gmgn-referral-code,wefrgb,0,0,task_categories:tabular-classification; language:en; license:mit; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-04T13:10:03Z,ashruba/ai-data-center-power-market-data,ashruba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; market-research; market-size; energy…
+2026-12-04T13:10:27Z,EVALHAP/eval_glass_haptic_base_touchoff_20261204,EVALHAP,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; l…
+2026-12-04T13:10:35Z,EVALHAP/eval_glass_haptic_notouch_20261204,EVALHAP,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-04T13:10:56Z,RoccoIver/Annoy-PyEdu-Rs,RoccoIver,0,0,region:us
+2026-12-04T13:10:56Z,RoccoIver/Annoy-PyEdu-Rs-Raw,RoccoIver,0,0,region:us
+2026-12-04T13:11:33Z,dronefreak/MADOS,dronefreak,0,0,task_categories:image-segmentation; language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:geospatial; region:us; remote-sensing; sentinel-2; multispectral; marine-debris; oil-spill; sema…
+2026-12-04T13:11:43Z,Dhiman-Ai/dhiman-memory-vault,Dhiman-Ai,0,0,region:us
+2026-12-04T13:11:56Z,zombi170/swedish-grammaticality-data,zombi170,0,0,task_categories:text-classification; language:sv; license:cc-by-sa-4.0; size_categories:100K<n<1M; region:us
+2026-12-04T13:12:02Z,wefrgb/trojan-bot-referral-code,wefrgb,0,0,task_categories:tabular-classification; language:en; license:mit; size_categories:n<1K; region:us; solana; trojan; trojan-bot; trenchfees; referral-code; trading-fees; crypto
+2026-12-04T13:12:48Z,TrixieEste/Annoy-PyEdu-Rs,TrixieEste,0,0,region:us
+2026-12-04T13:12:49Z,TrixieEste/Annoy-PyEdu-Rs-Raw,TrixieEste,0,0,region:us
+2026-12-04T13:13:00Z,yousefkaram/lingobridge-data-curation-balanced,yousefkaram,0,0,region:us
+2026-12-04T13:13:44Z,tervel-ai/bnk-01-digital-banking-platform-vendor-complete-17-year-estate,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; banking; code; finance; fintech; git-history; private-data; software-engineering; source-code; tervel
+2026-12-04T13:13:47Z,QuirinBelen/Annoy-PyEdu-Rs-Raw,QuirinBelen,0,0,region:us
+2026-12-04T13:13:47Z,QuirinBelen/Annoy-PyEdu-Rs,QuirinBelen,0,0,region:us
+2026-12-04T13:14:15Z,tarekfurthy/mellum-hess,tarekfurthy,0,0,region:us
+2026-12-04T13:15:38Z,tervel-ai/bnk-02-crypto-banking-escrow-and-custody-ventures,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; banking; code; finance; fintech; git-history; private-data; software-engineering; source-code; tervel
+2026-12-04T13:15:39Z,ghanaopenai/ghana-sft-tw,ghanaopenai,0,0,region:us
+2026-12-04T13:15:47Z,schronn/lab_test_v3_merged_subtasks,schronn,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; subtask-commands
+2026-12-04T13:16:10Z,tervel-ai/exc-01-ai-crypto-trading-terminal-and-autonomous-trading-agent,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:16:11Z,tervel-ai/exc-02-evm-dex-swap-aggregator,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:16:43Z,tervel-ai/exc-03-cross-chain-lending-protocol-evm-solana,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:16:44Z,tervel-ai/exc-04-competitive-liquidation-bots,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:17:45Z,tervel-ai/exc-05-retail-crypto-trading-mini-app-inside-a-messenger,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:17:46Z,tervel-ai/exc-06-multichain-token-launchpad-with-live-streaming,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:17:48Z,tervel-ai/exc-07-liquid-vesting-launchpad-with-audit-history,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:17:49Z,tervel-ai/exc-08-nft-marketplace-token-launchpad-and-ai-audio-app,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:18:15Z,tervel-ai/exc-13-community-bots-and-cosmos-staking,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:18:16Z,tervel-ai/leg-01-online-accounting-suite-cobol-since-1979,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; cobol; code; erp; legacy-code; private-data; software-engineering; source-code; tervel
+2026-12-04T13:18:18Z,tervel-ai/leg-02-ledger-and-stock-modules-cobol-74,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; cobol; code; erp; legacy-code; private-data; software-engineering; source-code; tervel
+2026-12-04T13:18:29Z,sinhala-nlp/SiMTEB-Misinformation,sinhala-nlp,0,0,region:us
+2026-12-04T13:18:39Z,tervel-ai/exc-09-phygital-nfc-nft-launchpad-and-marketplace,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:18:45Z,sinhala-nlp/SiMTEB-NSina-Clustering,sinhala-nlp,0,0,region:us
+2026-12-04T13:18:58Z,sinhala-nlp/SiMTEB-Sentiment,sinhala-nlp,0,0,region:us
+2026-12-04T13:19:04Z,tervel-ai/leg-03-accounting-erp-and-manufacturing-suite-1-1m-lines-of-cobol,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; cobol; code; erp; legacy-code; private-data; software-engineering; source-code; tervel
+2026-12-04T13:19:05Z,tervel-ai/leg-04-retail-pos-and-utility-billing-suite-1-25m-lines-of-cobol,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; cobol; code; erp; legacy-code; private-data; software-engineering; source-code; tervel
+2026-12-04T13:19:08Z,sinhala-nlp/SiMTEB-QE-DA,sinhala-nlp,0,0,region:us
+2026-12-04T13:19:15Z,tervel-ai/exc-10-metaverse-city-platform-and-ai-persona-agents,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:19:20Z,sinhala-nlp/SiMTEB-QE-HTER,sinhala-nlp,0,0,region:us
+2026-12-04T13:19:31Z,sinhala-nlp/SiMTEB-MUSTS,sinhala-nlp,0,0,region:us
+2026-12-04T13:19:32Z,tervel-ai/exc-11-consumer-lending-app-and-defi-contract-suites,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:19:37Z,toolathon123/Annoy-PyEdu-Rs,toolathon123,0,0,region:us
+2026-12-04T13:19:51Z,tervel-ai/leg-05-cobol-to-java-migration-rl-environments-4,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; cobol; code; erp; legacy-code; private-data; software-engineering; source-code; tervel
+2026-12-04T13:20:03Z,tervel-ai/exc-12-ai-personas-with-token-launchpad,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; crypto; finance; git-history; private-data; software-engineering; source-code; tervel; trading; web3
+2026-12-04T13:20:09Z,toolathon123/Annoy-PyEdu-Rs-Raw,toolathon123,0,0,region:us
+2026-12-04T13:20:18Z,sinhala-nlp/SiMTEB-FLORES-EnSi,sinhala-nlp,0,0,region:us
+2026-12-04T13:20:31Z,sinhala-nlp/SiMTEB-TamSiPara,sinhala-nlp,0,0,region:us
+2026-12-04T13:20:52Z,tervel-ai/leg-06-franchise-crm-erp-built-on-an-in-house-code-generator,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; erp; git-history; legacy-code; private-data; software-engineering; source-code; tervel
+2026-12-04T13:20:53Z,tervel-ai/leg-07-vertical-saas-and-custom-crm-erp-php,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; erp; git-history; legacy-code; private-data; software-engineering; source-code; tervel
+2026-12-04T13:21:11Z,sinhala-nlp/SiMTEB-Pali-Sinhala,sinhala-nlp,0,0,region:us
+2026-12-04T13:21:29Z,tervel-ai/gam-01-console-and-pc-action-titles-unity,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; game-development; games; git-history; private-data; software-engineering; source-code; tervel
+2026-12-04T13:21:30Z,tervel-ai/gam-02-live-mobile-3d-fighting-game-with-web3-economy,tervel-ai,0,0,task_categories:text-generation; language:code; language:en; license:other; region:us; code; game-development; games; git-history; private-data; software-engineering; source-code; tervel
+2026-12-04T13:21:31Z,tervel-ai/gam-03-two-unreal-engine-titles,tervel-ai,0,0,region:us
+2026-12-04T13:21:45Z,pyeongga/Annoy-PyEdu-Rs,pyeongga,0,0,region:us
+2026-12-04T13:22:03Z,pyeongga/Annoy-PyEdu-Rs-Raw,pyeongga,0,0,region:us
