@@ -1,0 +1,131 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-04T03:19:56Z,safafe2234/Annoy-PyEdu-Rs,safafe2234,0,0,region:us
+2026-12-04T03:19:58Z,safafe2234/Annoy-PyEdu-Rs-Raw,safafe2234,0,0,region:us
+2026-12-04T03:20:33Z,Zenodo-ML/tm-dataset-15824133,Zenodo-ML,0,0,language:en; license:other; size_categories:100K<n<1M; format:parquet; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scientific-data; parquet
+2026-12-04T03:20:38Z,APOLLUWV/HA-HA-HA,APOLLUWV,0,0,region:us
+2026-12-04T03:21:24Z,Zenodo-ML/Euclid-Q1-Visual-Morphology-Catalog-15027787,Zenodo-ML,0,0,language:en; license:other; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scien…
+2026-12-04T03:21:30Z,Fulcanelli07/so101_push_v1,Fulcanelli07,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-04T03:22:17Z,Zenodo-ML/Series-Features-Confirmation-Run-Non-Stationarity-Diagnosis-Topological-Feature,Zenodo-ML,0,0,language:en; license:other; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scient…
+2026-12-04T03:22:33Z,riman-org/riman-ca-collageneer-botanical-anti-aging-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; ontology; descending-inci; cosmetic-formulation
+2026-12-04T03:22:37Z,Adyansh/gen3-gearbox-nut,Adyansh,0,0,task_categories:robotics; license:bsd-3-clause; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; LeRobot; kinova-gen3; robotiq-2f-85; isaac-sim…
+2026-12-04T03:23:42Z,Rhevu/XDC-Net-preds,Rhevu,0,0,license:other; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-04T03:23:48Z,Zenodo-ML/GEOM-19931210,Zenodo-ML,0,0,language:en; license:other; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scien…
+2026-12-04T03:24:01Z,Zenodo-ML/AgriGeoFusion-UQ-Maize-Yield-Benchmark-2018-2025,Zenodo-ML,0,0,language:en; license:other; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scien…
+2026-12-04T03:24:23Z,g1n0st/90f55ee0022b8598bf81d648892025e7367756eb,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-04T03:25:49Z,Zenodo-ML/TerraClimate-Brazilian-Municipalities-Weather-Indicators,Zenodo-ML,0,0,language:en; license:other; size_categories:10M<n<100M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scie…
+2026-12-04T03:26:28Z,jyrrj/ncm-codes-land-d8,jyrrj,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T03:27:52Z,SACXZ12DSA/Annoy-PyEdu-Rs-Raw,SACXZ12DSA,0,0,region:us
+2026-12-04T03:27:52Z,SACXZ12DSA/Annoy-PyEdu-Rs,SACXZ12DSA,0,0,region:us
+2026-12-04T03:28:11Z,ases200q2/UR10_RTDE_SpaceMouse_EE_pick_and_place_object_tabletop_demo_v3_d455_s8_20261204-110438,ases200q2,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-04T03:28:13Z,riman-org/riman-ca-collageneer-climate-barrier-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-04T03:28:14Z,ASD1DSA21DSA/Annoy-PyEdu-Rs,ASD1DSA21DSA,0,0,region:us
+2026-12-04T03:28:14Z,ASD1DSA21DSA/Annoy-PyEdu-Rs-Raw,ASD1DSA21DSA,0,0,region:us
+2026-12-04T03:29:03Z,Zenodo-ML/Lunar-Trailblazer-Attitude-Estimation-Data,Zenodo-ML,0,0,language:en; license:other; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-04T03:29:11Z,ASD1232132/Annoy-PyEdu-Rs,ASD1232132,0,0,region:us
+2026-12-04T03:29:12Z,ASD1232132/Annoy-PyEdu-Rs-Raw,ASD1232132,0,0,region:us
+2026-12-04T03:29:58Z,Zenodo-ML/TCMNetPharma-TCMNP-Traditional-Chinese-Medicine-Network-Pharmacology-Da,Zenodo-ML,0,0,language:en; license:other; size_categories:10M<n<100M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scientific-data; parqu…
+2026-12-04T03:30:03Z,yilunzhao/mmgd-pjyh,yilunzhao,0,0,region:us
+2026-12-04T03:30:36Z,shuyi-zsy/TDoA,shuyi-zsy,0,0,region:us
+2026-12-04T03:31:50Z,Lynicis/sophos-tr-dataset,Lynicis,0,0,region:us
+2026-12-04T03:33:20Z,g1n0st/ea057d9a50d52e6df5f1a5f44d7d67f64e5cff9e,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-04T03:33:33Z,yilunzhao/shxk-jjwp,yilunzhao,0,0,region:us
+2026-12-04T03:33:48Z,riman-org/riman-ca-collageneer-post-procedure-barrier-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-04T03:34:21Z,AI-Purple-maple/purplemaple-anime-game-bgm,AI-Purple-maple,0,0,task_categories:audio-classification; task_categories:text-to-audio; language:en; language:zh; language:ja; language:ko; license:cc-by-4.0; size_categories:n<1K; format:audiofolder; modality:audio; m…
+2026-12-04T03:34:22Z,yilunzhao/xszs-hbqs,yilunzhao,0,0,region:us
+2026-12-04T03:34:22Z,ealfert/clearcut-bench,ealfert,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars;…
+2026-12-04T03:35:01Z,tyxalan/chess-puzzles-parity,tyxalan,0,0,task_categories:other; size_categories:n<1K; modality:tabular; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-04T03:35:51Z,sad1csa21dsa/Annoy-PyEdu-Rs,sad1csa21dsa,0,0,region:us
+2026-12-04T03:35:51Z,sad1csa21dsa/Annoy-PyEdu-Rs-Raw,sad1csa21dsa,0,0,region:us
+2026-12-04T03:35:55Z,toolathlon-eval-06/Annoy-PyEdu-Rs,toolathlon-eval-06,0,0,region:us
+2026-12-04T03:35:56Z,toolathlon-eval-06/Annoy-PyEdu-Rs-Raw,toolathlon-eval-06,0,0,region:us
+2026-12-04T03:36:11Z,sad12dsa/Annoy-PyEdu-Rs,sad12dsa,0,0,region:us
+2026-12-04T03:36:12Z,sad12dsa/Annoy-PyEdu-Rs-Raw,sad12dsa,0,0,region:us
+2026-12-04T03:36:19Z,confident-ai/voice-agents,confident-ai,0,0,annotations_creators:expert-generated; language_creators:machine-generated; multilinguality:monolingual; source_datasets:original; language:en; license:apache-2.0; size_categories:n<1K; format:parque…
+2026-12-04T03:37:10Z,yilunzhao/rxry-xbpg,yilunzhao,0,0,region:us
+2026-12-04T03:38:43Z,asd12231xac12/Annoy-PyEdu-Rs,asd12231xac12,0,0,region:us
+2026-12-04T03:38:44Z,asd12231xac12/Annoy-PyEdu-Rs-Raw,asd12231xac12,0,0,region:us
+2026-12-04T03:39:33Z,riman-org/riman-ca-collageneer-regulatory-inci-trust-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; regulatory; descending-inci; cosmetic-formulation
+2026-12-04T03:39:35Z,TechnicalSupportVenom/fyt-firmware,TechnicalSupportVenom,0,0,region:us
+2026-12-04T03:40:15Z,TassP0lar/SiliconBench-EDA-v1.0,TassP0lar,0,0,task_categories:text-generation; task_categories:feature-extraction; language:en; license:apache-2.0; region:us; eda; chip-design; vlsi; systemverilog; verilator; yosys; openroad; computer-architectu…
+2026-12-04T03:40:16Z,milechdez/embedded_faqs_medicare,milechdez,0,0,size_categories:n<1K; format:csv; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T03:40:38Z,bhisevishal/items_lite,bhisevishal,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T03:40:44Z,abe238/secrets-index,abe238,0,1,language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; benchmark; latency…
+2026-12-04T03:42:26Z,Zenodo-ML/mixQTL-GTEx-v8-Brain-Caudate-basal-ganglia,Zenodo-ML,0,0,language:en; license:other; size_categories:10M<n<100M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scie…
+2026-12-04T03:42:37Z,Zenodo-ML/InciGraph-UK-Primary-Care-Multimorbidity-Incidence-Rates-23947638,Zenodo-ML,0,0,language:en; license:other; size_categories:10M<n<100M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scie…
+2026-12-04T03:43:19Z,Zenodo-ML/BV-BRC-Antimicrobial-Resistance-Phenotype-Conflict-Diagnosis-24033293,Zenodo-ML,0,0,language:en; license:other; size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scientific-data; parquet
+2026-12-04T03:43:30Z,yilunzhao/kxjc-thgt,yilunzhao,0,0,region:us
+2026-12-04T03:43:37Z,SpecStreamAI/global-insurance-agencies-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; license:cc-by-4.0; region:us; insurance; insurance-agencies; financial-services; b2b; global; companies
+2026-12-04T03:43:40Z,Zenodo-ML/C-THRU-Petrochemicals-Model-13907141,Zenodo-ML,0,0,language:en; license:other; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scien…
+2026-12-04T03:44:34Z,so101-team/so101_vla_all_aruco,so101-team,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libra…
+2026-12-04T03:44:39Z,Zenodo-ML/EduTrace-Open,Zenodo-ML,0,0,language:en; license:other; size_categories:1M<n<10M; format:parquet; format:optimized-parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-04T03:44:42Z,stanford-vision-lab/GeneralistVisionBench,stanford-vision-lab,0,1,task_categories:image-to-image; license:other; size_categories:10K<n<100K; arxiv:2612.04585; region:us; benchmark; few-shot; in-context-learning; dense-prediction; image-restoration
+2026-12-04T03:45:01Z,riman-org/riman-ca-collageneer-winter-conversion-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-04T03:45:06Z,yilunzhao/krdv-qjnq,yilunzhao,0,0,region:us
+2026-12-04T03:45:43Z,yilunzhao/gbzy-ndhh,yilunzhao,0,0,region:us
+2026-12-04T03:45:56Z,david123TJP/Annoy-PyEdu-Rs,david123TJP,0,0,region:us
+2026-12-04T03:45:58Z,david123TJP/Annoy-PyEdu-Rs-Raw,david123TJP,0,0,region:us
+2026-12-04T03:46:00Z,Zenodo-ML/Social-Science-Replication-Code-Software-Counts-22776248,Zenodo-ML,0,0,language:en; license:other; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scient…
+2026-12-04T03:46:34Z,PHANES-AI/TouchWAM-Dex3,PHANES-AI,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; touchwam; robotics; lerobot; real-robot
+2026-12-04T03:46:36Z,SpecStreamAI/global-retail-chain-locations-11-countries-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; license:cc-by-4.0; size_categories:1K<n<10K; modality:geospatial; modality:tabular; region:us; retail; geospatial; business; ta…
+2026-12-04T03:46:37Z,SpecStreamAI/vc-pe-hedge-fund-firms-form-adv-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; license:cc-by-4.0; size_categories:1K<n<10K; modality:tabular; region:us; finance; investing; venture-capital; private-equity;…
+2026-12-04T03:46:39Z,SpecStreamAI/global-manufacturers-suppliers-35-trades-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; license:cc-by-4.0; size_categories:1K<n<10K; region:us; manufacturing; b2b; suppliers; companies; global
+2026-12-04T03:46:43Z,SpecStreamAI/global-law-firms-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; license:cc-by-4.0; region:us; legal; law-firms; professional-services; b2b; global; companies
+2026-12-04T03:48:14Z,will-zhang/Ontology-RAG,will-zhang,0,0,task_categories:question-answering; task_categories:text-retrieval; license:apache-2.0; arxiv:2612.05414; region:us; rag; graphrag; multi-hop-qa; ontology; virtualset; arxiv:2612.05414
+2026-12-04T03:50:16Z,Nobi12737/Jjj,Nobi12737,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-04T03:50:22Z,mustaphaelkady/zhr-stanceeval2026-reproduction,mustaphaelkady,0,0,region:us
+2026-12-04T03:50:33Z,riman-org/riman-ca-collageneer-zero-inventory-b2b-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-04T03:51:33Z,jun-axi-2024/Celia-27B-v1-JDI-results,jun-axi-2024,0,0,region:us
+2026-12-04T03:51:54Z,g1n0st/64eaccd0404ed05a25c31fb0ead7da4c99027335,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-04T03:51:54Z,exergynet/ExergyNet-EDT-BENCH-006-AEQ,exergynet,0,0,task_categories:text-generation; license:apache-2.0; modality:text; region:us; exergynet; agent-accountability; authority-enforcement; lnes-22; edt-bench-006-aeq
+2026-12-04T03:52:25Z,SpecStreamAI/global-real-estate-firms-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; license:cc-by-4.0; region:us; real-estate; property; brokerages; b2b; global; companies
+2026-12-04T03:53:43Z,toolathon123/Annoy-PyEdu-Rs,toolathon123,0,0,region:us
+2026-12-04T03:53:45Z,toolathon123/Annoy-PyEdu-Rs-Raw,toolathon123,0,0,region:us
+2026-12-04T03:54:23Z,Tamarillo/ai-image-forensics-bfree-2026,Tamarillo,0,0,task_categories:image-classification; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroiss…
+2026-12-04T03:54:33Z,SpecStreamAI/global-accounting-firms-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; license:cc-by-4.0; region:us; accounting; tax; professional-services; b2b; global; companies
+2026-12-04T03:55:17Z,mindcaten/atlantic-reconstruction-1901,mindcaten,0,0,language:en; license:cc-by-nc-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; argument-m…
+2026-12-04T03:56:04Z,SpecStreamAI/global-it-service-companies-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; license:cc-by-4.0; region:us; it-services; managed-services; technology; b2b; global; companies
+2026-12-04T03:56:12Z,riman-org/riman-ca-giant-byoungpool-anti-aging-repurchase-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-04T03:56:31Z,shanexf/homestretch-knee-rehab-reps,shanexf,0,0,task_categories:tabular-classification; language:en; size_categories:n<1K; format:csv; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-12-04T03:58:15Z,Zenodo-ML/mixQTL-GTEx-v8-Uterus,Zenodo-ML,0,0,language:en; license:other; size_categories:10M<n<100M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scie…
+2026-12-04T04:00:39Z,Zenodo-ML/Brazilian-Municipalities-Climatological-Normals-Indicators-15519719,Zenodo-ML,0,0,language:en; license:other; size_categories:1M<n<10M; format:parquet; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scientific-data; parq…
+2026-12-04T04:01:08Z,Zenodo-ML/SISAB-Brazil-Primary-Care-Production-CID-CIAP-Attendance-2024-20597035,Zenodo-ML,0,0,language:en; license:other; size_categories:10M<n<100M; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zeno…
+2026-12-04T04:01:46Z,riman-org/riman-ca-giant-byoungpool-botanical-anti-aging-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; ontology; descending-inci; cosmetic-formulation
+2026-12-04T04:03:10Z,g1n0st/561d3cfe9ae0901960d116edec4c83378e2c7a7a,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-04T04:03:10Z,PHANES-AI/TouchWAM-Dexora,PHANES-AI,0,0,task_categories:robotics; license:mit; region:us; touchwam; robotics; lerobot; real-robot
+2026-12-04T04:04:15Z,Zenodo-ML/Human-Glioblastoma-Chromatin-Accessibility-Atlas-snATAC-seq-67-Patients-10,Zenodo-ML,0,0,language:en; license:other; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scient…
+2026-12-04T04:04:46Z,Shrijanagain/Sample-Recipe-Full,Shrijanagain,0,0,license:apache-2.0; size_categories:1M<n<10M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; reasoning; agentic; rl; mixture; sft
+2026-12-04T04:05:01Z,Zenodo-ML/PM10-Brazilian-Municipalities-Daily-Averages-2019-2024,Zenodo-ML,0,0,language:en; license:other; size_categories:10M<n<100M; format:parquet; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scientific-data; pa…
+2026-12-04T04:05:28Z,VIDraft/vidraft-research-reports,VIDraft,0,0,language:ko; license:cc-by-4.0; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us; report; korean; llm; benchmark; market-research
+2026-12-04T04:05:36Z,Zenodo-ML/FARS-Processed-Data-17162583,Zenodo-ML,0,0,language:en; license:other; size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scientific-data; parquet
+2026-12-04T04:06:09Z,wsdefgad/Annoy-PyEdu-Rs,wsdefgad,0,0,region:us
+2026-12-04T04:06:10Z,wsdefgad/Annoy-PyEdu-Rs-Raw,wsdefgad,0,0,region:us
+2026-12-04T04:06:12Z,sdafafw22/Annoy-PyEdu-Rs,sdafafw22,0,0,region:us
+2026-12-04T04:06:13Z,sdafafw22/Annoy-PyEdu-Rs-Raw,sdafafw22,0,0,region:us
+2026-12-04T04:06:23Z,Zenodo-ML/TerraClimate-Brazilian-Municipalities-Climate-Indicators-19286356,Zenodo-ML,0,0,language:en; license:other; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scient…
+2026-12-04T04:07:34Z,asfafafs456/Annoy-PyEdu-Rs-Raw,asfafafs456,0,0,region:us
+2026-12-04T04:07:34Z,asfafafs456/Annoy-PyEdu-Rs,asfafafs456,0,0,region:us
+2026-12-04T04:07:34Z,sdsfsf56/Annoy-PyEdu-Rs,sdsfsf56,0,0,region:us
+2026-12-04T04:07:34Z,sdsfsf56/Annoy-PyEdu-Rs-Raw,sdsfsf56,0,0,region:us
+2026-12-04T04:07:58Z,mage0001/MM-WLAuslan-MV3D,mage0001,0,0,license:cc-by-nc-sa-4.0; region:us
+2026-12-04T04:08:18Z,vent1s/dragonthree-news-source-classification,vent1s,0,0,task_categories:text-classification; language:en; size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-04T04:08:29Z,riman-org/riman-ca-giant-byoungpool-dropshipping-cold-start-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-04T04:08:49Z,Moinaknaskar/green-tests-wrong-fix,Moinaknaskar,0,0,task_categories:text-generation; language:en; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; r…
+2026-12-04T04:09:32Z,exaone-share/Annoy-PyEdu-Rs-Raw,exaone-share,0,0,region:us
+2026-12-04T04:09:32Z,exaone-share/Annoy-PyEdu-Rs,exaone-share,0,0,region:us
+2026-12-04T04:09:34Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-04T04:09:35Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-04T04:09:46Z,APOLLUWV/IT-IS-RIGHT-THAT-GOD-SHOULD-HAVE-HATED-ME,APOLLUWV,0,0,region:us
+2026-12-04T04:13:42Z,SAD123SA/Annoy-PyEdu-Rs,SAD123SA,0,0,region:us
+2026-12-04T04:13:43Z,SAD123SA/Annoy-PyEdu-Rs-Raw,SAD123SA,0,0,region:us
+2026-12-04T04:14:04Z,riman-org/riman-ca-giant-byoungpool-inci-trust-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; regulatory; descending-inci; cosmetic-formulation
+2026-12-04T04:14:26Z,Moinaknaskar/indian-contract-clauses,Moinaknaskar,0,0,task_categories:text-classification; language:en; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; le…
+2026-12-04T04:15:50Z,ammu0709/cxpilot-demo-db,ammu0709,0,0,region:us
+2026-12-04T04:16:15Z,Stephmscs/euclid-elements-grc-en,Stephmscs,0,0,license:cc-by-4.0; region:us
+2026-12-04T04:17:07Z,Zenodo-ML/mixQTL-GTEx-v8-Heart-Atrial-Appendage,Zenodo-ML,0,0,language:en; license:other; size_categories:10M<n<100M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; zenodo; scie…
+2026-12-04T04:18:21Z,afdasfasdd/Annoy-PyEdu-Rs,afdasfasdd,0,0,region:us
+2026-12-04T04:18:22Z,afdasfasdd/Annoy-PyEdu-Rs-Raw,afdasfasdd,0,0,region:us
+2026-12-04T04:18:35Z,Sherlock-Comms/wikipedia-en-2026-11-01-embeddinggemma-2-8bit,Sherlock-Comms,0,0,region:us
+2026-12-04T04:19:46Z,riman-org/riman-ca-giant-byoungpool-sensitive-recovery-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-04T04:21:37Z,KiwiBridget/Annoy-PyEdu-Rs-Raw,KiwiBridget,0,0,region:us
+2026-12-04T04:21:37Z,KiwiBridget/Annoy-PyEdu-Rs,KiwiBridget,0,0,region:us
+2026-12-04T04:21:55Z,Zenodo-ML/Linguabase-English-Semantic-Map,Zenodo-ML,0,0,region:us
