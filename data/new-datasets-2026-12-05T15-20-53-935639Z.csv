@@ -1,0 +1,83 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-05T14:22:12Z,ssfdafag567/Annoy-PyEdu-Rs,ssfdafag567,0,0,region:us
+2026-12-05T14:22:14Z,ssfdafag567/Annoy-PyEdu-Rs-Raw,ssfdafag567,0,0,region:us
+2026-12-05T14:23:45Z,GgauravJ05/resqpulse-data,GgauravJ05,0,1,task_categories:text-classification; task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars…
+2026-12-05T14:25:13Z,AbdullahA333/ExposureEngine,AbdullahA333,0,0,task_categories:object-detection; language:en; license:mit; arxiv:2510.04739; region:us; Oriented Logo Detection; Oriented Object Detection; Sponsor Visibility; logo; detection
+2026-12-05T14:25:52Z,svabb2000/statisfy-ranking-sample,svabb2000,0,0,language:ro; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ranking; traffic; romania; analytics
+2026-12-05T14:26:09Z,sokrypton/marinfold-llm-agent-contacts,sokrypton,0,0,license:apache-2.0; size_categories:1K<n<10K; modality:text; region:us; protein; contact-prediction; llm-agents
+2026-12-05T14:26:10Z,stan4u/changelog-bench,stan4u,0,0,license:apache-2.0; size_categories:n<1K; region:us; agents; evaluation; continual-learning; tool-use
+2026-12-05T14:27:36Z,OpenMachinesLabs/Problem-Solving_Steps,OpenMachinesLabs,0,0,language:en; license:mit; region:us
+2026-12-05T14:30:10Z,sjain254/inspect_green_place_orange,sjain254,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-05T14:34:25Z,knight7024/rollout_smolvla_pick_and_place_hair_roll_final_20261205_231257,knight7024,0,0,region:us
+2026-12-05T14:34:33Z,nikkikaelar/minimal-local-agent-benchmarks,nikkikaelar,0,0,task_categories:text-generation; task_categories:other; language:en; license:mit; size_categories:n<1K; format:json; modality:image; modality:text; library:datasets; library:pandas; library:polars; l…
+2026-12-05T14:35:22Z,GgauravJ05/reviewreplay-cases,GgauravJ05,0,0,task_categories:text-classification; language:en; license:mit; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; code-…
+2026-12-05T14:35:54Z,WolfieXGrimberz/hellcat-ref-temp,WolfieXGrimberz,0,0,region:us
+2026-12-05T14:36:16Z,lipigupta/NeurIPS2026,lipigupta,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-05T14:36:36Z,Carbon04/gptoss-120b-all-layers,Carbon04,0,0,task_categories:other; license:odc-by; size_categories:10M<n<100M; region:us; mixture-of-experts; routing; hidden-states; gpt-oss
+2026-12-05T14:37:09Z,zweier/global-esim-price-benchmark-2026,zweier,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; libra…
+2026-12-05T14:37:44Z,ASD12D21321/Annoy-PyEdu-Rs,ASD12D21321,0,0,region:us
+2026-12-05T14:37:45Z,ASD12D21321/Annoy-PyEdu-Rs-Raw,ASD12D21321,0,0,region:us
+2026-12-05T14:37:56Z,Neurips-2026-MLIntern-Repro/gss-2607.05359-tuned-baselines,Neurips-2026-MLIntern-Repro,0,0,license:mit; size_categories:n<1K; modality:tabular; modality:text; region:us; neurips2026-repro; paper-2607.05359; open-artifact; planning; monte-carlo-tree-search; reinforcement-learning
+2026-12-05T14:39:59Z,knight7024/rollout_smolvla_pick_and_place_hair_roll_final_20261205_233505,knight7024,0,0,region:us
+2026-12-05T14:42:50Z,sjain254/inspect_green_place_purple,sjain254,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-05T14:43:48Z,wellsssada/Annoy-PyEdu-Rs,wellsssada,0,0,region:us
+2026-12-05T14:43:49Z,wellsssada/Annoy-PyEdu-Rs-Raw,wellsssada,0,0,region:us
+2026-12-05T14:44:13Z,team-sobits/sobit_light_sim-pnp_tomato_trash_mix-scripted-50ep,team-sobits,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-05T14:44:27Z,sdfffafag3/Annoy-PyEdu-Rs,sdfffafag3,0,0,region:us
+2026-12-05T14:44:28Z,sdfffafag3/Annoy-PyEdu-Rs-Raw,sdfffafag3,0,0,region:us
+2026-12-05T14:44:41Z,lin-says/everyday-english-conversations,lin-says,0,0,task_categories:translation; task_categories:text-generation; multilinguality:multilingual; language:en; language:zh; language:es; language:pt; language:vi; language:ja; language:id; license:cc-by-4.…
+2026-12-05T14:44:43Z,evaltest/taf682410e076b-taf682410e076b-Annoy-PyEdu-Rs-Raw,evaltest,0,0,region:us
+2026-12-05T14:44:43Z,evaltest/taf682410e076b-Annoy-PyEdu-Rs,evaltest,0,0,region:us
+2026-12-05T14:44:46Z,Beijuka/uterine-fibroid-ultrasound-detection-v2,Beijuka,0,0,task_categories:object-detection; license:other; size_categories:1K<n<10K; format:text; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; medical; ultrasound; uterine-f…
+2026-12-05T14:44:59Z,Akan4ik/clefio-scientific-reasoning-1m,Akan4ik,0,0,language:en; arxiv:2602.15184; arxiv:2412.10354; arxiv:2305.13048; region:us; reasoning; science; mathematics; engineering; synthetic
+2026-12-05T14:45:27Z,scq21cs2dsadsa/Annoy-PyEdu-Rs,scq21cs2dsadsa,0,0,region:us
+2026-12-05T14:45:28Z,sad12edaw/Annoy-PyEdu-Rs,sad12edaw,0,0,region:us
+2026-12-05T14:45:28Z,scq21cs2dsadsa/Annoy-PyEdu-Rs-Raw,scq21cs2dsadsa,0,0,region:us
+2026-12-05T14:45:29Z,sad12edaw/Annoy-PyEdu-Rs-Raw,sad12edaw,0,0,region:us
+2026-12-05T14:46:03Z,Johnnydb/vuelos-aeropuertos-actividad3,Johnnydb,0,0,task_categories:tabular-regression; language:es; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; re…
+2026-12-05T14:47:09Z,mmonzel/uwb_atcosim_replica_notsofar,mmonzel,0,0,size_categories:10K<n<100K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-05T14:48:54Z,team-sobits/sobit_light_sim-pnp_tomato_trash_mix-scripted-100ep,team-sobits,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-05T14:49:22Z,Akan4ik/scientific-intelligence-reallyhuge-factory,Akan4ik,0,1,region:us
+2026-12-05T14:49:48Z,agurung/hackerman-quizexp2-results-20261205,agurung,0,0,modality:text; region:us
+2026-12-05T14:50:04Z,xzwj-1699/gps-msrvtt-video-mv,xzwj-1699,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-05T14:50:30Z,baosenguo/luopan-decision-index-results,baosenguo,0,0,region:us
+2026-12-05T14:51:03Z,rex-clemens/alnair-intentions,rex-clemens,0,0,task_categories:text-classification; language:fr; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2026-12-05T14:52:06Z,levossadtchi/htlm-126b-train,levossadtchi,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-05T14:52:08Z,levossadtchi/htlm-126b-train-bin,levossadtchi,0,0,region:us
+2026-12-05T14:52:59Z,mmonzel/uwb_atcosim_replica_notsofar_anon,mmonzel,0,0,size_categories:10K<n<100K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-05T14:53:00Z,Ademan/pico-bnana-400k,Ademan,0,0,size_categories:n<1K; modality:text; region:us
+2026-12-05T14:53:44Z,MinhDuk/Skynet_Halogen_left_cleaned,MinhDuk,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-05T14:54:06Z,1clarkj/so101_brick_anomaly,1clarkj,0,0,task_categories:image-classification; license:apache-2.0; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; anomaly-detection; anomalib;…
+2026-12-05T14:54:08Z,otto-95/isaaclab-test,otto-95,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-05T14:54:53Z,jiayi990501/AUHead-CREMA,jiayi990501,0,0,region:us
+2026-12-05T14:55:22Z,jiayi990501/AUHead-MEAD,jiayi990501,0,0,region:us
+2026-12-05T14:55:28Z,team-sobits/sobit_light_sim-pnp_tomato_trash_mix-scripted-200ep,team-sobits,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-05T14:56:28Z,DolangacU/tyt-gorsel-sorular,DolangacU,0,0,task_categories:visual-question-answering; task_categories:multiple-choice; language:tr; size_categories:1K<n<10K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; lib…
+2026-12-05T14:56:50Z,ReserveWatch/reservewatch-tokenized-commodity-snapshots,ReserveWatch,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; tokenized-assets;…
+2026-12-05T14:57:12Z,bottleneckmaxxer/local-moe-bench-logs,bottleneckmaxxer,0,0,language:en; language:tr; license:cc-by-4.0; region:us; llm; local-llm; moe; benchmark; gguf; llama.cpp; qwen
+2026-12-05T14:57:56Z,srmistm-aterials/image-audio-corpus2,srmistm-aterials,0,0,license:cc-by-4.0; region:us; dataset; satellite; image-audio
+2026-12-05T14:59:14Z,Neurips-2026-MLIntern-Repro/repro-2605.22007-hallucination-commitment,Neurips-2026-MLIntern-Repro,0,0,task_categories:question-answering; language:en; license:cc-by-sa-3.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; lib…
+2026-12-05T14:59:42Z,sjain254/inspect_green_place_green,sjain254,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-05T15:00:25Z,setra/yuranpi-parts-reference-stock,setra,0,0,language:ja; size_categories:n<1K; format:imagefolder; modality:image; modality:video; library:datasets; library:mlcroissant; region:us; particle-effects; game-development; ai-generated; video
+2026-12-05T15:03:00Z,HeOCR/heocr-contribute-kits,HeOCR,0,0,language:he; license:other; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us; ocr; hebrew
+2026-12-05T15:03:11Z,Arko007/zenyx-persona-chat,Arko007,0,0,size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-05T15:03:16Z,Arko007/zenyx-civil-comments,Arko007,0,0,size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-05T15:03:23Z,Arko007/zenyx-code-docstring,Arko007,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-05T15:04:09Z,team-sobits/sobit_light_sim-pnp_tomato_trash_mix-scripted-300ep,team-sobits,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libra…
+2026-12-05T15:04:48Z,team-sobits/sobit_light_sim-pnp_tomato_trash_mix-scripted-400ep,team-sobits,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libra…
+2026-12-05T15:05:32Z,haowjy/biomed-measurement-agent-tasks,haowjy,0,0,license:other; size_categories:10K<n<100K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; biology; medical-imaging; micro-ct; agents; tool-use; reinforcement-le…
+2026-12-05T15:07:30Z,chemicarLabs/Touhou-Seperate-Resolution,chemicarLabs,0,0,region:us
+2026-12-05T15:08:10Z,khengkok/g1pickcube,khengkok,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-05T15:10:55Z,chemicarLabs/Touhou-Separate-Resolution,chemicarLabs,0,0,region:us
+2026-12-05T15:10:59Z,croguana/hr-web-quality-signals,croguana,0,0,task_categories:text-classification; language:hr; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; libra…
+2026-12-05T15:11:23Z,croguana/hr-proper,croguana,0,0,task_categories:text-generation; language:hr; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-05T15:11:35Z,sjain254/inspect_yellow_place_orange,sjain254,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-05T15:13:04Z,Jooose99/tmp-cartoon-refs-x7k2,Jooose99,0,0,region:us
+2026-12-05T15:13:11Z,GoJian/awg_retina_tomography_ui,GoJian,0,0,license:mit; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-05T15:14:39Z,joboworld/job-postings-sample,joboworld,0,0,task_categories:text-classification; task_categories:tabular-classification; language:en; language:de; language:fr; language:pt; language:es; license:other; size_categories:n<1K; modality:tabular; mo…
+2026-12-05T15:14:51Z,HelcurtLord/spatial-studio-assets,HelcurtLord,0,0,task_categories:image-to-3d; license:mit; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; 3d-gaussian-splatting; nerf; computer-vision;…
+2026-12-05T15:16:13Z,marshallski/finance-data,marshallski,0,0,license:mit; region:us; dataset; finance; text-tabular
+2026-12-05T15:16:15Z,kd13/NeevVision-v2.1,kd13,0,0,region:us
+2026-12-05T15:17:09Z,xzcacademic/china-study-abroad-agency-audit-2027,xzcacademic,0,0,language:zh; language:en; license:cc-by-4.0; modality:document; region:us; education; study-abroad; china; consumer-protection; open-data; audit-checklist
+2026-12-05T15:17:31Z,v8peptides/lab-reports,v8peptides,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; chemistry; lab-rep…
+2026-12-05T15:18:24Z,fungamer2/data_2,fungamer2,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
