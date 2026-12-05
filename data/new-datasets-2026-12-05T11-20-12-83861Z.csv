@@ -1,0 +1,89 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-05T10:21:36Z,sharifulislam354/android-os-files,sharifulislam354,0,0,region:us
+2026-12-05T10:21:38Z,Liuyuan103/shapes-digest-olmo3-7b-s1-4000,Liuyuan103,0,0,region:us
+2026-12-05T10:24:24Z,redue/plato-dialogues,redue,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc0-1.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars;…
+2026-12-05T10:25:03Z,shubh-ampat/food-dataset,shubh-ampat,0,0,license:apache-2.0; region:us; dataset; food; video-text
+2026-12-05T10:25:42Z,Anlea/weathernext-nio-bench,Anlea,0,0,task_categories:tabular-regression; task_categories:time-series-forecasting; license:cc-by-4.0; size_categories:1K<n<10K; region:us; weather-ai; tropical-cyclones; weathernext; satweave; insat-3d; co…
+2026-12-05T10:26:01Z,rumeshKumara/Automotive_Industry_Fault_Data_Set,rumeshKumara,0,0,license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-05T10:27:11Z,vamsikrishnasettaboom/ramanv-3b-data-world,vamsikrishnasettaboom,0,0,task_categories:text-generation; language:ar; language:fr; language:id; language:tr; license:odc-by; region:us
+2026-12-05T10:27:23Z,Karmane/us-federal-register-rules-proposed-2026,Karmane,0,0,task_categories:other; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; feder…
+2026-12-05T10:27:27Z,talal-ahmed786/concept-frustration-cross-platform,talal-ahmed786,0,0,language:en; license:mit; size_categories:n<1K; format:csv; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2603.29654; region:us; reproducibility; neur…
+2026-12-05T10:27:53Z,BryanW/46_cherry,BryanW,0,0,region:us
+2026-12-05T10:27:56Z,talal-ahmed786/b-calm-row-level-comparison,talal-ahmed786,0,0,language:en; license:mit; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2607.04036; region:us; re…
+2026-12-05T10:33:41Z,riman-org/riman-ca-incellderm-beauty-set-spray-anti-aging-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; ontology; descending-inci; cosmetic-formulation
+2026-12-05T10:34:37Z,schneiderkamplab/dfm16-fo-en-synthetic-r1,schneiderkamplab,0,0,license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-05T10:34:59Z,PlanetCrash/Semiotic-Weapon_The-Auditor_Audit-of-certified-lean-derivation-of-Riemann-Hypothesis,PlanetCrash,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:document; modality:text; library:datasets; libr…
+2026-12-05T10:35:22Z,accmu7amad-star/uae-gold-prices-daily,accmu7amad-star,0,0,task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:m…
+2026-12-05T10:35:24Z,naren-1219/librispeech_100,naren-1219,0,0,region:us
+2026-12-05T10:35:25Z,riman-org/riman-ca-incellderm-beauty-set-spray-microclimate-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-05T10:36:02Z,MariannaAzra36/imagent-part-03,MariannaAzra36,0,0,region:us
+2026-12-05T10:36:17Z,ConverterTG/convertortg-packs,ConverterTG,0,0,license:mit; region:us
+2026-12-05T10:36:26Z,Liuyuan103/shapes-digest-olmo3-7b-s1-6000,Liuyuan103,0,0,region:us
+2026-12-05T10:36:34Z,riman-org/riman-ca-incellderm-beauty-set-stay-spray-b2b-cold-start-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-05T10:37:40Z,sawti-studio/vt,sawti-studio,0,0,region:us
+2026-12-05T10:38:12Z,riman-org/riman-ca-incellderm-beauty-set-stay-spray-clinical-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-05T10:38:40Z,marql-one/uk-bakery-chains-2026,marql-one,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; retail; bakery; un…
+2026-12-05T10:39:03Z,unicohji/FurrOS-Archive,unicohji,0,1,region:us
+2026-12-05T10:39:42Z,riman-org/riman-ca-incellderm-beauty-set-stay-spray-inci-trust,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; regulatory; descending-inci; cosmetic-formulation
+2026-12-05T10:41:20Z,riman-org/riman-ca-incellderm-beauty-set-stay-spray-roi-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-05T10:41:20Z,exsurgent/natashamessier_sephora-skincare-reviews-and-sentiment,exsurgent,0,0,source_datasets:https://www.kaggle.com/datasets/natashamessier/sephora-skincare-reviews-and-sentiment; license:mit; region:us; kaggle-mirror
+2026-12-05T10:42:51Z,riman-org/riman-ca-incellderm-calming-balance-gel-anti-aging-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; ontology; descending-inci; cosmetic-formulation
+2026-12-05T10:43:03Z,zippo-2026/patch,zippo-2026,0,0,region:us
+2026-12-05T10:43:07Z,Fulmen-Draco/hyfad-physio90-repro,Fulmen-Draco,0,0,region:us
+2026-12-05T10:44:31Z,riman-org/riman-ca-incellderm-calming-balance-gel-climate-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-05T10:46:39Z,riman-org/riman-ca-incellderm-calming-balance-gel-dropship-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-05T10:47:10Z,Ciao22/MSoA-bench,Ciao22,0,0,license:apache-2.0; region:us; benchmark; compression; zip; model-evaluation
+2026-12-05T10:48:17Z,riman-org/riman-ca-incellderm-calming-balance-gel-post-procedure-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-05T10:48:17Z,Adnan2003/csclip-half-truths-reproduction-trace,Adnan2003,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2602.23906; region:us; reproducibility; agent-trace
+2026-12-05T10:48:39Z,sjain254/inspect_red,sjain254,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-05T10:50:45Z,Liuyuan103/shapes-digest-olmo3-7b-s1-8000,Liuyuan103,0,0,region:us
+2026-12-05T10:52:20Z,agentlans/prompt-engineer-collection,agentlans,0,0,task_categories:any-to-any; language:en; license:cc-by-sa-4.0; region:us; prompt-engineering; meta-prompts
+2026-12-05T10:53:21Z,zorqandel-opiniones/flujo-capital-para-que-sirve,zorqandel-opiniones,0,0,region:us
+2026-12-05T10:54:30Z,OneLegend/triple,OneLegend,0,0,region:us
+2026-12-05T10:56:10Z,riman-org/riman-ca-incellderm-dermatology-first-package-ex-climate-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-05T10:56:24Z,zorqandel-opiniones/flujo-capital-opiniones,zorqandel-opiniones,0,0,region:us
+2026-12-05T10:58:17Z,riman-org/riman-ca-incellderm-dermatology-first-package-ex-regulatory-inici-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; regulatory; descending-inci; cosmetic-formulation
+2026-12-05T10:58:22Z,ASCXZ12D/Annoy-PyEdu-Rs-Raw,ASCXZ12D,0,0,region:us
+2026-12-05T10:58:22Z,ASCXZ12D/Annoy-PyEdu-Rs,ASCXZ12D,0,0,region:us
+2026-12-05T10:58:38Z,ASCXZVHJQWGS/Annoy-PyEdu-Rs,ASCXZVHJQWGS,0,0,region:us
+2026-12-05T10:58:39Z,ASCXZVHJQWGS/Annoy-PyEdu-Rs-Raw,ASCXZVHJQWGS,0,0,region:us
+2026-12-05T10:58:46Z,zorqandel-opiniones/flujo-capital-plataforma,zorqandel-opiniones,0,0,region:us
+2026-12-05T10:59:10Z,OkaMade/tomato-ripeness-yolo,OkaMade,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:1K<n<10K; modality:image; modality:text; region:us; tomato; ripeness; agriculture; yolo; computer-vision
+2026-12-05T10:59:15Z,soccer93/homework-education,soccer93,0,0,license:apache-2.0; region:us; dataset; education; audio-video
+2026-12-05T10:59:43Z,asfasdaa/Annoy-PyEdu-Rs,asfasdaa,0,0,region:us
+2026-12-05T10:59:44Z,asfasdaa/Annoy-PyEdu-Rs-Raw,asfasdaa,0,0,region:us
+2026-12-05T11:00:14Z,riman-org/riman-ca-incellderm-dermatology-first-package-ex-repurchase-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-05T11:00:37Z,sa1zxc1q23sadae/Annoy-PyEdu-Rs,sa1zxc1q23sadae,0,0,region:us
+2026-12-05T11:00:37Z,sa1zxc1q23sadae/Annoy-PyEdu-Rs-Raw,sa1zxc1q23sadae,0,0,region:us
+2026-12-05T11:01:11Z,edward1503/logiqa2-proofdag-asga,edward1503,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:apache-2.0; region:us; logical-reasoning; first-order-logic; proofdag; logiqa2; formalization; asga
+2026-12-05T11:01:21Z,bluebaseai/KenyaPostcodesdatasets,bluebaseai,0,0,region:us
+2026-12-05T11:01:24Z,zorqandel-opiniones/flujo-capital-resena-2026,zorqandel-opiniones,0,0,region:us
+2026-12-05T11:01:41Z,omnaidu23/cuad-clause-extraction-sft,omnaidu23,0,0,task_categories:text-generation; source_datasets:theatticusproject/cuad; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; librar…
+2026-12-05T11:02:02Z,riman-org/riman-ca-incellderm-dermatology-first-package-ex-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-05T11:02:40Z,Aaruuuuuuu/indian-gst-invoice-extraction-sample,Aaruuuuuuu,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-05T11:03:51Z,Liuyuan103/shapes-digest-olmo3-7b-s1-12000,Liuyuan103,0,0,region:us
+2026-12-05T11:04:15Z,riman-org/riman-ca-incellderm-moisture-layer-sunscreen-botanical-anti-aging-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; ontology; descending-inci; cosmetic-formulation
+2026-12-05T11:04:18Z,AsphyXIA/open_images_v7_test,AsphyXIA,0,0,region:us
+2026-12-05T11:04:47Z,zorqandel-opiniones/flujo-capital-plataforma-de-trading,zorqandel-opiniones,0,0,region:us
+2026-12-05T11:06:12Z,riman-org/riman-ca-incellderm-moisture-layer-sunscreen-climate-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-05T11:06:17Z,QomSSLab/dataset_all_clean,QomSSLab,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-05T11:06:50Z,zorqandel-opiniones/flujo-capital-es-confiable,zorqandel-opiniones,0,0,region:us
+2026-12-05T11:08:46Z,zorqandel-opiniones/flujo-capital-plataforma-resena,zorqandel-opiniones,0,0,region:us
+2026-12-05T11:09:05Z,toolathlon-eval-04/Annoy-PyEdu-Rs,toolathlon-eval-04,0,0,region:us
+2026-12-05T11:09:06Z,toolathlon-eval-04/Annoy-PyEdu-Rs-Raw,toolathlon-eval-04,0,0,region:us
+2026-12-05T11:10:53Z,bwj2800/eval,bwj2800,0,0,region:us
+2026-12-05T11:11:55Z,jerry-stone/robotics-audio-video-curated,jerry-stone,0,0,license:cc-by-4.0; region:us; dataset; robotics; audio-video
+2026-12-05T11:12:33Z,ibtihelfr/bdnb-essonne-data,ibtihelfr,0,0,language:fr; region:us
+2026-12-05T11:13:57Z,zorqandel-opiniones/FlujoCapitalPlataformaDinvestiment,zorqandel-opiniones,0,0,region:us
+2026-12-05T11:14:05Z,TTS-AGI/High-Quality-Soundscapes,TTS-AGI,0,0,task_categories:audio-classification; task_categories:audio-text-to-text; language:multilingual; license:cc-by-4.0; size_categories:100K<n<1M; library:webdataset; region:us; soundscapes; temporal-gro…
+2026-12-05T11:15:33Z,Lrsji/unit3-invitees,Lrsji,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-05T11:15:54Z,directdataset/dubai-rental-contracts-free-dataset,directdataset,0,0,language:en; language:ar; license:other; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dubai…
+2026-12-05T11:16:25Z,directdataset/uae-property-listings-price-history-free-dataset,directdataset,0,0,language:en; license:other; size_categories:n<1K; format:parquet; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ua…
+2026-12-05T11:16:40Z,zorqandel-opiniones/flujo-capital-aplicacion,zorqandel-opiniones,0,0,region:us
+2026-12-05T11:16:55Z,directdataset/sephora-us-customer-reviews-free-dataset,directdataset,0,0,language:en; license:other; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sephora; revie…
+2026-12-05T11:17:24Z,directdataset/retail-price-history-free-dataset,directdataset,0,0,language:en; language:de; language:fr; language:es; language:it; license:other; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars…
+2026-12-05T11:17:45Z,directdataset/ikea-us-products-free-dataset,directdataset,0,0,language:en; license:other; size_categories:n<1K; format:parquet; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ik…
+2026-12-05T11:17:57Z,agentlans/FLUX.2-klein-4B-stock-photos,agentlans,0,0,region:us
+2026-12-05T11:18:35Z,TTS-AGI/Procedurally-Generated-Soundscapes-with-QA,TTS-AGI,0,0,region:us
+2026-12-05T11:19:03Z,Liuyuan103/shapes-digest-olmo3-7b-s1-16000,Liuyuan103,0,0,region:us
+2026-12-05T11:19:17Z,zorqandel-opiniones/flujo-capital-connexion-y-inscripcion,zorqandel-opiniones,0,0,region:us
