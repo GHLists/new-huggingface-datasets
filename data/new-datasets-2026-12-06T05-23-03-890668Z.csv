@@ -1,0 +1,150 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-06T04:20:25Z,Liuyuan103/shapes-olmo3-7b-instruct-sft-B,Liuyuan103,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T04:21:03Z,csc-architecture/token-saver-context-benchmark,csc-architecture,0,0,task_categories:text-generation; task_categories:feature-extraction; license:apache-2.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:…
+2026-12-06T04:22:57Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-ca07ae6c,textdevlopment,0,0,size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T04:24:09Z,textdevlopment/gradients-text-tourn_d735329f8ba0f486_20260521-686372df,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T04:24:24Z,textdevlopment/gradients-text-tourn_d735329f8ba0f486_20260521-b38ec015,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; DPO
+2026-12-06T04:24:32Z,VCLab-PolyU/WorldGround3D-Data,VCLab-PolyU,0,0,task_categories:object-detection; language:en; region:us; visual-grounding; 3d-visual-grounding; 3d-object-detection; monocular-3d-detection; referring-expression; rgb-d; metric-depth
+2026-12-06T04:25:00Z,Liuyuan103/shapes-olmo3-7b-instruct-sft-D,Liuyuan103,0,0,region:us
+2026-12-06T04:25:24Z,textdevlopment/gradients-text-tourn_d735329f8ba0f486_20260521-f0b892ab,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T04:25:39Z,textdevlopment/gradients-text-tourn_d735329f8ba0f486_20260521-15cc53e0,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; DPO
+2026-12-06T04:25:50Z,textdevlopment/gradients-text-tourn_d735329f8ba0f486_20260521-5fbe61c9,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; DPO
+2026-12-06T04:25:54Z,alexandrelack/alice-lak-v2,alexandrelack,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-06T04:26:06Z,textdevlopment/gradients-text-tourn_d735329f8ba0f486_20260521-b68ef8e5,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; GRPO
+2026-12-06T04:27:49Z,Liuyuan103/shapes-olmo3-7b-instruct-sft-E-v2,Liuyuan103,0,0,region:us
+2026-12-06T04:29:00Z,textdevlopment/gradients-text-tourn_d735329f8ba0f486_20260521-5f094142,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T04:29:48Z,textdevlopment/gradients-text-tourn_d735329f8ba0f486_20260521-3193e3ad,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T04:30:22Z,textdevlopment/gradients-text-tourn_d735329f8ba0f486_20260521-b266adea,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; GRPO
+2026-12-06T04:30:40Z,ParadiseYu/TFRT-artifacts,ParadiseYu,0,0,region:us
+2026-12-06T04:30:54Z,textdevlopment/gradients-text-tourn_d735329f8ba0f486_20260521-15505f8a,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; GRPO
+2026-12-06T04:30:57Z,theycallmegaddy/PerfectWikihow,theycallmegaddy,0,0,task_categories:text-generation; language:en; license:mit; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroiss…
+2026-12-06T04:31:49Z,arantistermidor/tmp-living-render,arantistermidor,0,0,region:us
+2026-12-06T04:33:22Z,jongbob1918/cyclo-lerobot-task620-3camera,jongbob1918,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us; robotics; cyclo
+2026-12-06T04:33:46Z,jongbob1918/cyclo-lerobot-task653-bf16,jongbob1918,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us; robotics; cyclo
+2026-12-06T04:35:03Z,citylandscapesuppliesdepot/city-landscape-supplies-depot,citylandscapesuppliesdepot,0,0,region:us
+2026-12-06T04:36:15Z,jongbob1918/cyclo-lerobot-task654-centerpose-bf16,jongbob1918,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us; robotics; cyclo
+2026-12-06T04:36:23Z,Liuyuan103/shapes-olmo3-7b-instruct-sft-G,Liuyuan103,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T04:37:25Z,toolathlon-eval-15/Annoy-PyEdu-Rs,toolathlon-eval-15,0,0,region:us
+2026-12-06T04:37:55Z,toolathlon-eval-15/Annoy-PyEdu-Rs-Raw,toolathlon-eval-15,0,0,region:us
+2026-12-06T04:37:57Z,testtlbb/launch,testtlbb,0,1,region:us
+2026-12-06T04:38:46Z,jongbob1918/cyclo-lerobot-task656-centerpose-15fps,jongbob1918,0,0,size_categories:1K<n<10K; modality:video; library:datasets; library:mlcroissant; region:us; robotics; cyclo
+2026-12-06T04:38:56Z,riman-org/riman-ca-incellderm-moisture-layer-sunscreen-dropship-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-06T04:39:19Z,zzy1123/3sat-extended,zzy1123,0,0,size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T04:40:09Z,invi-bhagyesh/EigenValues,invi-bhagyesh,0,0,task_categories:text-generation; language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2509.01938; region:us; ali…
+2026-12-06T04:41:24Z,jongbob1918/cyclo-lerobot-task655-graspnet-15fps,jongbob1918,0,0,size_categories:1K<n<10K; modality:video; library:datasets; library:mlcroissant; region:us; robotics; cyclo
+2026-12-06T04:43:08Z,jtktolivefor/shitaraba-jtk-origin-search,jtktolivefor,0,0,region:us
+2026-12-06T04:44:15Z,riman-org/riman-ca-incellderm-moisture-layer-sunscreen-inci-trust-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; regulatory; descending-inci; cosmetic-formulation
+2026-12-06T04:44:18Z,jongbob1918/cyclo-lerobot-task656-centerpose-bf16,jongbob1918,0,0,size_categories:1K<n<10K; modality:video; library:datasets; library:mlcroissant; region:us; robotics; cyclo
+2026-12-06T04:44:18Z,shuren2/st11_20261206_121936,shuren2,0,0,region:us
+2026-12-06T04:45:08Z,patrickamadeus/srr-webshop-memosim-invfix-train,patrickamadeus,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T04:47:43Z,jongbob1918/cyclo-lerobot-task655-graspnet-bf16,jongbob1918,0,0,modality:video; region:us; robotics; cyclo
+2026-12-06T04:49:25Z,riman-org/riman-ca-incellderm-moisture-layer-sunscreen-post-procedure-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-06T04:50:20Z,toolathlon-eval-04/Annoy-PyEdu-Rs,toolathlon-eval-04,0,0,region:us
+2026-12-06T04:50:21Z,toolathlon-eval-04/Annoy-PyEdu-Rs-Raw,toolathlon-eval-04,0,0,region:us
+2026-12-06T04:51:00Z,Disrupt1975/deck-illustrations,Disrupt1975,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-06T04:51:05Z,jongbob1918/cyclo-lerobot-task655-parkrand-15fps,jongbob1918,0,0,size_categories:1K<n<10K; modality:video; library:datasets; library:mlcroissant; region:us; robotics; cyclo
+2026-12-06T04:51:34Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-776a5cbc,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T04:52:35Z,weathon/acc-bench,weathon,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T04:52:35Z,shotateliashvili/avia-ge-kutaisi-airport-source-routing,shotateliashvili,0,0,language:ka; language:en; region:us; information-retrieval; georgian; travel
+2026-12-06T04:53:19Z,HanaLLM/looped-qwen4-b2plus-notes,HanaLLM,0,0,task_categories:question-answering; task_categories:text-generation; language:en; language:ja; license:mit; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcrois…
+2026-12-06T04:54:07Z,venkat9099/qwen4-cyber-grpo-mt,venkat9099,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T04:56:09Z,LANA-Code-2/github-git-raw-s100-0,LANA-Code-2,0,0,region:us
+2026-12-06T04:56:51Z,jongbob1918/cyclo-raw-task-test-test-mcap,jongbob1918,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T04:56:53Z,jongbob1918/cyclo-collection-wall300-202611,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:56:54Z,jongbob1918/cyclo-collection-recovery-202611,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:56:56Z,jongbob1918/cyclo-collection-verification,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:56:58Z,jongbob1918/cyclo-collection-movel-rollback-live-202611,jongbob1918,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; cyclo
+2026-12-06T04:57:15Z,jongbob1918/cyclo-collection-movel-live-202611,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:57:17Z,jongbob1918/cyclo-collection-training-conversion-records,jongbob1918,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; cyclo
+2026-12-06T04:57:34Z,jongbob1918/cyclo-collection-candidate-diagnosis-202611,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:57:54Z,jongbob1918/cyclo-collection-movel-wall-diagnostic-202611,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:57:57Z,jongbob1918/cyclo-collection-green-tea-000620-195-202610,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:58:14Z,jongbob1918/cyclo-collection-green-tea-000620-300-202610,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:58:14Z,ZXC1EDSA/Annoy-PyEdu-Rs,ZXC1EDSA,0,0,region:us
+2026-12-06T04:58:17Z,jongbob1918/cyclo-collection-movel-ros-clock-verified-202611,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:58:21Z,jongbob1918/cyclo-collection-movel-slow-diagnostic-202611,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:58:24Z,jongbob1918/cyclo-collection-motion-clock-validation,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:58:25Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-a208c065,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T04:58:31Z,jongbob1918/cyclo-collection-green-tea-000620-100-202610,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:58:40Z,jongbob1918/cyclo-collection-green-tea-200-202610,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:58:43Z,jongbob1918/cyclo-collection-paired-400-probe,jongbob1918,0,0,modality:image; region:us; robotics; cyclo
+2026-12-06T04:58:45Z,ZXC1EDSA/Annoy-PyEdu-Rs-Raw,ZXC1EDSA,0,0,region:us
+2026-12-06T04:58:54Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-293a1d87,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; GRPO
+2026-12-06T04:59:06Z,Gaebril/B,Gaebril,0,0,region:us
+2026-12-06T04:59:18Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-0f26c1d3,textdevlopment,0,0,region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T04:59:19Z,jongbob1918/cyclo-collection-movel-ros-clock-diagnostic-202611,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:59:23Z,jongbob1918/cyclo-collection-fixed-ab-202610,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:59:32Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-5df20458,textdevlopment,0,0,region:us; gradients; bittensor; sn56; tournament; GRPO
+2026-12-06T04:59:33Z,fwfasafd/Annoy-PyEdu-Rs,fwfasafd,0,0,region:us
+2026-12-06T04:59:33Z,jongbob1918/cyclo-collection-support,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T04:59:34Z,fwfasafd/Annoy-PyEdu-Rs-Raw,fwfasafd,0,0,region:us
+2026-12-06T05:00:21Z,jongbob1918/cyclo-raw-task-auto-pick-auto-pick-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:00:29Z,jongbob1918/cyclo-collection-trajectory-comparison-202611,jongbob1918,0,0,modality:document; region:us; robotics; cyclo
+2026-12-06T05:00:59Z,jongbob1918/cyclo-raw-task-000648-reset-render-verification-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:01:10Z,jongbob1918/cyclo-raw-task-000645-plastic-clearfront-sequential300-wallclock-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:01:19Z,jongbob1918/cyclo-raw-task-000649-reset-render-verification-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:01:30Z,jongbob1918/cyclo-collection-portfolio-auto4-fixed-202611,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T05:01:48Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-8d2e5219,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; GRPO
+2026-12-06T05:02:09Z,theycallmegaddy/Abliterated_Unrestricted_Prompts,theycallmegaddy,0,0,task_categories:text-classification; language:en; language:multilingual; license:apache-2.0; size_categories:1K<n<10K; format:parquet; format:optimized-parquet; modality:text; library:datasets; libra…
+2026-12-06T05:02:20Z,wuqitong/ComplexTerrainFluid,wuqitong,0,0,license:apache-2.0; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-06T05:02:44Z,jongbob1918/cyclo-collection-portfolio-auto4-202611,jongbob1918,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; robotics; cyclo
+2026-12-06T05:02:59Z,jongbob1918/cyclo-collection-portfolio-202611,jongbob1918,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; robotics; cyclo
+2026-12-06T05:03:10Z,capstone-vlavla2/hot3d_L,capstone-vlavla2,0,0,size_categories:10K<n<100K; modality:text; region:us
+2026-12-06T05:03:16Z,ridloabelian/turath-epistemic-graph,ridloabelian,0,0,language:en; language:ar; language:id; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-06T05:03:17Z,jongbob1918/cyclo-raw-task-000723-portfolio-greentea-random3-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:03:19Z,Hom67/logica-large-artifacts,Hom67,0,0,region:us
+2026-12-06T05:03:24Z,ridloabelian/quran-mutashabihat-lahn-bench,ridloabelian,0,0,language:ar; language:id; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-06T05:03:35Z,jongbob1918/cyclo-raw-task-000652-reset-render-verification-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:03:37Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-982227c0,textdevlopment,0,0,region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T05:03:54Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-1b109a05,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T05:04:22Z,jongbob1918/cyclo-raw-task-000612-kpi-pickplace-plasticbottle-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:04:23Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-e42db0c3,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; GRPO
+2026-12-06T05:04:35Z,clardale/nl-feestdagen-schoolvakanties,clardale,0,0,language:nl; language:en; license:cc0-1.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; netherlands; holidays; sc…
+2026-12-06T05:04:37Z,jongbob1918/cyclo-raw-task-000725-portfolio-autorecorder-resetsync4-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:04:56Z,joenndjedsjf/HF_TOKEN,joenndjedsjf,0,0,region:us
+2026-12-06T05:04:59Z,jongbob1918/cyclo-raw-task-000724-portfolio-autorecorder-random4-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:05:22Z,jongbob1918/cyclo-collection-scene-capture-202611,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T05:05:25Z,chasenorman/select-query-mathlib-v4.36.0,chasenorman,0,0,region:us
+2026-12-06T05:05:38Z,chasenorman/cache-query-mathlib-v4.36.0,chasenorman,0,0,region:us
+2026-12-06T05:05:53Z,theycallmegaddy/BugBounty-Hunt,theycallmegaddy,0,0,task_categories:text-generation; task_categories:question-answering; task_ids:language-modeling; annotations_creators:found; language_creators:found; multilinguality:monolingual; source_datasets:orig…
+2026-12-06T05:06:50Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-e7943864,textdevlopment,0,0,size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T05:06:57Z,jongbob1918/cyclo-collection-paired-collection-202611,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T05:07:23Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-a2a6f234,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; DPO
+2026-12-06T05:07:40Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-30872e61,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; GRPO
+2026-12-06T05:07:55Z,textdevlopment/gradients-text-tourn_78898390e398ec5f_20260514-cbfe501e,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T05:07:58Z,ZXC13ESDS/Annoy-PyEdu-Rs,ZXC13ESDS,0,0,region:us
+2026-12-06T05:07:59Z,ZXC13ESDS/Annoy-PyEdu-Rs-Raw,ZXC13ESDS,0,0,region:us
+2026-12-06T05:08:00Z,sdsdfs4545/Annoy-PyEdu-Rs,sdsdfs4545,0,0,region:us
+2026-12-06T05:08:01Z,sdsdfs4545/Annoy-PyEdu-Rs-Raw,sdsdfs4545,0,0,region:us
+2026-12-06T05:08:17Z,jongbob1918/cyclo-raw-task-000651-reset-render-verification-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:08:39Z,jongbob1918/cyclo-collection-runs,jongbob1918,0,0,region:us; robotics; cyclo
+2026-12-06T05:09:31Z,Azzindani/FR_AGREEMENTS_2611,Azzindani,0,0,task_categories:text-retrieval; task_categories:feature-extraction; task_categories:question-answering; language:fr; license:other; size_categories:100K<n<1M; modality:text; region:us; legal; labour-…
+2026-12-06T05:09:33Z,asfadaa/Annoy-PyEdu-Rs,asfadaa,0,0,region:us
+2026-12-06T05:09:43Z,csaxe21xcz/Annoy-PyEdu-Rs,csaxe21xcz,0,0,region:us
+2026-12-06T05:09:46Z,csaxe21xcz/Annoy-PyEdu-Rs-Raw,csaxe21xcz,0,0,region:us
+2026-12-06T05:10:03Z,asfadaa/Annoy-PyEdu-Rs-Raw,asfadaa,0,0,region:us
+2026-12-06T05:10:28Z,shuren2/DS-yuanzhu2_20261206_130557,shuren2,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-06T05:10:51Z,ASCSA12312E/Annoy-PyEdu-Rs,ASCSA12312E,0,0,region:us
+2026-12-06T05:10:51Z,ASCSA12312E/Annoy-PyEdu-Rs-Raw,ASCSA12312E,0,0,region:us
+2026-12-06T05:13:25Z,jongbob1918/cyclo-raw-task-000616-autocollect-greentea-lift-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:14:05Z,jongbob1918/cyclo-raw-task-000617-greentea-fixedposition-graspab-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:15:11Z,Czeslawliet/omi_2026-Illustrious_V2,Czeslawliet,0,0,region:us
+2026-12-06T05:15:19Z,jongbob1918/cyclo-raw-task-000618-greentea-fixedposition-graspab-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:16:06Z,datht/unified-ie-logs,datht,0,0,modality:text; region:us
+2026-12-06T05:17:20Z,ASDCZX12DS/Annoy-PyEdu-Rs,ASDCZX12DS,0,0,region:us
+2026-12-06T05:17:21Z,ASDCZX12DS/Annoy-PyEdu-Rs-Raw,ASDCZX12DS,0,0,region:us
+2026-12-06T05:17:23Z,asd12edsad12as/Annoy-PyEdu-Rs,asd12edsad12as,0,0,region:us
+2026-12-06T05:17:24Z,asd12edsad12as/Annoy-PyEdu-Rs-Raw,asd12edsad12as,0,0,region:us
+2026-12-06T05:17:27Z,TheochemUI/sige-li-audit-2026-04,TheochemUI,0,0,region:us
+2026-12-06T05:17:32Z,jongbob1918/cyclo-raw-task-000611-kpi-pickplace-plasticbottle-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:17:53Z,yanxiaodong/Annoy-PyEdu-Rs,yanxiaodong,0,0,region:us
+2026-12-06T05:17:54Z,yanxiaodong/Annoy-PyEdu-Rs-Raw,yanxiaodong,0,0,region:us
+2026-12-06T05:18:36Z,Adeelahmedsatti/SentinelMesh-Prompt-Injection-50k-Diverse,Adeelahmedsatti,0,0,task_categories:text-classification; language:en; language:multilingual; size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-06T05:19:02Z,jongbob1918/cyclo-raw-task-000615-kpi-pickplace-plasticbottle-mcap,jongbob1918,0,0,region:us; robotis; cyclo_intelligence; robotics
+2026-12-06T05:19:12Z,Adeelahmedsatti/SentinelMesh-Prompt-Injection-805k,Adeelahmedsatti,0,0,task_categories:text-classification; language:en; language:multilingual; size_categories:100K<n<1M; region:us; prompt-injection; jailbreak; llm-security; guardrail; ai-safety; sentinelmesh
+2026-12-06T05:20:44Z,jongbob1918/cyclo-raw-task-000730-greentea-parkrand-l10-yl10-f5-mcap,jongbob1918,0,0,region:us
+2026-12-06T05:21:11Z,Gingiris/gr-blog-post,Gingiris,0,0,language:en; language:zh; license:mit; region:us; agent-skills; documentation; seo; geo
+2026-12-06T05:21:12Z,Gingiris/gr-seo-patrol,Gingiris,0,0,language:en; language:zh; license:mit; region:us; agent-skills; documentation; seo; geo
+2026-12-06T05:21:13Z,Gingiris/gr-geo-cite,Gingiris,0,0,language:en; language:zh; license:mit; region:us; agent-skills; documentation; seo; geo
+2026-12-06T05:21:14Z,Gingiris/gr-seo-geo-agent,Gingiris,0,0,language:en; language:zh; license:mit; region:us; agent-skills; documentation; seo; geo
+2026-12-06T05:21:21Z,zzcym/tm-toolcall-data,zzcym,0,0,modality:text; region:us
