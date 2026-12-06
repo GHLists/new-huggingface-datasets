@@ -1,0 +1,52 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-05T23:22:04Z,craftcinema/dataset,craftcinema,0,0,region:us
+2026-12-05T23:25:39Z,Gggghy888uhgg/Qjwiwi,Gggghy888uhgg,0,0,region:us
+2026-12-05T23:25:48Z,Gggghy888uhgg/Uud,Gggghy888uhgg,0,0,region:us
+2026-12-05T23:26:10Z,IndioCi5/boceto-monoplaza,IndioCi5,0,0,region:us
+2026-12-05T23:28:55Z,xxx429/paolo-giovio-corpus,xxx429,0,0,task_categories:question-answering; language:en; license:cc-by-sa-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-05T23:28:56Z,freeman1990/multimodal3-data,freeman1990,0,0,license:cc-by-4.0; region:us; dataset; math; multimodal3
+2026-12-05T23:28:59Z,shayancha/tape-test_20261205_182656,shayancha,0,0,region:us
+2026-12-05T23:29:22Z,Jcox925/amar420_cox_ring_train,Jcox925,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-05T23:30:29Z,clearfeedlabs/sec-form-d-new-filings,clearfeedlabs,0,0,language:en; license:cc0-1.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sec; edgar; form…
+2026-12-05T23:30:32Z,textdevlopment/gradients-text-tourn_a75995710d264c0f_20260720-b3a70172,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Chat
+2026-12-05T23:31:24Z,bshepp/esta-results,bshepp,0,0,language:en; license:apache-2.0; region:us; interpretability; mechanistic-interpretability; refusal; calibration; llm-evaluation
+2026-12-05T23:31:37Z,bonsa-ijohn/satellite-multimodal3,bonsa-ijohn,0,0,license:apache-2.0; region:us; dataset; satellite; multimodal3
+2026-12-05T23:33:04Z,clearfeedlabs/sec-form4-insider-open-market-purchases,clearfeedlabs,0,0,language:en; license:cc0-1.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sec; edgar; form…
+2026-12-05T23:33:09Z,thiagoparra/padronizador-enderecos-cnefe-artifacts,thiagoparra,0,0,region:us
+2026-12-05T23:33:21Z,Ralegames/themenblitz-videos,Ralegames,0,0,size_categories:n<1K; modality:image; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-05T23:33:48Z,clearfeedlabs/grants-gov-closing-opportunities,clearfeedlabs,0,0,language:en; license:cc0-1.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; grants; grants-g…
+2026-12-05T23:34:42Z,clearfeedlabs/nws-storm-warnings-by-zip,clearfeedlabs,0,0,language:en; license:cc0-1.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; weather; nws; no…
+2026-12-05T23:39:07Z,iamderzak/cleaned_tripdata_2026,iamderzak,0,0,region:us
+2026-12-05T23:40:21Z,EmptyBlue/RockClimbing-Synth,EmptyBlue,0,0,region:us
+2026-12-05T23:40:44Z,OpenPremise/openpremise,OpenPremise,0,0,task_categories:other; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-05T23:41:16Z,Muggle-ZzzH/penn-image2gps-pennception,Muggle-ZzzH,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; geolocation; gps; image2gps; visual-place-recognition
+2026-12-05T23:42:12Z,Mandy8639/tune-and-serve-sft-v2,Mandy8639,0,0,region:us
+2026-12-05T23:42:30Z,ndana/tmp-lipsync-test,ndana,0,0,region:us
+2026-12-05T23:42:54Z,flatwhitejoan/hw2-art8-2024,flatwhitejoan,0,0,license:mit; region:us; dataset; art; audio-text
+2026-12-05T23:43:20Z,textdevlopment/gradients-text-tourn_a75995710d264c0f_20260720-c5dd7f16,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Chat
+2026-12-05T23:43:57Z,flatwhitejoan/hw1-legal87,flatwhitejoan,0,0,license:mit; region:us; dataset; legal; text-tabular
+2026-12-05T23:44:33Z,yoonholee/chess-knowledge-200m,yoonholee,0,1,task_categories:text-generation; task_categories:reinforcement-learning; language:en; license:cc-by-sa-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets…
+2026-12-05T23:45:04Z,textdevlopment/gradients-text-tourn_a75995710d264c0f_20260720-bb39479b,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; GRPO
+2026-12-05T23:47:01Z,cjagadis/indian-gst-invoices,cjagadis,0,0,task_categories:image-to-text; language:en; language:hi; language:kn; license:cc-by-4.0; size_categories:n<1K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant…
+2026-12-05T23:48:26Z,textdevlopment/gradients-text-tourn_a75995710d264c0f_20260720-c6f242ff,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-05T23:51:50Z,shayancha/tape-on-book_20261205_184212,shayancha,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-05T23:51:54Z,textdevlopment/gradients-text-tourn_a75995710d264c0f_20260720-faad8f56,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; DPO
+2026-12-05T23:52:53Z,PureOne/MagneZip-Ilyxea-IV,PureOne,0,0,language:en; size_categories:n<1K; format:csv; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; pfas; pfos; chemis…
+2026-12-05T23:53:17Z,yuntian-cong/xiaoyuan-agi-or-bench-v4,yuntian-cong,0,0,license:cc-by-4.0; arxiv:2405.20947; region:us; or-bench; over-refusal; safety; compliance; evaluation
+2026-12-05T23:54:40Z,0xM3w/ai-saas-pricing-benchmarks,0xM3w,0,0,language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; pricing; benchmark; ll…
+2026-12-05T23:55:54Z,juan1993/speech-audio-video-clean31,juan1993,0,0,license:apache-2.0; region:us; dataset; speech; audio-video
+2026-12-05T23:55:57Z,Timesup-eval/Annoy-PyEdu-Rs,Timesup-eval,0,0,region:us
+2026-12-05T23:55:58Z,Timesup-eval/Annoy-PyEdu-Rs-Raw,Timesup-eval,0,0,region:us
+2026-12-05T23:56:41Z,permitledger/new-pool-permits-miami-dade-travis,permitledger,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; building-permits; swimming-pools; co…
+2026-12-05T23:58:03Z,textdevlopment/gradients-text-tourn_a75995710d264c0f_20260720-e0ca2728,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-05T23:58:57Z,textdevlopment/gradients-text-tourn_c03a612f287687e0_20260713-5131a786,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-05T23:59:14Z,Nkustr-obotics/agriculture-samples59,Nkustr-obotics,0,0,license:cc-by-4.0; region:us; dataset; agriculture; image-depth
+2026-12-05T23:59:27Z,textdevlopment/gradients-text-tourn_c03a612f287687e0_20260713-75742018,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T00:00:26Z,textdevlopment/gradients-text-tourn_c03a612f287687e0_20260713-8ef92b0f,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T00:01:56Z,textdevlopment/gradients-text-tourn_c03a612f287687e0_20260713-091d1878,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T00:02:42Z,textdevlopment/gradients-text-tourn_c03a612f287687e0_20260713-12acb696,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T00:06:04Z,ionis-ai/ionis-signatures,ionis-ai,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:10M<n<100M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; libr…
+2026-12-06T00:09:04Z,nburgdorfer/modl-assets,nburgdorfer,0,0,size_categories:n<1K; format:audiofolder; modality:3d; modality:audio; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-06T00:14:19Z,textdevlopment/gradients-text-tourn_c03a612f287687e0_20260713-a2b07493,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Chat
+2026-12-06T00:14:47Z,doofer0/deadlock-wpa-data,doofer0,0,0,region:us
+2026-12-06T00:21:04Z,averyzhao/greenblock6_20261205_161611,averyzhao,0,0,region:us
