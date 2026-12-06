@@ -1,0 +1,104 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-06T18:20:30Z,robertward/audio-text-corpus,robertward,0,0,license:apache-2.0; region:us; dataset; robotics; audio-text
+2026-12-06T18:21:51Z,Cybrpgs/sanew-top100-new-20261206,Cybrpgs,0,0,region:us
+2026-12-06T18:22:06Z,jmaalouly/room-views,jmaalouly,0,0,region:us
+2026-12-06T18:22:42Z,InriaXagriscienceFM/potato_leaf_annotation_detection,InriaXagriscienceFM,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:image; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agml; agri…
+2026-12-06T18:24:14Z,Csplk/The.ASCII.Art.Emporium.siglip2-index,Csplk,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T18:26:17Z,randomtest9527/Annoy-PyEdu-Rs,randomtest9527,0,0,region:us
+2026-12-06T18:26:18Z,randomtest9527/Annoy-PyEdu-Rs-Raw,randomtest9527,0,0,region:us
+2026-12-06T18:26:39Z,InriaXagriscienceFM/sugarcaneplantcounting_unlabeled,InriaXagriscienceFM,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:image; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; agml; agriculture; observation-level-canopy
+2026-12-06T18:28:27Z,DragonRede/rad-archive-0009,DragonRede,0,0,region:us
+2026-12-06T18:31:16Z,fgrasp/cup_mocap,fgrasp,0,0,region:us
+2026-12-06T18:32:10Z,mcp-tool-shop/merchant-league-v051-t4-evals,mcp-tool-shop,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:…
+2026-12-06T18:32:35Z,mythresh9/roadguardaiaccidentsdataset,mythresh9,0,0,region:us
+2026-12-06T18:33:46Z,Meow23423432/containmentlab-tpot-ir-benchmark,Meow23423432,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; in…
+2026-12-06T18:34:00Z,SpecStreamAI/openai-aws-saas-tech-stack-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; saas; openai; aws;…
+2026-12-06T18:34:02Z,SpecStreamAI/stripe-vercel-saas-tech-stack-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; saas; stripe; verc…
+2026-12-06T18:34:04Z,SpecStreamAI/cloudflare-openai-saas-tech-stack-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; saas; cloudflare;…
+2026-12-06T18:34:04Z,agurung/stylo-judge-bundles-20261206,agurung,0,0,region:us
+2026-12-06T18:34:35Z,SpecStreamAI/anthropic-sentry-saas-tech-stack-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; saas; anthropic; s…
+2026-12-06T18:34:37Z,SpecStreamAI/posthog-stripe-saas-tech-stack-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; saas; posthog; str…
+2026-12-06T18:34:39Z,SpecStreamAI/london-software-da-ranked-businesses-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; london; uk; softwa…
+2026-12-06T18:34:41Z,SpecStreamAI/berlin-software-da-ranked-businesses-2026,SpecStreamAI,0,0,language:de; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; berli…
+2026-12-06T18:34:43Z,SpecStreamAI/paris-agencies-da-ranked-businesses-2026,SpecStreamAI,0,0,language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; paris…
+2026-12-06T18:34:45Z,SpecStreamAI/toronto-software-da-ranked-businesses-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; toronto; canada; s…
+2026-12-06T18:34:47Z,SpecStreamAI/fda-gudid-orthopedic-surgical-devices-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; fda; gudid; orthopedic; medical-devi…
+2026-12-06T18:34:48Z,SpecStreamAI/fda-gudid-cardiac-monitoring-devices-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; fda; gudid; cardiac; medical-devices
+2026-12-06T18:34:50Z,SpecStreamAI/uk-organic-food-cpg-brands-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; uk; organic; food; cpg; brands
+2026-12-06T18:34:52Z,SpecStreamAI/france-beverages-food-cpg-brands-2026,SpecStreamAI,0,0,language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; france; beverages; food…
+2026-12-06T18:34:54Z,SpecStreamAI/pypi-python-ai-ml-packages-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; pypi; python; pack…
+2026-12-06T18:34:56Z,SpecStreamAI/npm-typescript-ai-sdk-packages-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; npm; typescript; a…
+2026-12-06T18:35:15Z,aman4014/translated-german-english-asr-distill,aman4014,0,0,task_categories:automatic-speech-recognition; task_categories:translation; language:de; language:en; arxiv:2012.03411; arxiv:2501.15907; arxiv:1912.06670; arxiv:2510.00514; region:us; german; speech;…
+2026-12-06T18:35:29Z,mahmo3232/mannequin-gesture-refs,mahmo3232,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-06T18:35:33Z,don-ben-123/bn-wikipedia-clean,don-ben-123,0,0,size_categories:1M<n<10M; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-06T18:36:16Z,deepannotate-ai/IPAR,deepannotate-ai,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-06T18:37:15Z,DragonRede/rad-archive-0008,DragonRede,0,0,region:us
+2026-12-06T18:37:22Z,kyleharrisly/geology-image-depth,kyleharrisly,0,0,license:mit; region:us; dataset; geology; image-depth
+2026-12-06T18:38:28Z,evantampa129/hipparchus-cutouts,evantampa129,0,0,license:other; region:us
+2026-12-06T18:39:23Z,pedrohbenetton/fashion-recsys-amazon23-multimodal,pedrohbenetton,0,0,size_categories:100K<n<1M; format:parquet; modality:image; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T18:39:55Z,casperhansen/CatTrellis-eval-results,casperhansen,0,0,task_categories:text-generation; license:mit; region:us
+2026-12-06T18:41:35Z,DSACZX123EDS/Annoy-PyEdu-Rs,DSACZX123EDS,0,0,region:us
+2026-12-06T18:41:37Z,ASD123SAD21/Annoy-PyEdu-Rs,ASD123SAD21,0,0,region:us
+2026-12-06T18:41:38Z,ASD123SAD21/Annoy-PyEdu-Rs-Raw,ASD123SAD21,0,0,region:us
+2026-12-06T18:41:43Z,exergynet/ExergyNet-EDT-BENCH-007-PCQ,exergynet,0,0,task_categories:question-answering; task_categories:text-generation; license:cc-by-4.0; modality:document; region:us; exergynet; epies-001; track-f; persistent-cognition
+2026-12-06T18:41:49Z,exergynet/ExergyNet-EDT-BENCH-007-PCQ-COMPETITIVE,exergynet,0,0,task_categories:question-answering; task_categories:text-generation; license:cc-by-4.0; region:us; exergynet; epies-001; track-f; persistent-cognition
+2026-12-06T18:41:50Z,HarleyCooper/math-to-manim-rl-traces,HarleyCooper,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T18:41:53Z,exergynet/ExergyNet-EDT-BENCH-008-ACQ-L1,exergynet,0,0,task_categories:question-answering; task_categories:text-generation; license:cc-by-4.0; region:us; exergynet; epies-001; track-f; persistent-cognition
+2026-12-06T18:42:06Z,DSACZX123EDS/Annoy-PyEdu-Rs-Raw,DSACZX123EDS,0,0,region:us
+2026-12-06T18:44:21Z,pepernamek/train4_OTFS,pepernamek,0,0,region:us
+2026-12-06T18:45:02Z,nchapman/Atticus-0.1-SFT,nchapman,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-06T18:45:37Z,outerproduct/relbench-submissions,outerproduct,0,0,region:us
+2026-12-06T18:46:03Z,context-index/media,context-index,0,0,license:other; modality:image; modality:video; region:us
+2026-12-06T18:46:31Z,Timesigeon/Universal-hub,Timesigeon,0,0,region:us
+2026-12-06T18:47:31Z,Sherkhan243/KZ-RU-EN-CodeSwitch-TTS-Bench,Sherkhan243,0,0,task_categories:text-to-speech; language:kk; language:ru; language:en; license:mit; modality:audio; region:us; kazakh; russian; english; code-switching; tts-benchmark; moe-pruning
+2026-12-06T18:49:25Z,liufeqww1154/Annoy-PyEdu-Rs-Raw,liufeqww1154,0,0,region:us
+2026-12-06T18:49:25Z,liufeqww1154/Annoy-PyEdu-Rs,liufeqww1154,0,0,region:us
+2026-12-06T18:51:57Z,jhe70/cs498-track2-jhe70,jhe70,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-06T18:52:36Z,rkcth/Qwen4-35B-A3B-Quant-Calib,rkcth,0,0,task_categories:text-generation; language:en; language:multilingual; license:apache-2.0; region:us; quantization; calibration; hessian; imatrix; qwen4; moe; gptq; radiance; gguf; nvfp4
+2026-12-06T18:52:41Z,fikraapi/nyota-africa-decisions-v1,fikraapi,0,0,size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T18:54:14Z,dsa1csad21dd/Annoy-PyEdu-Rs,dsa1csad21dd,0,0,region:us
+2026-12-06T18:54:34Z,SpecStreamAI/italy-rome-advertising-agencies-2026,SpecStreamAI,0,0,language:it; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; italy; rome; advertisin…
+2026-12-06T18:54:36Z,SpecStreamAI/italy-turin-advertising-agencies-2026,SpecStreamAI,0,0,language:it; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; italy; turin; advertisi…
+2026-12-06T18:54:38Z,SpecStreamAI/poland-wroclaw-accounting-firms-2026,SpecStreamAI,0,0,language:pl; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; poland; wroclaw; accounting; b2b
+2026-12-06T18:54:40Z,SpecStreamAI/poland-krakow-accounting-firms-2026,SpecStreamAI,0,0,language:pl; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; poland; krakow; accounting; b2b
+2026-12-06T18:54:42Z,SpecStreamAI/netherlands-rotterdam-ad-agencies-2026,SpecStreamAI,0,0,language:nl; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; netherlands; rotterdam; advertising; b2b
+2026-12-06T18:54:43Z,SpecStreamAI/sweden-gothenburg-ad-agencies-2026,SpecStreamAI,0,0,language:sv; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; sweden; gothenburg; advertising; b2b
+2026-12-06T18:54:46Z,dsa1csad21dd/Annoy-PyEdu-Rs-Raw,dsa1csad21dd,0,0,region:us
+2026-12-06T18:54:47Z,Liuyuan103/shapes-digest-olmo3-7b-s3-11921,Liuyuan103,0,0,region:us
+2026-12-06T18:55:15Z,SpecStreamAI/korea-seoul-hotels-directory-2026,SpecStreamAI,0,0,language:ko; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; korea; seoul; hotels; b2b
+2026-12-06T18:55:32Z,DragonRede/rad-archive-0010,DragonRede,0,0,region:us
+2026-12-06T18:55:47Z,SpecStreamAI/korea-advertising-agencies-website-2026,SpecStreamAI,0,0,language:ko; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; korea; advertising; b2b
+2026-12-06T18:55:56Z,SpecStreamAI/canada-ontario-not-for-profit-corps-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; canada; ontario; corporations; registry
+2026-12-06T18:56:17Z,Tarkanozel/soylenenin-otesi,Tarkanozel,0,0,task_categories:text-generation; language:tr; license:apache-2.0; size_categories:n<1K; region:us; turkish; pragmatics; conversational; sft; dpo; synthetic
+2026-12-06T18:56:58Z,SpecStreamAI/canada-quebec-business-corps-2026,SpecStreamAI,0,0,language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; canada; quebec; corporations; registry
+2026-12-06T18:57:00Z,SpecStreamAI/uspto-apple-computer-patents-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; uspto; patents; ip; technology
+2026-12-06T18:57:01Z,SpecStreamAI/uspto-pfizer-utility-patents-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; uspto; patents; biotech; ip
+2026-12-06T18:57:04Z,InriaXagriscienceFM/comprehensive_vegetable_leaf_disease_ima_classification,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:1K<n<10K; region:us; agml; agriculture; observation-level-leaf
+2026-12-06T18:57:04Z,SpecStreamAI/clinical-trials-phase-1-recruiting-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; clinical-trials; biotech; pharma; sponsors
+2026-12-06T18:58:06Z,SpecStreamAI/nvd-apple-critical-cves-2025,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; cybersecurity; cve; nvd; apple
+2026-12-06T18:58:07Z,SpecStreamAI/nvd-google-high-cves-2025,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; cybersecurity; cve; nvd; google
+2026-12-06T18:58:52Z,InriaXagriscienceFM/msu_apple_detection,InriaXagriscienceFM,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:1K<n<10K; region:us; agml; agriculture; observation-level-canopy
+2026-12-06T19:01:28Z,Rover00/WeMM-Decision-27B-Eval-Results,Rover00,0,0,license:apache-2.0; region:us
+2026-12-06T19:04:16Z,chengenwu/planner-reference-plug-charger,chengenwu,0,0,region:us
+2026-12-06T19:04:27Z,SAFWAAN/canipay,SAFWAAN,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; payments; billing; ai-api; developer…
+2026-12-06T19:05:12Z,FunAudioLLM/Jev-Tiny-ESC50-Option-Order,FunAudioLLM,0,0,task_categories:audio-classification; language:en; license:cc-by-nc-3.0; size_categories:1K<n<10K; modality:audio; region:us; audio; esc-50; qwen-audio-jev; evaluation; environmental-sound-classifica…
+2026-12-06T19:05:56Z,chengenwu/p85-follow-ups-plug-charger,chengenwu,0,0,region:us
+2026-12-06T19:06:19Z,techedstudios/teched-moe-indexes,techedstudios,0,0,region:us
+2026-12-06T19:06:53Z,Abi873/bin-records-5525f00eab34,Abi873,0,0,region:us; synthetic
+2026-12-06T19:07:19Z,Muhammad577/quranaudio,Muhammad577,0,0,license:mit; region:us
+2026-12-06T19:10:46Z,sabber/tinyMedVlm-vqa-responses,sabber,0,0,task_categories:question-answering; language:en; size_categories:1K<n<10K; region:us
+2026-12-06T19:11:03Z,muzaffercky/kurdish-ins-gen,muzaffercky,0,0,task_categories:question-answering; language:ku; language:kmr; license:odc-by; size_categories:n<1K; region:us; kurdish; kurmanji; instruction-tuning; sft; synthetic
+2026-12-06T19:14:58Z,quantlabs-ca/sec-red-flags,quantlabs-ca,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; finance; stocks; sec; edgar; 8-k; accounting; red-flags; event-study; investing
+2026-12-06T19:16:02Z,fm-datalab/fatturapa-sample-invoices,fm-datalab,0,0,task_categories:text-classification; language:it; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; synthetic; invoices; e-invoicing; fatturapa; xml; italy; test-data; document-extract…
+2026-12-06T19:16:28Z,SweetPatato/fable-kawaii-3d-h1s-gold159,SweetPatato,0,0,task_categories:text-generation; license:apache-2.0; modality:3d; region:us; threejs; 3d; kawaii; sft; h1s-v0.4
+2026-12-06T19:17:39Z,TheThingGeneratorThing/SubtextBench,TheThingGeneratorThing,0,0,license:apache-2.0; region:us
+2026-12-06T19:19:00Z,SpecStreamAI/gong-subprocessor-customers-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; saas; subprocessors; gong; competitive-intelligence
+2026-12-06T19:19:02Z,SpecStreamAI/fathom-subprocessor-customers-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; saas; subprocessors; fathom; ai-notetaker
+2026-12-06T19:19:33Z,SpecStreamAI/granola-subprocessor-customers-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; saas; subprocessors; granola; ai-notetaker
+2026-12-06T19:19:35Z,SpecStreamAI/fireflies-ai-subprocessor-customers-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; saas; subprocessors; fireflies; ai-notetaker
+2026-12-06T19:19:37Z,SpecStreamAI/openrouter-subprocessor-customers-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; ai; subprocessors; openrouter; llm
+2026-12-06T19:19:39Z,SpecStreamAI/openai-subprocessor-customers-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; ai; subprocessors; openai; enterprise
+2026-12-06T19:19:39Z,BEG19/GSM8K-TR-Math-SFT,BEG19,0,0,license:mit; region:us
+2026-12-06T19:20:11Z,SpecStreamAI/anthropic-subprocessor-customers-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; ai; subprocessors; anthropic; claude
+2026-12-06T19:20:13Z,SpecStreamAI/stripe-subprocessor-customers-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; fintech; subprocessors; stripe; payments
+2026-12-06T19:20:15Z,SpecStreamAI/datadog-subprocessor-customers-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; devops; subprocessors; datadog; observability
