@@ -1,0 +1,72 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-06T03:20:50Z,Liuyuan103/shapes-olmo3-7b-s3-11921-A,Liuyuan103,0,0,license:other; region:us; interpretability; residual-stream; activations
+2026-12-06T03:23:33Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-14cda65d,textdevlopment,0,0,size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T03:26:16Z,zaibdoesfx/FX-CORPUS,zaibdoesfx,0,0,language:en; size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; forex; data-engineering; reproducible-research; market-data
+2026-12-06T03:26:42Z,nalica1987/natural-dating-photo-prompts,nalica1987,0,0,task_categories:text-to-image; task_categories:image-to-image; license:mit; region:us; dating-photos; portrait-prompts; photography; lifestyle
+2026-12-06T03:30:21Z,Rover00/WeMM-Decision-DecisionIndex-Results,Rover00,0,0,license:apache-2.0; region:us
+2026-12-06T03:32:52Z,AlmostNobody/Pronghorn-V3-Dataset,AlmostNobody,0,0,region:us
+2026-12-06T03:34:09Z,OmarHanafy/neurips26-practice-test,OmarHanafy,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T03:34:50Z,SpecStreamAI/uspto-trademarks-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; trademarks; us…
+2026-12-06T03:35:08Z,SpecStreamAI/us-sec-form-c-crowdfunding-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sec; crowdfund…
+2026-12-06T03:35:10Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-0baf057f,textdevlopment,0,0,size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T03:35:44Z,SpecStreamAI/germany-company-websites-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; germany; hande…
+2026-12-06T03:35:48Z,SpecStreamAI/us-hospitals-cms-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; healthcare; ho…
+2026-12-06T03:36:06Z,SpecStreamAI/us-nursing-homes-cms-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; healthcare; nu…
+2026-12-06T03:36:11Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-c99d58da,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T03:36:44Z,hhoao/huji,hhoao,0,0,license:gpl-3.0; region:us
+2026-12-06T03:36:47Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-ed5f2570,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T03:38:27Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-95d164be,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; DPO
+2026-12-06T03:38:53Z,bdubxdev/GLM-5.3-Flash-Distill-MCFT-Dataset,bdubxdev,0,0,language:en; language:zh; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; motorclaw; distil…
+2026-12-06T03:39:09Z,junwen-yang/iptv-cctv,junwen-yang,0,0,region:us
+2026-12-06T03:39:26Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-48a37e11,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T03:40:12Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-c33c2693,textdevlopment,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T03:40:27Z,xmt321/VIGOR,xmt321,0,0,size_categories:100K<n<1M; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-06T03:40:58Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-56b54604,textdevlopment,0,0,size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T03:41:51Z,asd12dsacxz12dsa/Annoy-PyEdu-Rs,asd12dsacxz12dsa,0,0,region:us
+2026-12-06T03:41:52Z,asd12dsacxz12dsa/Annoy-PyEdu-Rs-Raw,asd12dsacxz12dsa,0,0,region:us
+2026-12-06T03:42:18Z,Marcalfa146/tibu-frames,Marcalfa146,0,0,region:us
+2026-12-06T03:42:26Z,sdgjfjkl/Annoy-PyEdu-Rs,sdgjfjkl,0,0,region:us
+2026-12-06T03:42:27Z,sdgjfjkl/Annoy-PyEdu-Rs-Raw,sdgjfjkl,0,0,region:us
+2026-12-06T03:43:14Z,Liuyuan103/shapes-olmo3-7b-s3-11921-B,Liuyuan103,0,0,license:other; region:us; interpretability; residual-stream; activations
+2026-12-06T03:44:46Z,gehansb/taivyn,gehansb,0,0,region:us
+2026-12-06T03:46:49Z,martinakaduc/LIBKT-results,martinakaduc,0,0,region:us
+2026-12-06T03:47:36Z,Liuyuan103/shapes-olmo3-7b-s3-11921-D,Liuyuan103,0,0,license:other; region:us; interpretability; residual-stream; activations
+2026-12-06T03:48:19Z,nicolevdh/observability-gambit,nicolevdh,0,0,task_categories:tabular-classification; annotations_creators:machine-generated; language_creators:machine-generated; source_datasets:original; language:en; license:cc-by-4.0; size_categories:10K<n<10…
+2026-12-06T03:49:33Z,Abi873/comic-text-seg-v6-17f72a8583c244a8,Abi873,0,0,region:us; synthetic; image-segmentation
+2026-12-06T03:49:42Z,Liuyuan103/shapes-olmo3-7b-s3-11921-E-v2,Liuyuan103,0,0,license:other; region:us; interpretability; residual-stream; activations
+2026-12-06T03:50:58Z,Nason/cms-ma-partd-enrollment-database,Nason,0,0,region:us
+2026-12-06T03:51:36Z,trebell/groundex-trajectories,trebell,0,0,license:apache-2.0; region:us; halo-competition; agent-trajectories; claude-code
+2026-12-06T03:52:21Z,Tigerhfj/cad-sft-8000-v3,Tigerhfj,0,0,language:en; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2505.19713; region:us; cadquery; text-to-cad; supervise…
+2026-12-06T03:52:42Z,origin-corps/CyberSecurity,origin-corps,0,0,license:mit; region:us
+2026-12-06T03:52:55Z,pranaja27/kalimantan-wildfire-extra,pranaja27,0,0,size_categories:n<1K; format:csv; modality:image; modality:tabular; modality:geospatial; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; satellite-imagery; remote-se…
+2026-12-06T03:53:45Z,Tonic/halo-kernel-mt-data,Tonic,0,0,region:us
+2026-12-06T03:54:40Z,gegocha/llama-chat-traces,gegocha,0,0,size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T03:54:49Z,origin-corps/HackMe,origin-corps,0,0,license:mit; region:us
+2026-12-06T03:54:56Z,diffusion-bench/genolympiad,diffusion-bench,0,0,license:cc-by-4.0; size_categories:n<1K; format:arrow; modality:text; library:datasets; library:mlcroissant; arxiv:2610.26850; region:us
+2026-12-06T03:56:03Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-88a85a7f,textdevlopment,0,0,size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; Instruct
+2026-12-06T03:56:59Z,eliethio/iEEG_4subject,eliethio,0,0,region:us
+2026-12-06T03:57:11Z,Liuyuan103/shapes-olmo3-7b-s3-11921-G,Liuyuan103,0,0,license:other; region:us; interpretability; residual-stream; activations
+2026-12-06T03:57:29Z,Liuyuan103/shapes-olmo3-7b-s3-11921-H-v3,Liuyuan103,0,0,license:other; region:us; interpretability; residual-stream; activations
+2026-12-06T03:58:13Z,shuren2/DS-zhutiliubianx_20261206_115253,shuren2,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-06T03:58:46Z,Liuyuan103/shapes-olmo3-7b-instruct-sft-A,Liuyuan103,0,0,region:us
+2026-12-06T04:00:40Z,Mira9999/mira-media,Mira9999,0,0,size_categories:n<1K; format:imagefolder; modality:image; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-06T04:02:34Z,DJ-Research/Self-Play-Storage-Public,DJ-Research,0,0,region:us
+2026-12-06T04:02:58Z,rjbiz/sovereign-credit-dispute-dataset,rjbiz,0,0,task_categories:text-generation; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; rj-business-solutions…
+2026-12-06T04:03:48Z,emmilly/waxal-fair-comparison,emmilly,0,0,language:lg; language:sn; language:ln; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us; automatic-speech-recognition; waxal; low-resource
+2026-12-06T04:03:52Z,lcllcllcllcllcl/real-bench-gaia2-examples,lcllcllcllcllcl,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; benchmark; agent-evaluation
+2026-12-06T04:05:56Z,micahr234/mouse-dataset-100random,micahr234,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T04:06:18Z,toolathlon-eval-14/Annoy-PyEdu-Rs,toolathlon-eval-14,0,0,region:us
+2026-12-06T04:06:18Z,toolathlon-eval-14/Annoy-PyEdu-Rs-Raw,toolathlon-eval-14,0,0,region:us
+2026-12-06T04:08:29Z,nimobi-labs/allbark,nimobi-labs,0,0,size_categories:1K<n<10K; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T04:11:15Z,nttl050611/FIFA16,nttl050611,0,0,region:us
+2026-12-06T04:12:02Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-85e6e673,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; GRPO
+2026-12-06T04:12:13Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-859e8e83,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; DPO
+2026-12-06T04:12:30Z,textdevlopment/gradients-text-tourn_d3364e64749f6873_20260528-ee0cc91e,textdevlopment,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gradients; bittensor; sn56; tournament; GRPO
+2026-12-06T04:12:38Z,jzabrams/va-samples1,jzabrams,0,0,size_categories:n<1K; format:parquet; modality:audio; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T04:13:54Z,Hongxuan111/Annoy-PyEdu-Rs,Hongxuan111,0,0,region:us
+2026-12-06T04:14:00Z,Hongxuan111/Annoy-PyEdu-Rs-Raw,Hongxuan111,0,0,region:us
+2026-12-06T04:14:39Z,Dexter/wsp-patches-images,Dexter,0,0,region:us
+2026-12-06T04:15:20Z,otter-usc/otter-library,otter-usc,0,0,region:us
+2026-12-06T04:16:06Z,referencesource/fedramp-rev5-baseline-controls,referencesource,0,0,language:en; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; reference-data; provenance; referenceso…
+2026-12-06T04:19:40Z,toolathlon-eval-11/Annoy-PyEdu-Rs-Raw,toolathlon-eval-11,0,0,region:us
+2026-12-06T04:19:40Z,toolathlon-eval-11/Annoy-PyEdu-Rs,toolathlon-eval-11,0,0,region:us
