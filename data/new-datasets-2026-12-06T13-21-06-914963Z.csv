@@ -1,0 +1,65 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-06T12:23:45Z,hazraa/apk,hazraa,0,0,region:us
+2026-12-06T12:24:51Z,kzhuwaki/reconx-data,kzhuwaki,0,0,license:mit; region:us
+2026-12-06T12:25:39Z,marksixdata/mark-six-history-53538,marksixdata,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T12:25:59Z,HichTala/ygoprodeck-dataset-glvi,HichTala,0,0,size_categories:10K<n<100K; format:parquet; modality:image; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T12:28:19Z,Vpn1000/Doraemonsos2,Vpn1000,0,0,region:us
+2026-12-06T12:29:09Z,AbdulRahmanAzam/gemma4-competition-data,AbdulRahmanAzam,0,0,license:other; region:us
+2026-12-06T12:30:42Z,EngineeringWithJay/minicpm5-agent-harness-traces,EngineeringWithJay,0,0,region:us
+2026-12-06T12:32:03Z,qwc-ch/ai-image-studio,qwc-ch,0,0,region:us
+2026-12-06T12:32:40Z,AiAutomation/velvet-club-voice,AiAutomation,0,0,region:us
+2026-12-06T12:33:56Z,TopGunArun/MohlerASAG,TopGunArun,0,0,task_categories:text-classification; task_categories:sentence-similarity; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:docume…
+2026-12-06T12:34:21Z,Jubel9/NGBench,Jubel9,0,1,task_categories:text-classification; language:en; language:id; language:jv; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; libra…
+2026-12-06T12:35:19Z,Morniehealth/glp1-obesity-trial-results,Morniehealth,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; glp-1; semaglutide; tirzepatide; obesity; clinical-trials; tabular
+2026-12-06T12:36:21Z,VladShash/ape_hint_training_completion_4,VladShash,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T12:38:34Z,cloudcastnepal-ai-labs/cloudcast-nepal-ai-music-300,cloudcastnepal-ai-labs,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-06T12:39:13Z,Morniehealth/glp1-label-adverse-reactions,Morniehealth,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; glp-1; semaglutide; tirzepatide; side-effects; drug-labels; tabular
+2026-12-06T12:39:53Z,Mmsmsjsjdnddb/vid,Mmsmsjsjdnddb,0,0,region:us
+2026-12-06T12:40:18Z,tarekfurthy/mellum-norot-shards,tarekfurthy,0,0,region:us
+2026-12-06T12:44:12Z,Dinusha-Ekanayake/lankagrid-daily-generation,Dinusha-Ekanayake,0,0,task_categories:time-series-forecasting; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us
+2026-12-06T12:44:28Z,PlanetCrash/Semiotic-Weapon_The-Carrier-of-Acts_Mark-1,PlanetCrash,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mathematics; symb…
+2026-12-06T12:44:40Z,Patrick34811/swarm-selforg-halo-datasets,Patrick34811,0,0,license:apache-2.0; region:us; halo; whitecircle-halo-competition; grpo; sft; multi-agent; synthetic
+2026-12-06T12:45:15Z,SiddharthMaramreddy/so101_box_tray,SiddharthMaramreddy,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-06T12:47:25Z,astblitz/admissions-sur-titre-ecoles-commerce,astblitz,0,0,language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; educa…
+2026-12-06T12:49:12Z,EndermanPC/ffhq1024-processed-pt,EndermanPC,0,0,region:us
+2026-12-06T12:49:27Z,Kos1976/4-flowers-50-commercial,Kos1976,0,0,license:apache-2.0; region:us; botany; flowers; plants; leaves; petals; nature; flora; dataset; computer-vision; generative-ai; wildflowers; garden; macro-photography; botanical-photography; plant-id…
+2026-12-06T12:50:20Z,dfdgh6768/Annoy-PyEdu-Rs,dfdgh6768,0,0,region:us
+2026-12-06T12:50:21Z,dfdgh6768/Annoy-PyEdu-Rs-Raw,dfdgh6768,0,0,region:us
+2026-12-06T12:52:37Z,LANA-Code-2/github-git-raw-s100-a,LANA-Code-2,0,0,region:us
+2026-12-06T12:54:36Z,asfafaf4546/Annoy-PyEdu-Rs,asfafaf4546,0,0,region:us
+2026-12-06T12:54:37Z,asfafaf4546/Annoy-PyEdu-Rs-Raw,asfafaf4546,0,0,region:us
+2026-12-06T12:55:47Z,DragonRede/rad-archive-0003,DragonRede,0,0,region:us
+2026-12-06T12:56:34Z,vanta6775/agentic-robotics-group-24-ex2,vanta6775,0,0,region:us
+2026-12-06T13:01:06Z,yyoungalexis/movie-posters-multimodal3,yyoungalexis,0,0,region:us
+2026-12-06T13:04:12Z,abdelrahmanseddik/rescue-wan-i2v-test,abdelrahmanseddik,0,0,region:us
+2026-12-06T13:05:04Z,Cadenza-Labs/sp-eval,Cadenza-Labs,0,0,license:other; region:us
+2026-12-06T13:05:27Z,innovationlabneon/shopify-stores-tech-stack-2026,innovationlabneon,0,0,task_categories:tabular-classification; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; ecommerce; shopify; b2b; saas; tech-stack; market-researc…
+2026-12-06T13:05:37Z,workdockwd/lw-tmp-refs,workdockwd,0,0,region:us
+2026-12-06T13:06:32Z,SpecStreamAI/open-library-books-works-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:…
+2026-12-06T13:06:34Z,SpecStreamAI/usaspending-prime-federal-awards-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; librar…
+2026-12-06T13:06:37Z,SpecStreamAI/nih-clinical-trials-registry-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:…
+2026-12-06T13:07:04Z,Abi873/static-index-e4e7ebab2bfb,Abi873,0,0,region:us; synthetic
+2026-12-06T13:07:10Z,SpecStreamAI/ireland-cro-companies-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:…
+2026-12-06T13:07:25Z,SpecStreamAI/latvia-ur-companies-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:…
+2026-12-06T13:07:40Z,SpecStreamAI/lithuania-jar-companies-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; librar…
+2026-12-06T13:07:54Z,SpecStreamAI/uspto-utility-patent-grants-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:…
+2026-12-06T13:07:59Z,yunapark/police-bodycam-synth,yunapark,0,0,task_categories:object-detection; task_categories:image-classification; language:ko; license:other; size_categories:10K<n<100K; region:us; synthetic; bodycam; security; korean; face-generation; lora
+2026-12-06T13:08:02Z,josephggb02/weather-ocean-pollution-aligned-mini,josephggb02,0,0,region:us
+2026-12-06T13:08:09Z,SpecStreamAI/openfoodfacts-nutriscore-barcodes-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:…
+2026-12-06T13:08:37Z,likexuanoo/openapplearm-3cam-test-20261206,likexuanoo,0,0,region:us
+2026-12-06T13:10:21Z,NiaP29/terrace-renovation-refs,NiaP29,0,0,region:us
+2026-12-06T13:12:23Z,Abu-ls-10/RegressionLens-demo,Abu-ls-10,0,0,task_categories:image-to-text; license:mit; size_categories:n<1K; region:us
+2026-12-06T13:12:32Z,Sasikanth/sd14-fig1a-reproduction-results,Sasikanth,0,0,region:us
+2026-12-06T13:12:44Z,adrirana/polarizacion-congreso-cis-es,adrirana,0,0,task_categories:text-classification; language:es; license:cc-by-4.0; size_categories:100K<n<1M; region:us; politics; parliament; spanish; polarization; hate-speech; survey; time-series
+2026-12-06T13:13:13Z,DadeWu/daca92015beef0daac,DadeWu,0,0,region:us
+2026-12-06T13:13:34Z,benthecarman/ReasonParity,benthecarman,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; benchmark; reasoning; parity; llm-eval
+2026-12-06T13:13:54Z,benthecarman/VoiceParity,benthecarman,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; benchmark; voice-parity; multi-turn; llm-eval
+2026-12-06T13:14:54Z,ictpagesdev/ict.pages.dev,ictpagesdev,0,1,license:mit; doi:10.57967/hf/12205; region:us
+2026-12-06T13:15:11Z,ayoubb/moulsot-cloud-kit,ayoubb,0,0,region:us
+2026-12-06T13:15:15Z,DragonRede/rad-archive-0004,DragonRede,0,0,region:us
+2026-12-06T13:15:24Z,qntrs/llm-extraction-bakeoff,qntrs,0,0,task_categories:text-classification; task_categories:token-classification; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; llm-evaluation; information-extraction; benchmark; co…
+2026-12-06T13:16:59Z,Neurips-2026-MLIntern-Repro/wildguard-probe-artifacts,Neurips-2026-MLIntern-Repro,0,0,license:mit; arxiv:2605.18549; region:us; ai-safety; cot-monitoring; mechanistic-interpretability; neurips-2026-repro; probes
+2026-12-06T13:17:37Z,currentweather/climate-comfort-ranking,currentweather,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; climate; weather; era5; thermal-comfort; cities
+2026-12-06T13:18:03Z,Its-huMano/ShlokaBench,Its-huMano,0,0,task_categories:question-answering; language:en; language:sa; license:cc-by-4.0; region:us; sanskrit; itihasa; rag; faithfulness; citation-grounding; evaluation-only
+2026-12-06T13:18:26Z,Sokol491/gitproject,Sokol491,0,0,license:apache-2.0; region:us
+2026-12-06T13:19:04Z,foliokestrel/finland-historical-press-ocr-lines,foliokestrel,0,0,region:us
