@@ -1,0 +1,71 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-06T16:24:38Z,OnePunchMonk101010/halo-opt-nemotron-trajectories,OnePunchMonk101010,0,0,region:us
+2026-12-06T16:24:58Z,shaybe9/DataProject,shaybe9,0,0,region:us
+2026-12-06T16:25:26Z,manuelamartins/education-image-audio-2024,manuelamartins,0,0,license:cc-by-4.0; region:us; dataset; education; image-audio
+2026-12-06T16:26:26Z,Neurips-2026-MLIntern-Repro/mces-exploring-starts-repro,Neurips-2026-MLIntern-Repro,0,0,license:mit; size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; arxiv:2606.15247; region:us; reinforcement-learning; monte-carlo; reproduction; neurips-2026
+2026-12-06T16:26:29Z,VladShash/ape_hint_training_completion_3,VladShash,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T16:31:10Z,sanggusti/gsm8k-jv-rft,sanggusti,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T16:31:27Z,rajatverma23/ClutterOCRBench,rajatverma23,0,1,language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; OCR; Restoration
+2026-12-06T16:31:50Z,Devineunity1/Latin-CC-170M,Devineunity1,0,0,language:la; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T16:32:39Z,irfmlch/obsidiante-refs,irfmlch,0,0,region:us
+2026-12-06T16:33:33Z,rian2808/tmp-transcribe-audio,rian2808,0,0,region:us
+2026-12-06T16:34:46Z,0yuv/ppg-bp-features,0yuv,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; blood-pressure; ppg; biomedical; benchmark
+2026-12-06T16:36:29Z,HilbertRaum/benchmark-study2,HilbertRaum,0,0,language:en; language:de; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; bench…
+2026-12-06T16:36:29Z,MaxRonce/MMU_galah_dr4,MaxRonce,0,0,language:en; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; arxiv:2409.19858; arxiv:2412.02527; region…
+2026-12-06T16:36:38Z,Krekun/jp-postal-polygons,Krekun,0,0,language:ja; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; modality:geospatial; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-06T16:37:20Z,LUNATIC-USIM/global-payment-fees-2026,LUNATIC-USIM,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; modality:tabular; region:us; finance; fintech; payments; stripe; paypal; ecommerce; tabular
+2026-12-06T16:39:40Z,sanjeevafk/biblelm-non-protestant,sanjeevafk,0,0,task_categories:question-answering; task_categories:text-retrieval; language:en; license:cc0-1.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; librar…
+2026-12-06T16:39:47Z,ganes4real/performing-arts-dataset,ganes4real,0,0,license:mit; region:us
+2026-12-06T16:40:29Z,SpecStreamAI/de-gmbh-berlin-handelsregister-2026,SpecStreamAI,0,0,language:de; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; germany; handelsregiste…
+2026-12-06T16:41:01Z,SpecStreamAI/de-gmbh-muenchen-handelsregister-2026,SpecStreamAI,0,0,language:de; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; germany; handelsregiste…
+2026-12-06T16:41:03Z,SpecStreamAI/es-argentina-buenos-aires-sa-2026,SpecStreamAI,0,0,language:es; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; argentina; buenos-aires; cuit; empresas; company-registry; b2b
+2026-12-06T16:41:05Z,SpecStreamAI/es-colombia-bogota-ltda-nit-2026,SpecStreamAI,0,0,language:es; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; colombia; bogota; rues; nit; empresas; company-registry
+2026-12-06T16:41:07Z,SpecStreamAI/cz-praha-sro-firmy-ico-2026,SpecStreamAI,0,0,language:cs; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; czechia; prague; ares;…
+2026-12-06T16:41:28Z,titicheckpoint1/bet-chess-data-v2,titicheckpoint1,0,0,region:us
+2026-12-06T16:41:39Z,SpecStreamAI/cz-brno-sro-firmy-ico-2026,SpecStreamAI,0,0,language:cs; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; czechia; brno; ares; ic…
+2026-12-06T16:41:41Z,SpecStreamAI/uspto-nvidia-ai-semiconductor-patents-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; uspto; patents; ai; semiconductors;…
+2026-12-06T16:41:43Z,SpecStreamAI/uspto-pfizer-pharma-biotech-patents-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; uspto; patents; pharma; biotech; pfi…
+2026-12-06T16:41:44Z,SpecStreamAI/uspto-us-corporate-patents-2024-sample,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; uspto; patents; corporate-ip; united…
+2026-12-06T16:41:47Z,SpecStreamAI/cpg-germany-food-beverages-brands-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; food; beverages; c…
+2026-12-06T16:41:48Z,SpecStreamAI/cpg-france-organic-food-brands-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; organic; food; cpg; france; retail;…
+2026-12-06T16:41:50Z,SpecStreamAI/cpg-us-dietary-supplements-brands-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; supplements; nutrition; cpg; united-…
+2026-12-06T16:41:58Z,aiai-laboratory/qn-dialect-whisper-low-confidence,aiai-laboratory,0,0,task_categories:audio-classification; task_categories:automatic-speech-recognition; language:vi; region:us
+2026-12-06T16:42:05Z,zopadilla9406/nlp-qa-sensor-fusion-v2,zopadilla9406,0,0,license:mit; region:us; dataset; nlp-qa; sensor-fusion
+2026-12-06T16:42:37Z,SpecStreamAI/lei-united-states-active-entities-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; lei; gleif; kyb; institutional; unit…
+2026-12-06T16:42:39Z,SpecStreamAI/lei-germany-active-entities-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; lei; gleif; kyb; institutional; germ…
+2026-12-06T16:42:41Z,SpecStreamAI/sec-ny-delaware-public-filers-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sec; edgar; public…
+2026-12-06T16:42:50Z,Victorious125/NONCURATED-abstractwallpapers-v1-0,Victorious125,0,0,license:mit; size_categories:n<1K; modality:image; modality:tabular; modality:text; region:us
+2026-12-06T16:43:58Z,hoangcung165/so101_pick_place,hoangcung165,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; so101; simulation; tma-robotic; pick_place
+2026-12-06T16:45:59Z,Alisson990/avatar,Alisson990,0,0,region:us
+2026-12-06T16:48:19Z,PureOne/VrunoeXa-One-EMN-R5,PureOne,0,0,source_datasets:original; language:en; size_categories:n<1K; format:json; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2026-12-06T16:48:29Z,Liuyuan103/shapes-digest-olmo3-7b-s1-1024000,Liuyuan103,0,0,region:us
+2026-12-06T16:54:57Z,ErickIssa/AnaliseYT-AntifeminismoEFeminismo,ErickIssa,0,0,region:us
+2026-12-06T16:56:57Z,MHkhan50/rag-citation-replies-hotpotqa,MHkhan50,0,0,task_categories:question-answering; language:en; license:cc-by-sa-4.0; size_categories:1K<n<10K; region:us; retrieval-augmented-generation; citations; attribution; hotpotqa; local-llm; evaluation
+2026-12-06T16:56:58Z,moteml/read-sheet-bench,moteml,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-06T16:57:08Z,MHkhan50/llm-abstention-weak-evidence-replies,MHkhan50,0,0,task_categories:question-answering; language:en; license:cc-by-sa-4.0; size_categories:1K<n<10K; region:us; abstention; selective-prediction; hotpotqa; conflicting-evidence; local-llm; evaluation
+2026-12-06T16:58:13Z,sumasam/kalshi-decision-v1,sumasam,0,0,language:en; size_categories:10K<n<100K; format:json; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; prediction-markets; decision-models; calibration; fireworks
+2026-12-06T17:02:22Z,standard-cognition/reaching-into-shared-workspaces,standard-cognition,0,0,license:other; region:us
+2026-12-06T17:02:23Z,angusmcb/ORBITaL-Net-rgb,angusmcb,0,0,task_categories:image-segmentation; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; r…
+2026-12-06T17:03:57Z,Taha124d/render-bot-code,Taha124d,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-06T17:04:57Z,airowe/halo-hoops-trajectories,airowe,0,0,license:cc-by-4.0; region:us; agent-trajectories; claude-code; halo-competition
+2026-12-06T17:05:05Z,tc-huang-mahjong/pi05_mahjong_v1_stand_rack07_twos_ovphysx_detour_vary_off5_split_shares40_30_eval_step-025000,tc-huang-mahjong,0,0,region:us
+2026-12-06T17:08:11Z,LlewellynAlaina/Annoy-PyEdu-Rs,LlewellynAlaina,0,0,region:us
+2026-12-06T17:08:12Z,LlewellynAlaina/Annoy-PyEdu-Rs-Raw,LlewellynAlaina,0,0,region:us
+2026-12-06T17:11:41Z,PoseyEnder/Annoy-PyEdu-Rs,PoseyEnder,0,0,region:us
+2026-12-06T17:11:42Z,PoseyEnder/Annoy-PyEdu-Rs-Raw,PoseyEnder,0,0,region:us
+2026-12-06T17:14:37Z,DuqueCL/estouro-teste-wan,DuqueCL,0,0,region:us
+2026-12-06T17:16:01Z,ayeeyokoris/1700h-moss-nano-codec-en-splits,ayeeyokoris,0,0,task_categories:text-to-speech; language:en; region:us; tts; 48khz; stereo; 16-codebooks
+2026-12-06T17:17:52Z,Developer-Zaid/MoodSense-Multilingual-Emotion-Dataset,Developer-Zaid,0,1,license:cc-by-4.0; region:us
+2026-12-06T17:18:09Z,ASD3122R2432/Annoy-PyEdu-Rs,ASD3122R2432,0,0,region:us
+2026-12-06T17:18:10Z,ASD3122R2432/Annoy-PyEdu-Rs-Raw,ASD3122R2432,0,0,region:us
+2026-12-06T17:18:18Z,baranyalcin/SchemaIE,baranyalcin,0,0,task_categories:text-generation; language:en; license:cc-by-sa-4.0; size_categories:1K<n<10K; arxiv:2012.04373; region:us; information-extraction; structured-output; json-schema; schema-guided-extrac…
+2026-12-06T17:20:33Z,SpecStreamAI/fr-sirene-paris-software-companies-2026,SpecStreamAI,0,0,language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; france; sirene; insee; paris; software; company-registry
+2026-12-06T17:20:35Z,SpecStreamAI/fr-sirene-lyon-entreprises-2026,SpecStreamAI,0,0,language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; france; sirene; insee; lyon; entreprises; company-registry
+2026-12-06T17:20:37Z,SpecStreamAI/fr-sirene-marseille-entreprises-2026,SpecStreamAI,0,0,language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; france; sirene; insee; marseille; entreprises; company-registry
+2026-12-06T17:20:40Z,SpecStreamAI/fr-sirene-toulouse-entreprises-2026,SpecStreamAI,0,0,language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; france; sirene; insee; toulouse; entreprises; company-registry
+2026-12-06T17:20:42Z,SpecStreamAI/fr-sirene-bordeaux-entreprises-2026,SpecStreamAI,0,0,language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; france; sirene; insee; bordeaux; entreprises; company-registry
+2026-12-06T17:20:43Z,SpecStreamAI/ro-firme-bucuresti-sector-1-srl-2026,SpecStreamAI,0,0,language:ro; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; romania; bucuresti; onrc; cui; firme; company-registry
+2026-12-06T17:20:45Z,SpecStreamAI/ro-firme-cluj-srl-companies-2026,SpecStreamAI,0,0,language:ro; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; romania; cluj; onrc; cui; firme; company-registry
+2026-12-06T17:20:49Z,SpecStreamAI/ranked-us-high-authority-it-companies-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; united-states; it-companies; domain-authority; b2b; websites
+2026-12-06T17:20:51Z,SpecStreamAI/ranked-us-high-authority-financial-advisors-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; united-states; financial-advisors; domain-authority; b2b; finance
+2026-12-06T17:20:58Z,SpecStreamAI/ranked-us-high-authority-real-estate-firms-2026,SpecStreamAI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; united-states; real-estate; domain-authority; b2b; websites
