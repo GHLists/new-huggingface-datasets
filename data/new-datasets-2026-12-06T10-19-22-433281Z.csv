@@ -1,0 +1,91 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-06T09:20:56Z,asfasdaa/Annoy-PyEdu-Rs,asfasdaa,0,0,region:us
+2026-12-06T09:21:00Z,asfasdaa/Annoy-PyEdu-Rs-Raw,asfasdaa,0,0,region:us
+2026-12-06T09:21:17Z,ASCZX125TDS/Annoy-PyEdu-Rs,ASCZX125TDS,0,0,region:us
+2026-12-06T09:21:18Z,ASCZX125TDS/Annoy-PyEdu-Rs-Raw,ASCZX125TDS,0,0,region:us
+2026-12-06T09:21:38Z,wannable/autonomous-ruling-data,wannable,0,0,region:us
+2026-12-06T09:21:53Z,AbdoTW/vllm-openai-qwen4-image,AbdoTW,0,0,region:us
+2026-12-06T09:22:07Z,hvac-repair-open-data/oxnard-ca-hvac-repair-benchmark,hvac-repair-open-data,0,0,license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; housing; economics;…
+2026-12-06T09:22:10Z,emergency-plumbing-open-data/brownsville-tx-emergency-plumbing-benchmark,emergency-plumbing-open-data,0,0,license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; open-data; housing; economics;…
+2026-12-06T09:22:21Z,asfsdavcf/Annoy-PyEdu-Rs,asfsdavcf,0,0,region:us
+2026-12-06T09:22:22Z,asfsdavcf/Annoy-PyEdu-Rs-Raw,asfsdavcf,0,0,region:us
+2026-12-06T09:22:27Z,liufeng145/Annoy-PyEdu-Rs,liufeng145,0,0,region:us
+2026-12-06T09:22:28Z,liufeng145/Annoy-PyEdu-Rs-Raw,liufeng145,0,0,region:us
+2026-12-06T09:23:00Z,opnsrcntrbtrian/pqc-curated-kb,opnsrcntrbtrian,0,0,region:us
+2026-12-06T09:24:49Z,eddieye1004/nianlun-demo,eddieye1004,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-06T09:25:38Z,examen-civique-test/integrationspruefung-oesterreich-2026,examen-civique-test,0,0,language:de; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; austria; citizenship; naturalisation; statistics
+2026-12-06T09:26:25Z,lupele/fightbench,lupele,0,0,license:apache-2.0; region:us
+2026-12-06T09:26:40Z,HIMANSHUKUMARJHA/nemotron-sql-trap-sft,HIMANSHUKUMARJHA,0,0,task_categories:text-generation; language:en; license:apache-2.0; region:us; sql; sqlite; post-training; nemotron; halo; baseten; modal
+2026-12-06T09:27:07Z,lupele/streetbench,lupele,0,0,license:apache-2.0; region:us
+2026-12-06T09:27:23Z,david-medeiros-archive/us-medicaid-disability-records-qa,david-medeiros-archive,0,0,task_categories:question-answering; task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; libra…
+2026-12-06T09:28:59Z,dkingtutcd/direct-synthesis,dkingtutcd,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T09:30:52Z,shamiur/zzz-tr-pub-1796549426,shamiur,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T09:30:53Z,masterofaudio2077/EGY_Speech_pulse_stage2b,masterofaudio2077,0,0,region:us
+2026-12-06T09:31:12Z,LANA-Code-2/github-git-raw-s100-1,LANA-Code-2,0,0,region:us
+2026-12-06T09:31:13Z,elrashid/Qwen2.5-7B-Instruct-refusal-activations,elrashid,0,0,license:apache-2.0; region:us; ai-safety; quantization
+2026-12-06T09:31:15Z,kroonen-ai/kai-decider-decision-index,kroonen-ai,0,0,license:apache-2.0; region:us; decision-index; decision-model
+2026-12-06T09:32:29Z,WangHX2026/HumanTalk-data,WangHX2026,0,0,license:mit; region:us
+2026-12-06T09:33:14Z,kaack/slaprf-gatecam-benchmarks,kaack,0,0,task_categories:object-detection; task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:n<1K; modality:image; region:us; fpv; drone-racing; rssi; high-speed-video;…
+2026-12-06T09:33:20Z,foliokestrel/swedish-newspaper-line-orientation,foliokestrel,0,0,task_categories:image-classification; language:sv; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; librar…
+2026-12-06T09:34:23Z,SirGrokkius/urlparse-exact-v1-sample,SirGrokkius,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; url; urllib; rfc3986; python; synthetic; evaluat…
+2026-12-06T09:39:09Z,siddharthdhara17/ADS-Benchmark,siddharthdhara17,0,0,region:us
+2026-12-06T09:40:12Z,bhupal123/items_prompts_full,bhupal123,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T09:40:43Z,jubraanshareef/dhivehinews,jubraanshareef,0,0,license:mit; region:us
+2026-12-06T09:42:12Z,so101-team/pick_place_basic_v12_aruco,so101-team,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T09:42:38Z,so101-team/pick_place_basic_v13_aruco,so101-team,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T09:42:56Z,so101-team/pick_place_basic_v14_aruco,so101-team,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T09:43:07Z,samoshousing/samos-property-and-building-data,samoshousing,0,0,language:en; language:el; license:cc-by-4.0; size_categories:n<1K; region:us; real-estate; greece; samos; urban-planning; building-regulations; property-prices; geo
+2026-12-06T09:43:24Z,veripazari/turkish-law-dataset-for-llm-finetuning,veripazari,0,0,language:tr; license:apache-2.0; size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T09:45:04Z,so101-team/pick_place_basic_v15_aruco,so101-team,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T09:45:11Z,veripazari/image-captioning-turkish,veripazari,0,0,task_categories:image-to-text; task_categories:visual-question-answering; language:tr; license:apache-2.0; size_categories:1M<n<10M; format:parquet; modality:image; modality:text; library:datasets; l…
+2026-12-06T09:46:56Z,vanaelstnicolas001/airbnb-listing-benchmarks-2026,vanaelstnicolas001,0,0,language:en; language:fr; license:cc-by-4.0; region:us
+2026-12-06T09:47:14Z,Victorious125/NONCURATED-abstractwallpapers-v3,Victorious125,0,0,license:mit; size_categories:n<1K; modality:image; modality:tabular; modality:text; region:us
+2026-12-06T09:48:13Z,SiddharthMaramreddy/so101_box_tray_test_20261206_151431,SiddharthMaramreddy,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-06T09:48:20Z,sijieZ/llm-posttraining-benchmark-v0.2,sijieZ,0,0,language:zh; license:cc-by-4.0; size_categories:n<1K; region:us; llm; tool-use; agent-evaluation; benchmark; chinese
+2026-12-06T09:48:30Z,veripazari/image-vqa-turkish,veripazari,0,0,task_categories:visual-question-answering; language:tr; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; l…
+2026-12-06T09:48:33Z,Structmint/pdf-tables-and-podcast-rag-eval-samples,Structmint,0,0,task_categories:table-question-answering; task_categories:automatic-speech-recognition; task_categories:text-retrieval; language:en; license:mit; size_categories:n<1K; region:us; pdf-tables; table-ex…
+2026-12-06T09:48:44Z,rjsprince9/ABCDEFGH,rjsprince9,0,0,region:us
+2026-12-06T09:49:29Z,Gunpark7965/english-text-dataset-include-nsfw,Gunpark7965,0,0,language:en; license:cc-by-4.0; region:us; not-for-all-audiences
+2026-12-06T09:49:57Z,I90r/items_raw_full,I90r,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-06T09:50:23Z,SpecStreamAI/common-crawl-host-pagerank-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; librar…
+2026-12-06T09:50:52Z,SpecStreamAI/nih-pubchem-chemical-compounds-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc0-1.0; size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:po…
+2026-12-06T09:51:01Z,I90r/items_raw_lite,I90r,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T09:51:06Z,SpecStreamAI/nih-pubmed-biomedical-articles-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc0-1.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:…
+2026-12-06T09:51:19Z,SpecStreamAI/us-fda-gudid-medical-devices-5m-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc0-1.0; size_categories:1K<n<10K; region:us; specstream; open-data; entity-graph; zero-pii
+2026-12-06T09:51:53Z,SpecStreamAI/us-fda-ndc-drugs-directory-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc0-1.0; size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:po…
+2026-12-06T09:52:07Z,SpecStreamAI/france-sirene-active-companies-2026,SpecStreamAI,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; librar…
+2026-12-06T09:53:24Z,Ma7moud-1/egyptian-callcenter-sample,Ma7moud-1,0,1,task_categories:automatic-speech-recognition; task_categories:text-classification; language:ar; language:en; license:cc-by-nc-4.0; size_categories:n<1K; format:audiofolder; modality:audio; library:da…
+2026-12-06T09:56:42Z,BamzNte/dashboard-queue-signal,BamzNte,0,0,size_categories:n<1K; format:json; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-06T09:56:45Z,SolusOps/archive-2026-12,SolusOps,0,0,size_categories:1K<n<10K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-06T09:57:04Z,shuren2/st55_20261206_173631,shuren2,0,0,region:us
+2026-12-06T09:57:33Z,lupele/generate_videos,lupele,0,0,license:apache-2.0; modality:video; region:us
+2026-12-06T09:59:33Z,PennePonne/rowpack,PennePonne,0,0,region:us
+2026-12-06T10:02:42Z,Hesanka/western-province-house-prices,Hesanka,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-06T10:03:04Z,tyfei216/ViTAL_datasets,tyfei216,0,0,region:us
+2026-12-06T10:04:10Z,LunaGrangerEvans/CF-Mini-Dataset,LunaGrangerEvans,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-06T10:06:05Z,Victorious125/NONCURATED-abstractwallpapers-v3-nano,Victorious125,0,0,license:mit; size_categories:n<1K; modality:image; modality:tabular; modality:text; region:us
+2026-12-06T10:09:18Z,muya-codes/var-checkpoints,muya-codes,0,0,region:us
+2026-12-06T10:09:47Z,kondratevakate/qsurv-2605.16208-runs,kondratevakate,0,0,license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; survival-analysis; reproducibil…
+2026-12-06T10:10:00Z,DAIRLab/artconv-purge-test-20261206,DAIRLab,0,0,region:us
+2026-12-06T10:10:32Z,runsongzhu/genrecon-compare-vault,runsongzhu,0,0,region:us
+2026-12-06T10:11:48Z,senrylee/chinese-contract-legal-qa,senrylee,0,0,task_categories:question-answering; task_categories:text-generation; multilinguality:monolingual; source_datasets:original; language:zh; license:other; size_categories:10K<n<100K; format:csv; modalit…
+2026-12-06T10:13:37Z,VioletteHunter/Annoy-PyEdu-Rs,VioletteHunter,0,0,region:us
+2026-12-06T10:13:38Z,VioletteHunter/Annoy-PyEdu-Rs-Raw,VioletteHunter,0,0,region:us
+2026-12-06T10:14:10Z,tervel-ai/hlt-04-vision-therapy-practice-longitudinal-patient-records,tervel-ai,0,0,task_categories:image-classification; task_categories:text-generation; language:en; license:other; region:us; clinical; healthcare; medical; private-data; tervel
+2026-12-06T10:14:33Z,examen-civique-test/inburgering-examen-nederland-2026,examen-civique-test,0,0,language:nl; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; netherlands; citizenship; naturalisation; statistics
+2026-12-06T10:15:14Z,KarimEsmond/Annoy-PyEdu-Rs,KarimEsmond,0,0,region:us
+2026-12-06T10:15:15Z,KarimEsmond/Annoy-PyEdu-Rs-Raw,KarimEsmond,0,0,region:us
+2026-12-06T10:15:27Z,tervel-ai/hlt-05-hematology-oncology-practice-records-and-imaging,tervel-ai,0,0,task_categories:image-classification; task_categories:text-generation; language:en; license:other; region:us; clinical; healthcare; medical; private-data; tervel
+2026-12-06T10:15:28Z,tervel-ai/ent-04-lower-mid-market-m-and-a-advisory-closed-deal-files,tervel-ai,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:other; region:us; documents; enterprise; finance; m-and-a; private-data; tervel
+2026-12-06T10:15:29Z,tervel-ai/ent-05-sell-side-m-and-a-advisory-boutique-deal-archive,tervel-ai,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:other; region:us; documents; enterprise; finance; m-and-a; private-data; tervel
+2026-12-06T10:15:31Z,tervel-ai/ops-01-property-restoration-contractor-3000-projects,tervel-ai,0,0,task_categories:text-generation; task_categories:image-classification; language:en; license:other; modality:tabular; region:us; construction; documents; enterprise; images; private-data; tabular; ter…
+2026-12-06T10:15:35Z,Ddkid/City,Ddkid,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-06T10:15:54Z,AuroraRyan2/m4k8r2v6t1,AuroraRyan2,0,0,region:us
+2026-12-06T10:16:02Z,tervel-ai/rnd-01-consumer-neurotech-wearables-cad-r-and-d-code-ai-logs,tervel-ai,0,0,task_categories:text-generation; language:en; license:other; region:us; cad; code; enterprise; hardware; private-data; r-and-d; tervel
+2026-12-06T10:16:04Z,kondratevakate/qsurv-2605.16208-agent-trace,kondratevakate,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agent-trace; reproducibility; neurips-2026-repro…
+2026-12-06T10:16:04Z,tervel-ai/mda-10-fashion-and-culture-magazine-editorial-photo-and-video-archive,tervel-ai,0,0,task_categories:image-classification; task_categories:video-classification; task_categories:text-generation; language:en; license:other; modality:video; region:us; images; media; private-data; tervel…
+2026-12-06T10:17:44Z,npow/pi05-sae-pooling-repro,npow,0,0,region:us
+2026-12-06T10:17:56Z,Zucker22/vergaderingen-vlaams-parlement-2026,Zucker22,0,0,license:cc-by-4.0; region:us
+2026-12-06T10:18:08Z,ankit-blazeneuro/flood_data,ankit-blazeneuro,0,1,license:mit; region:us
+2026-12-06T10:18:58Z,npow/lin-assoc-capacity-2605-10795,npow,0,0,region:us
+2026-12-06T10:19:17Z,DragonRede/rad-archive-0022,DragonRede,0,0,region:us
