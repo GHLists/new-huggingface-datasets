@@ -1,0 +1,117 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-07T10:21:36Z,links-ads/mtg-smoke-plume,links-ads,0,0,task_categories:image-segmentation; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; modality:geospatial; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-07T10:21:40Z,nurholdance/nurholdancereview,nurholdance,0,0,region:us
+2026-12-07T10:22:43Z,nurholdance/nurholdanceplatform,nurholdance,0,0,region:us
+2026-12-07T10:22:46Z,otto-95/fr3-isaaclab-pap,otto-95,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libra…
+2026-12-07T10:23:00Z,minhnguyent546/lfm25-structured-output-grpo-v2,minhnguyent546,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T10:23:18Z,karmaxteq/Annoy-PyEdu-Rs,karmaxteq,0,0,region:us
+2026-12-07T10:23:19Z,karmaxteq/Annoy-PyEdu-Rs-Raw,karmaxteq,0,0,region:us
+2026-12-07T10:23:22Z,nurholdance/nurholdanceinvestment,nurholdance,0,0,region:us
+2026-12-07T10:23:44Z,Prakriti-21/additionalMisinfodata,Prakriti-21,0,0,region:us
+2026-12-07T10:24:02Z,nurholdance/nurholdancescam,nurholdance,0,0,region:us
+2026-12-07T10:24:14Z,Xense/pick_place_1207,Xense,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-07T10:24:34Z,cetiennec/asimov-camera-test_20261207_112354,cetiennec,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-07T10:26:00Z,dlthub/iteration6d32c92c3022659a24ddc72bf0b84e98_202612071025594373,dlthub,0,0,region:us
+2026-12-07T10:26:08Z,dlthub/test_read_interfaces_filesystem_202612071026078699,dlthub,0,0,region:us
+2026-12-07T10:26:10Z,andpaoli/The-man-machine-recursive-theories,andpaoli,0,0,task_categories:text-generation; language:en; license:cc0-1.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T10:26:10Z,dlthub/State_test_b8791ee3f8e0f634650c2bc5089bcf08,dlthub,0,0,region:us
+2026-12-07T10:27:33Z,Bramirezberg/fashion-dataset,Bramirezberg,0,0,license:cc-by-4.0; region:us; dataset; fashion; text-tabular
+2026-12-07T10:29:01Z,tenacity-erc/poetry-nmf-en-gutenberg,tenacity-erc,0,0,source_datasets:sedthh/gutenberg_english; language:en; license:mit; size_categories:n<1K; modality:text; region:us; poetry; topic-model; nmf
+2026-12-07T10:29:04Z,tenacity-erc/poetry-nmf-en-fw,tenacity-erc,0,0,source_datasets:HuggingFaceFW/fineweb; language:en; license:odc-by; size_categories:n<1K; modality:text; region:us; poetry; topic-model; nmf
+2026-12-07T10:29:12Z,bouaoun/trashnet,bouaoun,0,0,license:mit; region:us
+2026-12-07T10:29:23Z,dlthub/read_test_202612071029220050,dlthub,0,0,region:us
+2026-12-07T10:29:44Z,jamesarslan/qwen4-pi-agent-v40-breakthrough,jamesarslan,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T10:30:18Z,dlthub/state_test_ad5c65e1536aa3865831a09f757e0644,dlthub,0,0,region:us
+2026-12-07T10:30:48Z,DragonRede/rad-archive-0053,DragonRede,0,0,region:us
+2026-12-07T10:31:39Z,Nitin2004/rqk-store,Nitin2004,0,0,region:us
+2026-12-07T10:31:45Z,DragonRede/rad-archive-0074,DragonRede,0,0,region:us
+2026-12-07T10:32:02Z,flyingTeng/TacSense_Dataset,flyingTeng,0,0,license:cc-by-4.0; region:us; robotics; tactile; simulation
+2026-12-07T10:32:17Z,cpufreestyle1213123/blind-guide-vlm-eval,cpufreestyle1213123,0,0,language:zh; license:cc-by-4.0; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; accessibility; blind-navigation; vision-language; evaluatio…
+2026-12-07T10:32:39Z,pedroodb/glosl-tvp,pedroodb,0,0,region:us
+2026-12-07T10:32:41Z,ADSCZX12D/Annoy-PyEdu-Rs,ADSCZX12D,0,0,region:us
+2026-12-07T10:32:42Z,ADSCZX12D/Annoy-PyEdu-Rs-Raw,ADSCZX12D,0,0,region:us
+2026-12-07T10:32:42Z,A11asda/Annoy-PyEdu-Rs,A11asda,0,0,region:us
+2026-12-07T10:32:43Z,A11asda/Annoy-PyEdu-Rs-Raw,A11asda,0,0,region:us
+2026-12-07T10:33:05Z,Azios/gad_data,Azios,0,0,region:us
+2026-12-07T10:36:42Z,InriaXagriscienceFM/red_spinach_an_of_amaranthus_dubius_le_classification,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:image; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agml;…
+2026-12-07T10:37:20Z,BanUrsus/robotwin_place_cans_plasticbox_clean_franka_55eps_multiaction_cartimp_directcmd14,BanUrsus,0,0,size_categories:n<1K; format:json; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; library:lerobot; region:us; lerobot; robotics; robotwin
+2026-12-07T10:37:36Z,dronefreak/NIND,dronefreak,0,0,region:us
+2026-12-07T10:37:52Z,DouDaoMARSs/put_the_objects_into_cabinet,DouDaoMARSs,0,0,region:us
+2026-12-07T10:38:11Z,fatesight/astrology-terms-6-languages,fatesight,0,0,language:en; language:es; language:it; language:de; language:fr; language:pt; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; multilingual; glossary; terminology; grammatical-ge…
+2026-12-07T10:38:50Z,donggcao18/swerank-published-eval,donggcao18,0,0,region:us
+2026-12-07T10:39:20Z,InriaXagriscienceFM/an_of_coriander_leaf_classification,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:image; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agml;…
+2026-12-07T10:41:30Z,InriaXagriscienceFM/an_of_hyacinth_beans_classification,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:image; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ag…
+2026-12-07T10:42:42Z,sad1d21/Annoy-PyEdu-Rs,sad1d21,0,0,region:us
+2026-12-07T10:42:43Z,ASD123WE/Annoy-PyEdu-Rs,ASD123WE,0,0,region:us
+2026-12-07T10:42:44Z,sad1d21/Annoy-PyEdu-Rs-Raw,sad1d21,0,0,region:us
+2026-12-07T10:42:45Z,ASD123WE/Annoy-PyEdu-Rs-Raw,ASD123WE,0,0,region:us
+2026-12-07T10:42:55Z,jesserem/DROVER,jesserem,0,0,task_categories:other; license:mit; region:us; combinatorial-optimization; vehicle-routing; traveling-salesman; maximum-independent-set; natural-language
+2026-12-07T10:42:57Z,chenproject35/pick-and-place-b601-hil-72ep-yaw0-dagger-r2_b,chenproject35,0,0,task_categories:robotics; license:apache-2.0; modality:video; region:us; LeRobot
+2026-12-07T10:43:44Z,Undowhai113/llama-cpp-qwen4-cuda-cache,Undowhai113,0,0,region:us
+2026-12-07T10:46:44Z,DragonRede/rad-archive-0057,DragonRede,0,0,region:us
+2026-12-07T10:47:35Z,sandbox-stackone/falcon-qa-tmp-25777689-5078-4d67-b16f-d17238ab3cb2,sandbox-stackone,0,0,license:apache-2.0; region:us
+2026-12-07T10:48:32Z,Yaseenksk/EXOGEST,Yaseenksk,0,0,task_categories:video-classification; license:cc-by-nc-4.0; size_categories:10K<n<100K; region:us; gesture-recognition; hand-gestures; drone-control; human-drone-interaction
+2026-12-07T10:48:54Z,980scripts/1,980scripts,0,0,region:us
+2026-12-07T10:49:30Z,iapp/OpenThai-LangTest-v1,iapp,0,0,task_categories:text-generation; language:th; language:en; language:zh; license:cc-by-sa-4.0; size_categories:1K<n<10K; region:us; thai; evaluation; language-purity; qwen4; openthai
+2026-12-07T10:50:57Z,DragonRede/rad-archive-0060,DragonRede,0,0,region:us
+2026-12-07T10:51:34Z,Akshaymp/neurips26-repro-2503-01820-rsq-trace,Akshaymp,0,0,region:us
+2026-12-07T10:52:24Z,asd21ecxxz12/Annoy-PyEdu-Rs,asd21ecxxz12,0,0,region:us
+2026-12-07T10:52:24Z,asd21ecxxz12/Annoy-PyEdu-Rs-Raw,asd21ecxxz12,0,0,region:us
+2026-12-07T10:52:30Z,Akshaymp/neurips26-repro-2501-09345-rational-tuning-trace,Akshaymp,0,0,region:us
+2026-12-07T10:52:39Z,sandbox-stackone/falcon-qa-dataset-open,sandbox-stackone,0,0,region:us
+2026-12-07T10:52:53Z,sandbox-stackone/falcon-qa-tmp-03e37f4e-e2e0-418d-ac29-18b2fb724a50,sandbox-stackone,0,0,region:us
+2026-12-07T10:53:41Z,Akshaymp/neurips26-repro-2601-17668-fast-kvzip-trace,Akshaymp,0,0,region:us
+2026-12-07T10:53:42Z,Akshaymp/neurips26-repro-2602-22871-diffusion-stitching-trace,Akshaymp,0,0,region:us
+2026-12-07T10:54:06Z,PhysicalTIIPM/toyblocks_sm_v2_trial,PhysicalTIIPM,0,0,region:us
+2026-12-07T10:54:36Z,elif-yildiz/stacking-merged-400,elif-yildiz,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-07T10:54:36Z,DragonRede/rad-archive-0061,DragonRede,0,0,region:us
+2026-12-07T10:55:31Z,DevanandSajeev/proxeat-data,DevanandSajeev,0,0,size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T10:55:46Z,lhz7891444/lab-supply-catalog-2026,lhz7891444,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T10:56:28Z,Simsb/cycles-fig4-repro,Simsb,0,0,region:us
+2026-12-07T10:57:10Z,dsfds4566/Annoy-PyEdu-Rs,dsfds4566,0,0,region:us
+2026-12-07T10:57:41Z,dsfds4566/Annoy-PyEdu-Rs-Raw,dsfds4566,0,0,region:us
+2026-12-07T10:57:54Z,SDASD12SAD/Annoy-PyEdu-Rs,SDASD12SAD,0,0,region:us
+2026-12-07T10:57:55Z,SDASD12SAD/Annoy-PyEdu-Rs-Raw,SDASD12SAD,0,0,region:us
+2026-12-07T10:57:59Z,NoriResearch/free-apis-agents-sample,NoriResearch,0,0,task_categories:text-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; api…
+2026-12-07T10:59:57Z,FoteiniTag/zuma-el,FoteiniTag,0,0,size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T11:00:21Z,DragonRede/rad-archive-0073,DragonRede,0,0,region:us
+2026-12-07T11:00:25Z,kokonafa12/chicken-road-payout-odds,kokonafa12,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-07T11:02:20Z,zhiouaomar/khattout-refs,zhiouaomar,0,0,region:us
+2026-12-07T11:02:24Z,SAD1CXZC12DXZ/Annoy-PyEdu-Rs,SAD1CXZC12DXZ,0,0,region:us
+2026-12-07T11:02:25Z,SAD1CXZC12DXZ/Annoy-PyEdu-Rs-Raw,SAD1CXZC12DXZ,0,0,region:us
+2026-12-07T11:03:01Z,Nasir6/restaurant-sitting-standing,Nasir6,0,0,task_categories:image-classification; task_categories:object-detection; task_categories:keypoint-detection; license:other; size_categories:n<1K; region:us; restaurant; cctv; pose; sitting; standing;…
+2026-12-07T11:03:22Z,geonmin-kim/chiron-seat-switch-duco-gcr7,geonmin-kim,0,0,region:us
+2026-12-07T11:04:34Z,Nihilux/OrbitCorpus,Nihilux,0,0,region:us
+2026-12-07T11:05:09Z,gangmini/wrench-tighten_20261207_195637,gangmini,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-07T11:06:44Z,DragonRede/rad-archive-0066,DragonRede,0,0,region:us
+2026-12-07T11:07:19Z,asfdsaassad/Annoy-PyEdu-Rs,asfdsaassad,0,0,region:us
+2026-12-07T11:07:20Z,asfdsaassad/Annoy-PyEdu-Rs-Raw,asfdsaassad,0,0,region:us
+2026-12-07T11:07:22Z,nightlydata/mlb-analytics-open-data,nightlydata,0,0,task_categories:tabular-classification; task_categories:tabular-regression; source_datasets:original; language:en; license:cc-by-4.0; size_categories:10K<n<100K; modality:tabular; region:us; baseball…
+2026-12-07T11:08:08Z,ahmedhassan-eg/ahmed-english-library,ahmedhassan-eg,0,0,region:us
+2026-12-07T11:08:16Z,BanUrsus/bicoord_balance_roller_clean_franka_55eps_multiaction_cartimp_directcmd14,BanUrsus,0,0,region:us; lerobot; robotics; bicoord
+2026-12-07T11:08:33Z,Aalvarado99/food-dataset,Aalvarado99,0,0,license:apache-2.0; region:us; dataset; food; audio-text
+2026-12-07T11:09:08Z,DragonRede/rad-archive-0076,DragonRede,0,0,region:us
+2026-12-07T11:09:49Z,alshukaili/camera-angles-src,alshukaili,0,0,region:us
+2026-12-07T11:10:01Z,adrae/Annoy-PyEdu-Rs-Raw,adrae,0,0,region:us
+2026-12-07T11:10:01Z,adrae/Annoy-PyEdu-Rs,adrae,0,0,region:us
+2026-12-07T11:10:08Z,SD324DCSA/Annoy-PyEdu-Rs,SD324DCSA,0,0,region:us
+2026-12-07T11:10:08Z,SD324DCSA/Annoy-PyEdu-Rs-Raw,SD324DCSA,0,0,region:us
+2026-12-07T11:10:38Z,fwfasafd/Annoy-PyEdu-Rs,fwfasafd,0,0,region:us
+2026-12-07T11:10:39Z,fwfasafd/Annoy-PyEdu-Rs-Raw,fwfasafd,0,0,region:us
+2026-12-07T11:10:44Z,DSA1AFG1E/Annoy-PyEdu-Rs,DSA1AFG1E,0,0,region:us
+2026-12-07T11:10:44Z,DSA1AFG1E/Annoy-PyEdu-Rs-Raw,DSA1AFG1E,0,0,region:us
+2026-12-07T11:11:16Z,sadasfff44/Annoy-PyEdu-Rs,sadasfff44,0,0,region:us
+2026-12-07T11:11:46Z,sadasfff44/Annoy-PyEdu-Rs-Raw,sadasfff44,0,0,region:us
+2026-12-07T11:12:23Z,DragonRede/rad-archive-0067,DragonRede,0,0,region:us
+2026-12-07T11:14:49Z,FunAudioLLM/Jev-Tiny-MInDS14-Intent-Evaluation,FunAudioLLM,0,0,task_categories:audio-classification; source_datasets:PolyAI/minds14; language:en; license:cc-by-4.0; size_categories:1K<n<10K; arxiv:2104.08524; region:us; spoken-language-understanding; intent-clas…
+2026-12-07T11:14:57Z,toolathlon-eval-05/Annoy-PyEdu-Rs,toolathlon-eval-05,0,0,region:us
+2026-12-07T11:14:58Z,toolathlon-eval-05/Annoy-PyEdu-Rs-Raw,toolathlon-eval-05,0,0,region:us
+2026-12-07T11:15:21Z,ASDSA12DAS/Annoy-PyEdu-Rs,ASDSA12DAS,0,0,region:us
+2026-12-07T11:15:22Z,ASDSA12DAS/Annoy-PyEdu-Rs-Raw,ASDSA12DAS,0,0,region:us
+2026-12-07T11:15:43Z,asdsdSADASD1/Annoy-PyEdu-Rs,asdsdSADASD1,0,0,region:us
+2026-12-07T11:16:14Z,asdsdSADASD1/Annoy-PyEdu-Rs-Raw,asdsdSADASD1,0,0,region:us
+2026-12-07T11:16:26Z,lhz7891444/nourish-week-menu,lhz7891444,0,0,region:us
+2026-12-07T11:17:14Z,kunfeng/SkillCAT_Data,kunfeng,0,0,license:apache-2.0; region:us
+2026-12-07T11:17:45Z,toolathlon-eval-11/Annoy-PyEdu-Rs,toolathlon-eval-11,0,0,region:us
+2026-12-07T11:17:46Z,toolathlon-eval-11/Annoy-PyEdu-Rs-Raw,toolathlon-eval-11,0,0,region:us
+2026-12-07T11:17:53Z,DragonRede/rad-archive-0070,DragonRede,0,0,region:us
