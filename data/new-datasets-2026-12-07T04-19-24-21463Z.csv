@@ -1,0 +1,107 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-07T03:21:07Z,SADCAS12CSA/Annoy-PyEdu-Rs,SADCAS12CSA,0,0,region:us
+2026-12-07T03:21:08Z,SADCAS12CSA/Annoy-PyEdu-Rs-Raw,SADCAS12CSA,0,0,region:us
+2026-12-07T03:22:08Z,mralbu/cell-tracking-challenge-2d,mralbu,0,0,task_categories:image-segmentation; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-07T03:23:50Z,Pr0c3ss0r/g-1,Pr0c3ss0r,0,0,region:us
+2026-12-07T03:24:19Z,lhz7891444/agentic-study-circle,lhz7891444,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T03:24:38Z,ASDZXBNMCXV/Annoy-PyEdu-Rs,ASDZXBNMCXV,0,0,region:us
+2026-12-07T03:24:40Z,adafaaw/Annoy-PyEdu-Rs,adafaaw,0,0,region:us
+2026-12-07T03:24:40Z,ASDZXBNMCXV/Annoy-PyEdu-Rs-Raw,ASDZXBNMCXV,0,0,region:us
+2026-12-07T03:24:41Z,adafaaw/Annoy-PyEdu-Rs-Raw,adafaaw,0,0,region:us
+2026-12-07T03:25:22Z,dalopez2/architecture-dataset,dalopez2,0,0,license:cc-by-4.0; region:us; dataset; architecture; audio-text
+2026-12-07T03:25:45Z,miaozq/Response-Attack,miaozq,0,1,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlc…
+2026-12-07T03:26:01Z,DureClaw/kcua,DureClaw,0,0,task_categories:question-answering; language:ko; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-12-07T03:28:06Z,bingxreferralcode2027/BingXReferralCodeWVXHLW2027,bingxreferralcode2027,0,0,region:us
+2026-12-07T03:29:20Z,VEDACTA/cbam-default-values,VEDACTA,0,0,language:en; license:cc-by-4.0; region:us
+2026-12-07T03:29:53Z,PixivFE/artcnn-clean-stills,PixivFE,0,0,task_categories:image-to-image; license:mit; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-07T03:30:05Z,bingxreferralcode2027/BestBingXReferralCodein2027,bingxreferralcode2027,0,0,region:us
+2026-12-07T03:30:23Z,VEDACTA/cbam-accredited-verifiers,VEDACTA,0,0,language:en; license:cc-by-4.0; region:us
+2026-12-07T03:30:41Z,Astiria/ProCAD-Spec,Astiria,0,0,license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T03:30:49Z,Vpn1000/MyHero2,Vpn1000,0,0,region:us
+2026-12-07T03:31:09Z,VEDACTA/eudr-taric-document-codes,VEDACTA,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T03:31:13Z,zhapand/baidu-download-guide-without-china-phone,zhapand,0,1,language:en; language:fr; language:es; license:cc-by-4.0; region:us; baidu; baidu downloader; baidu download; csdn; quark; 123pandownload; 123pan; xunlei; dataset download; download; quark downloader…
+2026-12-07T03:31:17Z,TmaKiss/yam-mahjong-demo,TmaKiss,0,0,modality:video; region:us
+2026-12-07T03:31:58Z,VEDACTA/india-bis-compulsory-certification,VEDACTA,0,0,language:en; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T03:32:37Z,scalingX/frontier-life-science-1.0,scalingX,0,0,task_categories:other; language:en; license:other; size_categories:n<1K; modality:document; modality:image; modality:text; library:datasets; library:harbor; library:mlcroissant; region:us; harbor; ag…
+2026-12-07T03:32:40Z,lhz7891444/q4-2026-workshop-roster,lhz7891444,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-07T03:32:41Z,miaozq/RsEvi-248K,miaozq,0,1,language:en; modality:geospatial; region:us; remote-sensing; vision-language; visual-grounding; chain-of-thought; supervised-fine-tuning
+2026-12-07T03:33:09Z,bingxreferralcode2027/BingXReferralCodein2027,bingxreferralcode2027,0,0,region:us
+2026-12-07T03:34:06Z,lhz7891444/mcp-launch-manifest,lhz7891444,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-07T03:34:56Z,DragonRede/rad-archive-0020,DragonRede,0,0,region:us
+2026-12-07T03:35:27Z,Dvidia/piper-table-capture-v01,Dvidia,0,0,language:en; license:mit; size_categories:n<1K; format:json; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotic…
+2026-12-07T03:35:28Z,lhz7891444/open-model-review-2026-09,lhz7891444,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcrois…
+2026-12-07T03:35:41Z,robertolini/revimap-traces,robertolini,0,0,region:us
+2026-12-07T03:36:55Z,brandi-north/geology-sensor-fusion29,brandi-north,0,0,license:cc-by-4.0; region:us; dataset; geology; sensor-fusion
+2026-12-07T03:37:09Z,bybitreferralcode50394/BybitReferralCodeOfficial2027,bybitreferralcode50394,0,0,region:us
+2026-12-07T03:37:25Z,DragonRede/rad-archive-0016,DragonRede,0,0,region:us
+2026-12-07T03:37:47Z,wattlas-io/us-data-center-counties,wattlas-io,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; modality:geospatial; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-07T03:38:03Z,bybitreferralcode50394/BestBybitReferralCode50394,bybitreferralcode50394,0,0,region:us
+2026-12-07T03:39:00Z,bybitreferralcode50394/WhatBybitReferralCode50394,bybitreferralcode50394,0,0,region:us
+2026-12-07T03:42:02Z,SZLHOLDINGS/szl-evidence-schemas,SZLHOLDINGS,0,0,region:us
+2026-12-07T03:42:28Z,bitgetreferralcode/BestBitgetReferralCodeBEST99,bitgetreferralcode,0,0,region:us
+2026-12-07T03:42:37Z,mayorofmunchkinland/nebiuscontext,mayorofmunchkinland,0,0,region:us
+2026-12-07T03:43:15Z,bitgetreferralcode/NewBitgetReferralCodeBEST99,bitgetreferralcode,0,0,region:us
+2026-12-07T03:43:56Z,bitgetreferralcode/WhatBitgetReferralCode2027,bitgetreferralcode,0,0,region:us
+2026-12-07T03:44:21Z,sank96/qwen3.5-0.8b-teacher-edits-eval-answers,sank96,0,0,region:us
+2026-12-07T03:45:09Z,Coflazo/open-asr-leaderboard-turkish,Coflazo,0,0,task_categories:automatic-speech-recognition; language:tr; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:audio; modality:text; library:datasets; library:pandas; library:polars; li…
+2026-12-07T03:46:21Z,kcexinvitecodein2027/KCEXInviteCodein2027,kcexinvitecodein2027,0,0,region:us
+2026-12-07T03:47:09Z,kcexinvitecodein2027/BestKCEXInviteCode2027,kcexinvitecodein2027,0,0,region:us
+2026-12-07T03:48:00Z,epicboiii/chatbot-training-data,epicboiii,0,0,region:us
+2026-12-07T03:48:41Z,kcexinvitecodein2027/TopKCEXInviteCodeNN12SP,kcexinvitecodein2027,0,0,region:us
+2026-12-07T03:50:28Z,davidxu123689/ai-device-records-fda,davidxu123689,0,0,language:en; license:cc0-1.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; fda; medical-dev…
+2026-12-07T03:51:31Z,deivilsan/llama-cpp-rx550-4gb-gguf-benchmarks,deivilsan,0,0,task_categories:text-generation; language:en; language:pt; license:mit; region:us; gguf; llama.cpp; vulkan; radv; amd; polaris; rx-550; low-vram; 4gb-vram; tokens-per-second; throughput; tool-calling…
+2026-12-07T03:54:08Z,nonbaohiemthangloi/xuong-mu-bao-hiem,nonbaohiemthangloi,0,0,region:us
+2026-12-07T03:55:29Z,sfcbm/Annoy-PyEdu-Rs,sfcbm,0,0,region:us
+2026-12-07T03:55:30Z,ADSCZX12D/Annoy-PyEdu-Rs,ADSCZX12D,0,0,region:us
+2026-12-07T03:55:31Z,ADSCZX12D/Annoy-PyEdu-Rs-Raw,ADSCZX12D,0,0,region:us
+2026-12-07T03:55:33Z,karim-elmasry/madar-dispatch-ar,karim-elmasry,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T03:55:58Z,sfcbm/Annoy-PyEdu-Rs-Raw,sfcbm,0,0,region:us
+2026-12-07T03:56:42Z,arnawpi/dataset_pre-silicon_mlkem-1024_decap_and_mldsa-44_sign,arnawpi,0,0,region:us
+2026-12-07T03:57:38Z,vietkemmai/data_detect_cheating_room,vietkemmai,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-07T04:02:46Z,wzyes97/picfound-image-dataset,wzyes97,0,0,task_categories:image-to-text; task_categories:visual-question-answering; language:zh; size_categories:n<1K; format:json; modality:image; modality:text; library:datasets; library:pandas; library:pola…
+2026-12-07T04:03:05Z,RL-Forgetting-Results/code_lr_checkpoints,RL-Forgetting-Results,0,0,region:us
+2026-12-07T04:03:06Z,RL-Forgetting-Results/code_kl_checkpoints,RL-Forgetting-Results,0,0,region:us
+2026-12-07T04:03:38Z,ASD2SAC21D/Annoy-PyEdu-Rs,ASD2SAC21D,0,0,region:us
+2026-12-07T04:03:38Z,SDCXZ21SDA/Annoy-PyEdu-Rs,SDCXZ21SDA,0,0,region:us
+2026-12-07T04:03:39Z,ASD2SAC21D/Annoy-PyEdu-Rs-Raw,ASD2SAC21D,0,0,region:us
+2026-12-07T04:03:40Z,SDCXZ21SDA/Annoy-PyEdu-Rs-Raw,SDCXZ21SDA,0,0,region:us
+2026-12-07T04:04:12Z,Walrus72/florida-pre-opening-restaurants-hotels-leads-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:04:15Z,Walrus72/florida-new-restaurants-ownership-changes-directory-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:04:19Z,Walrus72/florida-commercial-elevator-permits-companies-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:04:22Z,Walrus72/florida-licensed-roofing-hvac-electrical-contractors-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:04:22Z,quynong/multiner,quynong,0,0,language:en; license:cc-by-nc-sa-4.0; size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T04:05:26Z,Walrus72/florida-real-estate-brokerages-condo-developers-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:05:29Z,Walrus72/florida-dbpr-all-division-b2b-master-bundle-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T04:05:32Z,Walrus72/iko-roofpro-certified-roofing-contractors-directory-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:05:36Z,Walrus72/bradford-white-certified-plumbing-contractors-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:05:39Z,Walrus72/noritz-tankless-water-heater-installers-directory-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:05:40Z,Xa-AI/CORE-seed-high-synth-seed-ULTRA,Xa-AI,0,1,license:openrail; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T04:05:44Z,Walrus72/ge-air-water-certified-hvac-plumbing-contractors-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:06:17Z,Walrus72/us-certified-roofing-plumbing-hvac-oem-contractors-bundle-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:06:20Z,sads1xcz21esa/Annoy-PyEdu-Rs,sads1xcz21esa,0,0,region:us
+2026-12-07T04:06:20Z,Walrus72/us-water-well-geothermal-drilling-contractors-directory-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:06:21Z,sads1xcz21esa/Annoy-PyEdu-Rs-Raw,sads1xcz21esa,0,0,region:us
+2026-12-07T04:06:24Z,Walrus72/us-commercial-geothermal-agricultural-borehole-projects-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-07T04:08:01Z,AIArch242/tenthman-specdiff-v1,AIArch242,0,0,language:en; license:other; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; code-audit; spec-comp…
+2026-12-07T04:08:03Z,AIArch242/tenthman-eval-fastapi-v1,AIArch242,0,0,language:en; license:mit; modality:text; region:us
+2026-12-07T04:08:09Z,zhujiaying-mcpbench/Annoy-PyEdu-Rs,zhujiaying-mcpbench,0,0,region:us
+2026-12-07T04:08:39Z,zhujiaying-mcpbench/Annoy-PyEdu-Rs-Raw,zhujiaying-mcpbench,0,0,region:us
+2026-12-07T04:10:35Z,ForeverBlue/GeoScale-VQA,ForeverBlue,0,0,task_categories:visual-question-answering; language:en; license:other; size_categories:1M<n<10M; modality:geospatial; arxiv:2605.07562; region:us; remote-sensing; earth-observation; vqa; ground-sampl…
+2026-12-07T04:11:26Z,maxwellziweiwei/asr_aishell-1_fbank,maxwellziweiwei,0,0,license:apache-2.0; region:us
+2026-12-07T04:11:28Z,komokomo7/eval_act_tactile_sciurus17_small-mountain_2026_1207_130825_3ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-07T04:12:18Z,lhz7891444/catering-pilot-audit,lhz7891444,0,0,region:us
+2026-12-07T04:13:01Z,sadad1szc12cxzq/Annoy-PyEdu-Rs,sadad1szc12cxzq,0,0,region:us
+2026-12-07T04:13:32Z,sadad1szc12cxzq/Annoy-PyEdu-Rs-Raw,sadad1szc12cxzq,0,0,region:us
+2026-12-07T04:14:00Z,ilalab/tone-dataset,ilalab,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-07T04:14:31Z,sa12cse21dszxc/Annoy-PyEdu-Rs,sa12cse21dszxc,0,0,region:us
+2026-12-07T04:14:33Z,sa12cse21dszxc/Annoy-PyEdu-Rs-Raw,sa12cse21dszxc,0,0,region:us
+2026-12-07T04:14:36Z,SACXZ21DSA23/Annoy-PyEdu-Rs,SACXZ21DSA23,0,0,region:us
+2026-12-07T04:14:37Z,SACXZ21DSA23/Annoy-PyEdu-Rs-Raw,SACXZ21DSA23,0,0,region:us
+2026-12-07T04:14:55Z,DSACZ12DSA/Annoy-PyEdu-Rs,DSACZ12DSA,0,0,region:us
+2026-12-07T04:14:56Z,asfafq3f/Annoy-PyEdu-Rs-Raw,asfafq3f,0,0,region:us
+2026-12-07T04:14:56Z,DSACZ12DSA/Annoy-PyEdu-Rs-Raw,DSACZ12DSA,0,0,region:us
+2026-12-07T04:14:56Z,asfafq3f/Annoy-PyEdu-Rs,asfafq3f,0,0,region:us
+2026-12-07T04:15:44Z,docketx/us-debt-limitations,docketx,0,0,task_categories:text-classification; task_categories:question-answering; language:en; license:cc0-1.0; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:p…
+2026-12-07T04:17:11Z,nyleeaa0503/Annoy-PyEdu-Rs,nyleeaa0503,0,0,region:us
+2026-12-07T04:17:37Z,usw1rem/streamd-code-box,usw1rem,0,0,region:us
+2026-12-07T04:17:41Z,nyleeaa0503/Annoy-PyEdu-Rs-Raw,nyleeaa0503,0,0,region:us
