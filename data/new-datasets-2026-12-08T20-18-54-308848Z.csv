@@ -1,0 +1,80 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-08T19:24:04Z,dougalldeepmind/2026-12-08-canary-turns-qwen36-0-da-15-canary-a,dougalldeepmind,0,0,size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; eval-run; eval:canary_turns; model:qwen36_0_d…
+2026-12-08T19:24:12Z,dougalldeepmind/2026-12-08-canary-turns-qwen36-0-da-tools-15-canary-a,dougalldeepmind,0,0,size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; eval-run; eval:canary_turns; model:qwen36_0_d…
+2026-12-08T19:24:16Z,IAmGodIAm/weedid-sft,IAmGodIAm,0,0,size_categories:1K<n<10K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T19:25:46Z,01PANDA01/aiquemist-connaissances,01PANDA01,0,0,task_categories:question-answering; task_categories:text-generation; language:fr; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars…
+2026-12-08T19:26:03Z,dougalldeepmind/2026-12-08-swebench-qwen36-0-plain-lite-v5,dougalldeepmind,0,0,region:us; eval-run; eval:swebench_mini; model:qwen36_0_plain; mode:think; swebench-lite
+2026-12-08T19:26:47Z,arize-ai/labs-decision-model-calibration,arize-ai,0,0,license:cc-by-4.0; region:us; evaluation; calibration
+2026-12-08T19:27:44Z,USTC-Rao/trackvla-stage1-full-8wp-20260609-rgb,USTC-Rao,0,0,region:us
+2026-12-08T19:28:01Z,guill0mme/MyPanCollection,guill0mme,0,0,region:us
+2026-12-08T19:29:43Z,GregShulman/luckyboom4-com,GregShulman,0,0,language:nl; region:us
+2026-12-08T19:30:02Z,GregShulman/luckyboomcasino-bet,GregShulman,0,0,language:en; region:us
+2026-12-08T19:30:05Z,cxzsad12e/Annoy-PyEdu-Rs,cxzsad12e,0,0,region:us
+2026-12-08T19:30:06Z,cxzsad12e/Annoy-PyEdu-Rs-Raw,cxzsad12e,0,0,region:us
+2026-12-08T19:30:21Z,GregShulman/lucky-boomfr-fr,GregShulman,0,0,language:fr; region:us
+2026-12-08T19:31:44Z,historyoficy1/icy-osint-db,historyoficy1,0,1,license:mit; region:us
+2026-12-08T19:34:34Z,ShuvBan/rna-structure-archive,ShuvBan,0,0,license:other; size_categories:100K<n<1M; region:us; rna; structural-biology; pdb; rna-3d-structure
+2026-12-08T19:34:56Z,Albertro13/soft-gripper-grasp-trials,Albertro13,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; soft-robotics; grasping; simulation; rer…
+2026-12-08T19:36:05Z,PureOne/Ryeonaxa,PureOne,0,0,language:en; size_categories:n<1K; format:json; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; recursive-learnin…
+2026-12-08T19:36:24Z,vnahata/AfriMCQA-spoken-eng-multiple-choice,vnahata,0,0,task_categories:visual-question-answering; language:amh; language:eng; language:hau; language:ibo; language:kik; language:kin; language:lin; language:lug; language:nya; language:orm; language:som; la…
+2026-12-08T19:38:19Z,fixerror276/myaddata,fixerror276,0,0,region:us
+2026-12-08T19:39:16Z,chhatramani/nepal-government-services-qa,chhatramani,0,0,task_categories:question-answering; task_categories:text-generation; annotations_creators:machine-generated; language_creators:machine-generated; language:ne; language:en; license:cc-by-sa-4.0; size_…
+2026-12-08T19:43:12Z,dougalldeepmind/2026-12-08-am-qwen36-1-da-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:agentic_misalignment; model:qwen36_1_da_15_a; mode:think
+2026-12-08T19:43:22Z,kokoclm99/d2026112707063977f9345a-35,kokoclm99,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-08T19:44:34Z,sejzu0123/981657ab-fe13-4804-a2a8-d8ad076c3a03,sejzu0123,0,0,region:us
+2026-12-08T19:44:58Z,assistantpsy/ia-cabinet-psychologue,assistantpsy,0,0,language:fr; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; psychologie; sante-mentale; intellig…
+2026-12-08T19:47:01Z,wannalink/i11003-harvest,wannalink,0,0,region:us
+2026-12-08T19:47:12Z,Gggghy888uhgg/Jeissu,Gggghy888uhgg,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-08T19:47:24Z,oldEvgeny/agent-output-reuse-dblp-catalogs,oldEvgeny,0,0,language:en; license:cc0-1.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T19:48:01Z,oldEvgeny/agent-output-reuse-wikipedia-biographies,oldEvgeny,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T19:48:07Z,asddcsd/deepscaler-verl-output,asddcsd,0,0,region:us
+2026-12-08T19:50:03Z,ASD2SAC21D/Annoy-PyEdu-Rs,ASD2SAC21D,0,0,region:us
+2026-12-08T19:50:04Z,ASD2SAC21D/Annoy-PyEdu-Rs-Raw,ASD2SAC21D,0,0,region:us
+2026-12-08T19:50:08Z,HardCook/temida-widoki,HardCook,0,0,size_categories:n<1K; modality:3d; modality:image; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-08T19:50:34Z,dougalldeepmind/2026-12-08-am-qwen36-1-da-15-c,dougalldeepmind,0,0,region:us; eval-run; eval:agentic_misalignment; model:qwen36_1_da_15_c; mode:think
+2026-12-08T19:50:44Z,kirtanpadh/gt-harmbench-structural-audit,kirtanpadh,0,0,license:cc-by-4.0; arxiv:2602.12316; region:us; ml-intern; game-theory; ai-safety; benchmark-audit; reproduction
+2026-12-08T19:51:22Z,alphalabz/aws-iam-escalation-paths,alphalabz,0,0,task_categories:text-generation; language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; aw…
+2026-12-08T19:51:50Z,PleasedPenguin/naturalvoice_737h_reuse_24k,PleasedPenguin,0,0,region:us
+2026-12-08T19:52:10Z,social-salamtalk/us-area-code-reference,social-salamtalk,0,1,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; telecommunications; united-states; r…
+2026-12-08T19:53:07Z,dougalldeepmind/2026-12-08-am-qwen36-1-da-15-b,dougalldeepmind,0,0,region:us; eval-run; eval:agentic_misalignment; model:qwen36_1_da_15_b; mode:think
+2026-12-08T19:54:18Z,od2961/papers,od2961,0,0,language:en; license:cc-by-nc-4.0; size_categories:100K<n<1M; region:us; science-of-science; scientometrics; research-labs; embeddings; specter2; ai-text-detection
+2026-12-08T19:54:29Z,Screener2/rollout_act_AllWhiteRobot_20261208_144408,Screener2,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-08T19:54:38Z,wumajingling/Annoy-PyEdu-Rs,wumajingling,0,0,region:us
+2026-12-08T19:54:39Z,wumajingling/Annoy-PyEdu-Rs-Raw,wumajingling,0,0,region:us
+2026-12-08T19:57:54Z,haoweilou/speech_codec,haoweilou,0,0,region:us
+2026-12-08T19:58:36Z,yolomo/voucher-temp,yolomo,0,0,region:us
+2026-12-08T19:59:08Z,Jske25/penn-image2gps-776556,Jske25,0,0,task_categories:image-classification; task_categories:other; license:cc-by-4.0; size_categories:n<1K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:…
+2026-12-08T20:00:48Z,GregShulman/lucky-boom-bet,GregShulman,0,0,language:nl; region:us
+2026-12-08T20:00:48Z,darkdevjlfjfmf/tg,darkdevjlfjfmf,0,0,size_categories:10M<n<100M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T20:01:10Z,GregShulman/llucky-boom-nl,GregShulman,0,0,language:nl; region:us
+2026-12-08T20:01:32Z,Professorminta/mande-ia-bambara-lexicon,Professorminta,0,0,task_categories:translation; task_categories:text-generation; language:bm; language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pan…
+2026-12-08T20:01:32Z,AutoRLBench/armnet_c27b-rlt-c01-night_train_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-08T20:01:33Z,GregShulman/luckyboom2-org,GregShulman,0,0,language:nl; region:us
+2026-12-08T20:02:16Z,Nicoticoni/so101_cupstack_v1,Nicoticoni,0,0,task_categories:robotics; license:apache-2.0; modality:video; region:us; LeRobot
+2026-12-08T20:02:50Z,RanaGaber/Qalb15_dev_bart_qalb14_15_zeubuc14_15,RanaGaber,0,0,region:us
+2026-12-08T20:03:08Z,patrickamadeus/srr-tauretail-shuffled-train-s1,patrickamadeus,0,0,region:us
+2026-12-08T20:05:04Z,dmmsjtu/image2gps-tangseng,dmmsjtu,0,0,size_categories:1K<n<10K; region:us; image-geolocation; gps; visual-place-recognition
+2026-12-08T20:05:09Z,dougalldeepmind/2026-12-08-plain-nosys-mix,dougalldeepmind,0,0,license:other; region:us; training-data; kind:mixture; pipeline:plain-nosys; constitution:claude_distilled_09_principles; stage:final
+2026-12-08T20:08:22Z,BlackCat1337/gemma-trace-v5-eval,BlackCat1337,0,0,license:other; region:us; vision-language; spatial-reasoning; embodied-ai; robotics; evaluation
+2026-12-08T20:09:53Z,dougalldeepmind/2026-12-08-da-nosys-15-nosysbase-mix,dougalldeepmind,0,0,region:us; training-data; kind:mixture; pipeline:da-nosys; constitution:claude_distilled_09_principles; stage:final
+2026-12-08T20:11:15Z,avtak/neurips26-trace-2606.13221-softelo,avtak,0,0,license:apache-2.0; arxiv:2606.13221; region:us; reproducibility; agent-trace; neurips-2026; paper-2606.13221
+2026-12-08T20:11:42Z,antoniocao/bio-lab-simready-101,antoniocao,0,0,task_categories:robotics; license:cc-by-4.0; size_categories:n<1K; region:us; simready; openusd; mujoco; urdf; step; brep-cad; nurbs; pixel-diff-verified; webassembly; fmi3; ssp; multitouch-hmi; labo…
+2026-12-08T20:11:58Z,SAVCBNNSDF/Annoy-PyEdu-Rs,SAVCBNNSDF,0,0,region:us
+2026-12-08T20:11:58Z,SAVCBNNSDF/Annoy-PyEdu-Rs-Raw,SAVCBNNSDF,0,0,region:us
+2026-12-08T20:12:52Z,RanaGaber/Qalb15_dev_bart_qalb15_zeubuc14_15,RanaGaber,0,0,region:us
+2026-12-08T20:13:03Z,kamisaberi/Sentinel-50-CPS,kamisaberi,0,0,region:us
+2026-12-08T20:13:40Z,monology/stack-v3-filtered,monology,0,0,region:us
+2026-12-08T20:13:53Z,SMVaddadi/transition1x-reactions,SMVaddadi,0,0,license:mit; size_categories:10K<n<100K; region:us; chemistry; reactions; transition-states; neb; barrier-heights
+2026-12-08T20:14:25Z,PARADOXAIlabs/atlas-earth-data,PARADOXAIlabs,0,0,license:other; region:us; weather; air-quality; ocean; hydrology; earth-observation; forecasting; paradoxai-lab
+2026-12-08T20:15:19Z,SMVaddadi/rdb7,SMVaddadi,0,0,license:cc-by-4.0; size_categories:10K<n<100K; region:us; chemistry; reactions; barrier-heights; coupled-cluster; rate-constants
+2026-12-08T20:16:21Z,BlackCat1337/gemma-trace-v5-train,BlackCat1337,0,0,license:other; region:us; vision-language; spatial-reasoning; counterfactual; blender; robotics
+2026-12-08T20:16:35Z,SilvioS/TEST_croatia_candidates_corine_dgu_dof_images,SilvioS,0,0,region:us
+2026-12-08T20:17:07Z,adafaaw/Annoy-PyEdu-Rs,adafaaw,0,0,region:us
+2026-12-08T20:17:08Z,adafaaw/Annoy-PyEdu-Rs-Raw,adafaaw,0,0,region:us
+2026-12-08T20:17:16Z,HIMANSHUKUMARJHA/halo-inkling-policy-firewall,HIMANSHUKUMARJHA,0,0,task_categories:text-generation; language:en; license:apache-2.0; region:us; halo; white-circle-halo-competition; inkling2; mcp; security; nebius; white-circle
+2026-12-08T20:17:40Z,YoussefSah05/qwen3-4b-math-distillation,YoussefSah05,0,0,task_categories:text-generation; language:en; license:other; size_categories:1K<n<10K; region:us; math; distillation; qwen3
+2026-12-08T20:18:20Z,mcp-testing-jonli-nvidia/Annoy-PyEdu-Rs,mcp-testing-jonli-nvidia,0,0,region:us
+2026-12-08T20:18:20Z,mcp-testing-jonli-nvidia/Annoy-PyEdu-Rs-Raw,mcp-testing-jonli-nvidia,0,0,region:us
+2026-12-08T20:18:39Z,Neurips-2026-MLIntern-Repro/mcphunt-repro-agent-trace,Neurips-2026-MLIntern-Repro,0,0,region:us
+2026-12-08T20:18:39Z,Neurips-2026-MLIntern-Repro/g3rag-repro-agent-trace,Neurips-2026-MLIntern-Repro,0,0,region:us
+2026-12-08T20:18:40Z,Neurips-2026-MLIntern-Repro/mmgraph-agent-repro-agent-trace,Neurips-2026-MLIntern-Repro,0,0,region:us
