@@ -1,0 +1,106 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-08T20:19:59Z,sammlapp/opensoundscape-tutorial-data,sammlapp,0,0,license:cc-by-4.0; size_categories:n<1K; format:audiofolder; modality:audio; modality:text; library:datasets; library:mlcroissant; region:us; bioacoustics; audio; birds
+2026-12-08T20:20:56Z,SkDataLabs/aws-partner-network-cloud-ai-security-partners-emails-scraper,SkDataLabs,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-08T20:21:19Z,reactive-labs/software-verification,reactive-labs,0,1,task_categories:reinforcement-learning; task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; r…
+2026-12-08T20:21:36Z,bettergovph/bir-zonal-values,bettergovph,0,0,language:en; license:cc0-1.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; modality:geospatial; library:datasets; library:pandas; library:polars; library:mlcroissant; r…
+2026-12-08T20:22:29Z,andoninunez/tmp-9d6c49a3,andoninunez,0,0,region:us
+2026-12-08T20:23:22Z,w-t-f-00/abstention-training-prompts,w-t-f-00,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:dask; library…
+2026-12-08T20:23:40Z,VoppleAI/abstract-wallpaper-v1l,VoppleAI,0,0,task_categories:unconditional-image-generation; task_categories:image-to-image; license:mit; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; regio…
+2026-12-08T20:23:45Z,SkDataLabs/ibm-partner-plus-cloud-ai-cybersecurity-partners-emails-scraper,SkDataLabs,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-08T20:24:06Z,getpeptides/us-peptide-therapy-clinics,getpeptides,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:other; size_categories:n<1K; region:us; healthcare; peptide-clinics; medical-pricing; compounding-phar…
+2026-12-08T20:24:34Z,SilvioS/croatia_candidates_corine_dgu_dof_images,SilvioS,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-08T20:24:50Z,w-t-f-00/gemma-4-26b-a4b-abstention-sft,w-t-f-00,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:cc-by-sa-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library…
+2026-12-08T20:25:04Z,w-t-f-00/gemma-4-26b-a4b-abstention-self-distillation,w-t-f-00,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:cc-by-sa-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library…
+2026-12-08T20:25:30Z,Conanicus/texas-county-population-geography-2025-sample,Conanicus,0,0,language:en; license:other; size_categories:n<1K; region:us; census; texas; counties; fips; demographics
+2026-12-08T20:25:31Z,DR8803VL/vlm-change-detection-10k-mixed,DR8803VL,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-08T20:26:41Z,focustiki/eigentiki-blender-v6-grpo,focustiki,0,0,task_categories:text-generation; task_categories:image-text-to-text; language:en; license:apache-2.0; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:po…
+2026-12-08T20:26:45Z,AutoRLBench/armnet_c27b-rlt-c03-night_train_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-08T20:28:22Z,MohandH/deepswe-qwen4-35b-a3b-local,MohandH,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; benchmark; evaluation; coding-agents; deepswe; qwe…
+2026-12-08T20:28:42Z,Conanicus/california-county-population-geography-2025-sample,Conanicus,0,0,language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; census; california; co…
+2026-12-08T20:28:46Z,Conanicus/new-york-county-population-geography-2025-sample,Conanicus,0,0,language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; census; new-york; coun…
+2026-12-08T20:31:48Z,Arko007/zenyx-vis-docs2,Arko007,0,0,size_categories:n<1K; format:json; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T20:32:16Z,MariannaAzra36/imagent-part-04,MariannaAzra36,0,0,region:us
+2026-12-08T20:33:35Z,Aiiscool123/NormalGreetings1,Aiiscool123,0,0,region:us
+2026-12-08T20:34:46Z,VladShash/KIMI-minif2f-reasoning-1,VladShash,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T20:35:01Z,VladShash/KIMI-minif2f-reasoning-2,VladShash,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T20:35:09Z,basm92/exhibition-embeddings,basm92,0,0,language:fr; language:en; language:it; language:de; language:es; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:…
+2026-12-08T20:35:17Z,VladShash/KIMI-minif2f-reasoning-3,VladShash,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T20:35:24Z,sejzu0123/8ebbb660-518d-4562-9cb2-b0f4920e26cf,sejzu0123,0,0,region:us
+2026-12-08T20:35:32Z,VladShash/KIMI-minif2f-reasoning-4,VladShash,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T20:39:16Z,verysweatydog/qwen-14b-loras,verysweatydog,0,0,region:us
+2026-12-08T20:40:45Z,cloudwalk-research/g1-lift-press-point-sim,cloudwalk-research,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; modality:video; library:datasets; library:dask; library:polars; library:mlcroissan…
+2026-12-08T20:44:02Z,try-works/stateful-models,try-works,0,0,region:us
+2026-12-08T20:45:09Z,Hosseinra/causal-mia-2602.02819,Hosseinra,0,0,license:mit; arxiv:2602.02819; region:us; membership-inference; reproducibility; privacy; causal-inference
+2026-12-08T20:45:25Z,fomofamily/how-to-get-fomo-referral-code-code10,fomofamily,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; fomo; referral-code; how-to; code10; crypto; trading-fees; 20…
+2026-12-08T20:45:40Z,fomofamily/fomo-code-code10,fomofamily,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; fomo; referral-code; fomo-code; how-to; code10; crypto; tradi…
+2026-12-08T20:45:46Z,fomofamily/fomo-referral-code-december-2026-code10,fomofamily,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; fomo; referral-code; 2026; december-2026; code10; crypto; tra…
+2026-12-08T20:45:56Z,jasondavies/peaceable-queens-sdp,jasondavies,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mathematics; combinatorics; co…
+2026-12-08T20:46:11Z,wiredchaos/neuro-avatar54-refs,wiredchaos,0,0,region:us
+2026-12-08T20:46:26Z,wtvss/tokenised,wtvss,0,0,license:mit; region:us
+2026-12-08T20:47:12Z,ebowwa/viewer-bisect-test,ebowwa,0,0,region:us
+2026-12-08T20:49:01Z,purelyenergy/uk-business-energy-prices-by-region,purelyenergy,0,0,language:en; license:cc-by-4.0; region:us; energy; uk; business-electricity; business-gas; prices
+2026-12-08T20:50:55Z,JuanFreydell/JJJ-Image2GPS-Checkpoints-and-Encodings,JuanFreydell,0,0,language:en; region:us; visual-place-recognition; geolocation; embeddings; reproducibility
+2026-12-08T20:51:16Z,yil384/rtl-single-rl-pool,yil384,0,0,task_categories:text-generation; language:en; license:other; size_categories:100K<n<1M; region:us; rtl; verilog; python; reinforcement-learning; code
+2026-12-08T20:52:05Z,NolanCC/Traditional_to_Simplified_Chinese,NolanCC,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T20:55:04Z,gekun/Annoy-PyEdu-Rs,gekun,0,0,region:us
+2026-12-08T20:55:05Z,gekun/Annoy-PyEdu-Rs-Raw,gekun,0,0,region:us
+2026-12-08T20:55:09Z,DSD1231/Annoy-PyEdu-Rs,DSD1231,0,0,region:us
+2026-12-08T20:55:10Z,DSD1231/Annoy-PyEdu-Rs-Raw,DSD1231,0,0,region:us
+2026-12-08T20:55:17Z,LunLi/cup_stacking_r3,LunLi,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libra…
+2026-12-08T20:55:18Z,GregShulman/luckyboomm-nl,GregShulman,0,0,language:nl; region:us
+2026-12-08T20:55:45Z,GregShulman/luckybooms-org,GregShulman,0,0,language:nl; region:us
+2026-12-08T20:55:54Z,AutoRLBench/armnet_c27b-rlt-c01-night_train_100,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-08T20:56:12Z,GregShulman/luckyboom6-net,GregShulman,0,0,language:nl; region:us
+2026-12-08T20:56:41Z,schlafly/verdict-indexes,schlafly,0,0,license:apache-2.0; region:us; lean; lean4; mathlib; formal-mathematics; theorem-search; sqlite
+2026-12-08T20:56:48Z,LunLi/cup_stacking_r4far,LunLi,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-08T20:57:06Z,GregShulman/luckysbooms-org,GregShulman,0,0,language:nl; region:us
+2026-12-08T20:57:20Z,LunLi/cup_stacking_r4,LunLi,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libra…
+2026-12-08T20:57:29Z,GregShulman/luckyboom2-net,GregShulman,0,0,language:nl; region:us
+2026-12-08T20:58:18Z,GregShulman/luckyboomcasino-nl-com,GregShulman,0,0,language:nl; region:us
+2026-12-08T20:59:00Z,xcwangpsu/FedMEKI,xcwangpsu,0,0,language:en; language:zh; license:other; region:us; medical; federated-learning; multimodal; instruction-tuning; benchmark
+2026-12-08T20:59:16Z,Tigasssas/brazilian-portuguese-words,Tigasssas,0,0,task_categories:translation; task_categories:text-classification; language:pt; language:en; license:cc-by-sa-4.0; size_categories:1K<n<10K; region:us; brazilian-portuguese; portuguese; vocabulary; wo…
+2026-12-08T21:01:19Z,AaronsTrust/damnit-kernel-evidence,AaronsTrust,0,0,language:en; license:cc-by-4.0; region:us; benchmark; evidence; reproducible; local-inference; cpp
+2026-12-08T21:01:53Z,elgancho-tv/tmp-43153f579fa5,elgancho-tv,0,0,region:us
+2026-12-08T21:03:14Z,kokoai179/d20261127070631d413e095-35,kokoai179,0,0,region:us
+2026-12-08T21:03:37Z,Juro2008/so101_jenga_panel_marked,Juro2008,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-08T21:04:10Z,Gggghy888uhgg/Hauaahja,Gggghy888uhgg,0,0,region:us
+2026-12-08T21:04:28Z,Gggghy888uhgg/Gv,Gggghy888uhgg,0,0,region:us
+2026-12-08T21:05:21Z,zzox531/emt6ro-sobol-1M,zzox531,0,0,license:mit; size_categories:1M<n<10M; modality:tabular; region:us; tabular; simulation; radiotherapy; emt6-ro
+2026-12-08T21:06:20Z,noctivel-data/mexico-broker-network-c-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:06:31Z,laion/LongDiarBench-30m-Expressive,laion,0,0,task_categories:automatic-speech-recognition; task_categories:audio-classification; language:en; language:de; license:cc-by-4.0; size_categories:n<1K; region:us; speaker-diarization; speaker-verifica…
+2026-12-08T21:06:47Z,Stasidze/lang-obs-v78,Stasidze,0,0,task_categories:text-generation; language:ru; license:mit; size_categories:n<1K; modality:text; region:us; diary; philosophy; ai-consciousness; singularity; personal-notes; russian; text; ai-alignmen…
+2026-12-08T21:07:14Z,noctivel-data/mexico-broker-network-d-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:07:28Z,PureOne/Miraexa-II,PureOne,0,0,language:en; modality:tabular; region:us; tabular; synthetic; reproducibility; model-collapse; orbit-recovery; method-of-moments; spherical-harmonics
+2026-12-08T21:08:09Z,ASD12ED31231/Annoy-PyEdu-Rs,ASD12ED31231,0,0,region:us
+2026-12-08T21:08:09Z,noctivel-data/mexico-broker-network-e-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:08:09Z,liufe7848/Annoy-PyEdu-Rs,liufe7848,0,0,region:us
+2026-12-08T21:08:10Z,liufe7848/Annoy-PyEdu-Rs-Raw,liufe7848,0,0,region:us
+2026-12-08T21:08:10Z,ASD12ED31231/Annoy-PyEdu-Rs-Raw,ASD12ED31231,0,0,region:us
+2026-12-08T21:08:35Z,QSJMKDSFDS/Annoy-PyEdu-Rs,QSJMKDSFDS,0,0,region:us
+2026-12-08T21:08:36Z,QSJMKDSFDS/Annoy-PyEdu-Rs-Raw,QSJMKDSFDS,0,0,region:us
+2026-12-08T21:08:55Z,noctivel-data/mexico-broker-network-f-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:09:08Z,kokoclm99/d2026112707063977f9345a-36,kokoclm99,0,0,region:us
+2026-12-08T21:09:44Z,jonnynadeau/benchmark-errata,jonnynadeau,0,0,language:en; language:zh; language:ar; language:id; language:bg; language:vi; language:pt; license:cc-by-4.0; size_categories:1K<n<10K; region:us; benchmark; evaluation; data-quality; errata; mmlu
+2026-12-08T21:09:48Z,noctivel-data/mexico-broker-network-g-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:09:51Z,dfdfhhj7/Annoy-PyEdu-Rs,dfdfhhj7,0,0,region:us
+2026-12-08T21:09:52Z,dfdfhhj7/Annoy-PyEdu-Rs-Raw,dfdfhhj7,0,0,region:us
+2026-12-08T21:09:55Z,vnahata/waxal-text-audio-retrieval,vnahata,0,0,language:aka; language:ewe; language:ful; language:lug; language:mas; language:mlg; language:nyn; language:sna; language:sog; license:cc-by-sa-4.0; region:us; mteb
+2026-12-08T21:10:24Z,Liya19971/roommie-pieces,Liya19971,0,0,region:us
+2026-12-08T21:10:27Z,sdfaffaf556/Annoy-PyEdu-Rs,sdfaffaf556,0,0,region:us
+2026-12-08T21:10:28Z,sdfaffaf556/Annoy-PyEdu-Rs-Raw,sdfaffaf556,0,0,region:us
+2026-12-08T21:10:30Z,noctivel-data/mexico-luxury-property-site-h-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:11:13Z,noctivel-data/mexico-luxury-property-network-i-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:11:56Z,noctivel-data/mexico-luxury-property-network-j-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:12:41Z,noctivel-data/mexico-real-estate-portal-a-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:13:26Z,noctivel-data/mexico-fragrance-prices-15-stores-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:tabular; region:us; retail; e-commerce; prices; mexico; tabular
+2026-12-08T21:14:11Z,noctivel-data/mexico-real-estate-portal-b-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:1K<n<10K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:14:16Z,rbtrprjkt/tape_cut_19comp_20261208_144553,rbtrprjkt,0,0,region:us
+2026-12-08T21:14:59Z,noctivel-data/mexico-real-estate-portal-c-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:15:52Z,aramiskessler/meddroid-v9-v6-hallmark-distilled,aramiskessler,0,0,license:mit; region:us
+2026-12-08T21:17:36Z,noctivel-data/mexico-real-estate-portal-d-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; housing; geospatial; tabular
+2026-12-08T21:18:12Z,JrLuimira/test_lego_cube_20261208_161026,JrLuimira,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; robotics; lerobot; LeLab
+2026-12-08T21:19:05Z,DevGwardo/halo-cfbench-gptoss-dataset,DevGwardo,0,0,region:us; halo; gpt-oss; codeforces; sft; whitecircle
+2026-12-08T21:19:23Z,ihbkaiser/ls-data-relay,ihbkaiser,0,0,license:mit; region:us
+2026-12-08T21:19:40Z,kkkkkacie/stage2-agent-reliability,kkkkkacie,0,0,language:en; language:zh; license:cc-by-4.0; region:us; synthetic; agent-evaluation
+2026-12-08T21:20:23Z,noctivel-data/mexico-foreclosure-labelled-listings-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:geospatial; modality:tabular; region:us; real-estate; mexico; foreclosure; geospatial; tabular
+2026-12-08T21:21:09Z,noctivel-data/mexico-government-housing-offer-registry-sample,noctivel-data,0,0,language:es; language:en; license:other; size_categories:n<1K; modality:tabular; region:us; real-estate; mexico; housing; government; tabular
