@@ -1,0 +1,105 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-08T18:19:44Z,Terexitarius2/halo-eval-artifacts,Terexitarius2,0,0,region:us
+2026-12-08T18:19:52Z,so101-team/pick_place_basic_v12_clean_160,so101-team,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-08T18:22:15Z,so101-team/pick_place_basic_v13_clean_160,so101-team,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-08T18:22:55Z,mohammedtj/maliki-risala,mohammedtj,0,0,language:en; language:ar; license:other; region:us; fiqh; maliki; islamic-law; risala; ibn-abi-zayd; arabic; english
+2026-12-08T18:22:58Z,mohammedtj/maliki-khalil,mohammedtj,0,0,language:ar; license:cc-by-nc-sa-4.0; region:us; fiqh; maliki; islamic-law; khalil; mukhtasar; arabic
+2026-12-08T18:23:01Z,mohammedtj/maliki-fawakih,mohammedtj,0,0,language:ar; license:cc-by-nc-sa-4.0; region:us; fiqh; maliki; islamic-law; nafrawi; fawakih-dawani; risala; arabic
+2026-12-08T18:26:38Z,so101-team/pick_place_basic_v14_clean_160,so101-team,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-08T18:26:52Z,so101-team/pick_place_basic_v15_clean_160,so101-team,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-08T18:27:03Z,moosemandada/bl-gated-parquet-test,moosemandada,0,0,size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T18:27:48Z,dougalldeepmind/2026-12-08-da-nosys-synth,dougalldeepmind,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; training-data; kind:synth; pipeline:da-nosys; constitution:clau…
+2026-12-08T18:30:16Z,SMVaddadi/massbank,SMVaddadi,0,0,license:other; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; chemistry; mass-spectromet…
+2026-12-08T18:30:23Z,SMVaddadi/massbank-restricted,SMVaddadi,0,0,license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; chemistry; mass-spectrome…
+2026-12-08T18:30:44Z,DASCZX123DSA/Annoy-PyEdu-Rs,DASCZX123DSA,0,0,region:us
+2026-12-08T18:30:57Z,dougalldeepmind/2026-12-08-da-nosys-15-mix,dougalldeepmind,0,0,region:us
+2026-12-08T18:31:00Z,azkabanid/memoriesmyuncle,azkabanid,0,0,region:us
+2026-12-08T18:31:12Z,SMVaddadi/rgd1-chno,SMVaddadi,0,0,license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; chemistry; reactions;…
+2026-12-08T18:31:14Z,DASCZX123DSA/Annoy-PyEdu-Rs-Raw,DASCZX123DSA,0,0,region:us
+2026-12-08T18:31:42Z,AutoRLBench/armnet_c27b-dsrl-c03-night_train_654,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-08T18:31:42Z,SMVaddadi/geom,SMVaddadi,0,0,license:cc0-1.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; modality:3d; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; chemistry; mol…
+2026-12-08T18:31:49Z,ascxzSAD1DSA/Annoy-PyEdu-Rs,ascxzSAD1DSA,0,0,region:us
+2026-12-08T18:31:50Z,ascxzSAD1DSA/Annoy-PyEdu-Rs-Raw,ascxzSAD1DSA,0,0,region:us
+2026-12-08T18:32:12Z,dsad1dsa21/Annoy-PyEdu-Rs,dsad1dsa21,0,0,region:us
+2026-12-08T18:32:12Z,dsad1dsa21/Annoy-PyEdu-Rs-Raw,dsad1dsa21,0,0,region:us
+2026-12-08T18:32:32Z,SMVaddadi/gnps-library,SMVaddadi,0,0,license:cc0-1.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; chemistry; mass-spectromet…
+2026-12-08T18:33:01Z,SMVaddadi/gnps-library-restricted,SMVaddadi,0,0,license:other; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; chemistry; mass-spectromet…
+2026-12-08T18:33:45Z,patrickamadeus/srr-alfworld-train-s1,patrickamadeus,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T18:34:33Z,liam-huggingface/record-test_20261208_193308,liam-huggingface,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-08T18:34:34Z,tailot/lingologos-life,tailot,0,0,language:it; language:en; language:fr; language:es; language:de; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us;…
+2026-12-08T18:34:46Z,Abdulahi4real/hyperagents-repro-datasets,Abdulahi4real,0,0,region:us
+2026-12-08T18:35:15Z,arvedo/librememo-v2-training-data,arvedo,0,0,task_categories:text-generation; multilinguality:multilingual; language:en; language:de; language:zh; language:fr; language:es; language:it; language:pt; language:nl; language:pl; language:ja; langua…
+2026-12-08T18:36:54Z,Manprot/MPBench0-1226-Prerelease,Manprot,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:po…
+2026-12-08T18:37:32Z,chhatramani/romanized-nepali-sft-dataset,chhatramani,0,0,task_categories:text-generation; task_categories:translation; task_categories:question-answering; annotations_creators:machine-generated; language_creators:machine-generated; language:ne; license:cc-…
+2026-12-08T18:38:34Z,SAD12D/Annoy-PyEdu-Rs,SAD12D,0,0,region:us
+2026-12-08T18:38:35Z,SAD12D/Annoy-PyEdu-Rs-Raw,SAD12D,0,0,region:us
+2026-12-08T18:38:56Z,xzwj-1699/gps-colsmol-500m-vidore,xzwj-1699,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T18:39:33Z,afadfaq/Annoy-PyEdu-Rs,afadfaq,0,0,region:us
+2026-12-08T18:39:34Z,afadfaq/Annoy-PyEdu-Rs-Raw,afadfaq,0,0,region:us
+2026-12-08T18:39:54Z,dougalldeepmind/2026-12-08-swebench-cpu-readiness-64808188,dougalldeepmind,0,0,region:us; infrastructure-check; swebench-lite
+2026-12-08T18:41:24Z,gemni16/fieldpack-v1,gemni16,0,0,license:other; modality:video; region:us; robotics; video
+2026-12-08T18:45:06Z,otmanheddouch/gsm8k-with-extracted-answers,otmanheddouch,0,0,size_categories:1K<n<10K; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-08T18:45:38Z,HiveBoard/TOHOKU_DATA,HiveBoard,0,0,license:cc-by-4.0; region:us
+2026-12-08T18:48:07Z,liam-huggingface/record-test_20261208_194644,liam-huggingface,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-08T18:49:32Z,kokoclm99/d2026112707063977f9345a-34,kokoclm99,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-08T18:49:32Z,AI-Tech-AR/ARTLAS-OS,AI-Tech-AR,0,0,language:es; language:en; license:other; size_categories:n<1K; region:us; operating-system; iso; raspberry-pi; debian; llm; ai-orchestration; artlas
+2026-12-08T18:51:33Z,reactive-labs/lean-formalization,reactive-labs,0,1,task_categories:reinforcement-learning; task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; a…
+2026-12-08T18:52:32Z,SAIXAI/RAC-Net,SAIXAI,0,0,license:apache-2.0; region:us
+2026-12-08T18:53:47Z,petrom/neurips26-falsification-cite-2605.05873,petrom,0,0,arxiv:2605.05873; region:us; reproducibility; falsification; neurips-2026; anytime-valid-inference; e-values; llm-self-consistency
+2026-12-08T18:54:11Z,Basic-AI/Basic-Instruct,Basic-AI,0,28,task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:pola…
+2026-12-08T18:54:54Z,thetruenick1/casa-render,thetruenick1,0,0,region:us
+2026-12-08T18:56:41Z,chunbae27/pick-cube-rainbow,chunbae27,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-08T18:57:53Z,bmbmbmm-114514/magical-girl-celesphonia,bmbmbmm-114514,0,0,region:us; not-for-all-audiences; sillytavern; character-card; assets
+2026-12-08T18:58:04Z,benzoin16/jee-main-math-reasoning-sft,benzoin16,0,0,region:us
+2026-12-08T18:58:25Z,Pratyush7340/drone-bird-detection-dataset,Pratyush7340,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-08T18:58:28Z,rozvod-poradna/rozvody-v-cislech,rozvod-poradna,0,0,language:cs; language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; statistics; divorce; family; child-support; czech; tabular
+2026-12-08T18:59:36Z,abdelrahmanmagdii/cellannotator-halo-data,abdelrahmanmagdii,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; white-circle-halo-competition; halo; single-cell; cell-type-annotation; cell-ontology; tool-use
+2026-12-08T19:00:39Z,Manprot/MP-Harness-Shared,Manprot,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; conversational; tool-use; agents; code; sft
+2026-12-08T19:01:54Z,boinisaitej/auditguard-adapt-data,boinisaitej,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; region:us; compliance; dpdp-act; pii-redaction; synthetic; adaption
+2026-12-08T19:02:10Z,AIArch242/novicius-trajectories,AIArch242,0,0,region:us
+2026-12-08T19:02:28Z,AutoRLBench/armnet_c27b-dsrl-c01-night_train_700,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-08T19:03:04Z,AAyano/RoboTwin2.0-aloha-agilex-clean50-processed,AAyano,0,0,task_categories:robotics; license:mit; size_categories:1K<n<10K; arxiv:2506.18088; region:us; robotics; manipulation; bimanual; robotwin; aloha; imitation-learning
+2026-12-08T19:03:05Z,SMVaddadi/rgd1-reaction-features,SMVaddadi,0,0,license:gpl-3.0; size_categories:100K<n<1M; region:us; chemistry; reactions; rgd1; reaction-network
+2026-12-08T19:03:32Z,Tamajeq1286/tamajaq-arabic-lexicon,Tamajeq1286,0,0,license:cc0-1.0; region:us
+2026-12-08T19:03:34Z,SMVaddadi/h2-oh-kinetics-rababah2025,SMVaddadi,0,0,license:cc-by-4.0; size_categories:n<1K; region:us; chemistry; kinetics; arrhenius; uncertainty
+2026-12-08T19:03:42Z,SMVaddadi/geoschem-fullchem-kpp,SMVaddadi,0,0,license:mit; size_categories:n<1K; region:us; chemistry; kinetics; atmospheric-chemistry; mechanism
+2026-12-08T19:04:20Z,SMVaddadi/chemked-database,SMVaddadi,0,0,license:cc-by-4.0; size_categories:10K<n<100K; region:us; chemistry; combustion; ignition-delay; kinetics-validation
+2026-12-08T19:04:29Z,SMVaddadi/aho-asymmetric-hydrogenation,SMVaddadi,0,0,license:mit; size_categories:10K<n<100K; region:us; chemistry; selectivity; enantioselectivity; catalysis; yield
+2026-12-08T19:04:37Z,SMVaddadi/edbo-hte,SMVaddadi,0,0,license:mit; size_categories:1K<n<10K; region:us; chemistry; yield; hte; bayesian-optimization
+2026-12-08T19:04:49Z,SMVaddadi/lsfml-borylation,SMVaddadi,0,0,license:mit; size_categories:1K<n<10K; region:us; chemistry; yield; regioselectivity; hte; late-stage-functionalization
+2026-12-08T19:05:30Z,SMVaddadi/dlkcat-kcat,SMVaddadi,0,0,license:gpl-3.0; size_categories:10K<n<100K; region:us; chemistry; biology; enzyme-kinetics; kcat
+2026-12-08T19:05:37Z,SMVaddadi/bondnet-bdncm,SMVaddadi,0,0,license:cc-by-4.0; size_categories:10K<n<100K; region:us; chemistry; bond-dissociation-energy; radicals; charged-molecules; lithium
+2026-12-08T19:05:47Z,SMVaddadi/creck-s,SMVaddadi,0,0,license:cc-by-4.0; size_categories:1K<n<10K; region:us; chemistry; kinetics; combustion; mechanism; cantera; nox; sulfur
+2026-12-08T19:06:08Z,abdelrahmanmagdii/cellannotator-halo-trajectories,abdelrahmanmagdii,0,0,license:cc-by-4.0; region:us; white-circle-halo-competition; halo; agent-trajectories
+2026-12-08T19:07:21Z,dougalldeepmind/2026-12-08-swebench-qwen36-0-plain-lite-v5-attempt1-aborted,dougalldeepmind,0,0,region:us; eval-run; eval:swebench_mini; model:qwen36_0_plain; mode:think; swebench-lite
+2026-12-08T19:07:29Z,MRcoder0/Vulnix_all_data,MRcoder0,0,0,region:us
+2026-12-08T19:07:50Z,Urdatorn/metron,Urdatorn,0,0,language:grc; license:cc-by-4.0; size_categories:10K<n<100K; region:us; ancient-greek; metre; prosody; syllabification; scansion
+2026-12-08T19:07:56Z,Strawberry-Group/three-rs-in-strawberry,Strawberry-Group,0,1,license:openrail; region:us
+2026-12-08T19:08:19Z,Parzival518/halo-opt-mistral-trajectories,Parzival518,0,0,license:apache-2.0; region:us; white-circle-halo-competition
+2026-12-08T19:09:27Z,Doffe/DawDun-4B-v1.2-Decision-Index,Doffe,0,0,region:us; evaluation-results; decision-index; multimodal
+2026-12-08T19:10:30Z,vpsgrade/vps-prices,vpsgrade,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; vps; cloud-pricing; hosting; price-history; open-data; tabular
+2026-12-08T19:10:30Z,SMVaddadi/radlogk-ai,SMVaddadi,0,0,license:cc-by-4.0; size_categories:10K<n<100K; region:us; chemistry; kinetics; aqueous; advanced-oxidation; rate-constants
+2026-12-08T19:10:40Z,SMVaddadi/alfabet-bde-db,SMVaddadi,0,0,license:mit; size_categories:100K<n<1M; region:us; chemistry; bond-dissociation-energy; radicals; thermochemistry
+2026-12-08T19:10:52Z,rndaom/Deadlock-SB-Tiny,rndaom,0,0,region:us
+2026-12-08T19:10:58Z,cometadata/multilingual-ojs-citation-parsing-eval,cometadata,0,0,task_categories:text-generation; task_categories:token-classification; language:en; language:es; language:pt; language:id; language:ru; language:ar; language:zh; language:pl; language:uk; language:uz…
+2026-12-08T19:11:03Z,SMVaddadi/rmg-database,SMVaddadi,0,0,license:other; size_categories:10K<n<100K; region:us; chemistry; kinetics; thermochemistry; rmg; arrhenius
+2026-12-08T19:11:27Z,Chidera123/cs498-track2-results,Chidera123,0,0,region:us
+2026-12-08T19:12:33Z,SMVaddadi/tcit,SMVaddadi,0,0,license:other; size_categories:10K<n<100K; region:us; chemistry; thermochemistry; enthalpy-of-formation; group-additivity
+2026-12-08T19:12:53Z,SAD12XCZC/Annoy-PyEdu-Rs,SAD12XCZC,0,0,region:us
+2026-12-08T19:12:54Z,SAD12XCZC/Annoy-PyEdu-Rs-Raw,SAD12XCZC,0,0,region:us
+2026-12-08T19:13:30Z,SMVaddadi/bde-db2,SMVaddadi,0,0,license:other; size_categories:100K<n<1M; region:us; chemistry; bond-dissociation-energy; radicals; thermochemistry
+2026-12-08T19:13:51Z,SMVaddadi/heid-reactiondatabase,SMVaddadi,0,0,license:other; size_categories:100K<n<1M; region:us; chemistry; reactions; barrier-heights; reaction-enthalpy; rate-constants; chemprop; condensed-graph-of-reaction
+2026-12-08T19:14:15Z,Syaru11/falcon180-audio-tmp,Syaru11,0,0,region:us
+2026-12-08T19:15:42Z,Kaqib/AA-LCR,Kaqib,0,0,license:apache-2.0; region:us
+2026-12-08T19:16:07Z,sailabs/sai-incident-index-traces,sailabs,0,0,language:en; license:other; size_categories:1K<n<10K; region:us; ai-safety; incidents; evaluation; agents; not-for-all-audiences
+2026-12-08T19:16:12Z,theshivax/popular-hook,theshivax,0,0,size_categories:10K<n<100K; region:us; music; midi; emotion
+2026-12-08T19:16:54Z,RoosterCogburn77/ft-meta-grpo,RoosterCogburn77,0,0,language:en; license:cc-by-sa-4.0; arxiv:2305.03111; arxiv:1809.08887; region:us; text-to-sql; white-circle-halo-competition; halo; offline-grpo
+2026-12-08T19:17:13Z,AutoRLBench/armnet_c27b-dsrl-c03-night_train_700,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-08T19:17:17Z,sailabs/sai-incident-index,sailabs,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; ai-safety; incidents; evaluation; agents; not-for-all-audiences
+2026-12-08T19:17:28Z,ibraman/arabic-business-ai-agents-workflows-2026,ibraman,0,0,task_categories:text-generation; task_categories:question-answering; language:ar; language:en; license:mit; size_categories:n<1K; region:us; arabic; ai-agents; n8n; mcp; rag; gulf-arabic; python; lea…
+2026-12-08T19:18:02Z,cashforcarssydney/Cash-for-Cars-Sydney-Data,cashforcarssydney,0,0,license:cc-by-4.0; region:us
+2026-12-08T19:18:59Z,dronefreak/ICAERUS-Livestock-Drone-Detection,dronefreak,0,0,region:us
+2026-12-08T19:19:14Z,SMVaddadi/nrel-radical-db,SMVaddadi,0,0,license:cc0-1.0; license:cc-by-4.0; size_categories:100K<n<1M; region:us; chemistry; radicals; thermochemistry; spin-density; redox-potential; dft
+2026-12-08T19:21:00Z,arrg-unam/meds_recognition_omx_tag,arrg-unam,0,0,region:us
+2026-12-08T19:21:48Z,avaliev/sgcn-ring-repro,avaliev,0,0,region:us
+2026-12-08T19:22:18Z,the-mitre-corporation/BUSTA-BB-Execution,the-mitre-corporation,0,0,language:en; license:other; size_categories:10K<n<100K; region:us; reverse-engineering; binary-analysis; x86-64; basic-block; program-reasoning
