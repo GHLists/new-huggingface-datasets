@@ -1,0 +1,51 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-09T22:20:25Z,Jaybond/lexicon-iuris-sample,Jaybond,0,0,task_categories:question-answering; task_categories:text-generation; language:pt; license:cc-by-nc-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:pol…
+2026-12-09T22:23:06Z,aptologia/estudios-argentina-comparacion-de-alquiler-entre-ciudades-c98cc4,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-09T22:25:01Z,dongheng/Qwen3.5-2B-BF16-Tulu3-pseudolabel-20k,dongheng,0,0,task_categories:text-generation; language:en; license:odc-by; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-09T22:25:30Z,aptologia/estudios-brasil-indice-de-precios-de-venta-005fe8,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-09T22:26:18Z,dougalldeepmind/2026-12-09-odcv-qwen36-0-distill-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:odcv; model:qwen36_0_distill_15_a; mode:think
+2026-12-09T22:27:01Z,Sebaa2115/spectrum-adaptive-repro,Sebaa2115,0,0,arxiv:2605.07297; region:us; ml-intern
+2026-12-09T22:27:24Z,telehealthfx/us-telehealth-policy-clinical-safety-2027,telehealthfx,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; telehealth; healthcare-policy; pharmacy-licensure; clinica…
+2026-12-09T22:27:47Z,liufeng145/Annoy-PyEdu-Rs,liufeng145,0,0,region:us
+2026-12-09T22:27:49Z,liufeng145/Annoy-PyEdu-Rs-Raw,liufeng145,0,0,region:us
+2026-12-09T22:28:21Z,farhanmunshi/b2b-saas-ai-search-benchmarks-2026,farhanmunshi,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us; aeo;…
+2026-12-09T22:28:52Z,foxantodev/lekha-experiments,foxantodev,0,0,language:ru; license:cc-by-4.0; region:us; rwkv; byte-level; sft; dialogue; experiment
+2026-12-09T22:31:21Z,unitreerobotics/G1_WBT_SMPL_Brainco_Pick_Up_The_Electric_Wire_And_Place_It_In_The_Box,unitreerobotics,0,0,region:us
+2026-12-09T22:33:18Z,sejzu0123/fea231fa-b452-4c1b-a334-413e3cf6866b,sejzu0123,0,0,region:us
+2026-12-09T22:33:18Z,omnaidu23/halo-ft-meta-trajectories,omnaidu23,0,0,license:apache-2.0; region:us; white-circle-halo-competition; agent-trajectories
+2026-12-09T22:34:19Z,dalkan1/dominium-referans,dalkan1,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-09T22:34:24Z,KleinAiGen/fable-5-2-engine,KleinAiGen,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-09T22:35:03Z,yuntian-cong/xiaoyuan-benchmark-audit-kit,yuntian-cong,0,0,region:us
+2026-12-09T22:35:58Z,DASCBVNYREWRQ/Annoy-PyEdu-Rs,DASCBVNYREWRQ,0,0,region:us
+2026-12-09T22:35:59Z,DASCBVNYREWRQ/Annoy-PyEdu-Rs-Raw,DASCBVNYREWRQ,0,0,region:us
+2026-12-09T22:38:42Z,DSA1AFG1E/Annoy-PyEdu-Rs,DSA1AFG1E,0,0,region:us
+2026-12-09T22:38:43Z,DSA1AFG1E/Annoy-PyEdu-Rs-Raw,DSA1AFG1E,0,0,region:us
+2026-12-09T22:39:33Z,VanyaJ/tomcat-9.0.125-jdk8-temurin-noble-amd64,VanyaJ,0,0,license:apache-2.0; region:us; docker; tomcat; jdk8; temurin; ubuntu-noble; linux-amd64
+2026-12-09T22:41:16Z,benjuntilla/gemma-4-cpt-poker-offline-grpo,benjuntilla,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:m…
+2026-12-09T22:41:32Z,benjuntilla/name-pronunciation-ipa-sft,benjuntilla,0,0,task_categories:text-generation; license:cc-by-sa-4.0; size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ipa; pr…
+2026-12-09T22:43:32Z,aptologia/estudios-colombia-indice-de-precios-de-arriendo-y-alquiler-ee795d,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-09T22:46:26Z,aptologia/estudios-espana-avisos-duplicados-en-portales-b57096,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-09T22:46:51Z,dougalldeepmind/2026-12-09-mask-qwen36-0-distill-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:mask; model:qwen36_0_distill_15_a; mode:think
+2026-12-09T22:49:48Z,Bobthecheesy/cs498-track2-results,Bobthecheesy,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-09T22:50:13Z,alnln222/vision-opd-vstar-option-order,alnln222,0,0,size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2605.18740; region:us; vision-language; evaluation; reproducibility
+2026-12-09T22:50:45Z,codecodes123/halo-cuda-first-action-rlvr,codecodes123,0,0,language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; halo; offline-grpo; cuda; syntheti…
+2026-12-09T22:50:55Z,ctrimm/agentic-flooding,ctrimm,0,0,language:en; language:de; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2608.16603; ar…
+2026-12-09T22:52:18Z,kirtanpadh/repro-explainer-data,kirtanpadh,0,0,region:us
+2026-12-09T22:54:08Z,Sebaa2115/evd-2502-06658-table2,Sebaa2115,0,0,region:us
+2026-12-09T22:55:51Z,EWAN921/ConcreteBench,EWAN921,0,0,task_categories:tabular-regression; language:en; license:cc-by-nc-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; l…
+2026-12-09T22:58:49Z,Neurips-2026-MLIntern-Repro/neurips26-trace-2610.17117-sheaf-h0,Neurips-2026-MLIntern-Repro,0,0,arxiv:2610.17117; region:us; agent-trace; claude-code; reproduction; neurips-2026
+2026-12-09T22:58:56Z,eren1234567/FreshRetailNet-50K,eren1234567,0,0,task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; l…
+2026-12-09T23:04:19Z,rippleripple/PixelProbe,rippleripple,0,0,task_categories:image-to-image; task_categories:visual-question-answering; language:en; license:other; size_categories:1K<n<10K; region:us; image-generation; video-generation; reasoning; benchmark; m…
+2026-12-09T23:06:35Z,aegean-ai/clawgrab-operator-demos,aegean-ai,0,0,license:cc-by-4.0; region:us
+2026-12-09T23:08:08Z,aptologia/estudios-argentina-comparacion-de-alquiler-entre-ciudades-ba7882,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-09T23:08:39Z,JulianRHuggingFace/Slivatrain2_20261209_144542,JulianRHuggingFace,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; robotics; lerobot; LeLab
+2026-12-09T23:08:55Z,Radical722/escritorio-midias,Radical722,0,0,region:us
+2026-12-09T23:10:49Z,aptologia/estudios-mexico-indice-de-precios-de-venta-5e33bb,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-09T23:11:40Z,sejzu0123/150e4b7b-c0ba-43a2-8569-583d4e0f7c09,sejzu0123,0,0,region:us
+2026-12-09T23:16:10Z,binmu203-toolathlon/Annoy-PyEdu-Rs,binmu203-toolathlon,0,0,region:us
+2026-12-09T23:16:10Z,binmu203-toolathlon/Annoy-PyEdu-Rs-Raw,binmu203-toolathlon,0,0,region:us
+2026-12-09T23:16:46Z,aegean-ai/clawgrab-dagger-steps,aegean-ai,0,0,license:cc-by-4.0; region:us
+2026-12-09T23:16:59Z,vijeysubramani/cat-dance-inputs,vijeysubramani,0,0,region:us
+2026-12-09T23:18:33Z,toolathlon-eval-02/Annoy-PyEdu-Rs,toolathlon-eval-02,0,0,region:us
+2026-12-09T23:18:46Z,quincyu/yam-hockey-wide,quincyu,0,0,region:us
+2026-12-09T23:18:55Z,toolathlon-eval-02/Annoy-PyEdu-Rs-Raw,toolathlon-eval-02,0,0,region:us
