@@ -1,0 +1,72 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-09T17:23:34Z,unitreerobotics/G1_WBT_SMPL_Brainco_Move_The_Parts_To_Another_Shelf,unitreerobotics,0,1,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-09T17:26:21Z,levossadtchi/HTLM-B-Clean-evaluation,levossadtchi,0,0,region:us
+2026-12-09T17:31:07Z,espressocheese/delphyn-rag,espressocheese,0,0,language:en; license:other; size_categories:n<1K; region:us; rag; retrieval; flipper-one; linux; ham-radio; security
+2026-12-09T17:31:23Z,TideBreaker34/synthetic-solana-mev-standard-sample,TideBreaker34,0,0,region:us
+2026-12-09T17:31:54Z,unitreerobotics/G1_WBT_SMPL_Brainco_Open_Cabinet_Door_Pull_Down_Circuit_Breaker_Then_Close_It,unitreerobotics,0,1,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-09T17:32:09Z,TIJEXIDI/looped-lab-ckpts,TIJEXIDI,0,0,region:us
+2026-12-09T17:33:46Z,binhquoc/asc-easy-leakage,binhquoc,0,0,region:us
+2026-12-09T17:34:21Z,sfafasfa2324/Annoy-PyEdu-Rs,sfafasfa2324,0,0,region:us
+2026-12-09T17:34:22Z,SC13SD123SADAS/Annoy-PyEdu-Rs,SC13SD123SADAS,0,0,region:us
+2026-12-09T17:34:38Z,nasir421/basketball-analytics-cache,nasir421,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-09T17:34:51Z,sfafasfa2324/Annoy-PyEdu-Rs-Raw,sfafasfa2324,0,0,region:us
+2026-12-09T17:34:52Z,SC13SD123SADAS/Annoy-PyEdu-Rs-Raw,SC13SD123SADAS,0,0,region:us
+2026-12-09T17:35:44Z,Watheq/cc_audio_v1,Watheq,0,0,license:cc-by-nc-4.0; region:us
+2026-12-09T17:37:52Z,nagadheeraj/Kenya_Agri_queries,nagadheeraj,0,0,task_categories:question-answering; language:en; license:apache-2.0; size_categories:100K<n<1M; region:us; agriculture; farming; farmerq-a; farmer_queries
+2026-12-09T17:38:27Z,Crekix/tyt-multimodal-ensemble-train,Crekix,0,0,task_categories:visual-question-answering; task_categories:question-answering; language:tr; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:image; modality:text; library:datase…
+2026-12-09T17:39:30Z,InriaXagriscienceFM/apple_orchard_flowering_intensity_unlabeled,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:1K<n<10K; region:us; agml; agriculture; observation-level-organ
+2026-12-09T17:40:33Z,jennyota/pops4-business-news-knowledge,jennyota,0,0,task_categories:text-retrieval; task_categories:question-answering; task_categories:summarization; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datase…
+2026-12-09T17:42:25Z,unitreerobotics/G1_WBT_SMPL_Brainco_Operate_Washing_Machine,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-09T17:42:35Z,fanchangxuan/roboaide-backup,fanchangxuan,0,0,license:other; region:us; robotics; simulation; mujoco; backup
+2026-12-09T17:42:48Z,v391ai/d202611270706228a34ea93-42,v391ai,0,0,region:us
+2026-12-09T17:43:06Z,Lukem60/contour-data,Lukem60,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-09T17:44:12Z,unitreerobotics/G1_WBT_SMPL_Brainco_Organize_Washtable,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-09T17:44:40Z,sejzu0123/a5d6ac72-81e2-445f-8656-5f5c376604fa,sejzu0123,0,0,region:us
+2026-12-09T17:46:17Z,unitreerobotics/G1_WBT_SMPL_Brainco_Pack_Water_Bottle_Into_Delivery_Box,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-09T17:47:27Z,HIT-Robotics/ur5e_Laura_remove_bricks_20261209,HIT-Robotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-09T17:47:52Z,astriaai/babylm-astria,astriaai,0,0,task_categories:text-generation; task_categories:text-classification; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:pola…
+2026-12-09T17:48:02Z,TideBreaker34/synthetic-solana-mempool-mixed-sample,TideBreaker34,0,0,license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; solana; simulation; mev
+2026-12-09T17:48:21Z,TideBreaker34/synthetic-solana-mev-flash-crash-sample,TideBreaker34,0,0,region:us
+2026-12-09T17:49:59Z,gudda19/ats-4lang-tokenized,gudda19,0,0,region:us
+2026-12-09T17:50:07Z,nerun/ptbr-imatrix-calibration,nerun,0,0,task_categories:text-generation; language:pt; license:cc-by-sa-4.0; size_categories:n<1K; region:us; imatrix; llama.cpp; gguf; quantization; calibration; brazilian-portuguese
+2026-12-09T17:50:17Z,JobertKing/smile-st2-corpus,JobertKing,0,0,license:cc-by-4.0; region:us
+2026-12-09T17:50:31Z,itslenoid/computational-chemistry,itslenoid,0,0,task_categories:feature-extraction; task_categories:text-classification; task_categories:question-answering; task_categories:text-generation; task_ids:semantic-similarity-scoring; task_ids:document-r…
+2026-12-09T17:50:35Z,noguchis/Qwen4-35B-A3B-draft-vocab,noguchis,0,0,license:apache-2.0; size_categories:10K<n<100K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; llama.cpp; speculative-decoding; qwen4
+2026-12-09T17:51:16Z,CaleraLabs/lexsec-bench,CaleraLabs,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; librar…
+2026-12-09T17:51:36Z,TideBreaker34/synthetic-solana-mev-congestion-sample,TideBreaker34,0,0,region:us
+2026-12-09T17:51:38Z,TideBreaker34/synthetic-solana-mev-short-squeeze-sample,TideBreaker34,0,0,region:us
+2026-12-09T17:51:42Z,DexterChan/CATCH,DexterChan,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2510.25726; reg…
+2026-12-09T17:51:54Z,thaki-AI/daily-paper-2026-12-10-night-ledger-maintenance-budget,thaki-AI,0,0,language:en; license:cc-by-4.0; region:us; overnight-token-budget-allocation; harness-self-maintenance; marginal-return-frontier; self-evolving-agent-harness; bm25-routing; cost-quality-frontier; ski…
+2026-12-09T17:52:08Z,GEtrich12/nba-closing-lines-ats-2025-26,GEtrich12,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; li…
+2026-12-09T17:53:33Z,Sergeymikhalap/tmp-video-input,Sergeymikhalap,0,0,region:us
+2026-12-09T17:53:50Z,dougalldeepmind/2026-12-09-eval-awareness-steering-toward-eval-and-control,dougalldeepmind,0,0,region:us
+2026-12-09T17:54:04Z,sriharsha150/roman-carina-full-fov-18det-v41,sriharsha150,0,0,task_categories:tabular-classification; task_categories:other; license:cc0-1.0; size_categories:100K<n<1M; region:us; astronomy; astrophysics; nasa; roman-space-telescope; carina-nebula; photometry;…
+2026-12-09T17:55:01Z,anfried/ship-gallery-models,anfried,0,0,region:us
+2026-12-09T17:55:14Z,unitreerobotics/G1_WBT_SMPL_Brainco_Parcel_CrossRegion_Sorting,unitreerobotics,0,1,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-09T17:55:24Z,liberoaphpollo/sn85-dub-train-es-cmltts,liberoaphpollo,0,0,task_categories:text-to-speech; task_categories:automatic-speech-recognition; language:es; license:cc-by-4.0; size_categories:100K<n<1M; library:webdataset; arxiv:2306.10097; region:us; speech; tts;…
+2026-12-09T17:55:36Z,InriaXagriscienceFM/agrowinterleaf_bd_classification,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:1K<n<10K; region:us; agml; agriculture; observation-level-plant
+2026-12-09T17:55:44Z,Gggghy888uhgg/Ejjejw,Gggghy888uhgg,0,0,region:us
+2026-12-09T17:58:02Z,filesmuggler/so101_vials_single,filesmuggler,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-09T17:58:51Z,azorematter/fanuc_dice_eval_waypoint_probe_plate1,azorematter,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; fanuc; crx-5ia; pick-and-place; dice; evaluation; groot
+2026-12-09T17:59:25Z,nanneparmar/indian-credit-card-reward-caps-exclusions-2026,nanneparmar,0,1,task_categories:tabular-classification; language:en; license:cc-by-4.0; region:us; finance; fintech; banking; india; credit-cards
+2026-12-09T18:00:50Z,Ralmashni129/daleelko-data,Ralmashni129,0,0,region:us
+2026-12-09T18:01:46Z,dvrkDesktop/MedLaBotX_PegTransfer_vol1,dvrkDesktop,0,0,region:us
+2026-12-09T18:02:53Z,unitreerobotics/G1_WBT_SMPL_Brainco_Pick_Cushion_From_Big_Sofa_Put_Book_On_Table,unitreerobotics,0,1,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-09T18:03:32Z,Neurips-2026-MLIntern-Repro/neurips26-repro-2510.21954-trace,Neurips-2026-MLIntern-Repro,0,0,region:us; neurips-2026; reproduction
+2026-12-09T18:05:13Z,SieloRobotics/rollout_dit_machine_tending_II_hil_04_20261209_130121,SieloRobotics,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-09T18:05:47Z,quangnm/aitc481-v3-benchmarks,quangnm,0,0,region:us
+2026-12-09T18:06:28Z,escapebirdy/franka_peg_cam012_baseframe,escapebirdy,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-09T18:07:20Z,lexquire/reachfirst-data,lexquire,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; ai-governance; datasheet; datasheets-for-datasets; public-sector; outreach; fairness
+2026-12-09T18:07:32Z,live2sport/global_sports_matches_2026,live2sport,0,1,task_categories:tabular-classification; task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:100K<n<1M; modality:tabular; region:us; sports; soccer; basketball; te…
+2026-12-09T18:07:42Z,liberoaphpollo/sn85-dub-train-zh-aishell1,liberoaphpollo,0,0,task_categories:text-to-speech; task_categories:automatic-speech-recognition; language:zh; license:apache-2.0; size_categories:100K<n<1M; library:webdataset; arxiv:1709.05522; region:us; speech; tts;…
+2026-12-09T18:07:43Z,kokoclm99/d2026112707063977f9345a-44,kokoclm99,0,0,region:us
+2026-12-09T18:08:29Z,Adelsaleh509/Adelsaleh609,Adelsaleh509,0,0,region:us
+2026-12-09T18:08:41Z,luna8/moe482-distill-traces,luna8,0,0,region:us
+2026-12-09T18:12:57Z,unitreerobotics/G1_WBT_SMPL_Brainco_Pick_Cushion_From_Small_Sofa_Dump_Table_Trash,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-09T18:13:23Z,SaiPavankumar22/qutcc-poisson-claim-reproduction-trace,SaiPavankumar22,0,0,region:us
+2026-12-09T18:13:41Z,Bradley-Brewington/otherhand-cube-rotation,Bradley-Brewington,0,0,task_categories:robotics; license:mit; region:us; LeRobot; dexterous-hand; in-hand-manipulation
+2026-12-09T18:16:22Z,bcapelle05/soft-object-into-bowl,bcapelle05,0,0,region:us
+2026-12-09T18:16:32Z,IAmGodIAm/recon20-api-breaking-change-sft,IAmGodIAm,0,0,region:us
+2026-12-09T18:16:40Z,rbtrprjkt/16mmbar_remove-recovery_20261209_115025,rbtrprjkt,0,0,region:us
+2026-12-09T18:16:45Z,PureOne/Saevaelix-III,PureOne,0,0,language:en; size_categories:n<1K; modality:tabular; region:us; scientific-reproducibility; inverse-problems; tomography; fourier-analysis; method-of-moments; orbit-recovery; synthetic; tabular
+2026-12-09T18:17:55Z,unitreerobotics/G1_WBT_SMPL_Brainco_Pick_Scattered_Produce_From_Sink_Into_Basket,unitreerobotics,0,0,region:us
