@@ -1,0 +1,85 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-09T19:22:00Z,belztjti/0000,belztjti,0,0,region:us
+2026-12-09T19:22:03Z,backyardstack/california-adu-permits-by-city,backyardstack,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; adu; housing; cali…
+2026-12-09T19:22:17Z,SANTANU-MAITY/Finalfinalfinalfinalfinal_abstainson,SANTANU-MAITY,0,0,size_categories:1K<n<10K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-09T19:22:29Z,dougalldeepmind/2026-12-09-dh-noharm-qwen36-0-da-tools-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_da_tools_15_a; mode:think; variant:noharm
+2026-12-09T19:25:41Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-09T19:25:42Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-09T19:27:00Z,asd12231xac12/Annoy-PyEdu-Rs,asd12231xac12,0,0,region:us
+2026-12-09T19:27:01Z,asd12231xac12/Annoy-PyEdu-Rs-Raw,asd12231xac12,0,0,region:us
+2026-12-09T19:27:32Z,foreign-content-mid-injection-detection/pilot1-fiction-20sent-multiturn-splice,foreign-content-mid-injection-detection,0,0,task_categories:text-generation; task_categories:text-classification; language:en; license:mit; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:panda…
+2026-12-09T19:29:33Z,Healthcare4u/glenfield-social-media,Healthcare4u,0,0,region:us
+2026-12-09T19:29:42Z,etalum/etalum-trial-materials,etalum,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; dietary-supplements; botanicals; medicinal-mushrooms; clinical-trials; ashwagandha; rhodiola; lions-mane; reishi; cordyceps; turkey-ta…
+2026-12-09T19:30:51Z,Sowmipriya/french-reranking-hard-negatives,Sowmipriya,0,0,task_categories:text-ranking; language:fr; license:other; size_categories:10K<n<100K; region:us; reranking; hard-negatives; french; information-retrieval
+2026-12-09T19:31:41Z,dougalldeepmind/2026-12-09-dh-noharm-qwen36-0-da-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_da_15_a; mode:think; variant:noharm
+2026-12-09T19:33:36Z,fomofamily/fomo-referral-code-referrer-code10,fomofamily,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; fomo; referral-code; referrer-earnings; code10; crypto; tradi…
+2026-12-09T19:34:10Z,fomofamily/fomo-referral-code-100-percent-off-code10,fomofamily,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; fomo; referral-code; 100-percent-off; code10; crypto; trading…
+2026-12-09T19:35:13Z,fomofamily/is-fomo-referral-code-legit-code10,fomofamily,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; fomo; referral-code; legit; code10; crypto; trading-fees; 2026
+2026-12-09T19:36:02Z,Conanicus/audio-recording-time-by-storage,Conanicus,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; modality:audio; region:us; audio; recording; wav; mp3; sd-card; storage; field-recording; podcasting; r…
+2026-12-09T19:36:33Z,Conanicus/baking-pan-sizes-and-volumes,Conanicus,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; baking; cooking; kitchen; cake-pans; recipe-scaling; pan-substitution; reference-table
+2026-12-09T19:37:34Z,Conanicus/kitchen-unit-conversions,Conanicus,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; cooking; baking; kitchen; unit-conversion; measurements; butter; recipes; reference-table
+2026-12-09T19:37:41Z,devyash-cb/The-Essentials,devyash-cb,0,1,region:us
+2026-12-09T19:37:55Z,leadchangegroup/us-minimum-wage-by-state-2026-2027,leadchangegroup,0,0,task_categories:table-question-answering; task_categories:tabular-regression; annotations_creators:expert-generated; language_creators:found; multilinguality:monolingual; source_datasets:original; la…
+2026-12-09T19:37:57Z,leadchangegroup/us-payroll-tax-rates-suta-futa-fica-2026-2027,leadchangegroup,0,0,task_categories:table-question-answering; task_categories:tabular-regression; annotations_creators:expert-generated; language_creators:found; multilinguality:monolingual; source_datasets:original; la…
+2026-12-09T19:38:04Z,Conanicus/percent-change-and-percent-of-table,Conanicus,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; math; percentages; percent-change; education; arithmetic; worksheets; reference-table
+2026-12-09T19:38:05Z,Conanicus/quilt-hexagon-counts,Conanicus,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; quilting; sewing; english-paper-piecing; hexagons; crafts; geometry; reference-table
+2026-12-09T19:38:06Z,Conanicus/rebar-grid-counts,Conanicus,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; construction; concrete; rebar; slab; estimating; trades; reference-table
+2026-12-09T19:38:10Z,jabcan/primus,jabcan,0,0,region:us
+2026-12-09T19:38:52Z,Conanicus/time-zone-offsets-us-cities-2027,Conanicus,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; time-zones; daylight-saving-time; utc; united-states; cities; scheduling; reference-table
+2026-12-09T19:38:53Z,Conanicus/us-holiday-dates-2027-2035,Conanicus,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; holidays; calendar; united-states; federal-holidays; easter; jewish-holidays; daylight-savin…
+2026-12-09T19:39:20Z,leadchangegroup/us-federal-holidays-payroll-calendar-2027,leadchangegroup,0,0,task_categories:table-question-answering; annotations_creators:expert-generated; language_creators:found; multilinguality:monolingual; source_datasets:original; language:en; license:cc-by-4.0; size_c…
+2026-12-09T19:39:40Z,maltsoup/gta6webport-media,maltsoup,0,0,region:us
+2026-12-09T19:41:29Z,open-edgar-sec/derivative-step6-inputs,open-edgar-sec,0,0,region:us
+2026-12-09T19:43:03Z,Jzgh/sbi-lens-lognormal-lsst-y10,Jzgh,0,0,license:mit; size_categories:10K<n<100K; region:us; cosmology; weak-lensing; simulation-based-inference; jax
+2026-12-09T19:43:53Z,Lumbra74/LumbrasGigabaseEarlyAccess,Lumbra74,0,0,license:cc-by-nc-4.0; region:us
+2026-12-09T19:44:40Z,Raheelkhan280/SoAC_Corpus,Raheelkhan280,0,0,region:us
+2026-12-09T19:44:45Z,Kos1976/2-animals-50-commercial,Kos1976,0,0,region:us
+2026-12-09T19:45:08Z,rpinho1/roman-1083-ecl-moving-objects,rpinho1,0,0,task_categories:tabular-classification; task_categories:other; license:cc-by-4.0; size_categories:n<1K; region:us; astronomy; astrophysics; nasa; roman-space-telescope; nancy-grace-roman; solar-syste…
+2026-12-09T19:45:49Z,unitreerobotics/G1_WBT_SMPL_Brainco_Pick_Up_Plate_With_Bread_And_Put_On_Another_Plate,unitreerobotics,0,0,region:us
+2026-12-09T19:46:17Z,azorematter/fanuc_dice_eval_waypoint_sk1_pass2_hold14,azorematter,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; fanuc; crx-5ia; pick-and-place; dice; evaluation; groot
+2026-12-09T19:48:09Z,argonne-rpl/openarm-centrifuge-dt,argonne-rpl,0,0,region:us
+2026-12-09T19:50:02Z,bcv-commons/bsb-poetry-lines,bcv-commons,0,0,license:cc-by-4.0; region:us; bible; hebrew; greek; poetry
+2026-12-09T19:50:25Z,sir-irk/truck_image,sir-irk,0,0,region:us
+2026-12-09T19:51:33Z,DanielBitten/zb-piper-datasets,DanielBitten,0,0,region:us
+2026-12-09T19:51:45Z,SDFCS12SAD/Annoy-PyEdu-Rs,SDFCS12SAD,0,0,region:us
+2026-12-09T19:52:14Z,Jomanne3/Annoy-PyEdu-Rs,Jomanne3,0,0,region:us
+2026-12-09T19:52:16Z,SDFCS12SAD/Annoy-PyEdu-Rs-Raw,SDFCS12SAD,0,0,region:us
+2026-12-09T19:52:40Z,HuanCraven/zachranarska-vyprava-ilustrace,HuanCraven,0,0,region:us
+2026-12-09T19:52:44Z,Jomanne3/Annoy-PyEdu-Rs-Raw,Jomanne3,0,0,region:us
+2026-12-09T19:53:45Z,pribeiro99/ai-model-api-prices,pribeiro99,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; llm; pricing; api; tabular
+2026-12-09T19:54:10Z,jwhit2147/domain-name-sales,jwhit2147,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-12-09T19:57:25Z,asasaasaddxv/Annoy-PyEdu-Rs,asasaasaddxv,0,0,region:us
+2026-12-09T19:57:26Z,asasaasaddxv/Annoy-PyEdu-Rs-Raw,asasaasaddxv,0,0,region:us
+2026-12-09T19:57:47Z,sxl-lang/sxl-corpus,sxl-lang,0,0,license:apache-2.0; region:us
+2026-12-09T19:57:52Z,DSADA123SA4FASR/Annoy-PyEdu-Rs,DSADA123SA4FASR,0,0,region:us
+2026-12-09T19:58:23Z,DSADA123SA4FASR/Annoy-PyEdu-Rs-Raw,DSADA123SA4FASR,0,0,region:us
+2026-12-09T19:59:18Z,Yahtze/hackguard-tasks,Yahtze,0,0,task_categories:text-generation; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; code; reward-h…
+2026-12-09T19:59:46Z,Uniphore/appsci-bench,Uniphore,0,0,task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:n<1K; arxiv:2611.25360; region:us; agents; benchmark; llm-evaluation; tool-use
+2026-12-09T20:00:28Z,omarmohamedabdo44/kaiju-lora-clips,omarmohamedabdo44,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-09T20:00:28Z,afdafafwf/Annoy-PyEdu-Rs-Raw,afdafafwf,0,0,region:us
+2026-12-09T20:00:28Z,afdafafwf/Annoy-PyEdu-Rs,afdafafwf,0,0,region:us
+2026-12-09T20:00:50Z,Ibitop/CIC-IDS2017,Ibitop,0,0,license:other; size_categories:1M<n<10M; format:csv; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-09T20:02:55Z,filesmuggler/so101_vials_groot_n16_baseline_eval,filesmuggler,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-09T20:03:18Z,labofsahil/Indian-High-Court-Judgments,labofsahil,0,0,region:us
+2026-12-09T20:03:55Z,sfafasgag5657/Annoy-PyEdu-Rs-Raw,sfafasgag5657,0,0,region:us
+2026-12-09T20:03:55Z,sfafasgag5657/Annoy-PyEdu-Rs,sfafasgag5657,0,0,region:us
+2026-12-09T20:04:01Z,ChikuVI/pokekeke-roms,ChikuVI,0,1,region:us
+2026-12-09T20:05:28Z,astroware/hidden-text-aimed-at-ai-agents,astroware,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; agent-security; prompt-injection; indirect-prompt-injection; common-crawl; web; ai-agents
+2026-12-09T20:07:01Z,SkDataLabs/us-new-business-filings-kyb-sec-form-d-emails-scraper,SkDataLabs,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; b2b-leads; new-business-filings; secretary-of-state; kyb; sec-form-d; lead-generation
+2026-12-09T20:07:06Z,HIT-Robotics/ur5e_Laura_remove_bricks_20261209_210000,HIT-Robotics,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-09T20:07:21Z,PureOne/Ilyeoxa-IV-Exact-Online-Learning-Optimizer-Compiler,PureOne,0,0,language:en; region:us; online-learning; test-time-training; meta-learning; optimizer-compilation; parallel-algorithms; modular-arithmetic; numerical-verification; research-artifacts
+2026-12-09T20:07:28Z,Hamedheidari/ham-anatomy-assets,Hamedheidari,0,0,region:us
+2026-12-09T20:08:38Z,SkDataLabs/us-federal-contract-award-winners-govcon-emails-scraper,SkDataLabs,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; b2b-leads; govcon; usaspending; federal-contracts; dod; kyb; lead-generation
+2026-12-09T20:09:10Z,sunnypilot/tinygrad-artifacts,sunnypilot,0,0,region:us
+2026-12-09T20:09:17Z,superyatin/more-2,superyatin,0,0,region:us
+2026-12-09T20:09:40Z,SkDataLabs/us-fmcsa-trucking-fleets-freight-brokers-emails-scraper,SkDataLabs,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; b2b-leads; fmcsa; trucking; logistics; freight-brokers; usdot; kyb; lead-generation
+2026-12-09T20:10:09Z,brineylab/oplm-fold-data,brineylab,0,0,task_categories:other; language:en; license:cc-by-4.0; region:us; protein-structure; biology; protein-folding; alphafold; pdb; antibody; oplm
+2026-12-09T20:13:23Z,sushiasync/cs498-fall2026-track2-results,sushiasync,0,0,region:us
+2026-12-09T20:15:25Z,open-edgar-sec/derivative-gold-register,open-edgar-sec,0,0,language:en; license:other; region:us; sec-edgar; derivatives; 10-k; gold-register
+2026-12-09T20:16:43Z,Darsala/us-storm-event-reports-2026,Darsala,0,0,language:en; license:cc0-1.0; region:us
+2026-12-09T20:16:53Z,chengze79/Annoy-PyEdu-Rs,chengze79,0,0,region:us
+2026-12-09T20:17:05Z,aptologia/estudios-colombia-comparacion-de-alquiler-entre-ciudades-0beb45,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-09T20:17:24Z,chengze79/Annoy-PyEdu-Rs-Raw,chengze79,0,0,region:us
+2026-12-09T20:18:01Z,azorematter/fanuc_dice_eval_waypoint_sk1_pass3_hold08,azorematter,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; fanuc; crx-5ia; pick-and-place; dice; evaluation; groot
+2026-12-09T20:18:34Z,tungnguyenlam/CVaicity,tungnguyenlam,0,0,region:us
+2026-12-09T20:19:11Z,KMC15/loras,KMC15,0,0,license:mit; region:us
