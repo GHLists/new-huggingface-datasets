@@ -1,0 +1,130 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-10T13:18:56Z,aptologia/estudios-colombia-indicadores-economicos-y-rankings-a5af4a,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:18:57Z,dlthub/schema_testbffa2d06f9abfa0a5f783af96277574a_data_202612100118562061,dlthub,0,0,region:us
+2026-12-10T13:18:58Z,tysirai/Facial-Age-Estimation-Leaderboard-results,tysirai,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; age-estimation; leaderboard; t…
+2026-12-10T13:19:10Z,mastergrannyflats/luxury-granny-flats-sydney,mastergrannyflats,0,0,task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-10T13:19:14Z,dlthub/iterationb95e028f27a42193a1e7b8d8593fa33b_202612100119136786,dlthub,0,0,region:us
+2026-12-10T13:19:21Z,DevGwardo/halo-cfbench-qwen3-dataset,DevGwardo,0,0,region:us
+2026-12-10T13:19:27Z,dlthub/test_read_interfaces_filesystem_202612100119265989,dlthub,0,0,region:us
+2026-12-10T13:19:42Z,Jennifer43/flush-referral-code-xm6gud-get-35-off-on-every-payment,Jennifer43,0,0,region:us
+2026-12-10T13:19:45Z,nriddick/so101_duck_sorter_6_20261210_141021,nriddick,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-10T13:20:06Z,unitreerobotics/G1_WBT_SMPL_Brainco_Tidy_Small_Sofa_Hang_Clothes_Pick_Cushion,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-10T13:20:22Z,AbolfazlSoltani/karate-temp-3d-input,AbolfazlSoltani,0,0,region:us
+2026-12-10T13:21:11Z,aptologia/estudios-mexico-comparacion-del-precio-de-venta-entre-paises-70a354,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:21:58Z,ZJPholdfast/pick_food_to_micro,ZJPholdfast,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-10T13:23:33Z,Simaihub/PhysicalAI-G1-Dex3-power-envelop-recovery-datasets-sample,Simaihub,0,0,license:apache-2.0; region:us
+2026-12-10T13:23:52Z,dlthub/test_auto_refresh_views_202612100123523406,dlthub,0,0,region:us
+2026-12-10T13:24:02Z,SzymonKozl/ernie_romeo_juliet_en_c4prob_8,SzymonKozl,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-10T13:24:17Z,Neurips-2026-MLIntern-Repro/benchmfg-2602-12517-artifacts,Neurips-2026-MLIntern-Repro,0,0,license:mit; arxiv:2602.12517; region:us; neurips-2026-repro-hackathon; neurips-2026-repro; falsification; format:agent-traces; arxiv:2602.12517; mean-field-games
+2026-12-10T13:24:22Z,Jennifer43/kolan-referral-code-kolmdmb8-unlock-20-savings-on-transaction-fees-with-kolan,Jennifer43,0,0,region:us
+2026-12-10T13:26:18Z,aptologia/estudios-peru-indice-de-precios-de-arriendo-y-alquiler-d5c49d,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:26:44Z,dlthub/test_auto_refresh_views_202612100126443571,dlthub,0,0,region:us
+2026-12-10T13:26:45Z,dlthub/test_pipeline_upfront_tables_two_loads_202612100126443151,dlthub,0,0,region:us
+2026-12-10T13:26:49Z,dlthub/state_test_db81bb4bf4f851e8310c045c971787b8,dlthub,0,0,region:us
+2026-12-10T13:27:10Z,dlthub/overlap_test_202612100127100478,dlthub,0,0,region:us
+2026-12-10T13:28:20Z,Juseon/arc-q9,Juseon,0,0,region:us
+2026-12-10T13:28:31Z,aptologia/estudios-francia-comparacion-de-alquiler-entre-ciudades-9a752d,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:29:27Z,unitreerobotics/G1_WBT_SMPL_Brainco_Tidy_The_Bed,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-10T13:29:56Z,dryson/zet-1-data-v5,dryson,0,0,task_categories:text-generation; language:en; license:mit; size_categories:10M<n<100M; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; code…
+2026-12-10T13:29:59Z,aptologia/estudios-bolivia-indice-de-precios-de-venta-1ba0ad,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:30:03Z,tozenz/movie-search-data,tozenz,0,0,modality:image; region:us
+2026-12-10T13:31:19Z,hgaimo/d20261127070610e6f13180-43,hgaimo,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-10T13:31:25Z,aptologia/estudios-uruguay-indice-de-precios-de-venta-3eee3c,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:31:39Z,almourabi/mascot-reference,almourabi,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-10T13:33:10Z,patrickamadeus/srr-webshop-train-s1,patrickamadeus,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-10T13:34:07Z,aptologia/estudios-colombia-comparacion-del-precio-de-venta-entre-paises-9e2c0a,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:34:14Z,comino-ai/rtx-pro-6000-inference,comino-ai,0,0,license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; benchmark; inference; llm; hardware…
+2026-12-10T13:34:31Z,sdsfsfsf3435/Annoy-PyEdu-Rs,sdsfsfsf3435,0,0,region:us
+2026-12-10T13:34:32Z,sdsfsfsf3435/Annoy-PyEdu-Rs-Raw,sdsfsfsf3435,0,0,region:us
+2026-12-10T13:34:40Z,danicaro94/Custom,danicaro94,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-10T13:34:57Z,Athyna/terminal-tasks-sample,Athyna,0,0,task_categories:text-generation; license:cc-by-4.0; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; region:us; benchmark; agents; termi…
+2026-12-10T13:35:04Z,ZJPholdfast/build_blocks,ZJPholdfast,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-10T13:35:39Z,sad1dasd12szsads/Annoy-PyEdu-Rs-Raw,sad1dasd12szsads,0,0,region:us
+2026-12-10T13:35:39Z,sad1dasd12szsads/Annoy-PyEdu-Rs,sad1dasd12szsads,0,0,region:us
+2026-12-10T13:35:55Z,unitreerobotics/G1_WBT_SMPL_Brainco_Tidy_The_Bed_And_Pick_Cloth_On_Bed_And_Put_In_Laundry,unitreerobotics,0,1,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-10T13:36:25Z,Young857/DriveVerse-Final90,Young857,0,0,task_categories:robotics; task_categories:video-classification; license:cc-by-nc-4.0; modality:text; region:us; autonomous-driving; world-model; closed-loop-evaluation; driveverse; waymo
+2026-12-10T13:36:36Z,chhatramani/nepal-legal-dictionary-pretraining-corpus,chhatramani,0,0,language:ne; language:en; license:cc-by-sa-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2026-12-10T13:36:50Z,aptologia/estudios-republica-dominicana-indice-de-precios-de-arriendo-y-alquiler-027991,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:37:09Z,shartypint/helmet-detection-dataset,shartypint,0,0,task_categories:object-detection; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; yolo; computer-vision; helmet-detection; safety
+2026-12-10T13:37:20Z,yaotianvector/Trek,yaotianvector,0,0,task_categories:other; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; chemistr…
+2026-12-10T13:38:10Z,Soputhea/shrimp-farm-renders,Soputhea,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-10T13:39:14Z,unitreerobotics/G1_WBT_SMPL_Brainco_Tidy_Desktop_Documents_To_Folder_Clean_Rubbish,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-10T13:39:15Z,pravee-27/oa-aiml,pravee-27,0,0,region:us
+2026-12-10T13:40:54Z,ThomasinAlistair1794/Annoy-PyEdu-Rs,ThomasinAlistair1794,0,0,region:us
+2026-12-10T13:40:55Z,ThomasinAlistair1794/Annoy-PyEdu-Rs-Raw,ThomasinAlistair1794,0,0,region:us
+2026-12-10T13:41:15Z,mawbbot/sst2_coarse,mawbbot,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-10T13:41:28Z,internlm/Sage-Med-Preview-Eval-Data,internlm,0,2,license:other; arxiv:2611.34575; region:us; medical; multimodal; evaluation; benchmark
+2026-12-10T13:41:43Z,EriCop/D_llm2_run0_gen9_WXS_doc1000_synt64_lr1e-04_acm_SYNLAST,EriCop,0,0,size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-10T13:41:48Z,BUT-FAST/cipp-gpr-defects,BUT-FAST,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; doi:10.57967/…
+2026-12-10T13:41:53Z,kokoclm99/d2026112707063977f9345a-46,kokoclm99,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-10T13:43:23Z,Jennifer43/bybit-referral-code-rohit20-how-to-get-20-off-trading-fees-in-2026,Jennifer43,0,0,region:us
+2026-12-10T13:43:45Z,Ansu/Latxa-Omni-SNAC-data,Ansu,0,0,region:us
+2026-12-10T13:44:00Z,aptologia/estudios-espana-comparacion-de-alquiler-entre-ciudades-9ca81a,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:44:38Z,zhoutaoan/colab-tts,zhoutaoan,0,0,region:us
+2026-12-10T13:45:28Z,patrickamadeus/srr-webshop-memosim-train-s1,patrickamadeus,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-10T13:46:30Z,unitreerobotics/G1_WBT_SMPL_Brainco_Tidy_Toys_Put_In_Cabinet_Close_Door,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-10T13:46:46Z,Jennifer43/binance-referral-id-ask20-claim-a-10-discount-on-your-trading-fees,Jennifer43,0,0,region:us
+2026-12-10T13:47:45Z,aptologia/estudios-ecuador-indice-de-precios-de-venta-54d5df,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:48:17Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-10T13:48:45Z,assomaidi/malagasy6,assomaidi,0,0,license:cc-by-4.0; region:us
+2026-12-10T13:48:48Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-10T13:49:08Z,Jennifer43/binance-referral-id-vqp075wp-save-10-on-trading-fees-when-you-sign-up,Jennifer43,0,0,region:us
+2026-12-10T13:51:37Z,Jennifer43/levex-exchange-referral-code-k1z5vm-unlock-20-savings-on-trading-fees,Jennifer43,0,0,region:us
+2026-12-10T13:53:39Z,certifieddata/synthetic-credit-card-transactions,certifieddata,0,0,license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic-data; certified; ta…
+2026-12-10T13:54:10Z,assomaidi/malagasy77,assomaidi,0,0,region:us
+2026-12-10T13:54:25Z,nriddick/so101_duck_sorter_7_20261210_144617,nriddick,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-10T13:54:41Z,certifieddata/synthetic-ecommerce-orders,certifieddata,0,0,license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic-data; certified; ta…
+2026-12-10T13:54:46Z,aptologia/estudios-peru-comparacion-del-precio-de-venta-entre-paises-fcff92,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:55:11Z,reentKD/sad-defense-2026,reentKD,0,0,license:apache-2.0; region:us
+2026-12-10T13:55:13Z,certifieddata/synthetic-employee-payroll,certifieddata,0,0,license:other; size_categories:10K<n<100K; format:csv; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic-data; certified; ta…
+2026-12-10T13:55:15Z,certifieddata/synthetic-insurance-claims,certifieddata,0,0,license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic-data; certified; ta…
+2026-12-10T13:55:47Z,certifieddata/synthetic-network-logs,certifieddata,0,0,license:other; size_categories:10K<n<100K; format:csv; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic-data; certified; ta…
+2026-12-10T13:55:50Z,certifieddata/synthetic-patient-admissions,certifieddata,0,0,license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic-data; certified; ta…
+2026-12-10T13:55:52Z,certifieddata/synthetic-retail-pos,certifieddata,0,0,license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic-data; certified; ta…
+2026-12-10T13:55:54Z,certifieddata/synthetic-saas-usage-billing,certifieddata,0,0,license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic-data; certified; ta…
+2026-12-10T13:55:57Z,Jennifer43/levex-referral-code-7mljlz-how-to-enjoy-a-20-trading-fee-discount,Jennifer43,0,0,region:us
+2026-12-10T13:56:01Z,HzyyNg/music-recommender-dataset-clean,HzyyNg,0,0,task_categories:other; license:other; modality:tabular; modality:timeseries; region:us; music-recommendation; listenbrainz; musicbrainz; implicit-feedback; explicit-feedback; tabular; timeseries
+2026-12-10T13:56:26Z,certifieddata/synthetic-telecom-usage,certifieddata,0,0,license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic-data; certified; ta…
+2026-12-10T13:57:06Z,aptologia/estudios-paraguay-indice-de-precios-de-arriendo-y-alquiler-337530,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T13:57:07Z,JartBartNews/truvace-ai-impact-ledger,JartBartNews,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:m…
+2026-12-10T13:57:18Z,tarn1/h3-davinci-showcase-files,tarn1,0,0,region:us
+2026-12-10T13:57:19Z,hongcoding/download-growth-kit,hongcoding,0,0,license:mit; region:us
+2026-12-10T13:57:45Z,juhi-neeved/truefake-faces,juhi-neeved,0,0,region:us
+2026-12-10T13:57:46Z,lonly-hard/UW_KUBRIC4D,lonly-hard,0,0,region:us
+2026-12-10T13:57:52Z,unitreerobotics/G1_WBT_SMPL_Brainco_Tidy_Up_Slippers,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-10T13:59:13Z,torikhossainbappy/voter,torikhossainbappy,0,0,region:us
+2026-12-10T13:59:31Z,Jennifer43/kucoin-referral-code-cxepaz4s-discover-how-to-save-20-on-trading-fees,Jennifer43,0,0,region:us
+2026-12-10T14:00:07Z,Christopht/homestaging-temp,Christopht,0,0,region:us
+2026-12-10T14:00:19Z,Shrey160/WGO-Bench-Ego-720p,Shrey160,0,0,license:cc-by-nc-sa-4.0; region:us
+2026-12-10T14:02:32Z,apirrone/prod-surfphit-vetbook,apirrone,0,0,region:us; microduck; robotics; pollen-robotics; vetbook; microduck-vetbook-gallery
+2026-12-10T14:02:43Z,s7d11/chronicles-vol2-ed3-governance,s7d11,0,0,language:fr; language:en; license:cc-by-4.0; region:us; mali; governance; public-debt; employment; extractive-industries; delphi-panel; lean4
+2026-12-10T14:02:52Z,janekm/no-slop-pre2022-sft-v2,janekm,0,0,region:us
+2026-12-10T14:02:58Z,oreldm/espresso-machine-specs,oreldm,0,0,task_categories:tabular-classification; task_categories:tabular-regression; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; espresso; coffee; espr…
+2026-12-10T14:03:34Z,Jennifer43/5paisa-referral-code-55456810-open-a-free-demat-account-and-get-10-off,Jennifer43,0,0,region:us
+2026-12-10T14:03:35Z,ShuaiYang03/Assets_3d,ShuaiYang03,0,0,license:apache-2.0; region:us
+2026-12-10T14:04:05Z,chhatramani/nepali-vyakaran-pretraining-corpus,chhatramani,0,0,task_categories:text-generation; annotations_creators:machine-generated; language_creators:machine-generated; language:ne; license:cc-by-sa-4.0; size_categories:10K<n<100K; region:us
+2026-12-10T14:04:10Z,aptologia/estudios-colombia-comparacion-de-alquiler-entre-ciudades-bb8e0e,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-10T14:04:52Z,glossAPI/KHMDHS,glossAPI,0,0,task_categories:text-classification; task_categories:text-retrieval; task_categories:tabular-classification; multilinguality:monolingual; language:el; license:cc-by-4.0; size_categories:10M<n<100M; r…
+2026-12-10T14:05:45Z,cgraiff/rationales-gemma4-E2B-it,cgraiff,0,0,region:us
+2026-12-10T14:05:53Z,unitreerobotics/G1_WBT_SMPL_Brainco_Tidy_Up_The_Bed_Sheet,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-10T14:06:00Z,YoyoWu/cup_stacking_v2,YoyoWu,0,0,region:us
+2026-12-10T14:07:40Z,torikhossainbappy/Voter-DB-Files,torikhossainbappy,0,0,region:us
+2026-12-10T14:07:53Z,Jennifer43/justmarkets-partner-code-twixmc0trv-enjoy-a-20-discount-on-trading-fees,Jennifer43,0,0,region:us
+2026-12-10T14:08:58Z,unitreerobotics/G1_WBT_SMPL_Brainco_Transfer_Hazard_Box,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-10T14:11:25Z,ADSCZX12D/Annoy-PyEdu-Rs-Raw,ADSCZX12D,0,0,region:us
+2026-12-10T14:11:25Z,ADSCZX12D/Annoy-PyEdu-Rs,ADSCZX12D,0,0,region:us
+2026-12-10T14:11:34Z,gdrdoto/ore-personagens-teste,gdrdoto,0,0,region:us
+2026-12-10T14:12:12Z,Jennifer43/xm-partner-code-8pnzsmrq-unlock-30-savings-on-trading-fees,Jennifer43,0,0,region:us
+2026-12-10T14:12:57Z,A-Novoseltsev/russia_voices,A-Novoseltsev,0,0,task_categories:text-to-speech; language:ru; language:en; language:multilingual; license:other; size_categories:n<1K; region:us
+2026-12-10T14:13:05Z,Nam-toon-studio/amr-formal-discovery-401,Nam-toon-studio,0,0,annotations_creators:machine-generated; source_datasets:original; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; formal-verification; lean4; mathematics; number-theory; reprod…
+2026-12-10T14:13:45Z,InriaXagriscienceFM/fruits_262_classification,InriaXagriscienceFM,0,0,region:us
+2026-12-10T14:13:48Z,Kenny-LeiCH/ICC_10_dataset_20261210_215930,Kenny-LeiCH,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; makermods; openbooth; MakerModsLab
+2026-12-10T14:13:48Z,midsoutheha/medicare-part-d-negotiation-oop-modeling-2026-2027,midsoutheha,0,0,task_categories:tabular-classification; task_categories:tabular-regression; task_categories:question-answering; license:cc-by-4.0; size_categories:1K<n<10K; region:us; medicare-part-d; cms-open-data;…
+2026-12-10T14:14:12Z,Bayut1999/dc-modded-storage,Bayut1999,0,0,region:us
+2026-12-10T14:14:25Z,Jennifer43/herofx-partner-code-8729552-how-to-claim-a-25-trading-fee-discount,Jennifer43,0,0,region:us
+2026-12-10T14:14:53Z,Sowmipriya/synthetic-policy-moderation,Sowmipriya,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; content-moderation; safety; synthetic
+2026-12-10T14:15:31Z,nriddick/so101_duck_sorter_8_20261210_150000,nriddick,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; robotics; lerobot; LeLab
+2026-12-10T14:15:56Z,olumide23/motion-graphics-bench-cleaned,olumide23,0,0,task_categories:text-generation; task_categories:text-to-video; license:cc-by-nc-sa-4.0; size_categories:10K<n<100K; region:us; motion-graphics; animation; svg; benchmark; code-generation
+2026-12-10T14:16:03Z,unitreerobotics/G1_WBT_SMPL_Brainco_Transfer_Hazardous_Goods_Parcel,unitreerobotics,0,0,region:us
+2026-12-10T14:17:42Z,kokoai179/d20261127070631d413e095-44,kokoai179,0,0,region:us
+2026-12-10T14:17:56Z,Misosofi/tmp-anim-input,Misosofi,0,0,region:us
