@@ -1,0 +1,98 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-11T19:23:00Z,andresofarrill/nota-temporal,andresofarrill,0,0,region:us
+2026-12-11T19:23:04Z,Azzindani/RAW_UK_LEGISLATION,Azzindani,0,0,license:other; region:us; legal; raw-sources
+2026-12-11T19:23:45Z,asd12sadad2/Annoy-PyEdu-Rs,asd12sadad2,0,0,region:us
+2026-12-11T19:23:51Z,aptologia/estudios-colombia-prima-por-parqueadero-000ccb,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:23:55Z,eigen-evaler/Annoy-PyEdu-Rs,eigen-evaler,0,0,region:us
+2026-12-11T19:23:55Z,eigen-evaler/Annoy-PyEdu-Rs-Raw,eigen-evaler,0,0,region:us
+2026-12-11T19:24:14Z,asd12sadad2/Annoy-PyEdu-Rs-Raw,asd12sadad2,0,0,region:us
+2026-12-11T19:24:16Z,kokoclm99/d2026112707063977f9345a-52,kokoclm99,0,0,region:us
+2026-12-11T19:24:21Z,GemOfLife/tsuyoi-selfplay-data,GemOfLife,0,1,task_categories:other; license:cc-by-4.0; size_categories:1B<n<10B; region:us; chess; nnue; self-play; reinforcement-learning
+2026-12-11T19:25:36Z,naminh91/FILM_TRUNG_VIET,naminh91,0,0,region:us
+2026-12-11T19:26:37Z,aptologia/estudios-francia-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitacion-002408,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:27:48Z,Azzindani/RAW_FR_KALI,Azzindani,0,0,region:us
+2026-12-11T19:27:59Z,assomaidi/malagasy30,assomaidi,0,0,language:mg; license:cc-by-4.0; size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us; malagasy; madagascar; language; audio; asr
+2026-12-11T19:28:24Z,unitreerobotics/G1_WBT_SMPL_Inspire_Hang_Coat_From_Sofa_On_Coat_Rack,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-11T19:28:24Z,iyousefi/quran,iyousefi,0,1,license:mit; region:us
+2026-12-11T19:28:31Z,sdafafw22/Annoy-PyEdu-Rs,sdafafw22,0,0,region:us
+2026-12-11T19:28:32Z,sdafafw22/Annoy-PyEdu-Rs-Raw,sdafafw22,0,0,region:us
+2026-12-11T19:29:29Z,cacodelga15/voces-qwen3-video,cacodelga15,0,0,region:us
+2026-12-11T19:29:32Z,aptologia/estudios-argentina-precio-de-apartaestudios-00b524,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:30:20Z,vedraval/invoice-ocr-donut-eval,vedraval,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-11T19:30:33Z,SaiPavankumar22/xmemory-table5-trace,SaiPavankumar22,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; format:agent-traces; agent-traces; neurips-2026-mlinte…
+2026-12-11T19:31:15Z,Jetsons85/wyatt-slurp-banner-src,Jetsons85,0,0,region:us
+2026-12-11T19:31:46Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-0035df,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:33:00Z,Liuyuan103/shapes-olmo3-7b-rl0-general-A,Liuyuan103,0,0,region:us
+2026-12-11T19:34:10Z,aptologia/estudios-espana-precio-segun-el-numero-de-banos-001fb5,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:35:23Z,aptologia/estudios-colombia-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitacio-00500a,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:35:29Z,Gggghy888uhgg/H8h88,Gggghy888uhgg,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-11T19:35:29Z,Lei9999/a2r-e10-assets,Lei9999,0,0,modality:3d; region:us
+2026-12-11T19:36:45Z,unitreerobotics/G1_WBT_SMPL_Inspire_Put_The_Items_On_The_Table_Back_To_The_Shelf,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-11T19:38:18Z,aptologia/estudios-brasil-precio-de-apartamentos-00a032,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:40:13Z,Taajjaat/youtube-pipeline-colab,Taajjaat,0,0,license:mit; region:us
+2026-12-11T19:41:12Z,aptologia/estudios-portugal-precio-de-casas-00ce3e,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:42:25Z,xprem/dreambrawl-orc-refs,xprem,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-11T19:42:36Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-0008a0,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:44:00Z,aptologia/estudios-colombia-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitacio-069bd8,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:44:06Z,ClementeH/hf-chat-traces,ClementeH,0,0,region:us; agent-traces; format:agent-traces; traces
+2026-12-11T19:44:15Z,Examon1/genesis-bytestream,Examon1,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-11T19:44:23Z,kkamranxyz/tawqit-quran-timings,kkamranxyz,0,0,task_categories:automatic-speech-recognition; language:ar; license:cc0-1.0; size_categories:100K<n<1M; format:json; modality:tabular; modality:text; library:datasets; library:dask; library:polars; li…
+2026-12-11T19:45:25Z,aptologia/estudios-brasil-precio-segun-el-numero-de-banos-00a018,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:46:38Z,aptologia/estudios-portugal-precio-de-apartamentos-01d745,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:47:59Z,mrteymoorian/huddle-multirobot,mrteymoorian,0,1,task_categories:visual-question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; arxiv:2611.39127; region:us; multi-agent; robotics; vision-language-models; safety
+2026-12-11T19:48:32Z,aptologia/estudios-argentina-precio-de-casas-0132f9,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:48:37Z,hashcliffe/diversity-curves-table1-repro-run,hashcliffe,0,0,region:us
+2026-12-11T19:49:21Z,username01yefybfywb/kanji-tmp,username01yefybfywb,0,0,region:us
+2026-12-11T19:50:27Z,aptologia/estudios-francia-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitacion-001eec,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:50:59Z,EriCop/D_llm2_run0_gen8_WXS_doc1000_synt64_lr1e-04_acm_gambetta_SYNLAST,EriCop,0,0,size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-11T19:51:10Z,Liuyuan103/shapes-olmo3-7b-rl0-general-B,Liuyuan103,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-11T19:51:39Z,unitreerobotics/G1_WBT_SMPL_Inspire_Put_The_Napkins_In_The_Cabinet_On_The_Coffee_Table,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-11T19:51:51Z,aptologia/estudios-espana-comparacion-del-precio-de-venta-entre-ciudades-00b425,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:53:00Z,lhz7891444/ic-pack-nov2026,lhz7891444,0,0,task_categories:tabular-classification; license:mit; region:us; finance; investment-committee; portfolio; equity
+2026-12-11T19:53:15Z,aptologia/estudios-colombia-precio-segun-el-estrato-socioeconomico-002111,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:53:27Z,coderian/OmniQA-100K,coderian,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:apache-2.0; size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:…
+2026-12-11T19:53:29Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-11T19:53:30Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-11T19:54:23Z,Thomasllm/smoke_test,Thomasllm,0,0,license:mit; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-11T19:54:40Z,aptologia/estudios-portugal-precio-segun-el-numero-de-habitaciones-00d6e4,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:54:40Z,Liuyuan103/shapes-olmo3-7b-rl0-general-D,Liuyuan103,0,0,region:us
+2026-12-11T19:55:14Z,mawbbot/qqp_coarse,mawbbot,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-11T19:56:10Z,Liuyuan103/shapes-olmo3-7b-rl0-general-E-v2,Liuyuan103,0,0,region:us
+2026-12-11T19:56:12Z,eli-cooper/commission-bound-data,eli-cooper,0,0,region:us
+2026-12-11T19:56:34Z,aptologia/estudios-francia-precio-de-apartamentos-003aac,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:56:43Z,lhz7891444/ds410-core-items,lhz7891444,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-11T19:57:58Z,aptologia/estudios-argentina-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitaci-003e5a,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T19:58:07Z,hgaimo/d20261127070610e6f13180-49,hgaimo,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-11T19:59:04Z,strackcrafter/pular-conakry-test,strackcrafter,0,0,task_categories:automatic-speech-recognition; language:fuf; language:fr; license:cc-by-4.0; size_categories:n<1K; format:audiofolder; modality:audio; modality:text; library:datasets; library:mlcroiss…
+2026-12-11T19:59:23Z,aptologia/estudios-colombia-costo-de-administracion-00fdde,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T20:01:17Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-0009dc,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T20:02:06Z,mk-pankaj/echo-sars-datasets,mk-pankaj,0,0,region:us
+2026-12-11T20:02:28Z,ali2008slm/game,ali2008slm,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-11T20:02:58Z,unitreerobotics/G1_WBT_SMPL_Inspire_Pillow_From_Coffee_Table_To_Sofa_Close_Cabinet,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-11T20:03:14Z,Liuyuan103/shapes-olmo3-7b-rl0-general-G,Liuyuan103,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-11T20:03:19Z,aptologia/estudios-espana-precio-de-apartamentos-00e45c,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T20:03:46Z,Liuyuan103/shapes-olmo3-7b-rl0-general-H-v3,Liuyuan103,0,0,region:us
+2026-12-11T20:04:38Z,assomaidi/malagasy31,assomaidi,0,0,license:cc-by-4.0; region:us
+2026-12-11T20:04:44Z,aptologia/estudios-brasil-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitacione-00fc7d,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T20:06:05Z,dougalldeepmind/2026-12-11-am-native-tools-qwen36-0-da-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:agentic_misalignment; model:qwen36_0_da_15_a; mode:think; variant:native-tools
+2026-12-11T20:06:08Z,aptologia/estudios-argentina-desigualdad-del-precio-por-m2-gini-y-percentiles-011bec,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T20:07:50Z,dougalldeepmind/2026-12-11-am-native-tools-qwen36-0-plain,dougalldeepmind,0,0,region:us; eval-run; eval:agentic_misalignment; model:qwen36_0_plain; mode:think; variant:native-tools
+2026-12-11T20:08:21Z,aptologia/estudios-colombia-precio-segun-el-numero-de-banos-0234ff,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T20:09:10Z,unitreerobotics/G1_WBT_SMPL_Inspire_Put_The_Yida_Gum_On_The_Shelf,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-11T20:10:35Z,Oilpriceapi/new-england-power-sheds-2025,Oilpriceapi,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; new-england; electricity-rates; municipal-utilities; i…
+2026-12-11T20:11:35Z,rainstardev001/soccertrack-v2,rainstardev001,0,0,region:us
+2026-12-11T20:12:11Z,aptologia/estudios-espana-comparacion-del-precio-de-venta-entre-ciudades-000c21,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T20:13:30Z,OUKYORNG/sss,OUKYORNG,0,0,region:us
+2026-12-11T20:13:36Z,aptologia/estudios-portugal-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitacio-0019ef,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T20:15:50Z,AutoRLBench/armnet_c27b-rlt-c03-s02-test_train_100,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-11T20:16:14Z,lazy-learners-lair/lego_box_20261211_120906,lazy-learners-lair,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-11T20:17:15Z,Kaizuch/yc-companies-live-intelligence-q4-2026-sample,Kaizuch,0,0,license:cc-by-nc-4.0; region:us
+2026-12-11T20:17:29Z,afadfaq/Annoy-PyEdu-Rs,afadfaq,0,0,region:us
+2026-12-11T20:17:29Z,unitreerobotics/G1_WBT_SMPL_Inspire_Put_Toasted_Bread_Into_The_Basket_And_Serve,unitreerobotics,0,0,region:us
+2026-12-11T20:17:37Z,ubvsjekmjqqz9/Annoy-PyEdu-Rs,ubvsjekmjqqz9,0,0,region:us
+2026-12-11T20:17:49Z,aptologia/estudios-argentina-precio-de-apartamentos-00f8ee,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T20:17:56Z,afadfaq/Annoy-PyEdu-Rs-Raw,afadfaq,0,0,region:us
+2026-12-11T20:18:04Z,ubvsjekmjqqz9/Annoy-PyEdu-Rs-Raw,ubvsjekmjqqz9,0,0,region:us
+2026-12-11T20:19:07Z,heelohi213/builds,heelohi213,0,0,region:us
+2026-12-11T20:19:13Z,aptologia/estudios-colombia-prima-por-parqueadero-0002cc,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T20:19:26Z,farhanmunshi/us-marketing-salary-ranges,farhanmunshi,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; salaries; job-postings; labor-market; pay-transparency; marketing; tabular
