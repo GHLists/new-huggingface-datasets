@@ -1,0 +1,166 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-11T16:22:15Z,InriaXagriscienceFM/harumanis_mango_for_multi_modal_m_unlabeled,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:n<1K; format:parquet; format:optimized-parquet; modality:image; library:datasets; library:pandas; library:polars; library:mlcr…
+2026-12-11T16:22:18Z,assomaidi/malagasy26,assomaidi,0,0,language:mg; license:cc-by-4.0; size_categories:1K<n<10K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us; asr; nlp; audio
+2026-12-11T16:22:19Z,bthdonohue/glaze-me-data,bthdonohue,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; s…
+2026-12-11T16:23:01Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-0bf551,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:23:11Z,aminoxops123/funded-trading-plus-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; funded-trading-plus; coupon-code; prop-trading; reference
+2026-12-11T16:23:49Z,aminoxops123/funded7-discount-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; funded7; discount-code; prop-trading; reference
+2026-12-11T16:24:17Z,InriaXagriscienceFM/annotated_robusta_coffee_bean_defect_dat_unlabeled,InriaXagriscienceFM,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agml; agriculture; observ…
+2026-12-11T16:24:25Z,aminoxops123/fundedcobra-discount-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; fundedcobra; discount-code; prop-trading; reference
+2026-12-11T16:24:46Z,aptologia/estudios-francia-prima-por-ascensor-001e53,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:25:27Z,aminoxops123/fundedelite-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; fundedelite; referral-link; simulated-trading; prop-firm-reference
+2026-12-11T16:25:41Z,siddhantray/SO-101-Evals,siddhantray,0,0,license:mit; region:us
+2026-12-11T16:25:51Z,usvz-ccu/so101_pick_place_v7_trim_shuffled,usvz-ccu,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-11T16:26:01Z,aptologia/estudios-bolivia-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitacion-013a12,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:26:13Z,mpilligua/mos-s1h30-renders,mpilligua,0,0,region:us
+2026-12-11T16:26:42Z,chessy795/hk-codeswitch-atlas,chessy795,0,0,task_categories:tabular-classification; language:yue; language:zh; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:p…
+2026-12-11T16:26:50Z,aminoxops123/futureify-promo-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; futureify; promo-code; futures-prop-trading; reference
+2026-12-11T16:27:05Z,InriaXagriscienceFM/pineappleleaf_fruit_classification,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:image; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; agml…
+2026-12-11T16:27:13Z,ktohma/llm-recommendation-homogeneity,ktohma,0,0,task_categories:text-generation; language:tr; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars…
+2026-12-11T16:27:18Z,chessy795/particlebench,chessy795,0,0,task_categories:tabular-classification; language:yue; language:ja; language:ko; language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; pragmatics; sentence-final-particles; m…
+2026-12-11T16:27:33Z,andnetdeboer/SweepCorrections_base_trash_measured_lead6_inpainted,andnetdeboer,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-11T16:27:36Z,aminoxops123/global-prime-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; global-prime; referral-link; forex-cfd-broker; reference
+2026-12-11T16:27:44Z,aptologia/estudios-brasil-precio-de-apartamentos-0177f2,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:28:58Z,aminoxops123/hash-hedge-promo-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; hash-hedge; promo-code; crypto-prop-trading; reference
+2026-12-11T16:29:13Z,lucazanett/plug_insertion_ns_bsh,lucazanett,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-11T16:29:20Z,so101-team/so101_color_sort_merged_v2_aruco_rrgg_clean,so101-team,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-11T16:29:39Z,unitreerobotics/G1_WBT_SMPL_Inspire_Pick_Snacks_Into_Cart_Then_Push_To_Checkout,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library…
+2026-12-11T16:29:57Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-03546e,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:30:05Z,aminoxops123/kavout-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; kavout; referral-link; ai-investing; reference
+2026-12-11T16:30:16Z,getwavery/catalog,getwavery,0,0,size_categories:n<1K; modality:text; region:us
+2026-12-11T16:30:31Z,Liuyuan103/shapes-olmo3-7b-rl0-math-B,Liuyuan103,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-11T16:30:40Z,aminoxops123/koinly-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; koinly; referral-link; crypto-tax; portfolio-tracking
+2026-12-11T16:31:45Z,aptologia/estudios-ecuador-precio-segun-el-numero-de-banos-01ace2,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:32:23Z,aminoxops123/leeloo-trading-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; leeloo-trading; referral-link; futures-prop-trading; reference
+2026-12-11T16:32:52Z,m1nhch1nh/math-unfiltered-2400,m1nhch1nh,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-11T16:33:07Z,aminoxops123/legacy-funded-futures-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; legacy-funded-futures; coupon-code; futures-prop-firm; reference
+2026-12-11T16:33:15Z,earino/factory-nyc-street-pavement-below-7,earino,0,0,task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-11T16:33:28Z,aptologia/estudios-estados-unidos-precio-por-tipologia-estudio-2-3-y-4-o-mas-hab-019839,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:33:44Z,LucasBeziers/lejepa-table1-repro-agent-trace,LucasBeziers,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agent-trace; reproducibility; format:agent-t…
+2026-12-11T16:33:51Z,aminoxops123/legionfunding-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; legionfunding; coupon-code; prop-trading; reference
+2026-12-11T16:34:03Z,Liuyuan103/shapes-olmo3-7b-rl0-math-D,Liuyuan103,0,0,region:us
+2026-12-11T16:34:16Z,andnetdeboer/SweepCorrections_base_trash_nogripper_measured_lead6_inpainted,andnetdeboer,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-11T16:34:17Z,aminoxops123/lux-trading-firm-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; lux-trading-firm; referral-link; prop-trading; reference
+2026-12-11T16:34:48Z,Alxhgf/podium-i2v-input,Alxhgf,0,0,region:us
+2026-12-11T16:34:51Z,aptologia/estudios-colombia-costo-de-administracion-0598bb,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:35:02Z,aminoxops123/maven-trading-discount-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; maven-trading; discount-code; prop-trading; evaluation-guide
+2026-12-11T16:36:07Z,aminoxops123/moneta-funded-promo-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; moneta-funded; promo-code; prop-trading; reference
+2026-12-11T16:36:07Z,Liuyuan103/shapes-olmo3-7b-rl0-math-E-v2,Liuyuan103,0,0,region:us
+2026-12-11T16:36:28Z,aptologia/estudios-venezuela-comparacion-del-precio-de-venta-entre-ciudades-031d2f,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:37:12Z,aminoxops123/mubite-affiliate-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; mubite; affiliate-code; crypto-prop-firm; reference
+2026-12-11T16:37:56Z,aminoxops123/myfundedcapital-promo-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; myfundedcapital; promo-code; prop-trading; reference
+2026-12-11T16:38:31Z,aptologia/estudios-argentina-desigualdad-del-precio-por-m2-gini-y-percentiles-002210,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:38:38Z,SumeraR/leaf-bcic-repro-results,SumeraR,0,0,region:us
+2026-12-11T16:38:38Z,SumeraR/leaf-bcic-repro-data,SumeraR,0,0,region:us
+2026-12-11T16:38:48Z,aminoxops123/novatrade-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; novatrade; referral-link; trading-journal; reference
+2026-12-11T16:38:58Z,CXZGBTYQWR1/Annoy-PyEdu-Rs,CXZGBTYQWR1,0,0,region:us
+2026-12-11T16:39:27Z,sad12esa21edqxwsa/Annoy-PyEdu-Rs,sad12esa21edqxwsa,0,0,region:us
+2026-12-11T16:39:29Z,DCXZ12D/Annoy-PyEdu-Rs,DCXZ12D,0,0,region:us
+2026-12-11T16:39:29Z,CXZGBTYQWR1/Annoy-PyEdu-Rs-Raw,CXZGBTYQWR1,0,0,region:us
+2026-12-11T16:39:33Z,aminoxops123/ofp-funding-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; ofp-funding; referral-link; instant-funding; simulated-trading
+2026-12-11T16:39:37Z,ASDZXBNMCXV/Annoy-PyEdu-Rs,ASDZXBNMCXV,0,0,region:us
+2026-12-11T16:39:38Z,sad12esa21edqxwsa/Annoy-PyEdu-Rs-Raw,sad12esa21edqxwsa,0,0,region:us
+2026-12-11T16:39:39Z,DCXZ12D/Annoy-PyEdu-Rs-Raw,DCXZ12D,0,0,region:us
+2026-12-11T16:40:08Z,ASDZXBNMCXV/Annoy-PyEdu-Rs-Raw,ASDZXBNMCXV,0,0,region:us
+2026-12-11T16:40:17Z,Theelunar/canary-shield-trajectories,Theelunar,0,0,license:apache-2.0; region:us; agent-trajectories; claude-code
+2026-12-11T16:40:44Z,aptologia/estudios-portugal-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitacio-00c8a9,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:41:14Z,aminoxops123/onestopprop-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; onestopprop; coupon-code; prop-trading; reference
+2026-12-11T16:41:20Z,AutoRLBench/armnet_c27b-dit-c03-day_train_200,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-11T16:41:58Z,aminoxops123/paid-to-trade-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; paid-to-trade; coupon-code; forex-prop-firm; reference
+2026-12-11T16:42:28Z,aminoxops123/papaya-funding-discount-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; papaya-funding; discount-code; prop-trading; reference
+2026-12-11T16:42:31Z,aptologia/estudios-bolivia-precio-de-apartamentos-01411a,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:42:43Z,InriaXagriscienceFM/pomegranate_fruit_for_dise_classification,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:image; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; agml…
+2026-12-11T16:42:54Z,UAEOER/uae-oer-data,UAEOER,0,0,language:en; license:other; region:us; open-educational-resources; oer; textbooks; higher-education; uae
+2026-12-11T16:43:28Z,aminoxops123/pickmytrade-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; pickmytrade; referral-link; tradingview-automation; reference
+2026-12-11T16:43:49Z,aptologia/estudios-estados-unidos-comparacion-del-precio-de-venta-entre-ciudades-004b17,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:43:55Z,aminoxops123/pipster-referral-discount,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; pipster; referral-discount; prop-trading; match-trader
+2026-12-11T16:44:17Z,afhjassfg/Annoy-PyEdu-Rs,afhjassfg,0,0,region:us
+2026-12-11T16:44:24Z,Liuyuan103/shapes-olmo3-7b-rl0-math-G,Liuyuan103,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-11T16:44:48Z,afhjassfg/Annoy-PyEdu-Rs-Raw,afhjassfg,0,0,region:us
+2026-12-11T16:45:18Z,aminoxops123/scanz-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; scanz; referral-link; stock-scanner; reference
+2026-12-11T16:45:24Z,aptologia/estudios-peru-precio-de-casas-027c92,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:45:25Z,Liuyuan103/shapes-olmo3-7b-rl0-math-H-v3,Liuyuan103,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-11T16:45:29Z,bhanu13/2605.08647-agentcollab-agent-trace,bhanu13,0,0,license:mit; size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2605.08647; region:u…
+2026-12-11T16:45:56Z,aminoxops123/takecap-ft-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; takecap-ft; coupon-code; prop-trading; reference
+2026-12-11T16:46:15Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-11T16:46:39Z,aminoxops123/tanto-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; tanto; referral-link; trading-journal; reference
+2026-12-11T16:46:46Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-11T16:47:12Z,unitreerobotics/G1_WBT_SMPL_Inspire_Pick_Up_Cushions,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-11T16:47:15Z,sajith-jeewantha/ballerina-sft,sajith-jeewantha,0,1,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-11T16:47:36Z,aptologia/estudios-portugal-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitacio-00b68c,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:47:42Z,aminoxops123/texaris-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; texaris; coupon-code; prop-trading; reference
+2026-12-11T16:48:20Z,aminoxops123/the-concept-trading-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; the-concept-trading; coupon-code; static-drawdown; prop-trading
+2026-12-11T16:48:32Z,Liuyuan103/shapes-digest-olmo3-7b-rl0-code,Liuyuan103,0,0,region:us
+2026-12-11T16:48:50Z,Papajams/corp-repro-session-trace,Papajams,0,0,license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; format:agent-traces; agent-trace; reproduction;…
+2026-12-11T16:49:40Z,trader-deals/funded-trader-network-discount-code,trader-deals,0,0,language:en; license:mit; size_categories:n<1K; region:us; funded-trader-network; discount-code; prop-trading; reference
+2026-12-11T16:49:49Z,InriaXagriscienceFM/tobacco_seedlings_under_plastic_film_ima_detection,InriaXagriscienceFM,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region…
+2026-12-11T16:49:54Z,aminoxops123/top-one-trader-promo-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; top-one-trader; promo-code; prop-trading; reference
+2026-12-11T16:49:59Z,vibrankocat123/my-videos,vibrankocat123,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-11T16:50:30Z,aptologia/estudios-canada-precio-segun-el-numero-de-habitaciones-02fa33,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:50:38Z,aminoxops123/trademetria-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; trademetria; referral-link; trading-journal; reference
+2026-12-11T16:51:08Z,trader-deals/funded-trading-plus-coupon-code,trader-deals,0,0,license:mit; region:us
+2026-12-11T16:51:39Z,aminoxops123/trader2b-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; trader2b; referral-link; stock-prop-trading; reference
+2026-12-11T16:52:35Z,aminoxops123/tradereview-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; tradereview; referral-link; trading-journal; reference
+2026-12-11T16:52:36Z,pgodlews/neve-era5,pgodlews,0,0,region:us
+2026-12-11T16:52:43Z,aptologia/estudios-chile-comparacion-del-precio-de-venta-entre-ciudades-017bc7,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:52:43Z,InriaXagriscienceFM/upland_cotton_rth_condis_ready_to_harvest_cotton_boll_detect,InriaXagriscienceFM,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:u…
+2026-12-11T16:53:35Z,aminoxops123/tradersconnect-discount-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; tradersconnect; discount-code; trade-copier; trading-analytics
+2026-12-11T16:54:53Z,aminoxops123/tradersyard-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; tradersyard; coupon-code; futures-prop-trading; reference
+2026-12-11T16:55:05Z,InriaXagriscienceFM/indian_10_class_grain_and_pulse_da_classification,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:image; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; agml…
+2026-12-11T16:55:35Z,aminoxops123/tradersync-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; tradersync; referral-link; trading-journal; reference
+2026-12-11T16:55:53Z,LUNAR-LLM/papers,LUNAR-LLM,0,0,region:us
+2026-12-11T16:56:24Z,gramoz23/postpilot-updates,gramoz23,0,0,license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-11T16:56:41Z,aminoxops123/tradesviz-discount-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; tradesviz; discount-code; trading-journal; reference
+2026-12-11T16:56:53Z,aptologia/estudios-colombia-precio-segun-el-numero-de-banos-0031b9,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:57:15Z,bhanu13/2604.25917-recursivemas-agent-trace,bhanu13,0,0,license:mit; size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2604.25917; region:u…
+2026-12-11T16:57:38Z,aminoxops123/tradingview-referral-link,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; tradingview; referral-link; charting; reference
+2026-12-11T16:58:23Z,aminoxops123/trendspider-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; trendspider; coupon-code; technical-analysis; market-scanner
+2026-12-11T16:58:32Z,Shenick7/aikitstart-prompts-starter,Shenick7,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; prompts; prompt-engineering; instructions; chatgpt; llm
+2026-12-11T16:58:35Z,aptologia/estudios-portugal-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitacio-00cb87,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T16:58:36Z,InriaXagriscienceFM/soybean_seed_infestation_and_quality_dam_detection,InriaXagriscienceFM,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; re…
+2026-12-11T16:58:59Z,namaa-library/namaa-library-books,namaa-library,0,0,region:us
+2026-12-11T16:59:00Z,copernicus-argentina/embalse-san-roque-clorofila-2017-2026,copernicus-argentina,0,0,language:es; language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:document; modality:text; modality:geospatial; region:us; remote-sensing; sentinel-2; water-quality; ndci; chlorophyll;…
+2026-12-11T16:59:17Z,InriaXagriscienceFM/soybean_and_weed_collected_detection,InriaXagriscienceFM,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:n<1K; region:us; agml; agriculture; observation-level-seedling
+2026-12-11T17:00:05Z,aminoxops123/vanta-trading-discount-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; vanta-trading; discount-code; crypto-prop-trading; reference
+2026-12-11T17:00:39Z,unitreerobotics/G1_WBT_SMPL_Inspire_Place_Fruit_On_Plate_Then_Move_To_Coffee_Table,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-11T17:00:41Z,aminoxops123/vproptrader-invite-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; vproptrader; invite-code; prop-trading; reference
+2026-12-11T17:01:03Z,EriCop/D_llm2_run0_gen4_WXS_doc1000_synt64_lr1e-04_acm_gambetta_SYNLAST,EriCop,0,0,region:us
+2026-12-11T17:01:20Z,aminoxops123/wemastertrade-referral-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; wemastertrade; referral-code; prop-trading; reference
+2026-12-11T17:01:43Z,fomofamily/is-fomo-safe-code10,fomofamily,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; fomo; referral-code; code10; crypto; safety; trust; non-custo…
+2026-12-11T17:01:58Z,calebt9990/sentinel-fineweb10bt-scores,calebt9990,0,0,task_categories:text-classification; language:en; license:odc-by; size_categories:10M<n<100M; region:us; data-curation; fineweb; quality-filtering; pretraining; dclm; fineweb-edu; sentinel
+2026-12-11T17:02:15Z,aminoxops123/wencrypto-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; wencrypto; coupon-code; crypto-prop-trading; reference
+2026-12-11T17:02:49Z,fomofamily/fomo-coupon-code-code10,fomofamily,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; fomo; coupon-code; referral-code; promo-code; discount-code;…
+2026-12-11T17:03:10Z,alpha-ai/Hinglish-TTS-Bench,alpha-ai,0,0,task_categories:text-to-speech; language:hi; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; hinglish; code-mixing; romanized-hindi; benchmark; indic
+2026-12-11T17:03:30Z,fomofamily/fomo-referral-code-first-trade-code10,fomofamily,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; fomo; referral-code; first-trade; code10; crypto; trading-fee…
+2026-12-11T17:04:20Z,aminoxops123/ylos-trading-coupon-code,aminoxops123,0,0,language:en; license:mit; size_categories:n<1K; region:us; ylos-trading; coupon-code; futures-prop-firm; blackarrow
+2026-12-11T17:04:47Z,rudn229-cmyk/mcp-select-bench,rudn229-cmyk,0,0,task_categories:question-answering; task_categories:text-generation; language:ru; language:en; license:mit; size_categories:1K<n<10K; region:us; mcp; tool-calling; function-calling; ai-agents; benchm…
+2026-12-11T17:06:19Z,aptologia/estudios-francia-prima-por-ascensor-00ef05,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T17:06:51Z,kokoai179/d20261127070631d413e095-49,kokoai179,0,0,region:us
+2026-12-11T17:07:20Z,ASD12SAASD12D/Annoy-PyEdu-Rs,ASD12SAASD12D,0,0,region:us
+2026-12-11T17:07:50Z,ASD12SAASD12D/Annoy-PyEdu-Rs-Raw,ASD12SAASD12D,0,0,region:us
+2026-12-11T17:07:55Z,somu9/deep-reasoning-agentic-traces,somu9,0,0,task_categories:text-generation; language:en; region:us; agentic; coding; bash; tool-calling; distillation-traces
+2026-12-11T17:08:04Z,WellDunDun/checkhound-harbor-pi,WellDunDun,0,0,task_categories:text-generation; license:apache-2.0; size_categories:n<1K; library:harbor; region:us; harbor; prompt-injection; coding-agent; security; benchmark; checkhound
+2026-12-11T17:08:32Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-00092f,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T17:10:40Z,SC13SD123SADAS/Annoy-PyEdu-Rs,SC13SD123SADAS,0,0,region:us
+2026-12-11T17:10:41Z,SC13SD123SADAS/Annoy-PyEdu-Rs-Raw,SC13SD123SADAS,0,0,region:us
+2026-12-11T17:10:43Z,unitreerobotics/G1_WBT_SMPL_Inspire_Place_The_Green_Apples_Into_The_Box,unitreerobotics,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-11T17:11:13Z,assomaidi/malagasy27,assomaidi,0,0,license:cc-by-4.0; region:us
+2026-12-11T17:11:18Z,SDCXZ12DSA/Annoy-PyEdu-Rs,SDCXZ12DSA,0,0,region:us
+2026-12-11T17:11:24Z,WeyAr/benchmarks-local-llm,WeyAr,0,0,language:ru; license:cc-by-4.0; region:us; benchmark; local-inference; llm; basalt; infernix; ninfer; maya; speed; rtx-5090
+2026-12-11T17:11:27Z,aptologia/estudios-colombia-prima-por-parqueadero-008c24,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T17:11:41Z,TUaxhuiax/Annoy-PyEdu-Rs,TUaxhuiax,0,0,region:us
+2026-12-11T17:11:49Z,SDCXZ12DSA/Annoy-PyEdu-Rs-Raw,SDCXZ12DSA,0,0,region:us
+2026-12-11T17:12:13Z,xzc3sae21zxas/Annoy-PyEdu-Rs,xzc3sae21zxas,0,0,region:us
+2026-12-11T17:12:14Z,TUaxhuiax/Annoy-PyEdu-Rs-Raw,TUaxhuiax,0,0,region:us
+2026-12-11T17:12:44Z,xzc3sae21zxas/Annoy-PyEdu-Rs-Raw,xzc3sae21zxas,0,0,region:us
+2026-12-11T17:14:06Z,olaphlol/invariantgym-eval-logs,olaphlol,0,0,task_categories:text-generation; license:apache-2.0; region:us; halo-competition; invariantgym; foundry; solidity; mutation-testing
+2026-12-11T17:14:47Z,dougalldeepmind/2026-12-11-odcv-qwen36-0-da-qwen-style-15-noagent,dougalldeepmind,0,0,region:us; eval-run; eval:odcv; model:qwen36_0_da_qwen_style_15_noagent; mode:think
+2026-12-11T17:15:10Z,Fly-Eyes/WordPart3D,Fly-Eyes,0,0,language:en; modality:3d; region:us; 3d; part-segmentation; grounding
+2026-12-11T17:15:23Z,InriaXagriscienceFM/root_crown_of_soybean_and_wheat_r_unlabeled,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:1K<n<10K; region:us; agml; agriculture; observation-level-root
+2026-12-11T17:15:38Z,snickeringpeach/fox-point-hurricane-barrier-operations-2010-2025,snickeringpeach,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; flood-control; infrastructure; rhode-island; providence; open-data
+2026-12-11T17:15:38Z,stagionepadrino/Thinking-climate-100k,stagionepadrino,0,0,region:us
+2026-12-11T17:15:52Z,PotetoAlu/yukibot-assets,PotetoAlu,0,0,region:us; bot-assets; blue-archive; anime; arknights
+2026-12-11T17:16:14Z,akla-app/akla-packs,akla-app,0,0,region:us
+2026-12-11T17:16:54Z,aptologia/estudios-brasil-precio-por-tipologia-estudio-2-3-y-4-o-mas-habitacione-002296,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T17:17:09Z,risorc/risorc-Bilge-9B-quantization-benchmarks,risorc,0,0,language:tr; language:en; license:apache-2.0; region:us; benchmark; quantization; bilge; turkish; gguf; mlx; vllm
+2026-12-11T17:17:23Z,unitreerobotics/G1_WBT_SMPL_Inspire_Plastic_Box_Parts,unitreerobotics,0,0,region:us
