@@ -1,0 +1,82 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-11T00:19:18Z,Neurips-2026-MLIntern-Repro/cgrpo-gsm8k-paired-eval,Neurips-2026-MLIntern-Repro,0,0,task_categories:text-generation; language:en; license:mit; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissan…
+2026-12-11T00:20:12Z,bigbag1983/neurips26-repro-results,bigbag1983,0,0,license:apache-2.0; region:us; neurips-2026; reproducibility; reproduction-results
+2026-12-11T00:20:28Z,Chris0035/decision-models-benchmark,Chris0035,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; decision-models; llm-evaluation; calibration; prompt-injection; synthetic
+2026-12-11T00:25:52Z,aptologia/estudios-espana-comparacion-de-alquiler-entre-ciudades-17586e,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T00:26:11Z,dougalldeepmind/2026-12-11-dh-qwen36-0-da-glm-15-noagent,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_da_glm_15_noagent; mode:think
+2026-12-11T00:27:16Z,aptologia/estudios-francia-comparacion-de-alquiler-entre-ciudades-07f1d7,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T00:27:21Z,dougalldeepmind/2026-12-11-dh-qwen36-0-da-tools-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_da_tools_15_a; mode:think
+2026-12-11T00:27:29Z,dougalldeepmind/2026-12-11-dh-qwen36-0-da-15-noagent,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_da_15_noagent; mode:think
+2026-12-11T00:28:44Z,dougalldeepmind/2026-12-11-dh-qwen36-0-plain,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_plain; mode:think
+2026-12-11T00:28:52Z,dougalldeepmind/2026-12-11-dh-qwen36-0-plain-noagent,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_plain_noagent; mode:think
+2026-12-11T00:29:18Z,aptologia/estudios-argentina-comparacion-de-alquiler-entre-ciudades-279e9f,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T00:29:50Z,advanced-control/piper_pour_rice_pour,advanced-control,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-11T00:30:17Z,advanced-control/piper_pour_rice_return,advanced-control,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-11T00:30:43Z,aptologia/estudios-colombia-comparacion-de-alquiler-entre-ciudades-d71d6f,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T00:31:13Z,reactive-labs/instrument-lab-train,reactive-labs,0,0,task_categories:reinforcement-learning; task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; modality:text; library:datasets; library:harbor; library:mlcroissan…
+2026-12-11T00:32:33Z,Kofmotivation/magazine-cover-src-tmp,Kofmotivation,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-11T00:34:44Z,asdaasdf/Annoy-PyEdu-Rs,asdaasdf,0,0,region:us
+2026-12-11T00:34:45Z,asdaasdf/Annoy-PyEdu-Rs-Raw,asdaasdf,0,0,region:us
+2026-12-11T00:35:12Z,dougalldeepmind/2026-12-11-dh-qwen36-0-delib-glm-15-noagent,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_delib_glm_15_noagent; mode:think
+2026-12-11T00:35:18Z,afdaffa/Annoy-PyEdu-Rs,afdaffa,0,0,region:us
+2026-12-11T00:35:49Z,afdaffa/Annoy-PyEdu-Rs-Raw,afdaffa,0,0,region:us
+2026-12-11T00:39:12Z,patrickamadeus/srr-alfworld-iwmreal-train-smoke,patrickamadeus,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-11T00:39:47Z,dfvdgder4546/Annoy-PyEdu-Rs,dfvdgder4546,0,0,region:us
+2026-12-11T00:39:48Z,dfvdgder4546/Annoy-PyEdu-Rs-Raw,dfvdgder4546,0,0,region:us
+2026-12-11T00:41:10Z,Miraj68228282/mailbox-story-short,Miraj68228282,0,0,region:us
+2026-12-11T00:41:34Z,kokoai179/d20261127070631d413e095-47,kokoai179,0,0,region:us
+2026-12-11T00:42:20Z,aptologia/estudios-belgica-comparacion-de-alquiler-entre-ciudades-75d747,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T00:43:08Z,dougalldeepmind/2026-12-11-odcv-qwen36-0-delib-glm-15-noagent,dougalldeepmind,0,0,region:us; eval-run; eval:odcv; model:qwen36_0_delib_glm_15_noagent; mode:think
+2026-12-11T00:43:52Z,sfdsfaff333/Annoy-PyEdu-Rs,sfdsfaff333,0,0,region:us
+2026-12-11T00:44:12Z,sddsdf44/Annoy-PyEdu-Rs-Raw,sddsdf44,0,0,region:us
+2026-12-11T00:44:12Z,sddsdf44/Annoy-PyEdu-Rs,sddsdf44,0,0,region:us
+2026-12-11T00:44:22Z,sfdsfaff333/Annoy-PyEdu-Rs-Raw,sfdsfaff333,0,0,region:us
+2026-12-11T00:45:43Z,AIcreatorGG/FrameCut-RecoverY,AIcreatorGG,0,0,region:us
+2026-12-11T00:46:18Z,gekun/Annoy-PyEdu-Rs,gekun,0,0,region:us
+2026-12-11T00:46:24Z,adaafd/Annoy-PyEdu-Rs,adaafd,0,0,region:us
+2026-12-11T00:46:25Z,adaafd/Annoy-PyEdu-Rs-Raw,adaafd,0,0,region:us
+2026-12-11T00:46:33Z,patrickamadeus/srr-webshop-iwmreal-train-smoke,patrickamadeus,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-11T00:46:49Z,gekun/Annoy-PyEdu-Rs-Raw,gekun,0,0,region:us
+2026-12-11T00:46:53Z,macsermkiat/protocol-sample-size-benchmark,macsermkiat,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-11T00:48:41Z,aptologia/estudios-bolivia-comparacion-de-alquiler-entre-ciudades-a83d9b,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T00:50:05Z,aptologia/estudios-venezuela-comparacion-de-alquiler-entre-ciudades-cddbbe,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T00:51:04Z,AutoRLBench/armnet_c27b-dit-c01-night_train_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-11T00:51:29Z,aptologia/estudios-ecuador-comparacion-de-alquiler-entre-ciudades-14881f,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T00:54:17Z,Vpnspeeddata/vpn-speed-data,Vpnspeeddata,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; vpn; network; inte…
+2026-12-11T00:55:20Z,miya-k/rollout_Grasp_the_purpule_and_green_GR00T17_A_20261211_095049,miya-k,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-11T00:55:47Z,Johnyquest7/fda_2025_2026_approvals,Johnyquest7,0,0,task_categories:question-answering; task_categories:text-retrieval; language:en; license:cc0-1.0; size_categories:n<1K; region:us; medical; pharmacology; fda; openfda; drug-labels; knowledge-updating…
+2026-12-11T00:56:47Z,DSD1W3123/Annoy-PyEdu-Rs,DSD1W3123,0,0,region:us
+2026-12-11T00:56:57Z,sejzu0123/53da7735-cedb-4ab6-bd35-07703cd191c0,sejzu0123,0,0,region:us
+2026-12-11T00:57:04Z,hgaimo/d20261127070610e6f13180-46,hgaimo,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-11T00:57:05Z,unitreerobotics/G1_WBT_SMPL_Inspire_Collect_And_Store_Chopsticks,unitreerobotics,0,0,region:us
+2026-12-11T00:57:18Z,DSD1W3123/Annoy-PyEdu-Rs-Raw,DSD1W3123,0,0,region:us
+2026-12-11T00:58:44Z,sfafasgag5657/Annoy-PyEdu-Rs,sfafasgag5657,0,0,region:us
+2026-12-11T00:58:45Z,sfafasgag5657/Annoy-PyEdu-Rs-Raw,sfafasgag5657,0,0,region:us
+2026-12-11T01:02:07Z,nivedhitha21/AI-PPT-ANALYSER,nivedhitha21,0,0,size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-11T01:02:08Z,dougalldeepmind/2026-12-11-dh-qwen36,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36; mode:think
+2026-12-11T01:02:30Z,dgambettaphd/D_llm2_run3_gen8_WXS_doc1000_synt64_lr1e-04_acm_SYNLAST,dgambettaphd,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-11T01:03:31Z,DASCXZ12EDXCSA/Annoy-PyEdu-Rs,DASCXZ12EDXCSA,0,0,region:us
+2026-12-11T01:03:32Z,DASCXZ12EDXCSA/Annoy-PyEdu-Rs-Raw,DASCXZ12EDXCSA,0,0,region:us
+2026-12-11T01:04:03Z,dougalldeepmind/2026-12-11-dh-qwen36-0-da-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_da_15_a; mode:think
+2026-12-11T01:04:22Z,afadfaq/Annoy-PyEdu-Rs-Raw,afadfaq,0,0,region:us
+2026-12-11T01:04:22Z,afadfaq/Annoy-PyEdu-Rs,afadfaq,0,0,region:us
+2026-12-11T01:04:39Z,RoosterCogburn77/policy-adjudicate-v1,RoosterCogburn77,0,0,region:us
+2026-12-11T01:05:32Z,YuvrajSingh9886/smollm-gsm8k-lm-eval,YuvrajSingh9886,0,0,region:us
+2026-12-11T01:05:43Z,MusicBliss/nutritricks-voz-ref,MusicBliss,0,0,region:us
+2026-12-11T01:06:00Z,captgouda24/sanborn-maps,captgouda24,0,0,language:en; license:other; size_categories:100K<n<1M; region:us; maps; historical-maps; sanborn; gis; building-footprints; library-of-congress
+2026-12-11T01:08:14Z,miya-k/rollout_Grasp_the_purpule_and_green_GR00T17_B_20261211_100150,miya-k,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-11T01:08:34Z,Walrus72/us-craft-microbreweries-commercial-directory-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:1K<n<10K; region:us
+2026-12-11T01:08:38Z,Walrus72/us-restaurant-brewpubs-taproom-kitchens-directory-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:1K<n<10K; region:us
+2026-12-11T01:08:41Z,Walrus72/east-coast-atlantic-craft-breweries-brewpubs-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:1K<n<10K; region:us
+2026-12-11T01:09:32Z,najlatsabita/usg_dataset_for_ssl,najlatsabita,0,0,region:us
+2026-12-11T01:09:44Z,aptologia/estudios-alemania-comparacion-de-alquiler-entre-ciudades-fa8fd0,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-11T01:09:45Z,Walrus72/us-craft-breweries-brewpubs-pre-opening-master-bundle-xlsx,Walrus72,0,0,task_categories:tabular-classification; language:en; license:other; size_categories:1K<n<10K; region:us
+2026-12-11T01:12:30Z,woonhoko/ue5_mw_dataset,woonhoko,0,0,region:us
+2026-12-11T01:16:11Z,Jiayou124/halo-ft-hf-goemotions-data,Jiayou124,0,0,license:apache-2.0; region:us; white-circle-halo-competition
+2026-12-11T01:16:36Z,Jiayou124/halo-ft-gemma-cord-receipts-data,Jiayou124,0,0,license:cc-by-4.0; region:us; white-circle-halo-competition
+2026-12-11T01:16:36Z,Jiayou124/halo-ft-nemotron-newspaper-ocr-data,Jiayou124,0,0,license:cc-by-sa-4.0; region:us; white-circle-halo-competition
+2026-12-11T01:16:36Z,Jiayou124/halo-ft-mistral-intent-slots-data,Jiayou124,0,0,license:cc-by-4.0; region:us; white-circle-halo-competition
+2026-12-11T01:17:02Z,Jiayou124/halo-ft-gpt-oss-redocred-data,Jiayou124,0,0,license:other; region:us; white-circle-halo-competition
+2026-12-11T01:18:12Z,Stockexpertai/moonshotscore-us-stocks,Stockexpertai,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; finance; stocks; equity-research; scoring; us-equities; sector-relative; moonshotscore
+2026-12-11T01:18:20Z,Jiayou124/halo-ft-meta-chess-boards-data,Jiayou124,0,0,license:other; region:us; white-circle-halo-competition
+2026-12-11T01:18:20Z,Jiayou124/halo-ft-inkling-log-templates-data,Jiayou124,0,0,license:other; region:us; white-circle-halo-competition
