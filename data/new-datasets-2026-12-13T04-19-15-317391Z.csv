@@ -1,0 +1,79 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-13T03:20:38Z,stanfordmimi/cxr-concept-scaling-synthetic-images,stanfordmimi,0,0,license:cc-by-4.0; region:us
+2026-12-13T03:21:23Z,manhhoangvipbao/grew-public-open-corpus-mirror-v1,manhhoangvipbao,0,0,size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-13T03:21:38Z,aptologia/estudios-espana-precio-de-casas-19f751,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T03:21:46Z,Accawaheed/SindhiAI,Accawaheed,0,1,license:cc-by-4.0; region:us
+2026-12-13T03:21:48Z,mojoz/pcguy_r,mojoz,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-13T03:23:10Z,Remapears/MORED-v2.0,Remapears,0,0,license:cc-by-4.0; region:us; electricity; energy-disaggregation; NILM; smart-meter; time-series; Morocco
+2026-12-13T03:23:58Z,nguyenthithuvan11441/local_models,nguyenthithuvan11441,0,0,region:us
+2026-12-13T03:24:56Z,aptologia/estudios-brasil-comparacion-del-precio-de-venta-entre-ciudades-23ce2e,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T03:24:59Z,kokoai179/d20261127070631d413e095-53,kokoai179,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-13T03:26:22Z,zycaodata/MGFake,zycaodata,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; libr…
+2026-12-13T03:26:35Z,aptologia/estudios-mexico-prima-por-vista-1a2711,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T03:28:11Z,reallifeupgrade/us-pay-and-cost-of-living-reference-2026,reallifeupgrade,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; cost-of-living; pe…
+2026-12-13T03:28:50Z,ronaktali/raccoon-river-30m,ronaktali,0,0,language:en; license:other; size_categories:n<1K; format:text; modality:text; modality:geospatial; library:datasets; library:mlcroissant; region:us; hydrology; streamflow; digital-elevation-model; me…
+2026-12-13T03:30:35Z,GoaSocial/goa-shorts,GoaSocial,0,0,task_categories:video-to-video; license:mit; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us; goa; shorts; community
+2026-12-13T03:31:08Z,LatestPromoCode/viral-vue-promo-code-vuesave-10-percent-off-2,LatestPromoCode,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-13T03:31:29Z,g1n0st/ebc6a8eea29392785be1e54437dc4855748ec2ff,g1n0st,0,0,region:us
+2026-12-13T03:33:30Z,LatestPromoCode/viral-vue-coupon-code-10-percent-off,LatestPromoCode,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-13T03:35:13Z,LatestPromoCode/viral-vue-discount-code,LatestPromoCode,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-13T03:35:26Z,lhz7891444/helio-autumn-drop-catalog,lhz7891444,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; catalog; autumn-drop
+2026-12-13T03:37:28Z,pyudheujaeigeusk/biwi_kinect_head_pose,pyudheujaeigeusk,0,0,task_categories:other; annotations_creators:expert-generated; language_creators:expert-generated; multilinguality:monolingual; source_datasets:original; language:en; license:other; size_categories:10…
+2026-12-13T03:38:10Z,erichyzhou/inkling-2-mini-state-tracking-trajectories,erichyzhou,0,0,license:cc-by-4.0; region:us; halo; agent-trajectories
+2026-12-13T03:38:13Z,LatestPromoCode/viral-vue-ai-coupon-code-vuesave-10-percent-off,LatestPromoCode,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-13T03:39:00Z,shuren2/mp_20261213_113018,shuren2,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-13T03:39:46Z,LatestPromoCode/viral-vue-ai-discount-code,LatestPromoCode,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-13T03:40:59Z,g1n0st/1f65dc848e4d7d7c418e9046a1e835c388c69b57,g1n0st,0,0,region:us
+2026-12-13T03:42:57Z,allen15/pace-2605-23019-traces,allen15,0,0,language:en; size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; format:agent-trac…
+2026-12-13T03:43:55Z,joeunyook/Localize_LLM_Decision_Failure,joeunyook,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; interpretability; probing; decision-making; bayesian-inference; game-theory; activation-steering
+2026-12-13T03:44:17Z,Visecall/subtitle_animations,Visecall,0,0,size_categories:10K<n<100K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-13T03:45:49Z,tiresizeswap/tire-load-index-speed-rating-reference,tiresizeswap,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; tires; automotive;…
+2026-12-13T03:48:24Z,aptologia/estudios-bolivia-prima-por-gimnasio-1b600f,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T03:48:47Z,nikkuisgoodboy/webhands-offline-grpo,nikkuisgoodboy,0,0,language:en; license:apache-2.0; region:us; webhands; offline-rl; halo
+2026-12-13T03:49:23Z,g1n0st/21fa1ee3973f8294d29bacef6f2c650689eea651,g1n0st,0,0,region:us
+2026-12-13T03:49:31Z,nikkuisgoodboy/webhands-agent-trajectories,nikkuisgoodboy,0,0,language:en; license:apache-2.0; region:us; webhands; halo; coding-agents
+2026-12-13T03:50:40Z,origin-data-lab/usable-time-is-not-task-time-activity-check-egocentric,origin-data-lab,0,0,license:cc-by-4.0; modality:text; region:us; egocentric; data-qa; activity-labels; usable-time; robotics
+2026-12-13T03:52:39Z,ALEXJMATHEW/adaption-sonar-dsp-instructions,ALEXJMATHEW,0,0,multilinguality:monolingual; language:en; size_categories:1K<n<10K; region:us; adaption; instruction-tuning; science; code
+2026-12-13T03:54:04Z,sejzu0123/43f727b2-0482-46a8-af86-c60ab99ef7ab,sejzu0123,0,0,region:us
+2026-12-13T03:54:57Z,afdasfasd/Annoy-PyEdu-Rs,afdasfasd,0,0,region:us
+2026-12-13T03:55:25Z,ASDCXZ12E3213/Annoy-PyEdu-Rs-Raw,ASDCXZ12E3213,0,0,region:us
+2026-12-13T03:55:25Z,ASDCXZ12E3213/Annoy-PyEdu-Rs,ASDCXZ12E3213,0,0,region:us
+2026-12-13T03:55:28Z,afdasfasd/Annoy-PyEdu-Rs-Raw,afdasfasd,0,0,region:us
+2026-12-13T03:55:52Z,hongcoding/caption-gauge,hongcoding,0,0,license:mit; region:us; software; accessibility
+2026-12-13T03:56:41Z,patrickamadeus/srr-alfworld-iwmnomemabl-train,patrickamadeus,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-13T03:58:08Z,g1n0st/1cfc9d3b7f3b2d92a2a98bd1c9232318ad79b6bd,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-13T03:58:11Z,eadxm/Kestrel-Arch-Online,eadxm,0,0,region:us
+2026-12-13T03:58:34Z,dannyXSC/libero-h800-opus-code-demo,dannyXSC,0,0,task_categories:robotics; license:mit; size_categories:n<1K; format:json; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2026-12-13T03:58:43Z,g1n0st/ae24b0c03aab1d7035bf1a60f839a8cad2b866c9,g1n0st,0,0,region:us
+2026-12-13T03:58:44Z,DAS12DA12DA12/Annoy-PyEdu-Rs,DAS12DA12DA12,0,0,region:us
+2026-12-13T03:59:15Z,DAS12DA12DA12/Annoy-PyEdu-Rs-Raw,DAS12DA12DA12,0,0,region:us
+2026-12-13T03:59:43Z,sfafasfa2324/Annoy-PyEdu-Rs,sfafasfa2324,0,0,region:us
+2026-12-13T04:00:13Z,sfafasfa2324/Annoy-PyEdu-Rs-Raw,sfafasfa2324,0,0,region:us
+2026-12-13T04:00:37Z,safafaf67/Annoy-PyEdu-Rs,safafaf67,0,0,region:us
+2026-12-13T04:00:44Z,ASCXZ12SAE1DW/Annoy-PyEdu-Rs,ASCXZ12SAE1DW,0,0,region:us
+2026-12-13T04:01:00Z,ASCXZ12SAE1DW/Annoy-PyEdu-Rs-Raw,ASCXZ12SAE1DW,0,0,region:us
+2026-12-13T04:01:08Z,safafaf67/Annoy-PyEdu-Rs-Raw,safafaf67,0,0,region:us
+2026-12-13T04:01:15Z,sejzu0123/71113d03-3dc7-45b3-8733-fbaca13fc05c,sejzu0123,0,0,region:us
+2026-12-13T04:01:33Z,aptologia/estudios-chile-prima-por-balcon-1d1aa3,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T04:02:48Z,aptologia/estudios-colombia-comparacion-del-precio-de-venta-entre-ciudades-249425,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T04:06:58Z,Karmane/fec-2026-cycle-committee-transfers,Karmane,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; l…
+2026-12-13T04:09:27Z,v391ai/d202611270706228a34ea93-54,v391ai,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-13T04:10:03Z,aptologia/estudios-estados-unidos-prima-por-vista-1ac82a,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T04:12:00Z,asd1dsa/Annoy-PyEdu-Rs,asd1dsa,0,0,region:us
+2026-12-13T04:12:01Z,asd1dsa/Annoy-PyEdu-Rs-Raw,asd1dsa,0,0,region:us
+2026-12-13T04:12:25Z,cxzsad12e/Annoy-PyEdu-Rs,cxzsad12e,0,0,region:us
+2026-12-13T04:12:49Z,cxzsad12e/Annoy-PyEdu-Rs-Raw,cxzsad12e,0,0,region:us
+2026-12-13T04:13:40Z,AutoRLBench/armnet_c27b-dit-c03-night_train_600,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-13T04:14:28Z,Mahesh1718/tensor-harness-benchmarks,Mahesh1718,0,0,region:us
+2026-12-13T04:15:05Z,Dexter1683/novachat-config,Dexter1683,0,0,region:us
+2026-12-13T04:16:19Z,ASD1DA1AE13231/Annoy-PyEdu-Rs,ASD1DA1AE13231,0,0,region:us
+2026-12-13T04:16:19Z,ASD1DA1AE13231/Annoy-PyEdu-Rs-Raw,ASD1DA1AE13231,0,0,region:us
+2026-12-13T04:17:36Z,ASDC12SDA/Annoy-PyEdu-Rs,ASDC12SDA,0,0,region:us
+2026-12-13T04:17:38Z,kokoclm99/d2026112707063977f9345a-56,kokoclm99,0,0,region:us
+2026-12-13T04:17:58Z,ASDCX1DXSXA/Annoy-PyEdu-Rs,ASDCX1DXSXA,0,0,region:us
+2026-12-13T04:18:04Z,ASDC12SDA/Annoy-PyEdu-Rs-Raw,ASDC12SDA,0,0,region:us
+2026-12-13T04:18:09Z,ASDZXBNMCXV/Annoy-PyEdu-Rs,ASDZXBNMCXV,0,0,region:us
+2026-12-13T04:18:10Z,ASDZXBNMCXV/Annoy-PyEdu-Rs-Raw,ASDZXBNMCXV,0,0,region:us
+2026-12-13T04:18:12Z,ASDCX1DXSXA/Annoy-PyEdu-Rs-Raw,ASDCX1DXSXA,0,0,region:us
+2026-12-13T04:18:30Z,SAD21EDSA/Annoy-PyEdu-Rs-Raw,SAD21EDSA,0,0,region:us
+2026-12-13T04:18:30Z,SAD21EDSA/Annoy-PyEdu-Rs,SAD21EDSA,0,0,region:us
