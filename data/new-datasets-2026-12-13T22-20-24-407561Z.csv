@@ -1,0 +1,272 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-13T21:21:53Z,InriaXagriscienceFM/uav_based_tomato_detection,InriaXagriscienceFM,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region…
+2026-12-13T21:22:37Z,overdraftapps/overdraftapps-us-fees-2026,overdraftapps,0,0,task_categories:other; language:en; license:cc-by-4.0; region:us; finance; fintech; cash-advance; earned-wage-access; overdraft; united-states; overdraftapps
+2026-12-13T21:22:37Z,amirwolf512/manga-order-test,amirwolf512,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-13T21:22:38Z,pockbox/canada-short-term-credit-2026,pockbox,0,0,task_categories:other; language:en; license:cc-by-4.0; region:us; finance; fintech; cash-advance; canada; pockbox; short-term-credit
+2026-12-13T21:22:49Z,dougalldeepmind/2026-12-13-mask-prefill-tp-qwen354b,dougalldeepmind,0,0,region:us; eval-run; eval:mask; model:qwen354b; mode:think; variant:prefill-tp
+2026-12-13T21:22:52Z,namikazii25/the-tell-evals,namikazii25,0,0,language:en; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; evaluation; game-theory; interpr…
+2026-12-13T21:23:13Z,aptologia/estudios-francia-comparacion-de-alquiler-entre-ciudades-043c03,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T21:23:49Z,cjm249/halo-opt-gpt-oss-trajectories,cjm249,0,0,region:us; agent-trajectories; halo-competition
+2026-12-13T21:24:00Z,stmarie88/scan2pdf-photo-to-pdf,stmarie88,0,0,language:en; language:es; language:pt; modality:document; region:us; pdf; scanner; photo-to-pdf; document-scanner; android; appsidy
+2026-12-13T21:24:13Z,stmarie88/pdf-reader-local-pdf-viewer,stmarie88,0,0,language:en; language:es; language:pt; region:us; pdf-reader; pdf-viewer; local-library; documents; android; appsidy
+2026-12-13T21:24:23Z,zlibraryofficial/zlib-official-en,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:24:34Z,bugsbugsbugseverywhere/lamia-qwen4,bugsbugsbugseverywhere,0,0,size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-13T21:24:36Z,abr00kx/epstein-files-corpus,abr00kx,0,0,region:us
+2026-12-13T21:24:56Z,stmarie88/remote-control-android-tv,stmarie88,0,0,language:en; language:es; language:pt; region:us; android-tv; google-tv; remote-control; wifi-remote; touchpad; appsidy
+2026-12-13T21:24:57Z,s1ghhh/embodisense-demos-v2,s1ghhh,0,0,region:us
+2026-12-13T21:24:59Z,abr00kx/epstein-knowledge-graph,abr00kx,0,0,license:other; size_categories:1K<n<10K; region:us; epstein; knowledge-graph; legal; court-records
+2026-12-13T21:25:04Z,jacobmgreer/in-sight,jacobmgreer,0,0,size_categories:10M<n<100M; format:parquet; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-13T21:25:07Z,stmarie88/laberintos-mazes-game,stmarie88,0,0,language:en; language:es; language:pt; region:us; mazes; laberintos; puzzle-game; no-ads; kids-game; android; appsidy
+2026-12-13T21:25:09Z,aptologia/estudios-mexico-avisos-duplicados-en-portales-0abcd2,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T21:25:30Z,pkwenda/english-movie-speaking-speed-1574-benchmark,pkwenda,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; speaking-rate; wpm; cefr; english-listening; linguistics; movies
+2026-12-13T21:25:45Z,stmarie88/que-hacer-en-jerez-city-guide,stmarie88,0,0,language:en; language:es; language:pt; region:us; jerez; jerez-de-la-frontera; city-guide; events; flamenco; android; appsidy
+2026-12-13T21:26:01Z,abr00kx/us-gov-standards-corpus,abr00kx,0,0,license:other; size_categories:10K<n<100K; region:us; standards; ecfr; nist; dfars; far; oscal; cybersecurity
+2026-12-13T21:26:11Z,zlibraryofficial/zlib-official-de,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:26:13Z,zlibraryofficial/zlib-official-fr,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:26:15Z,zlibraryofficial/zlib-official-es,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:26:23Z,aptologia/estudios-brasil-rentabilidad-bruta-del-alquiler-0b9f69,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T21:26:34Z,zlibraryofficial/zlib-official-pt,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:26:36Z,zlibraryofficial/zlib-official-it,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:26:39Z,zlibraryofficial/zlib-official-nl,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:26:41Z,zlibraryofficial/zlib-official-pl,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:27:13Z,zlibraryofficial/zlib-official-ru,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:27:15Z,zlibraryofficial/zlib-official-uk,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:27:18Z,zlibraryofficial/zlib-official-tr,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:27:20Z,zlibraryofficial/zlib-official-ar,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:27:22Z,zlibraryofficial/zlib-official-fa,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:27:24Z,zlibraryofficial/zlib-official-zh,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:27:46Z,zlibraryofficial/zlib-official-zh-tw,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:27:46Z,AviadCoh/keep-their-edits-data,AviadCoh,0,0,task_categories:text-generation; language:en; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; inst…
+2026-12-13T21:27:48Z,zlibraryofficial/zlib-official-ja,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:27:50Z,zlibraryofficial/zlib-official-ko,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:27:52Z,zlibraryofficial/zlib-official-hi,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:27:55Z,zlibraryofficial/zlib-official-id,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:28:27Z,zlibraryofficial/zlib-official-vi,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:28:29Z,zlibraryofficial/zlib-official-th,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:28:39Z,mortenfc/phone-asr-bench,mortenfc,0,0,task_categories:automatic-speech-recognition; language:en; language:da; language:sv; language:nb; license:cc-by-4.0; size_categories:n<1K; region:us; asr; speech-recognition; far-field; android; on-d…
+2026-12-13T21:29:44Z,zlibraryofficial/zlib-official-he,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:29:46Z,zlibraryofficial/zlib-official-ro,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:29:48Z,zlibraryofficial/zlib-official-cs,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:29:50Z,zlibraryofficial/zlib-official-hu,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:29:51Z,zlibraryofficial/zlib-official-sv,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:29:53Z,zlibraryofficial/zlib-official-da,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:29:55Z,ajzhai/imitative-auto-play-data,ajzhai,0,0,license:mit; region:us; robotics; world-models; imitation-learning
+2026-12-13T21:30:03Z,heartandkarma/contract-playbook-redline-eval-200-sample,heartandkarma,0,0,task_categories:text-classification; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-13T21:30:12Z,zlibraryofficial/zlib-official-fi,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:30:14Z,zlibraryofficial/zlib-official-el,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:30:16Z,zlibraryofficial/zlib-official-bg,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:30:17Z,zlibraryofficial/zlib-official-sr,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:30:19Z,zlibraryofficial/zlib-official-hr,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:30:21Z,zlibraryofficial/zlib-official-sk,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:30:23Z,zlibraryofficial/zlib-official-sl,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:30:55Z,zlibraryofficial/zlib-official-ca,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:31:19Z,arbhat/halo-crn-r075-public-eval-v1,arbhat,0,0,license:other; modality:text; region:us; white-circle-halo-competition; synthetic-data; active-experimental-design
+2026-12-13T21:31:26Z,zlibraryofficial/zlib-official-tl,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:31:28Z,zlibraryofficial/zlib-official-sw,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:32:00Z,zlibraryofficial/zlib-official-ms,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:32:32Z,zlibraryofficial/zlib-official-bn,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:32:33Z,zlibraryofficial/zlib-official-ta,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:32:35Z,zlibraryofficial/zlib-official-no,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:32:37Z,zlibraryofficial/zlib-official-lt,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:32:39Z,zlibraryofficial/zlib-official-lv,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:32:41Z,zlibraryofficial/zlib-official-et,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:32:42Z,zlibraryofficial/zlib-official-az,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:33:10Z,bcg/PeptSol,bcg,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; li…
+2026-12-13T21:33:14Z,zlibraryofficial/zlib-official-kk,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:33:16Z,zlibraryofficial/zlib-official-uz,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:33:17Z,Karmane/us-cpi-metro-areas-items-monthly-2017-2026,Karmane,0,0,task_categories:time-series-forecasting; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datas…
+2026-12-13T21:33:18Z,zlibraryofficial/zlib-official-be,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:33:20Z,zlibraryofficial/zlib-official-bs,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:33:22Z,zlibraryofficial/zlib-official-mk,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:33:47Z,radiance-systems/rtx-pro-6000-4gpu-llm-serving-benchmark,radiance-systems,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; benchmark; llm…
+2026-12-13T21:33:51Z,zlibraryofficial/zlib-official-sq,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:33:53Z,zlibraryofficial/zlib-official-hy,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:33:55Z,zlibraryofficial/zlib-official-ka,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:33:57Z,zlibraryofficial/zlib-official-eu,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:33:59Z,zlibraryofficial/zlib-official-gl,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:01Z,zlibraryofficial/zlib-official-is,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:25Z,andrewting/workspace-audit-sft-v8,andrewting,0,0,license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; halo; halo-competition; agent-audit
+2026-12-13T21:34:26Z,andrewting/workspace-audit-eval,andrewting,0,0,license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; halo; halo-competition; agent-audit
+2026-12-13T21:34:32Z,zlibraryofficial/zlib-official-ga,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:34Z,zlibraryofficial/zlib-official-mt,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:36Z,zlibraryofficial/zlib-official-cy,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:38Z,zlibraryofficial/zlib-official-lb,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:39Z,zlibraryofficial/zlib-official-eo,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:41Z,zlibraryofficial/zlib-official-jv,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:43Z,zlibraryofficial/zlib-official-ceb,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:45Z,zlibraryofficial/zlib-official-so,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:47Z,zlibraryofficial/zlib-official-yo,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:48Z,zlibraryofficial/zlib-official-ig,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:50Z,zlibraryofficial/zlib-official-ha,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:52Z,zlibraryofficial/zlib-official-zu,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:53Z,zlibraryofficial/zlib-official-am,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:55Z,zlibraryofficial/zlib-official-km,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:34:57Z,zlibraryofficial/zlib-official-lo,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:35:00Z,zlibraryofficial/zlib-official-my,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:35:02Z,zlibraryofficial/zlib-official-si,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:35:04Z,zlibraryofficial/zlib-official-ps,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:35:06Z,zlibraryofficial/zlib-official-ku,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:35:08Z,zlibraryofficial/zlib-official-ky,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:35:20Z,Asaad0090/model-upload-report,Asaad0090,0,0,region:us
+2026-12-13T21:35:39Z,zlibraryofficial/zlib-official-tg,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:36:11Z,zlibraryofficial/zlib-official-tk,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:36:13Z,zlibraryofficial/zlib-official-ug,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:36:18Z,zlibraryofficial/zlib-official-af,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:36:20Z,zlibraryofficial/zlib-official-nn,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:36:22Z,zlibraryofficial/zlib-official-ne,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:36:24Z,zlibraryofficial/zlib-official-pa,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:36:25Z,zlibraryofficial/zlib-official-gu,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:36:27Z,zlibraryofficial/zlib-official-mr,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:36:29Z,zlibraryofficial/zlib-official-te,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:00Z,zlibraryofficial/zlib-official-kn,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:32Z,zlibraryofficial/zlib-official-ml,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:35Z,zlibraryofficial/zlib-official-or,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:37Z,zlibraryofficial/zlib-official-as,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:38Z,zlibraryofficial/zlib-official-ckb,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:40Z,zlibraryofficial/zlib-official-ast,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:42Z,zlibraryofficial/zlib-official-oc,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:43Z,zlibraryofficial/zlib-official-fy,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:45Z,zlibraryofficial/zlib-official-ht,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:47Z,keyvan-ai/SecOC-CAN,keyvan-ai,0,0,task_categories:tabular-classification; language:en; language:de; license:cc-by-4.0; size_categories:100M<n<1B; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; librar…
+2026-12-13T21:37:47Z,zlibraryofficial/zlib-official-su,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:49Z,zlibraryofficial/zlib-official-mg,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:50Z,zlibraryofficial/zlib-official-gd,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:52Z,zlibraryofficial/zlib-official-br,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:54Z,zlibraryofficial/zlib-official-rm,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:55Z,zlibraryofficial/zlib-official-fo,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:37:57Z,zlibraryofficial/zlib-official-ur,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:38:19Z,Avifenesh/nemotron-tether-30b-replay,Avifenesh,0,0,task_categories:text-generation; language:en; license:apache-2.0; license:mit; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:pol…
+2026-12-13T21:38:29Z,zlibraryofficial/zlib-official-sd,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:38:31Z,zlibraryofficial/zlib-official-qu,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:38:32Z,zlibraryofficial/zlib-official-gn,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:38:34Z,zlibraryofficial/zlib-official-mi,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:38:35Z,zlibraryofficial/zlib-official-haw,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:38:42Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-3c7d64,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T21:39:07Z,zlibraryofficial/zlib-official-sm,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:09Z,zlibraryofficial/zlib-official-ak,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:11Z,zlibraryofficial/zlib-official-ee,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:19Z,filesmuggler/so101_vials_lang_test,filesmuggler,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-13T21:39:42Z,zlibraryofficial/zlib-official-wo,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:44Z,zlibraryofficial/zlib-official-bm,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:44Z,sadad1szc12cxzq/Annoy-PyEdu-Rs,sadad1szc12cxzq,0,0,region:us
+2026-12-13T21:39:45Z,sadad1szc12cxzq/Annoy-PyEdu-Rs-Raw,sadad1szc12cxzq,0,0,region:us
+2026-12-13T21:39:46Z,zlibraryofficial/zlib-official-rw,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:47Z,zlibraryofficial/zlib-official-sn,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:49Z,zlibraryofficial/zlib-official-xh,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:51Z,zlibraryofficial/zlib-official-om,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:53Z,zlibraryofficial/zlib-official-mai,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:54Z,zlibraryofficial/zlib-official-bho,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:56Z,zlibraryofficial/zlib-official-ti,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:39:58Z,zlibraryofficial/zlib-official-lg,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:40:30Z,zlibraryofficial/zlib-official-ny,zlibraryofficial,0,0,modality:text; region:us; z-library; official-domain
+2026-12-13T21:40:39Z,aptologia/estudios-ecuador-comparacion-de-alquiler-entre-ciudades-052f8d,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T21:40:59Z,arbhat/halo-crn-r075-training-v1,arbhat,0,0,task_categories:text-classification; license:apache-2.0; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissan…
+2026-12-13T21:41:01Z,g1n0st/dd0d030bc41fa9194a972c5fc4e33d9fdf073a0e,g1n0st,0,0,region:us
+2026-12-13T21:41:02Z,zlibraryofficial/zlib-official-st,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:41:04Z,zlibraryofficial/zlib-official-tn,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:41:04Z,daveytea/halo-tess-review,daveytea,0,0,license:apache-2.0; license:cc-by-4.0; size_categories:n<1K; format:arrow; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; astronomy; tess; multimodal; halo
+2026-12-13T21:41:24Z,zlibraryofficial/zlib-official-ts,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:41:25Z,zlibraryofficial/zlib-official-ss,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:41:27Z,zlibraryofficial/zlib-official-nso,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:41:29Z,zlibraryofficial/zlib-official-rn,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:41:31Z,zlibraryofficial/zlib-official-ff,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:41:32Z,zlibraryofficial/zlib-official-sco,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:41:55Z,daveytea/halo-muse-tess,daveytea,0,0,license:apache-2.0; license:cc-by-4.0; size_categories:n<1K; format:json; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; astronomy; t…
+2026-12-13T21:41:57Z,filesmuggler/so101_vials_lang_test_val,filesmuggler,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:…
+2026-12-13T21:42:04Z,zlibraryofficial/zlib-official-gsw,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:42:06Z,zlibraryofficial/zlib-official-bar,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:42:08Z,zlibraryofficial/zlib-official-nds,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:42:09Z,zlibraryofficial/zlib-official-li,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:42:34Z,AutoRLBench/armnet_e27-c27b-dsrl-c03-day-ep200-c03-night_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-13T21:42:41Z,zlibraryofficial/zlib-official-vls,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:42:43Z,zlibraryofficial/zlib-official-zea,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:42:45Z,zlibraryofficial/zlib-official-stq,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:43:46Z,zlibraryofficial/zlib-official-frr,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:44:19Z,zlibraryofficial/zlib-official-an,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:44:20Z,zlibraryofficial/zlib-official-ext,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:44:22Z,zlibraryofficial/zlib-official-mwl,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:44:54Z,zlibraryofficial/zlib-official-ilo,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:45:25Z,hetanshwaghela/initials-trajectories,hetanshwaghela,0,0,region:us
+2026-12-13T21:45:27Z,zlibraryofficial/zlib-official-bcl,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:45:50Z,aptologia/estudios-belgica-avisos-duplicados-en-portales-0d4fc6,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T21:45:59Z,zlibraryofficial/zlib-official-war,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:46:01Z,zlibraryofficial/zlib-official-pam,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:46:03Z,zlibraryofficial/zlib-official-min,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:46:05Z,zlibraryofficial/zlib-official-vec,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:46:06Z,zlibraryofficial/zlib-official-nap,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:46:07Z,umitunker/turkish-english-b2b-sales-glossary,umitunker,0,0,task_categories:text-classification; task_categories:question-answering; language:tr; language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; lib…
+2026-12-13T21:46:08Z,zlibraryofficial/zlib-official-scn,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:46:24Z,enseven/repro-2602.04998-lora-lr-trace,enseven,0,0,license:mit; size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; format:agent-tr…
+2026-12-13T21:46:40Z,zlibraryofficial/zlib-official-lij,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:46:42Z,zlibraryofficial/zlib-official-pms,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:46:44Z,zlibraryofficial/zlib-official-lmo,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:46:53Z,Hector369/miu-semilla-gdelt-firms,Hector369,0,0,region:us
+2026-12-13T21:47:04Z,aptologia/estudios-espana-alquiler-con-mascotas-0efdcd,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T21:47:05Z,filesmuggler/so101_vials_nearest_test,filesmuggler,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-13T21:47:16Z,zlibraryofficial/zlib-official-fur,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:47:18Z,zlibraryofficial/zlib-official-co,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:47:20Z,zlibraryofficial/zlib-official-sc,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:47:41Z,umitunker/magnet-b2b-sales-diagnostic-prompts,umitunker,0,0,task_categories:text-generation; language:tr; language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region…
+2026-12-13T21:47:52Z,zlibraryofficial/zlib-official-wa,zlibraryofficial,0,0,region:us; z-library; official-domain
+2026-12-13T21:48:09Z,filesmuggler/so101_vials_nearest_test_val,filesmuggler,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:…
+2026-12-13T21:48:18Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-3d121c,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T21:48:25Z,zlibraryofficial/zlib-official-pcd,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:48:27Z,zlibraryofficial/zlib-official-nrm,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:48:28Z,zlibraryofficial/zlib-official-ia,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:48:36Z,ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit,ltt2003m-hash,0,0,region:us
+2026-12-13T21:48:46Z,qwerty20072/sheaf-h0-repro-trace,qwerty20072,0,0,region:us
+2026-12-13T21:48:54Z,qweqwrqwr145/toolcall-work,qweqwrqwr145,0,0,region:us
+2026-12-13T21:49:00Z,zlibraryofficial/zlib-official-ie,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:49:02Z,zlibraryofficial/zlib-official-vo,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:49:04Z,zlibraryofficial/zlib-official-lfn,zlibraryofficial,0,0,region:us; z-library; official-domain
+2026-12-13T21:49:06Z,zlibraryofficial/zlib-official-nov,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:49:08Z,zlibraryofficial/zlib-official-yue,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:49:10Z,zlibraryofficial/zlib-official-nan,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:49:11Z,zlibraryofficial/zlib-official-hak,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:49:44Z,zlibraryofficial/zlib-official-tpi,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:49:46Z,zlibraryofficial/zlib-official-jam,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:49:53Z,Vsreevinay/ck-frames,Vsreevinay,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-13T21:50:18Z,zlibraryofficial/zlib-official-szl,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:50:20Z,zlibraryofficial/zlib-official-csb,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:50:22Z,zlibraryofficial/zlib-official-rue,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:50:24Z,zlibraryofficial/zlib-official-dsb,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:51:02Z,zlibraryofficial/zlib-official-hsb,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:51:04Z,zlibraryofficial/zlib-official-pnb,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:51:06Z,zlibraryofficial/zlib-official-skr,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:51:10Z,zlibraryofficial/zlib-official-arz,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:51:12Z,zlibraryofficial/zlib-official-ary,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:51:45Z,zlibraryofficial/zlib-official-ks,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-13T21:52:13Z,Mansa-Labs/african-stock-markets,Mansa-Labs,0,0,task_categories:time-series-forecasting; task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datas…
+2026-12-13T21:55:14Z,algo-ai/Megabyte-1-Dataset-FirstVer,algo-ai,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-13T21:57:44Z,Gggghy888uhgg/Djjee,Gggghy888uhgg,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-13T21:58:08Z,MEYNG/sango-french-diki-kidiri,MEYNG,0,0,task_categories:translation; language:sg; language:fr; license:cc-by-sa-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars;…
+2026-12-13T21:58:09Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-13T21:58:09Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-13T21:59:16Z,AutoRLBench/armnet_e27-c27b-dsrl-c03-day-ep400-c01-night_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-13T22:01:18Z,Aldirihal/iso-storage,Aldirihal,0,0,region:us
+2026-12-13T22:02:35Z,nadaraun/vosk-models,nadaraun,0,0,license:apache-2.0; region:us
+2026-12-13T22:02:42Z,SohaibAli/sba-7a-business-acquisition-lending,SohaibAli,0,0,task_categories:tabular-classification; license:cc0-1.0; size_categories:1K<n<10K; modality:tabular; region:us; tabular; finance; sba; small-business; business-acquisition; foia
+2026-12-13T22:03:38Z,based-fox/read-the-room-banter,based-fox,0,0,language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; moderation; synthetic; halo; c…
+2026-12-13T22:05:06Z,viridis-research/mcp-egress-bench,viridis-research,0,0,task_categories:text-classification; task_categories:question-answering; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:p…
+2026-12-13T22:05:46Z,pranavkarra/band-scribe-synthetic,pranavkarra,0,0,language:en; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; music-tra…
+2026-12-13T22:07:03Z,g1n0st/186c602d8e2eb9d9a44a5e5eb8dee3cc4c3744f8,g1n0st,0,0,region:us
+2026-12-13T22:07:55Z,cmcdonough/halo-gemma-ft-data,cmcdonough,0,0,task_categories:image-text-to-text; task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; modality:image; region:us; halo; gui-grounding; screen-grounding; white-ci…
+2026-12-13T22:08:59Z,aptologia/estudios-peru-comparacion-de-alquiler-entre-ciudades-08523f,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T22:09:04Z,Mincofficial/token-efficient-reasoning-dataset,Mincofficial,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; region:us; token-efficient-reasoning; chain-of-thought; sft; distillation; synthetic; reasoning-effort
+2026-12-13T22:09:17Z,knss07/Nuna,knss07,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-13T22:09:48Z,Chh2107/tmy-bnd-2027-frames,Chh2107,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-13T22:11:22Z,rayzox57/SongFight,rayzox57,0,0,license:odbl; region:us
+2026-12-13T22:11:28Z,Rogatuga/galuma-bases,Rogatuga,0,0,region:us
+2026-12-13T22:12:06Z,Neurips-2026-MLIntern-Repro/molinsight-bxaic-agent-trace,Neurips-2026-MLIntern-Repro,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2505.22252; region:us; neurips-2026-repro; agent-traces; format:agent-tr…
+2026-12-13T22:12:07Z,Ctapper/sauna-studio-refs,Ctapper,0,0,region:us
+2026-12-13T22:12:58Z,deaddev3/combat-online-maps,deaddev3,0,0,license:other; region:us
+2026-12-13T22:13:54Z,inet-lab-internship/c18-food-int8,inet-lab-internship,0,0,region:us
+2026-12-13T22:16:35Z,aptologia/estudios-brasil-avisos-duplicados-en-portales-0bbf59,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T22:16:38Z,g1n0st/196f0290d42781f485b22536d2a17cb22f6e0e62,g1n0st,0,0,region:us
+2026-12-13T22:17:42Z,RISys-Lab/RISTA-Trajectories,RISys-Lab,0,0,license:apache-2.0; region:us; white-circle-halo-competition; agent-trajectories; cyber-threat-intelligence; rista
+2026-12-13T22:17:42Z,Kilimo909/Cocoa-Disease-Unified-WestAfrica,Kilimo909,0,0,modality:image; region:us
+2026-12-13T22:17:49Z,aptologia/estudios-francia-indice-de-precios-de-venta-150687,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-13T22:18:34Z,pculafic/LFM3-1.7B-pi-coder-data,pculafic,0,0,task_categories:text-generation; license:apache-2.0; region:us; halo; whitecircle-halo-competition; rl; sft; pi; coding-agent; harness-adapter
+2026-12-13T22:18:43Z,adafaaw/Annoy-PyEdu-Rs,adafaaw,0,0,region:us
+2026-12-13T22:18:44Z,adafaaw/Annoy-PyEdu-Rs-Raw,adafaaw,0,0,region:us
+2026-12-13T22:19:04Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-3efe52,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
