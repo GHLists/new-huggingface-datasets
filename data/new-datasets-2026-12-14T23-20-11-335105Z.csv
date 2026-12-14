@@ -1,0 +1,88 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-14T22:19:54Z,riman-org/riman-ca-riman-hyalucollagen-3-microclimate-barrier-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-14T22:20:25Z,rodrigopereiradevelopment/natacha-pretok-16k,rodrigopereiradevelopment,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T22:22:44Z,physicalai-studio/pick-and-place-multi-obj,physicalai-studio,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T22:22:44Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-a8258f,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T22:23:07Z,wonderwind271/gsm8k-mod10-operator-pretrain,wonderwind271,0,0,size_categories:1K<n<10K; format:parquet; format:optimized-parquet; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T22:24:15Z,physicalai-studio/pick-n-place-so101,physicalai-studio,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-14T22:24:57Z,riman-org/riman-ca-riman-propolis-biosome-pro-anti-aging-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; ontology; descending-inci; cosmetic-formulation
+2026-12-14T22:25:47Z,lecslab/wikivoyage-exclude-flores,lecslab,0,0,size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T22:26:17Z,epiblastai/polycomb-cellosaurus,epiblastai,0,0,license:cc-by-4.0; region:us; lancedb; biology; cell-lines
+2026-12-14T22:26:21Z,ProgramciDusunur/seventh-ti-15m-games,ProgramciDusunur,0,0,license:mit; region:us
+2026-12-14T22:27:43Z,robro612/lotte_pooled_dev_search_modernbert_xtr_kd_k512,robro612,0,0,license:apache-2.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; multi-vector; late-interac…
+2026-12-14T22:28:11Z,izaccc/j,izaccc,0,0,region:us
+2026-12-14T22:28:13Z,adaafd/Annoy-PyEdu-Rs,adaafd,0,0,region:us
+2026-12-14T22:28:14Z,adaafd/Annoy-PyEdu-Rs-Raw,adaafd,0,0,region:us
+2026-12-14T22:28:17Z,safaf4455/Annoy-PyEdu-Rs,safaf4455,0,0,region:us
+2026-12-14T22:28:43Z,safaf4455/Annoy-PyEdu-Rs-Raw,safaf4455,0,0,region:us
+2026-12-14T22:29:44Z,aptologia/estudios-espana-comparacion-del-precio-de-venta-entre-ciudades-a84823,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T22:29:52Z,riman-org/riman-ca-riman-propolis-biosome-pro-climate-barrier-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-14T22:31:58Z,binmu203-toolathlon/Annoy-PyEdu-Rs,binmu203-toolathlon,0,0,region:us
+2026-12-14T22:31:58Z,binmu203-toolathlon/Annoy-PyEdu-Rs-Raw,binmu203-toolathlon,0,0,region:us
+2026-12-14T22:32:11Z,aptologia/estudios-brasil-comparacion-del-precio-de-venta-entre-ciudades-a84c5c,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T22:34:06Z,AutoRLBench/armnet_e27-c27b-rlt-c01-night-ep400-c01-night_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-14T22:34:46Z,riman-org/riman-ca-riman-propolis-biosome-pro-dropship-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-14T22:38:53Z,hydros-ou/crest-impact-evidence-library,hydros-ou,0,0,license:other; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us; hydrology; flash-flood; crest
+2026-12-14T22:40:18Z,riman-org/riman-ca-riman-propolis-biosome-pro-regulatory-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; regulatory; descending-inci; cosmetic-formulation
+2026-12-14T22:40:41Z,MVP-Group/Strategic_Behavior_Simulation,MVP-Group,0,0,language:en; region:us; sports; video-generation
+2026-12-14T22:41:07Z,rbrandt810/ai-unpixelate-faces,rbrandt810,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-14T22:41:28Z,Gom-sy/so101_teleop_1214_1215,Gom-sy,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T22:42:14Z,omsharma0401/code2world-repro-artifacts,omsharma0401,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; arxiv:2602.09856; neurips-2026; com…
+2026-12-14T22:42:24Z,cpoisson/santa-factory-voices,cpoisson,0,0,language:fr; language:de; language:es; language:pt; size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-14T22:42:24Z,omkar334/BelebeleAT2TReranking,omkar334,0,0,task_categories:audio-text-to-text; task_categories:question-answering; source_datasets:facebook/2M-Belebele; license:cc-by-sa-4.0; modality:audio; region:us; mteb; audio; reranking
+2026-12-14T22:42:44Z,zanpe/video,zanpe,0,0,license:unknown; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T22:42:57Z,filesmuggler/so101_vials_act_v1,filesmuggler,0,0,task_categories:robotics; license:apache-2.0; modality:video; region:us; LeRobot; so101; sim; isaac-lab; vials; so101_vials_act_v1
+2026-12-14T22:44:44Z,riman-org/riman-ca-riman-propolis-biosome-pro-sensitive-recovery-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-14T22:46:14Z,Jaime333/miu-replay-sinaptico,Jaime333,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T22:48:11Z,Timesup-eval/Annoy-PyEdu-Rs,Timesup-eval,0,0,region:us
+2026-12-14T22:49:11Z,riman-org/riman-ca-riman-propolis-biosome-pro-winter-roi-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-14T22:49:15Z,yangfy0627/RL-postTrain-baseline-seed1-runs,yangfy0627,0,0,region:us
+2026-12-14T22:50:19Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-a92cd3,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T22:52:29Z,Leeyounggi/crashlab_pick_place,Leeyounggi,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-14T22:52:46Z,Alexperiments/velib-station-archive,Alexperiments,0,0,license:odbl; region:us
+2026-12-14T22:53:39Z,riman-org/riman-ca-suamel-bio-emulsifier-repurchase-roi-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-14T22:54:13Z,g1n0st/83caa0df7e7ad0e6cb9d33d1ee57b49cdc6d18f7,g1n0st,0,0,region:us
+2026-12-14T22:54:44Z,AutoRLBench/armnet_e27-c27b-rlt-c01-night-ep200-c03-night_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-14T22:55:04Z,LatestPromoCode/viral-vue-promo-code-december-2026-10-percent-off,LatestPromoCode,0,0,region:us
+2026-12-14T22:55:43Z,AJ-Gonzalez/koda-ids-triage-ds41-1214,AJ-Gonzalez,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; c…
+2026-12-14T22:58:10Z,riman-org/riman-ca-suamel-botanical-anti-aging-retinol-alternative-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; ontology; descending-inci; cosmetic-formulation
+2026-12-14T22:58:31Z,artvolo/websites-for-visual-artists-2026,artvolo,0,1,task_categories:tabular-classification; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; libra…
+2026-12-14T22:59:30Z,ghostreports/public-data-samples,ghostreports,0,0,size_categories:1K<n<10K; region:us; pharma; fda; government-contracts; healthcare; 340b
+2026-12-14T23:00:31Z,Abi873/spool-cache-3397c971e38e,Abi873,0,0,region:us; synthetic
+2026-12-14T23:00:45Z,edsilf/Arcana-Canvas-C78TE-Kit,edsilf,0,0,license:mit; modality:text; region:us; text; agent-template; chatgpt-plugin; tarot
+2026-12-14T23:00:54Z,CreaturesDigital/Manifold-data,CreaturesDigital,0,0,license:other; region:us
+2026-12-14T23:01:20Z,muacha/libero_tricky_train_raw_G,muacha,0,0,task_categories:robotics; license:mit; region:us; libero; libero-tricky; polarization; transparent-objects; robot-learning
+2026-12-14T23:01:22Z,muacha/libero_tricky_train_raw_M,muacha,0,0,task_categories:robotics; license:mit; region:us; libero; libero-tricky; polarization; transparent-objects; robot-learning
+2026-12-14T23:01:44Z,astrodynamics/r1pro-book-shelving-sample,astrodynamics,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T23:01:53Z,muacha/libero_tricky_train_raw_S,muacha,0,0,task_categories:robotics; license:mit; region:us; libero; libero-tricky; polarization; transparent-objects; robot-learning
+2026-12-14T23:01:55Z,muacha/libero_tricky_train_raw_N,muacha,0,0,task_categories:robotics; license:mit; region:us; libero; libero-tricky; polarization; transparent-objects; robot-learning
+2026-12-14T23:01:58Z,CreaturesDigital/Seedcake-evaluation-sample,CreaturesDigital,0,0,license:other; region:us
+2026-12-14T23:02:40Z,riman-org/riman-ca-suamel-dropship-cold-start-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-14T23:02:57Z,g1n0st/e602710360800a54eaf27d1382749ebd721fb324,g1n0st,0,0,region:us
+2026-12-14T23:03:41Z,MRobino/SynthAnglish,MRobino,0,0,task_categories:automatic-speech-recognition; task_categories:audio-classification; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:audio; modality:tabular; modality:…
+2026-12-14T23:03:58Z,MATLOWAI/minimax-h3-accel-bench-20261214,MATLOWAI,0,0,task_categories:text-to-video; task_categories:image-to-video; license:other; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; arxiv:2612.06318; region:us; minimax-h3; any…
+2026-12-14T23:04:25Z,sadraetaei/neurips26-drogo-2602.00403-traces,sadraetaei,0,0,license:mit; region:us; agent-traces; format:agent-traces; neurips-2026; reproduction; arxiv:2602.00403
+2026-12-14T23:04:48Z,filesmuggler/so101_vials_act_v1_val,filesmuggler,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-14T23:05:35Z,introvoyz04/JEPA-world-model,introvoyz04,0,0,license:mit; size_categories:n<1K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-14T23:06:23Z,aptologia/estudios-francia-comparacion-del-precio-de-venta-entre-ciudades-a9b001,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T23:07:04Z,op12no2/lozza-zero-data,op12no2,0,0,license:cc0-1.0; size_categories:1B<n<10B; region:us; chess; nnue; self-play
+2026-12-14T23:07:50Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-aad8c5,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T23:08:01Z,ali1618/warungcerdas-sku-dataset,ali1618,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-14T23:08:08Z,riman-org/riman-ca-suamel-microclimate-barrier-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-14T23:08:47Z,omsharma0401/table4-column-steering-agent-trace-2602-08548,omsharma0401,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; format:agent-traces; arxiv:2602.08548; neurips-2026
+2026-12-14T23:10:47Z,Keel-data/us-business-registrations-sample,Keel-data,0,0,language:en; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; kyb; business-registry; government; ope…
+2026-12-14T23:10:53Z,lastkinghov/crew-cards-art,lastkinghov,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-14T23:11:53Z,omenett/nms-base-lex,omenett,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-14T23:11:56Z,e-p-i-t-o-m-e/hotpotqa-pooled-retrieval,e-p-i-t-o-m-e,0,0,region:us
+2026-12-14T23:12:42Z,riman-org/riman-ca-suamel-regulatory-inci-trust-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; regulatory; descending-inci; cosmetic-formulation
+2026-12-14T23:13:11Z,mcp-testing-jonli-nvidia/Annoy-PyEdu-Rs,mcp-testing-jonli-nvidia,0,0,region:us
+2026-12-14T23:13:12Z,mcp-testing-jonli-nvidia/Annoy-PyEdu-Rs-Raw,mcp-testing-jonli-nvidia,0,0,region:us
+2026-12-14T23:13:43Z,aptologia/estudios-brasil-comparacion-del-precio-de-venta-entre-ciudades-ac908f,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T23:13:58Z,g1n0st/18261f9a8e0aa6c13709b5e820a712b82650812c,g1n0st,0,0,region:us
+2026-12-14T23:15:10Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-abd61f,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T23:15:41Z,Menityou/build-log,Menityou,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; build-log; dark-dispatch; cyber-dad
+2026-12-14T23:15:47Z,WayScience/pedcp90-vs-compact,WayScience,0,0,license:bsd-3-clause; region:us
+2026-12-14T23:17:11Z,riman-org/riman-ca-suamel-sensitive-recovery-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-14T23:18:58Z,g1n0st/910eff35e7e4d3b635959dbf99cfe19fca4c19c7,g1n0st,0,0,region:us
+2026-12-14T23:19:22Z,bench-induction-ai/Annoy-PyEdu-Rs,bench-induction-ai,0,0,region:us
+2026-12-14T23:19:43Z,bench-induction-ai/Annoy-PyEdu-Rs-Raw,bench-induction-ai,0,0,region:us
