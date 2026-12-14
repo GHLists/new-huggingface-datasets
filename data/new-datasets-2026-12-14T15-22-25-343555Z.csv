@@ -1,0 +1,143 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-14T14:23:11Z,InriaXagriscienceFM/maize_corn_spring_maize_root_system_and_deep_classification,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-nc-4.0; size_categories:1K<n<10K; region:us; agml; agriculture; observation-level-root
+2026-12-14T14:24:02Z,norjordAI/nor_agriculture_singlehop_qa_command_a_plus_del2,norjordAI,0,0,region:us
+2026-12-14T14:24:48Z,Owebb/conviction-audio-tmp,Owebb,0,0,region:us
+2026-12-14T14:25:23Z,gong0907/StructTrace-Table-Reserve,gong0907,0,0,language:zh; license:other; size_categories:n<1K; modality:tabular; region:us; qwen4; structured-output; tabular; json; sft
+2026-12-14T14:25:43Z,BSC-LT/AfiniCultura,BSC-LT,0,0,task_categories:multiple-choice; language:ca; language:es; language:en; language:zh; region:us; multilingual; cultural-affinity; multiple-choice
+2026-12-14T14:26:20Z,Sheepxy/so101_towel_put,Sheepxy,0,0,region:us
+2026-12-14T14:26:49Z,toolathlon-eval-07/Annoy-PyEdu-Rs-Raw,toolathlon-eval-07,0,0,region:us
+2026-12-14T14:26:49Z,toolathlon-eval-07/Annoy-PyEdu-Rs,toolathlon-eval-07,0,0,region:us
+2026-12-14T14:28:07Z,bocchiiiii/ppi,bocchiiiii,0,0,region:us
+2026-12-14T14:28:24Z,CullenZhao/MathModeling-Coach-data,CullenZhao,0,0,task_categories:text-generation; license:apache-2.0; region:us; math-modeling; optimization; coach
+2026-12-14T14:29:53Z,aptologia/estudios-brasil-comparacion-del-precio-de-venta-entre-ciudades-7a63b6,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T14:30:09Z,RLinf/RUABench,RLinf,0,0,region:us
+2026-12-14T14:30:22Z,Neurips-2026-MLIntern-Repro/agent-trace-neurips-repro,Neurips-2026-MLIntern-Repro,0,0,arxiv:2510.00569; region:us; format:agent-traces; neurips-2026-repro
+2026-12-14T14:30:46Z,SteveNguyen/simgen-pilot-p0nocam-500-act,SteveNguyen,0,0,task_categories:robotics; region:us; LeRobot; grabette; gripette; grasp-projection
+2026-12-14T14:31:12Z,internationalcall/airline-winter-disruption-hotlines-dec-2026,internationalcall,0,0,task_categories:tabular-classification; task_categories:question-answering; license:cc-by-4.0; region:us; airlines; travel-esim; international-calling; 1-800; holiday-travel-2026
+2026-12-14T14:31:15Z,gong0907/StructTrace-Replay-218,gong0907,0,0,language:zh; language:en; license:other; size_categories:n<1K; modality:tabular; region:us; qwen4; structured-output; tabular; error-analysis; sft
+2026-12-14T14:31:20Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-79f1b7,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T14:31:21Z,internationalcall/bank-fraud-overseas-hotlines-dec-2026,internationalcall,0,0,task_categories:tabular-classification; task_categories:question-answering; license:cc-by-4.0; region:us; banking; fraud-hotlines; travel-security; international-calling; expat-finance
+2026-12-14T14:31:22Z,starfc/retribox-snapshots,starfc,0,0,task_categories:question-answering; task_categories:text-retrieval; language:en; license:cc-by-sa-4.0; size_categories:10K<n<100K; region:us; agentic-ir; model-context-protocol; mcp; reproducible-eva…
+2026-12-14T14:31:33Z,Neurips-2026-MLIntern-Repro/apcaw-cb-build,Neurips-2026-MLIntern-Repro,0,0,region:us
+2026-12-14T14:31:59Z,internationalcall/tax-immigration-overseas-lines-dec-2026,internationalcall,0,0,task_categories:tabular-classification; task_categories:question-answering; license:cc-by-4.0; region:us; tax-agencies; immigration; pensions; expats; international-calling
+2026-12-14T14:33:05Z,internationalcall/travel-esim-voice-calling-benchmark-dec-2026,internationalcall,0,0,task_categories:tabular-classification; task_categories:question-answering; license:cc-by-4.0; region:us; travel-esim; voip; digital-nomads; roaming-alternative; international-calling
+2026-12-14T14:34:23Z,OlenaG/chesster_v7_20261214_153100,OlenaG,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-14T14:35:10Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep600-c03-day_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-14T14:35:20Z,hairlosscompare/us-oral-minoxidil-clinics-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; oral-minoxidil; hair-loss; women-hair-loss; telehealth; strut-health; healthrx; telezen-md;…
+2026-12-14T14:35:44Z,vfleaking/capyrl-bigmath,vfleaking,0,0,task_categories:text-generation; source_datasets:SynthLabsAI/Big-Math-RL-Verified; language:en; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library…
+2026-12-14T14:36:09Z,hairlosscompare/us-laser-cap-hair-growth-prices-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; laser-cap; lllt; fda-510k; hairmax; irestore; capillus; kiierr; theradome
+2026-12-14T14:36:32Z,hairlosscompare/us-hair-loss-clinic-trust-cancel-index-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; is-hims-legit; is-keeps-legit; cancel-hair-loss-subscription; telehealth-bbb-rating; trustpi…
+2026-12-14T14:37:11Z,Saurabh0008/Alzheimers-Gut-Microbiome,Saurabh0008,0,0,region:us
+2026-12-14T14:37:16Z,hairlosscompare/us-hair-loss-promo-codes-vs-renewals-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; hair-loss-promo-code; finasteride-coupon; telezen-md-promo-code; hairmax-promo-code; ro-prom…
+2026-12-14T14:37:23Z,Maratik05/stroyavtodor-tenders,Maratik05,0,0,language:ru; license:other; size_categories:n<1K; region:us; public-procurement; russia; 44fz; eis; tenders; company-profile
+2026-12-14T14:38:15Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep600-c03-day_ood_59,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-14T14:38:38Z,hairlosscompare/us-finasteride-cash-prices-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us
+2026-12-14T14:38:47Z,TempoGeo/italy-postcodes-cap-2026,TempoGeo,0,0,task_categories:tabular-regression; task_categories:other; language:en; language:it; language:fr; license:odbl; size_categories:10K<n<100K; format:parquet; modality:document; modality:tabular; modali…
+2026-12-14T14:39:02Z,hairlosscompare/us-dutasteride-clinics-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us
+2026-12-14T14:39:12Z,hairlosscompare/us-finasteride-minoxidil-combos-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us
+2026-12-14T14:39:20Z,hairlosscompare/us-hair-loss-blood-panels-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us
+2026-12-14T14:39:32Z,NuzairNuwais/rollout_smolvla_so101_pickplace_20261214_103450,NuzairNuwais,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-14T14:39:51Z,open-athena/swe-rebench-v2-1-repaired-release-20261214-v1,open-athena,0,0,region:us
+2026-12-14T14:40:51Z,kylanfish/DNS_anomaly_wireshark,kylanfish,0,0,region:us
+2026-12-14T14:40:52Z,salizh/voice-ref-temp,salizh,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-14T14:42:22Z,pedrodavi120/data-images,pedrodavi120,0,0,license:mit; region:us
+2026-12-14T14:43:02Z,Zzz0918/roboescape-parity-experiments,Zzz0918,0,0,region:us
+2026-12-14T14:43:06Z,APOLLUWV/HISTORICAL-ARCHIVE,APOLLUWV,0,0,region:us
+2026-12-14T14:43:17Z,Xelema/materials-segmentation,Xelema,0,0,license:cc-by-4.0; arxiv:2611.11602; region:us; photometric-stereo; multi-view; material-segmentation; synthetic
+2026-12-14T14:43:34Z,DanielG8888X/Dataset_anonimizado,DanielG8888X,0,0,region:us
+2026-12-14T14:43:52Z,Kamome33/hbr_cg_st,Kamome33,0,0,size_categories:n<1K; format:text; modality:image; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-14T14:45:03Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-79a8e2,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T14:45:08Z,gong0907/StructTrace-Continuation-Preferences,gong0907,0,0,language:zh; license:other; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T14:45:18Z,internationalcall/christmas-corridors-us-to-europe-2026,internationalcall,0,0,task_categories:tabular-classification; task_categories:question-answering; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; lib…
+2026-12-14T14:45:23Z,komokomo7/eval_act_sciurus17_paperfoldingtest_D_2026_1214_234258_4ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T14:45:33Z,internationalcall/christmas-corridors-uk-ca-au-2026,internationalcall,0,0,task_categories:tabular-classification; task_categories:question-answering; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; lib…
+2026-12-14T14:46:30Z,Projmon/Sfx-pack,Projmon,0,0,region:us
+2026-12-14T14:46:30Z,aptologia/estudios-canada-comparacion-del-precio-de-venta-entre-ciudades-7ab6d7,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T14:46:37Z,MendelBeans/lerobot_dataset_so101_multitask_8_trim1p5s,MendelBeans,0,0,task_categories:robotics; language:en; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:…
+2026-12-14T14:46:39Z,internationalcall/christmas-corridors-americas-apac-2026,internationalcall,0,0,task_categories:tabular-classification; task_categories:question-answering; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; lib…
+2026-12-14T14:46:58Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep600-c01-day_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-14T14:47:57Z,aptologia/estudios-espana-comparacion-del-precio-de-venta-entre-ciudades-7bc775,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T14:48:40Z,RegisteredAgentCost/registered-agent-prices,RegisteredAgentCost,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-14T14:48:42Z,gong0907/StructTrace-Teacher-Review,gong0907,0,0,language:zh; license:other; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T14:49:38Z,Ahmednasr789/egypt-ticket-prices,Ahmednasr789,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; egypt; travel; tou…
+2026-12-14T14:50:07Z,NuzairNuwais/rollout_smolvla_so101_pickplace_20261214_104524,NuzairNuwais,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-14T14:52:38Z,OzoneAsai/Qwen-Screened-GSM8K,OzoneAsai,0,0,task_categories:text-classification; language:en; license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissa…
+2026-12-14T14:52:45Z,mehmetyy/coda_tb_dataset,mehmetyy,0,1,size_categories:10K<n<100K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-14T14:52:48Z,gong0907/StructTrace-Continuation-States,gong0907,0,0,language:zh; license:other; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T14:53:56Z,ZardixHQ/sealed-pokemon-tcg-catalog,ZardixHQ,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; pokemon; pokem…
+2026-12-14T14:54:00Z,Gyheaton/height-data,Gyheaton,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-14T14:54:08Z,eopu/sg-llm-replanning-dataset,eopu,0,0,region:us
+2026-12-14T14:54:17Z,AkshayUmesh/drone_annotations,AkshayUmesh,0,0,region:us
+2026-12-14T14:54:21Z,EricJacko/ons2-fit-x7k2,EricJacko,0,0,license:cc-by-nc-nd-4.0; region:us
+2026-12-14T14:54:35Z,norjordAI/nor_agriculture_singlehop_qa_command_a_plus_del3,norjordAI,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T14:54:36Z,cangminghaizuzhi/alignment-faking-z3-sandbox-v1-2,cangminghaizuzhi,0,0,language:en; language:zh; license:cc-by-4.0; region:us; ai-safety; alignment-faking; mechanism-design; z3; multi-agent; neuro-symbolic
+2026-12-14T14:55:34Z,peptidecompare/us-longevity-bloodwork-prices-2027,peptidecompare,0,0,task_categories:tabular-regression; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2026-12-14T14:55:35Z,peptidecompare/us-peptide-clinic-refill-cancellation-2027,peptidecompare,0,0,task_categories:tabular-regression; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2026-12-14T14:56:13Z,zhbohan/OCD_Dataset,zhbohan,0,0,task_categories:image-classification; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; on-…
+2026-12-14T14:56:13Z,komokomo7/eval_act_sciurus17_paperfoldingtest_D_2026_1214_235516_2ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T14:57:47Z,VICTORDF/dataset_pia_tema6_pidra_papel_tijera,VICTORDF,0,0,region:us
+2026-12-14T14:58:42Z,Janechen525/dualsys-vla-sft756,Janechen525,0,0,language:en; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:dask; library:mlcroissant; region:us; robotics; libero-pro; multimodal; tool-calling; sft
+2026-12-14T14:58:49Z,aptologia/estudios-francia-comparacion-del-precio-de-venta-entre-ciudades-7bfe77,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T14:59:16Z,Coldstack/dev-api-pricing-2026,Coldstack,0,0,license:cc-by-4.0; size_categories:n<1K; region:us; api-pricing; llm-pricing; benchmarks; developer-tools; mcp; cloud-databases; web-scraping; email-apis
+2026-12-14T14:59:57Z,komokomo7/eval_act_tactile_sciurus17_vfold_re_hardmode_2026_1214_235715_4ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T15:00:03Z,TempoGeo/listed-companies-paris,TempoGeo,0,0,task_categories:tabular-classification; task_categories:other; language:en; language:fr; license:etalab-2.0; size_categories:1K<n<10K; format:parquet; modality:document; modality:tabular; modality:te…
+2026-12-14T15:00:04Z,Voltiox/pia-ut06-piedra-papel-tijera,Voltiox,0,1,task_categories:image-classification; language:es; license:other; region:us; pia; ut06; rock-paper-scissors; opencv
+2026-12-14T15:00:09Z,TempoGeo/listed-companies-europe-us,TempoGeo,0,0,task_categories:tabular-classification; task_categories:other; language:en; language:fr; license:etalab-2.0; size_categories:10K<n<100K; modality:document; region:us; geoparquet; finance; listed-comp…
+2026-12-14T15:00:15Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-7be921,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T15:00:20Z,liubendou/harness-distill-round1-swebench,liubendou,0,0,task_categories:text-generation; language:en; language:zh; language:ja; license:mit; size_categories:n<1K; region:us; swe-bench; coding-agent; trajectories; tool-use; self-improvement; distillation;…
+2026-12-14T15:00:20Z,TempoGeo/france-election-results-blocs,TempoGeo,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; language:fr; license:odbl; size_categories:100K<n<1M; modality:document; region:us; parquet; france; elections…
+2026-12-14T15:00:46Z,TempoGeo/france-postcodes-2026,TempoGeo,0,0,task_categories:tabular-regression; task_categories:other; language:en; language:fr; license:odbl; size_categories:1K<n<10K; modality:geospatial; region:us; geoparquet; geospatial; france; postcodes;…
+2026-12-14T15:01:33Z,aaniksahaa/astralx-data,aaniksahaa,0,0,region:us; phylogenetics; species-tree; gene-trees; multispecies-coalescent; simulation
+2026-12-14T15:01:34Z,zhuh0029/text-hypergraph-clustering,zhuh0029,0,0,language:en; license:other; region:us; hypergraph; text-attributed-hypergraph; clustering; heterophily; graph-learning
+2026-12-14T15:01:43Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-7c01d2,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T15:02:00Z,ethanmorgan16/blogie,ethanmorgan16,0,0,region:us
+2026-12-14T15:02:12Z,kobby911/reading-is-believing-agent-trace,kobby911,0,0,license:cc-by-nc-4.0; region:us; format:agent-traces; neurips-2026; arxiv:2508.10552
+2026-12-14T15:02:25Z,ItamarAsher/NoNotch,ItamarAsher,0,0,region:us
+2026-12-14T15:02:26Z,nguyenquanglinh0109/decision-audio-dataset,nguyenquanglinh0109,0,0,region:us
+2026-12-14T15:02:36Z,amir0907/aut-en,amir0907,0,0,region:us
+2026-12-14T15:03:00Z,TempoGeo/france-polling-stations-2026,TempoGeo,0,0,task_categories:tabular-regression; task_categories:other; language:en; language:fr; license:odbl; size_categories:10K<n<100K; modality:geospatial; region:us; geoparquet; geospatial; france; election…
+2026-12-14T15:03:50Z,NuzairNuwais/rollout_smolvla_so101_pickplace_20261214_105129,NuzairNuwais,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-14T15:04:00Z,mojoz/pcguy_r,mojoz,0,0,region:us
+2026-12-14T15:04:11Z,TempoGeo/france-social-housing-buildings-2026,TempoGeo,0,0,task_categories:tabular-classification; task_categories:other; language:en; language:fr; license:odbl; size_categories:1M<n<10M; modality:geospatial; region:us; geoparquet; geospatial; france; social…
+2026-12-14T15:04:40Z,ashlesh-shetty/aushadhi-4b-data,ashlesh-shetty,0,0,task_categories:text-generation; language:en; language:kn; language:hi; license:cc-by-4.0; size_categories:1K<n<10K; region:us; medical; medicine-labels; multilingual; kannada; hindi; safety; refusal
+2026-12-14T15:05:38Z,MariaFPG/place_the_cubes_in_the_drawers_v5_book,MariaFPG,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; trossen_ai_stationary; bimanual; language-conditioned
+2026-12-14T15:06:15Z,TempoGeo/madagascar-population-buildings-2026,TempoGeo,0,0,task_categories:tabular-regression; task_categories:other; language:en; language:fr; language:mg; license:odbl; size_categories:10M<n<100M; modality:geospatial; region:us; geoparquet; geospatial; mad…
+2026-12-14T15:06:28Z,inlee/tiny-coder-course,inlee,0,0,task_categories:text-generation; language:ko; language:en; license:mit; region:us; code; agents; tool-use; lora; education
+2026-12-14T15:06:32Z,sermargom/Rock-Paper_Scissors,sermargom,0,0,region:us
+2026-12-14T15:07:03Z,KrorngAI/ADE20K-Masking,KrorngAI,0,0,region:us
+2026-12-14T15:07:46Z,aptologia/estudios-chile-comparacion-del-precio-de-venta-entre-ciudades-7cfcde,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T15:08:07Z,AaronSegGar/PPT_image,AaronSegGar,0,0,region:us
+2026-12-14T15:08:56Z,Zerolfl/EPFT,Zerolfl,0,1,license:other; region:us; event-camera; object-tracking; visual-tracking; hdf5; epft
+2026-12-14T15:10:29Z,MariaFPG/place_the_cubes_in_the_drawers_v5_book_v30,MariaFPG,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; trossen_ai_stationary; bimanual; language-conditioned
+2026-12-14T15:10:34Z,wenbo-project/ARGB,wenbo-project,0,0,region:us
+2026-12-14T15:12:01Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep800-c01-day_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-14T15:12:44Z,OpenInline/OpenInline-FIM,OpenInline,0,0,task_categories:text-generation; license:other; size_categories:100K<n<1M; region:us; code; fill-in-the-middle; code-completion; markdown; parquet
+2026-12-14T15:13:07Z,therayelab/oncocompass-v1-66-research,therayelab,0,0,task_categories:text-generation; language:en; license:other; region:us; synthetic; oncology; research-only
+2026-12-14T15:13:10Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep800-c03-day_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-14T15:13:17Z,IanHHH698/pick_teapot_v1_combined_mask_umi_to_lerobot,IanHHH698,0,0,region:us
+2026-12-14T15:14:12Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep800-c01-day_id_59,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-14T15:14:32Z,kaupane/pondera-curation-stage,kaupane,0,0,region:us
+2026-12-14T15:14:43Z,hairlosscompare/hair-loss-prescription-protocol-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; finasteride-dose; oral-minoxidil-dosage; dutasteride; spironolactone-hair-loss; fda-label; h…
+2026-12-14T15:15:25Z,bestcashforcarz/BestCashforCarsMelbourne,bestcashforcarz,0,0,license:cc-by-4.0; region:us
+2026-12-14T15:15:45Z,hairlosscompare/hair-loss-medicine-side-effects-label-rates-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; finasteride-side-effects; does-finasteride-cause-ed; oral-minoxidil-side-effects; dutasterid…
+2026-12-14T15:15:49Z,hairlosscompare/online-dermatologist-hair-loss-visit-prices-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; online-dermatologist-hair-loss; telehealth-dermatology-price; hair-loss-consultation-cost; s…
+2026-12-14T15:15:52Z,hairlosscompare/hair-loss-clinic-charge-timing-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; hims-billing; when-will-i-be-charged; hair-loss-subscription-billing; refill-charge; keeps-b…
+2026-12-14T15:15:56Z,hairlosscompare/hair-loss-clinic-state-availability-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; hair-loss-telehealth-states; does-hims-ship-to-my-state; online-finasteride-by-state; telehe…
+2026-12-14T15:16:05Z,hairlosscompare/hair-loss-kind-treatment-map-2027,hairlosscompare,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; receding-hairline-treatment; crown-hair-loss-treatment; female-pattern-hair-loss; postpartum…
+2026-12-14T15:16:33Z,ASD121SAD/Annoy-PyEdu-Rs,ASD121SAD,0,0,region:us
+2026-12-14T15:17:00Z,ASDBZVCZXQF/Annoy-PyEdu-Rs-Raw,ASDBZVCZXQF,0,0,region:us
+2026-12-14T15:17:00Z,ASDBZVCZXQF/Annoy-PyEdu-Rs,ASDBZVCZXQF,0,0,region:us
+2026-12-14T15:17:04Z,ASD121SAD/Annoy-PyEdu-Rs-Raw,ASD121SAD,0,0,region:us
+2026-12-14T15:17:17Z,InriaXagriscienceFM/cacao_chocolate_cocoa_beans_kaggle_classification,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:n<1K; region:us; agml; agriculture; observation-level-post-harvest
+2026-12-14T15:18:04Z,NishantPushparaju/hudson-esplanade-splats,NishantPushparaju,0,0,license:cc-by-4.0; modality:3d; region:us; gaussian-splatting; 3d
+2026-12-14T15:18:16Z,KijitoAI/recall-eval-results,KijitoAI,0,0,task_categories:text-retrieval; language:en; license:apache-2.0; size_categories:n<1K; region:us; memory; retrieval; agents; benchmark; recall-eval
+2026-12-14T15:19:20Z,NishantPushparaju/hudson-esplanade-tensorboard,NishantPushparaju,0,0,license:cc-by-4.0; region:us; tensorboard
+2026-12-14T15:19:55Z,startupperks/startup-formation-stack-2027,startupperks,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; startups; incorporation; business-banking; payroll; compliance; startup-perks; founders; open-…
+2026-12-14T15:19:56Z,startupperks/ai-cloud-startup-credits-2027,startupperks,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; startups; ai-credits; gpu-credits; cloud-credits; llm-api-credits; startup-programs; founders;…
+2026-12-14T15:19:58Z,startupperks/no-investor-startup-credits-2027,startupperks,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; startups; bootstrapped; no-vc; startup-credits; cloud-credits; founders; self-funded; open-data
+2026-12-14T15:20:15Z,ujkujkk/ythh,ujkujkk,0,0,region:us
+2026-12-14T15:21:12Z,BrechtAI/local-llm-hardware-benchmarks,BrechtAI,0,0,license:cc-by-4.0; region:us
+2026-12-14T15:21:20Z,bryanphandhy/youtube-viral-outliers-transcripts-benchmark,bryanphandhy,0,0,task_categories:text-retrieval; task_categories:summarization; task_categories:question-answering; language:en; license:mit; size_categories:n<1K; region:us; youtube; transcripts; youtube-shorts; vir…
+2026-12-14T15:21:30Z,anicka/ke-contemplative-sft-v0.4,anicka,0,0,task_categories:text-generation; language:en; license:apache-2.0; region:us; alignment; contemplative-ai; karma-electric; buddhist-ethics; sft; tool-use
+2026-12-14T15:21:46Z,omar2688/tmp-ad-frames,omar2688,0,0,region:us
+2026-12-14T15:22:22Z,Freakyban/Floppy_Woopy_20261214_150836,Freakyban,0,0,region:us
