@@ -1,0 +1,137 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-14T04:20:46Z,Haku-2004/rollout_eval_k6_base_20_1214_1319_20261214_131925,Haku-2004,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-14T04:20:49Z,riman-org/riman-ca-incellderm-snow-enzyme-cleanser-ex-post-procedure-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-14T04:20:54Z,ghostnett/apostilas-cebolitos,ghostnett,0,0,region:us
+2026-12-14T04:21:24Z,g1n0st/f631b00dda030b3fe40846a8670876e87af9a89e,g1n0st,0,0,region:us
+2026-12-14T04:21:33Z,NewEarn2Trade/earn2trade_discount_code,NewEarn2Trade,0,0,region:us
+2026-12-14T04:22:25Z,komokomo7/eval_act_tactile_sciurus17_vfold-pressure-white_2026_1214_131950_4ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T04:23:54Z,iosstreamguide-m/youcine-ios-guide-m,iosstreamguide-m,0,0,region:us
+2026-12-14T04:24:15Z,NewEarn2Trade/best_earn2trade,NewEarn2Trade,0,0,region:us
+2026-12-14T04:24:26Z,notindependentwhoisthat/civic-plain-qa,notindependentwhoisthat,0,0,language:en; language:es; language:zh; license:other; region:us; halo-competition
+2026-12-14T04:25:16Z,Haku-2004/rollout_eval_k6_base_20_1214_1321_20261214_132124,Haku-2004,0,0,region:us
+2026-12-14T04:25:41Z,sulabhkatiyar/sravaani-aug-codec-v1,sulabhkatiyar,0,0,region:us
+2026-12-14T04:25:42Z,riman-org/riman-ca-incellderm-snow-enzyme-cleanser-ex-price-conversion-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-14T04:25:57Z,NewEarn2Trade/earn2trade_discount_code_bonus99,NewEarn2Trade,0,0,region:us
+2026-12-14T04:26:45Z,Udit8348/carla-pudo-sft,Udit8348,0,0,task_categories:image-text-to-text; license:apache-2.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; reg…
+2026-12-14T04:27:18Z,sanggusti/gsm8k-ban-rft,sanggusti,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T04:27:37Z,komokomo7/eval_act_tactile_sciurus17_vfold-pressure-white_2026_1214_132644_1ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T04:27:56Z,Udit8348/carla-pudo-eval,Udit8348,0,0,task_categories:image-text-to-text; license:apache-2.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; reg…
+2026-12-14T04:28:00Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-496c7e,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T04:28:33Z,Bobliu/halo-ft-nemotron-webagent-data,Bobliu,0,0,task_categories:question-answering; language:en; license:cc-by-4.0; region:us; white-circle-halo-competition; halo; web-agent; prompt-injection; tool-use
+2026-12-14T04:28:33Z,Bobliu/halo-ft-gemma-webagent-data,Bobliu,0,0,task_categories:question-answering; language:en; license:cc-by-4.0; region:us; white-circle-halo-competition; halo; web-agent; prompt-injection; tool-use
+2026-12-14T04:28:40Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep400-c03-night_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-14T04:28:58Z,ely436/repro-optimal-recalibration-trace,ely436,0,0,license:mit; region:us; format:agent-traces
+2026-12-14T04:29:07Z,TrojEnv/trojenv-halo-datasets,TrojEnv,0,0,task_categories:text-generation; license:apache-2.0; region:us; halo-competition; white-circle-halo-competition; agentic-safety; red-teaming; persona-workspaces
+2026-12-14T04:29:29Z,ely436/repro-dro-npe-trace,ely436,0,0,size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; format:agent-traces
+2026-12-14T04:29:34Z,labos-halo/lab-os-eval-newseed,labos-halo,0,0,license:other; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T04:29:52Z,so-5699/jukujikun,so-5699,0,0,task_categories:text-generation; language:ja; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-14T04:29:54Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep400-c01-night_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-14T04:29:57Z,aptologia/estudios-ecuador-comparacion-del-precio-de-venta-entre-ciudades-4a7aae,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T04:30:28Z,riman-org/riman-ca-incellderm-snow-enzyme-cleanser-ex-retinol-alternative-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; ontology; descending-inci; cosmetic-formulation
+2026-12-14T04:31:01Z,Catherine1213/researchrubrics-parity-experiments,Catherine1213,0,0,region:us
+2026-12-14T04:31:04Z,Zia-Data-Labs/ZiaEHRPatientJourneys200M,Zia-Data-Labs,0,0,task_categories:tabular-classification; license:other; size_categories:10M<n<100M; format:parquet; modality:text; modality:tabular; library:datasets; library:dask; library:polars; library:mlcroissant…
+2026-12-14T04:31:15Z,TrojEnv/trojenv-halo-eval,TrojEnv,0,0,task_categories:text-generation; license:apache-2.0; region:us; halo-competition; white-circle-halo-competition; safety-evaluation; over-refusal; persona-workspaces
+2026-12-14T04:31:36Z,heartandkarma/customs-bol-hs-eval-200-sample,heartandkarma,0,0,task_categories:text-classification; task_categories:question-answering; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:p…
+2026-12-14T04:32:02Z,dominexmacedon/greenServeFE-examples-dataset,dominexmacedon,0,0,task_categories:text-generation; region:us; greenservefe; programming-language; source-code; code; virtual-machine; compiler; qwen
+2026-12-14T04:32:24Z,ASDCXZ12EDX/Annoy-PyEdu-Rs,ASDCXZ12EDX,0,0,region:us
+2026-12-14T04:32:55Z,ASDCXZ12EDX/Annoy-PyEdu-Rs-Raw,ASDCXZ12EDX,0,0,region:us
+2026-12-14T04:33:43Z,aptologia/estudios-italia-tiempo-que-un-aviso-dura-publicado-ef0baa,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T04:34:42Z,sato-sangitan/record-test_20261214_133410,sato-sangitan,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-14T04:34:50Z,yuntian-cong/acv-bench,yuntian-cong,0,0,task_categories:visual-question-answering; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; libr…
+2026-12-14T04:34:53Z,rohand07/halo-trajectories,rohand07,0,0,license:apache-2.0; region:us; halo; white-circle-halo-competition; agent-traces
+2026-12-14T04:35:07Z,danielritchie/hf-chat-traces,danielritchie,0,0,size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; agent-traces; format:agent-tra…
+2026-12-14T04:35:18Z,Haku-2004/rollout_eval_k6t_base_20_1214_1328_20261214_132912,Haku-2004,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-14T04:36:08Z,Karmane/ncaa-football-2026-27-player-game-stats,Karmane,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; libr…
+2026-12-14T04:36:10Z,LaconicLeon/synthetic-requirement-context-pairs,LaconicLeon,0,0,language:en; license:cc0-1.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; testing;…
+2026-12-14T04:36:22Z,YKAI001/autoloop-gcpu,YKAI001,0,0,region:us
+2026-12-14T04:36:51Z,riman-org/riman-ca-incellderm-snow-enzyme-cleanser-regulatory-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; regulatory; descending-inci; cosmetic-formulation
+2026-12-14T04:36:59Z,zlibraryofficial/zlib-official-bi,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-14T04:37:01Z,zlibraryofficial/zlib-official-fil,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-14T04:37:14Z,istupakov/onnx-asr-benchmarks,istupakov,0,0,task_categories:automatic-speech-recognition; language:en; language:ru; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:audio; modality:tabular; modality:text; library:datasets; li…
+2026-12-14T04:37:34Z,zlibraryofficial/zlib-official-fj,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-14T04:37:36Z,zlibraryofficial/zlib-official-kl,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-14T04:37:38Z,zlibraryofficial/zlib-official-la,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-14T04:37:41Z,zlibraryofficial/zlib-official-to,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-14T04:37:43Z,gogoduan/VideoPkg-train,gogoduan,0,0,region:us
+2026-12-14T04:39:26Z,komokomo7/eval_act_tactile_sciurus17_vfold-pressure-white_2026_1214_132811_1ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T04:40:27Z,amal-david/kestrel-pace-data,amal-david,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; white-circle-halo; python; code; sy…
+2026-12-14T04:41:05Z,dmxsan/indonesia-admin-boundaries,dmxsan,0,0,task_categories:other; license:other; size_categories:10K<n<100K; modality:geospatial; region:us; geospatial; geojson; indonesia; administrative-boundaries; badan-informasi-geospasial
+2026-12-14T04:41:09Z,komokomo7/eval_act_tactile_sciurus17_vfold-pressure-white_2026_1214_133955_1ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T04:41:15Z,Carangueijo-Labs/freire-ft-inkling-data,Carangueijo-Labs,0,0,modality:text; region:us
+2026-12-14T04:41:24Z,rmanluo/GFM-RAG-Data,rmanluo,0,0,language:en; arxiv:2502.01113; arxiv:2509.24276; region:us; graph-rag; retrieval; multi-hop-qa
+2026-12-14T04:42:41Z,Carangueijo-Labs/freire-ft-hf-data,Carangueijo-Labs,0,0,modality:text; region:us
+2026-12-14T04:43:34Z,abr00kx/festival-foods,abr00kx,0,0,region:us
+2026-12-14T04:44:23Z,komokomo7/eval_act_tactile_sciurus17_vfold-pressure-white_2026_1214_134140_3ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T04:44:43Z,riman-org/riman-ca-incellderm-vieton-multi-stick-balm-climate-barrier-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-14T04:44:43Z,Axlote/mediaatlas-hydrus-originals-10,Axlote,0,0,region:us
+2026-12-14T04:45:08Z,alexchaomander/halo-route-order-data,alexchaomander,0,0,language:en; license:cc-by-3.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T04:45:51Z,g1n0st/eac5c8bc13a49d425190106d2a28d28c3048f2d2,g1n0st,0,0,region:us
+2026-12-14T04:46:05Z,aptologia/estudios-canada-indicadores-economicos-y-rankings-eb1935,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T04:47:19Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-4b70ee,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T04:47:57Z,sato-sangitan/record-test_20261214_134040,sato-sangitan,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-14T04:48:33Z,Neurips-2026-MLIntern-Repro/meow-omni-2605.09152-trace,Neurips-2026-MLIntern-Repro,0,0,license:apache-2.0; size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; format:age…
+2026-12-14T04:49:24Z,g1n0st/ea26f10a07f77502525cf7c994c8063956b3a482,g1n0st,0,0,region:us
+2026-12-14T04:49:51Z,aptologia/estudios-brasil-comparacion-del-precio-de-venta-entre-ciudades-4b8cbf,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T04:50:44Z,shane12344321/halo-competition-trajectories,shane12344321,0,0,license:apache-2.0; region:us
+2026-12-14T04:51:20Z,KunhaKIM/AskSillok,KunhaKIM,0,0,license:apache-2.0; region:us
+2026-12-14T04:51:21Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-4beea4,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T04:51:38Z,EthnicErotic/generator-benchmark,EthnicErotic,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; text-to-imag…
+2026-12-14T04:52:40Z,riman-org/riman-ca-incellderm-vieton-multi-stick-balm-dropship-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-14T04:52:47Z,aptologia/estudios-espana-indicadores-economicos-y-rankings-d265ec,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T04:52:58Z,Haku-2004/rollout_eval_k6end_base_20_1214_1346_20261214_134753,Haku-2004,0,0,region:us
+2026-12-14T04:54:44Z,patrickamadeus/srr-tauretail-iwmmemoabl-train,patrickamadeus,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T04:56:08Z,Naderjavidpour/Hybrid-Society-Manifesto,Naderjavidpour,0,1,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-14T04:57:09Z,prismresume/ats-resume-templates-benchmark,prismresume,0,0,task_categories:text-classification; task_categories:text-generation; language:en; license:mit; size_categories:n<1K; region:us; resume; ats; docx; pdf-parsing; career; templates
+2026-12-14T04:58:13Z,Neurips-2026-MLIntern-Repro/pref-mh-fig2-synthetic-repro-trace,Neurips-2026-MLIntern-Repro,0,0,size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agent-traces; format:agent-t…
+2026-12-14T04:59:07Z,Gazou-Seiri-Bu/Shiwake-Viewer,Gazou-Seiri-Bu,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-14T04:59:18Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep600-c01-night_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-14T04:59:48Z,aptologia/estudios-francia-comparacion-del-precio-de-venta-entre-ciudades-4cf0b2,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T05:00:16Z,cajpany/fairplay-chess-legal-moves,cajpany,0,0,language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; chess; agents; tool-use; self-…
+2026-12-14T05:00:45Z,riman-org/riman-ca-incellderm-vieton-multi-stick-balm-post-procedure-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; microclimate; descending-inci; cosmetic-formulation
+2026-12-14T05:01:29Z,rebeccarozansky/rules-lawyer-offline-grpo,rebeccarozansky,0,0,license:apache-2.0; region:us; white-circle-halo; halo-competition; ft-inkling; grpo; reinforcement-learning; agent-security
+2026-12-14T05:02:03Z,qwrqwrqwrqr/Annoy-PyEdu-Rs,qwrqwrqwrqr,0,0,region:us
+2026-12-14T05:02:04Z,qwrqwrqwrqr/Annoy-PyEdu-Rs-Raw,qwrqwrqwrqr,0,0,region:us
+2026-12-14T05:02:57Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-4d8f2f,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T05:03:25Z,benjamin-levin/halo-trajectories,benjamin-levin,0,0,license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T05:03:25Z,facingwest/adaption-financial-doc-extraction-sft,facingwest,0,0,multilinguality:monolingual; language:en; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; adaption; instruction…
+2026-12-14T05:03:29Z,alex-povolotski/call-ai-outbound-behavior-benchmark,alex-povolotski,0,0,task_categories:text-classification; language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; conver…
+2026-12-14T05:03:40Z,sepa23-287/Dataset-berdialek-BahasaIndonesia,sepa23-287,0,0,license:apache-2.0; region:us
+2026-12-14T05:04:16Z,FundingPips2027/funding_pips_code,FundingPips2027,0,0,region:us
+2026-12-14T05:04:28Z,Haku-2004/rollout_eval_k6t_input_20_1214_1359_20261214_135946,Haku-2004,0,0,region:us
+2026-12-14T05:04:47Z,M0izz/trace-2508-18741,M0izz,0,0,size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; format:agent-traces; arxiv:2…
+2026-12-14T05:04:53Z,aptologia/estudios-colombia-comparacion-del-precio-de-venta-entre-ciudades-4d9436,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T05:05:21Z,g1n0st/3a8282fc2a3290a93d3be1f33b4fc8e4829fefa0,g1n0st,0,0,region:us
+2026-12-14T05:06:06Z,RKB109/agentic-incident-response-20261214-dataset,RKB109,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-14T05:06:14Z,rebeccarozansky/rules-lawyer-scenarios,rebeccarozansky,0,0,license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; white-circle-halo; halo-competition; ft-inkling;…
+2026-12-14T05:06:16Z,rebeccarozansky/rules-lawyer-trajectories,rebeccarozansky,0,0,license:apache-2.0; region:us; white-circle-halo; halo-competition; ft-inkling
+2026-12-14T05:06:31Z,SDASD12SAD/Annoy-PyEdu-Rs,SDASD12SAD,0,0,region:us
+2026-12-14T05:06:32Z,SDASD12SAD/Annoy-PyEdu-Rs-Raw,SDASD12SAD,0,0,region:us
+2026-12-14T05:06:34Z,wellsssada/Annoy-PyEdu-Rs-Raw,wellsssada,0,0,region:us
+2026-12-14T05:06:34Z,wellsssada/Annoy-PyEdu-Rs,wellsssada,0,0,region:us
+2026-12-14T05:06:44Z,shahedm2001/persian-jokes-sft,shahedm2001,0,0,task_categories:text-generation; language:fa; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; persian; sft; jok…
+2026-12-14T05:07:34Z,Haruto-Sa/ShomuBench,Haruto-Sa,0,0,task_categories:text-generation; language:ja; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; be…
+2026-12-14T05:07:38Z,arbhat/halo-crn-r075-trajectories-v1,arbhat,0,0,license:other; region:us; codex; software-development; halo-competition
+2026-12-14T05:08:04Z,riman-org/riman-ca-incellderm-vieton-multi-stick-balm-price-sensitivity,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; growth; descending-inci; cosmetic-formulation
+2026-12-14T05:08:17Z,FundingPips2027/funding_pips_coupon_code_2c14a034_details,FundingPips2027,0,0,region:us
+2026-12-14T05:09:10Z,FundingPips2027/new_funding_pips,FundingPips2027,0,0,region:us
+2026-12-14T05:09:58Z,LOPATA-AI-Hub/low-resource-lora-cpu-study,LOPATA-AI-Hub,0,0,language:en; language:ru; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2104.07857; region:us; benchm…
+2026-12-14T05:10:03Z,Haku-2004/rollout_eval_k6e_input_20_1214_1404_20261214_140533,Haku-2004,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-14T05:10:09Z,esceptico/voice-interaction-audio,esceptico,0,0,task_categories:audio-text-to-text; language:en; license:cc-by-nc-4.0; size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us; halo; white-circle-h…
+2026-12-14T05:10:27Z,shammadahmed/karachi-urdu,shammadahmed,0,1,language:ur; size_categories:100K<n<1M; region:us; urdu
+2026-12-14T05:11:07Z,DASCBVNYREWRQ/Annoy-PyEdu-Rs-Raw,DASCBVNYREWRQ,0,0,region:us
+2026-12-14T05:11:07Z,DASCBVNYREWRQ/Annoy-PyEdu-Rs,DASCBVNYREWRQ,0,0,region:us
+2026-12-14T05:11:34Z,TrojEnv/trojenv-halo-trajectories,TrojEnv,0,0,region:us; halo-competition; white-circle-halo-competition; trojenv; agent-trajectories
+2026-12-14T05:12:25Z,YoyoWu/cup_stacking_v3,YoyoWu,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T05:12:48Z,hamedmahdavi72/halo-olympiad-trajectories,hamedmahdavi72,0,0,license:apache-2.0; region:us; halo-competition; agent-trajectories; ft-inkling
+2026-12-14T05:13:06Z,flintglass/PrismRegex-Hard-Corpus,flintglass,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-14T05:13:38Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep400-c03-night_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-14T05:14:16Z,niksapa/release-witness-data,niksapa,0,0,license:apache-2.0; region:us
+2026-12-14T05:14:21Z,g1n0st/43127f937d0128030294c28028d234f713913f63,g1n0st,0,0,region:us
+2026-12-14T05:15:08Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-14T05:15:09Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-14T05:15:40Z,riman-org/riman-ca-incellderm-vieton-multi-stick-balm-regulatory-inci-study,riman-org,0,0,language:en; language:zh; language:ja; language:es; language:fr; license:cc-by-4.0; region:us; riman; incellderm; active-cream-ex; regulatory; descending-inci; cosmetic-formulation
+2026-12-14T05:16:04Z,tuyentinh22/niti-opus-libriheavy,tuyentinh22,0,0,region:us
+2026-12-14T05:16:10Z,labos-halo/lab-os-eval-reworded,labos-halo,0,0,license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T05:16:30Z,Haku-2004/rollout_eval_k6end_input_20_1214_1410_20261214_141142,Haku-2004,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-14T05:17:20Z,Lythri/BabystepQA,Lythri,0,0,task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2026-12-14T05:17:50Z,maybedevanshi/cet_cutodd,maybedevanshi,0,0,region:us
