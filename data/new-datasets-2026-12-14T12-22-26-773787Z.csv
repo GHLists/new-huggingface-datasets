@@ -1,0 +1,123 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-14T11:21:07Z,Izahat2/EN_TTS_DATA_V3,Izahat2,0,0,license:mit; region:us
+2026-12-14T11:21:31Z,g1n0st/0a07aab0829a0c1ebc3198a22926a97420e0417c,g1n0st,0,0,region:us
+2026-12-14T11:21:47Z,syun88/base-dual-scorpion-pick_and_place-final-research-follower_20261214_192739,syun88,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-14T11:21:51Z,Chaeyoung1011/omx_f_2robot_demo_3,Chaeyoung1011,0,0,region:us
+2026-12-14T11:23:12Z,aia-k5-t005-grasp-transfer/shelfpicking_local_data_pool_pairx3_sdag1,aia-k5-t005-grasp-transfer,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T11:24:00Z,gong0907/StructTrace-Bench,gong0907,0,0,task_categories:text-generation; language:zh; license:other; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ben…
+2026-12-14T11:24:09Z,Anandsah007/Kimi-VL-A3B-Thinking-benchmarking-zip,Anandsah007,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-14T11:24:27Z,aia-k5-t005-grasp-transfer/shelfpicking_local_data_pool_pairx3_sdag2,aia-k5-t005-grasp-transfer,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-14T11:24:40Z,yancl/ReVOS,yancl,0,0,license:cc-by-nc-sa-4.0; arxiv:2407.11325; arxiv:2005.10356; arxiv:2104.04691; region:us; video-object-segmentation; referring-video-object-segmentation; reasoning-segmentation; eccv-2024; arxiv:2407…
+2026-12-14T11:24:49Z,gong0907/StructTrace-Qwen4-Repair,gong0907,0,0,task_categories:text-generation; language:zh; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlc…
+2026-12-14T11:25:02Z,Terrasse1015/neurips26-two-paper-traces,Terrasse1015,0,0,arxiv:2605.04971; arxiv:2605.05755; region:us; format:agent-traces; neurips-2026; arxiv:2605.04971; arxiv:2605.05755
+2026-12-14T11:25:14Z,VedaX-Labs/AnimeImages-Total-453,VedaX-Labs,0,0,license:apache-2.0; region:us
+2026-12-14T11:25:27Z,estheticaspa/Broschure,estheticaspa,0,0,region:us
+2026-12-14T11:25:42Z,missmoon987/LAION-DISCO-12M,missmoon987,0,0,license:apache-2.0; size_categories:10M<n<100M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; arxiv:2306.13512; region:us; music
+2026-12-14T11:26:06Z,tripax/nightlab-local-inference-benchmarks,tripax,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; benchmark; local-ai; llm-inference; gpu-offloading; ssd-offloading; consumer-hardware; performance
+2026-12-14T11:26:12Z,AhanR/delta-2510-03016-lor-trace,AhanR,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; arxiv:2510.03016; region:us; format:agent-traces; neurips-2026; arxiv:2510.03016
+2026-12-14T11:26:57Z,altar-genomics/gerp-hg38,altar-genomics,0,0,license:other; size_categories:1B<n<10B; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; genomics; conservation; gerp;…
+2026-12-14T11:28:58Z,jovanseetk/Flash-KMeans-Figure4-trace,jovanseetk,0,0,size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; arxiv:2603.09229; region:us; format:agent…
+2026-12-14T11:29:03Z,Neurips-2026-MLIntern-Repro/repro-2609.39329-patchkv-traces,Neurips-2026-MLIntern-Repro,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2609.39329; region:us; format:agent-traces…
+2026-12-14T11:30:14Z,jovanseetk/RC-aux-TwoRoom-traces,jovanseetk,0,0,language:en; size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; arxiv:2605.07278; region:us;…
+2026-12-14T11:31:03Z,g1n0st/d754a26255a40cb8d99c0d9a583cfc355370950e,g1n0st,0,0,region:us
+2026-12-14T11:32:03Z,jaeikkim/astra-icl-qualified-supplement,jaeikkim,0,0,region:us; robotics; imitation-learning
+2026-12-14T11:32:19Z,jovanseetk/Fast-WAM-Figure4-traces,jovanseetk,0,0,region:us; format:agent-traces; arxiv:2603.16666; neurips-2026; reproducibility
+2026-12-14T11:32:26Z,aptologia/estudios-colombia-comparacion-del-precio-de-venta-entre-ciudades-68946e,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T11:34:23Z,faraway-researcher/WAR-Framework,faraway-researcher,0,0,task_categories:text-generation; language:en; language:ko; language:zh; language:ja; language:ru; region:us; llm-evaluation; ai-safety; ai-alignment; bias-evaluation
+2026-12-14T11:34:29Z,jovanseetk/OxyGen-Figure5-traces,jovanseetk,0,0,language:en; region:us; format:agent-traces; arxiv:2603.14371; neurips-2026; reproducibility
+2026-12-14T11:34:40Z,DevinWatson/gpt-oss-20b-siliconbit-grpo-train,DevinWatson,0,0,license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; whitecircle-halo-competition; halo; offline-grp…
+2026-12-14T11:34:50Z,Clemspace/hf-chat-traces,Clemspace,0,0,region:us; agent-traces; format:agent-traces; traces
+2026-12-14T11:34:54Z,faraway-researcher/VishingArena,faraway-researcher,0,0,language:en; language:ko; arxiv:2612.01196; region:us; ai-safety; ai-alignment; social-engineering; multi-agent; red-teaming
+2026-12-14T11:35:16Z,DevinWatson/gpt-oss-20b-siliconbit-eval,DevinWatson,0,0,license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; whitecircle-halo-competition; halo; evaluation;…
+2026-12-14T11:35:54Z,Blackegles/india-synthetic-property-maintenance-tickets,Blackegles,0,0,task_categories:text-generation; task_categories:text-classification; language:en; language:hi; license:mit; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; li…
+2026-12-14T11:36:02Z,jovanseetk/POME-Table3-traces,jovanseetk,0,0,language:en; size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; arxiv:2510.06627; region:us;…
+2026-12-14T11:36:11Z,phirni/ml-intern-trace-mks-conformal,phirni,0,0,arxiv:2604.21595; region:us; ml-intern; format:agent-traces
+2026-12-14T11:36:13Z,gong0907/StructTrace-Qwen4-Hidden-States,gong0907,0,0,language:zh; license:other; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; qwen4; hidden-stat…
+2026-12-14T11:36:47Z,DevinWatson/qwen3-4b-invariant-grpo-train,DevinWatson,0,0,task_categories:text-generation; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; whitecircle-ha…
+2026-12-14T11:36:54Z,DevinWatson/qwen3-4b-invariant-eval,DevinWatson,0,0,task_categories:text-generation; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; whitecircle-ha…
+2026-12-14T11:38:06Z,kiliky/so101-demo-data,kiliky,0,0,region:us
+2026-12-14T11:39:23Z,nanda1008/deepglobe-roads,nanda1008,0,0,license:cc-by-nc-4.0; size_categories:1K<n<10K; modality:geospatial; region:us; remote-sensing; road-extraction; satellite-imagery; deepglobe
+2026-12-14T11:39:23Z,InriaXagriscienceFM/inrae_field_disease_series_oilseed_classification,InriaXagriscienceFM,0,0,region:us
+2026-12-14T11:40:14Z,APOLLUWV/TOM-DAY,APOLLUWV,0,0,region:us
+2026-12-14T11:40:24Z,HammetPolat35/Carla_Town04,HammetPolat35,0,0,region:us
+2026-12-14T11:40:35Z,aptologia/estudios-brasil-comparacion-del-precio-de-venta-entre-ciudades-6a1bd2,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T11:40:48Z,frontofdiscovery/sprite-trial,frontofdiscovery,0,0,region:us
+2026-12-14T11:41:04Z,g1n0st/25f7219919e866f269cc0f70919863940b4c5882,g1n0st,0,0,region:us
+2026-12-14T11:41:11Z,m1necgA/xtac-umi-g1-flip-20261214,m1necgA,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; library:lerobot; region:us; l…
+2026-12-14T11:41:27Z,Neurips-2026-MLIntern-Repro/repro-2605-06908-agent-trace,Neurips-2026-MLIntern-Repro,0,0,task_categories:other; license:mit; arxiv:2605.06908; region:us; format:agent-traces; neurips-2026; reproducibility; dial; apps
+2026-12-14T11:41:29Z,HammetPolat35/Carla_Town05,HammetPolat35,0,0,region:us
+2026-12-14T11:42:46Z,qwerty20072/sheaf-h0-gpt2-activations,qwerty20072,0,0,region:us; interpretability; gpt2; counterfact; reproducibility
+2026-12-14T11:42:46Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-6a54ec,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T11:43:21Z,cdeplanne/quack-vetbook,cdeplanne,0,0,region:us; microduck; robotics; pollen-robotics; vetbook; microduck-vetbook-gallery
+2026-12-14T11:43:49Z,mawbbot/clickbait_coarse,mawbbot,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T11:43:55Z,Autosxchange/autosxchange-us-auto-market-prices,Autosxchange,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-14T11:44:31Z,sadraetaei/neurips26-sgprop-2605.27946-traces,sadraetaei,0,0,license:mit; region:us; agent-traces; format:agent-traces; neurips-2026; reproduction; arxiv:2605.27946
+2026-12-14T11:45:01Z,bhavabhuthi/telangana-it-dataset,bhavabhuthi,0,0,language:en; license:other; modality:geospatial; region:us; telangana; india; it-services; economic-research; openstreetmap
+2026-12-14T11:45:30Z,gdavd42/neurorvq-repro-agent-trace,gdavd42,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:dask; library:mlcroissant; arxiv:2510.13068; region:us; agent-tra…
+2026-12-14T11:46:52Z,jaeikkim/astra-icl-native-replay-32k,jaeikkim,0,0,region:us; robotics; imitation-learning
+2026-12-14T11:46:56Z,roboparadigm/stack_cubes,roboparadigm,0,0,region:us
+2026-12-14T11:47:24Z,zairysbigtae/intents,zairysbigtae,0,0,region:us
+2026-12-14T11:48:50Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep200-c03-day_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-14T11:49:44Z,martaherce/vinoner-corpus-es,martaherce,0,0,task_categories:token-classification; language:es; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ner; wine; te…
+2026-12-14T11:49:52Z,gong0907/StructTrace-CalcLab,gong0907,0,0,task_categories:question-answering; task_categories:text-generation; language:zh; license:other; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:pol…
+2026-12-14T11:50:03Z,nader39/printale-media,nader39,0,0,region:us
+2026-12-14T11:50:47Z,sadraetaei/neurips26-dplora-2510.01137-traces,sadraetaei,0,0,license:mit; region:us; agent-traces; format:agent-traces; neurips-2026; reproduction; arxiv:2510.01137
+2026-12-14T11:51:06Z,gong0907/StructTrace-Qwen4-Response-Atlas,gong0907,0,0,task_categories:text-generation; language:zh; language:en; license:other; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-14T11:51:32Z,piripak/film-awards-db,piripak,0,0,language:en; license:cc0-1.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; film; movies; aw…
+2026-12-14T11:51:45Z,aptologia/estudios-francia-comparacion-del-precio-de-venta-entre-ciudades-6abd7e,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T11:52:08Z,tsinghuaqin/MicroDrama-400K,tsinghuaqin,0,0,region:us
+2026-12-14T11:52:18Z,Rolex74/Professional-Certifications,Rolex74,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-14T11:53:11Z,aptologia/estudios-portugal-comparacion-del-precio-de-venta-entre-ciudades-6af878,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T11:53:31Z,lcaladoferreira/data-stack-token-tax,lcaladoferreira,0,0,language:en; license:apache-2.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2612.10354; region:us;…
+2026-12-14T11:54:14Z,gh0stHunter/kicad-harbor-10,gh0stHunter,0,0,language:zh; size_categories:n<1K; library:harbor; region:us; kicad; pcb; harbor; engineering; reinforcement-learning
+2026-12-14T11:54:53Z,vexorix/items_prompts_full,vexorix,0,0,size_categories:100K<n<1M; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T11:56:13Z,w-ahmad/rco_debug_report,w-ahmad,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T11:56:27Z,Farhanitrate0/bcalm-2607.04036-per-cell-winners,Farhanitrate0,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; modality:tabular; arxiv:2607.04036; region:us; arxiv:2607.04036; neurips-2026; causal-inference; reproduction; tabular
+2026-12-14T11:57:01Z,burconsult/Trajans-Column-Catalogue,burconsult,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; a…
+2026-12-14T11:57:06Z,Panchesco4/so101_colores,Panchesco4,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-14T11:57:11Z,abacada/r24-d133,abacada,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T11:57:20Z,abacada/r24-d135,abacada,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-14T11:57:32Z,Farhanitrate0/bcalm-2607.04036-agent-trace,Farhanitrate0,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:…
+2026-12-14T11:57:58Z,so-5699/kougo,so-5699,0,0,task_categories:text-generation; language:ja; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-14T11:58:34Z,Gumi-shitorasu/Kaijidana.html,Gumi-shitorasu,0,0,license:unknown; region:us
+2026-12-14T11:59:10Z,DataStore/crypto-price-ohlcv-dataset-solana-tokens,DataStore,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; cryptocurrency; crypto-prices; ohlcv; candlestick; price-history; solana; time-series; trading; dex; blockchain; crypto; onchain-data
+2026-12-14T11:59:16Z,Airbility-AssetLab/multidomain-eo-lwir-samples,Airbility-AssetLab,0,0,task_categories:object-detection; language:en; language:ko; license:cc-by-nc-4.0; size_categories:n<1K; region:us; object-detection; thermal; lwir; infrared; eo-ir; uav; maritime; synthetic-data; yol…
+2026-12-14T11:59:17Z,renren-archive/renren-subtitles,renren-archive,0,0,license:apache-2.0; region:us
+2026-12-14T11:59:27Z,DataStore/chainlink-price-feed-dataset-ethereum,DataStore,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; chainlink; ora…
+2026-12-14T12:00:16Z,DataStore/stablecoin-mint-burn-dataset-solana,DataStore,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; stablecoins; usdc;…
+2026-12-14T12:00:19Z,MinhDuk/Skynet_Halogen_left_540,MinhDuk,0,0,region:us
+2026-12-14T12:00:26Z,compbond/us-workers-comp-surety-open-data,compbond,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; workers-compensation; surety-bonds; insurance; labor-e…
+2026-12-14T12:00:39Z,DataStore/mev-sandwich-attacks-dataset-solana,DataStore,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mev; sandwich-atta…
+2026-12-14T12:00:54Z,DataStore/uniswap-v4-swaps-dataset-ethereum,DataStore,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; uniswap; unisw…
+2026-12-14T12:02:04Z,fox3000foxy/beatrice-fr-multispeaker,fox3000foxy,0,0,language:fr; license:mit; region:us; voice-conversion; synthetic
+2026-12-14T12:02:41Z,Chris4K/neurips26-2505-21938-agent-trace,Chris4K,0,0,region:us
+2026-12-14T12:02:53Z,eeeeerrrr4/Annoy-PyEdu-Rs,eeeeerrrr4,0,0,region:us
+2026-12-14T12:02:54Z,eeeeerrrr4/Annoy-PyEdu-Rs-Raw,eeeeerrrr4,0,0,region:us
+2026-12-14T12:02:58Z,SADNXCVASDVA/Annoy-PyEdu-Rs-Raw,SADNXCVASDVA,0,0,region:us
+2026-12-14T12:02:58Z,SADNXCVASDVA/Annoy-PyEdu-Rs,SADNXCVASDVA,0,0,region:us
+2026-12-14T12:03:13Z,libertymundo/us-llc-factsheet,libertymundo,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; offshore; company-formation; us-llc; wyoming; tax; law; finance
+2026-12-14T12:03:21Z,MinhDuk/skynet_halogen_right_472_restored,MinhDuk,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; robotics; lerobot; LeLab
+2026-12-14T12:03:32Z,nadammdouh/Brain_Tumor_Dataset,nadammdouh,0,0,region:us
+2026-12-14T12:03:45Z,alnln222/vision-opd-claude-trace,alnln222,0,0,region:us; agent-trace; claude-code; arxiv:2605.18740; neurips-2026
+2026-12-14T12:07:23Z,Neurips-2026-MLIntern-Repro/reimagenet-2608-13783-traces,Neurips-2026-MLIntern-Repro,0,0,license:cc-by-4.0; arxiv:2608.13783; region:us; format:agent-traces; neurips-2026; arxiv:2608.13783; antigravity; agent-traces; reproducibility
+2026-12-14T12:07:34Z,Harrysunshine/ai-scissors-v2-exp020-pilot,Harrysunshine,0,0,region:us
+2026-12-14T12:07:55Z,Neurips-2026-MLIntern-Repro/reimagenet-2608-13783-predictions,Neurips-2026-MLIntern-Repro,0,0,task_categories:image-classification; license:cc-by-4.0; arxiv:2608.13783; region:us; imagenet; reimagenet; evaluation; reproduction
+2026-12-14T12:09:39Z,dryson/model-benchmarks,dryson,0,0,region:us
+2026-12-14T12:09:43Z,aptologia/estudios-brasil-comparacion-del-precio-de-venta-entre-ciudades-6e10d9,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T12:11:09Z,aptologia/estudios-argentina-comparacion-del-precio-de-venta-entre-ciudades-6ce58a,aptologia,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; colombia; latam; open-data; aptologia; text
+2026-12-14T12:12:45Z,lhz7891444/evals-ast-1004,lhz7891444,0,0,region:us
+2026-12-14T12:12:46Z,lhz7891444/evals-ast-1009,lhz7891444,0,0,region:us
+2026-12-14T12:12:46Z,lhz7891444/evals-ast-1010,lhz7891444,0,0,region:us
+2026-12-14T12:12:47Z,lhz7891444/evals-ast-1011,lhz7891444,0,0,region:us
+2026-12-14T12:12:53Z,ASD123SAD21/Annoy-PyEdu-Rs,ASD123SAD21,0,0,region:us
+2026-12-14T12:12:54Z,ASD123SAD21/Annoy-PyEdu-Rs-Raw,ASD123SAD21,0,0,region:us
+2026-12-14T12:13:57Z,naveenkumarbasaanitha/hale-wam-droid,naveenkumarbasaanitha,0,0,task_categories:robotics; license:mit; region:us; hale-wam; vla; streaming; robotics
+2026-12-14T12:15:42Z,Eugene152/wi_11_light,Eugene152,0,0,region:us
+2026-12-14T12:17:03Z,sa12cxz12xcz12/Annoy-PyEdu-Rs,sa12cxz12xcz12,0,0,region:us
+2026-12-14T12:17:29Z,spinscout/spinscout-open-data,spinscout,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; region:us; gambling; igaming; slots; rtp; kick; youtube; streaming; esports-streaming; csv
+2026-12-14T12:17:34Z,sa12cxz12xcz12/Annoy-PyEdu-Rs-Raw,sa12cxz12xcz12,0,0,region:us
+2026-12-14T12:19:00Z,gong0907/StructTrace-CalcPlan,gong0907,0,0,task_categories:text-generation; language:zh; license:other; size_categories:1K<n<10K; region:us; tool-calling; qwen4; arithmetic; chinese; synthetic
+2026-12-14T12:19:00Z,kkrajora/stem-qa-test,kkrajora,0,0,license:cc-by-nc-4.0; region:us
+2026-12-14T12:20:56Z,AutoRLBench/armnet_e27-c27b-dsrl-c01-day-ep200-c01-day_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-14T12:21:01Z,gh0stHunter/kicad-harbor-q21-full,gh0stHunter,0,0,region:us
+2026-12-14T12:22:16Z,emillykkegrann/codictate-term-test,emillykkegrann,0,0,region:us
