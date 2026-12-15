@@ -1,0 +1,71 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-15T20:19:13Z,cleany-ai/cleany_videos,cleany-ai,0,0,license:mit; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us; robotics; video
+2026-12-15T20:19:28Z,tar1na/biomathkit-preventive-health-benchmark,tar1na,0,0,task_categories:question-answering; language:en; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-15T20:21:11Z,bozus/bozus,bozus,0,0,region:us
+2026-12-15T20:25:49Z,JimHue/tts-judge-dataset,JimHue,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us; audio; text-to-speech; evaluation
+2026-12-15T20:26:21Z,alphawolfdev/The-Irish-Penny-Journal,alphawolfdev,0,0,task_categories:text-generation; task_ids:language-modeling; source_datasets:dleemiller/irish_penny_journal; language:en; license:cc0-1.0; size_categories:1K<n<10K; format:json; modality:text; librar…
+2026-12-15T20:27:39Z,victorrrhdhdjs/vyro-uploads,victorrrhdhdjs,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-15T20:28:15Z,rv192/quanthus-daily-dwd,rv192,0,0,language:zh; language:en; license:other; region:us; finance; a-shares; quanthus; dwd-daily; parquet
+2026-12-15T20:29:16Z,Saraihe/ikyana-voz-temp,Saraihe,0,0,region:us
+2026-12-15T20:29:46Z,agumang25/Episode1,agumang25,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-15T20:35:43Z,DarthSoluke/MiroHand-NW-Final-Media,DarthSoluke,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-15T20:37:21Z,robmirra/ai-crawler-rules,robmirra,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ai-crawlers; robots-txt; seo; user-a…
+2026-12-15T20:37:48Z,niklas-goby/pen_set_20261215_213131,niklas-goby,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-15T20:39:50Z,ericlewis/kestrel-decision-index-results,ericlewis,0,0,region:us
+2026-12-15T20:40:41Z,YK-YoungK/screenspot-pro-parity-experiments,YK-YoungK,0,0,size_categories:1K<n<10K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-15T20:40:49Z,NbAiLab/NVCC,NbAiLab,0,0,task_categories:text-classification; task_categories:audio-classification; task_categories:automatic-speech-recognition; multilinguality:multilingual; language:nb; language:nn; language:no; license:c…
+2026-12-15T20:40:55Z,SieloRobotics/rollout_dit_machine_tending_II_hil_05_20261215_153519,SieloRobotics,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-15T20:43:33Z,zlibraryofficial/zlib-official-en-sl,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-15T20:44:04Z,zlibraryofficial/zlib-official-en-lr,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-15T20:44:04Z,dev-assets-storage/cia-bins,dev-assets-storage,0,0,region:us
+2026-12-15T20:44:06Z,zlibraryofficial/zlib-official-en-gm,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-15T20:44:08Z,zlibraryofficial/zlib-official-en-ss,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-15T20:44:10Z,zlibraryofficial/zlib-official-en-fj,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-15T20:44:12Z,zlibraryofficial/zlib-official-fr-gn,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-15T20:44:43Z,zlibraryofficial/zlib-official-fr-cg,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-15T20:44:57Z,Gggghy888uhgg/Xhdid8e8e,Gggghy888uhgg,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-15T20:45:45Z,zlibraryofficial/zlib-official-fr-gq,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-15T20:45:52Z,contrail-labs/os-places-slim,contrail-labs,0,0,region:us
+2026-12-15T20:45:56Z,Timesup-eval/Annoy-PyEdu-Rs,Timesup-eval,0,0,region:us
+2026-12-15T20:45:56Z,Timesup-eval/Annoy-PyEdu-Rs-Raw,Timesup-eval,0,0,region:us
+2026-12-15T20:48:37Z,jackyk02/robodojo_put_bottles_into_dustbin,jackyk02,0,0,license:mit; size_categories:n<1K; region:us; robotics; manipulation; failure-recovery; isaac-sim
+2026-12-15T20:50:43Z,acgrenier/us-chambers-of-commerce-2026,acgrenier,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-15T20:50:48Z,czbweb3/crypto-theft-database,czbweb3,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; tabular; cryptocur…
+2026-12-15T20:54:46Z,Karahaner/gull-riot-art,Karahaner,0,0,region:us
+2026-12-15T20:55:36Z,Aptable/second-hand-fashion-thumbnails,Aptable,0,0,license:cc-by-4.0; region:us
+2026-12-15T20:55:52Z,wli51/pedcp-expanded-vs,wli51,0,0,region:us
+2026-12-15T20:56:18Z,Shad0wSAMA/SO101_Dual_4_Tasks,Shad0wSAMA,0,0,region:us
+2026-12-15T20:56:46Z,hameduddin/benchwork-claim-compounds,hameduddin,0,0,task_categories:token-classification; task_categories:text-classification; language:en; license:cc0-1.0; size_categories:100K<n<1M; format:csv; modality:text; library:datasets; library:pandas; librar…
+2026-12-15T20:57:25Z,ai-sovereign/sovereign-ai-index,ai-sovereign,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sovereign-ai…
+2026-12-15T20:58:39Z,AutoRLBench/armnet_e27-c27b-rlt-c03-night-ep600-c03-night_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-15T21:00:50Z,asutos4923/MyMedical-dataset,asutos4923,0,0,license:mit; region:us
+2026-12-15T21:01:06Z,zlibraryofficial/zlib-official-en-cm,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-15T21:01:08Z,zlibraryofficial/zlib-official-en-mw,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-15T21:01:40Z,zlibraryofficial/zlib-official-en-na,zlibraryofficial,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; z-library; official-domain
+2026-12-15T21:01:41Z,zlibraryofficial/zlib-official-en-ls,zlibraryofficial,0,0,modality:text; region:us; z-library; official-domain
+2026-12-15T21:02:43Z,zlibraryofficial/zlib-official-en-sz,zlibraryofficial,0,0,region:us; z-library; official-domain
+2026-12-15T21:02:45Z,zlibraryofficial/zlib-official-fr-mu,zlibraryofficial,0,0,region:us; z-library; official-domain
+2026-12-15T21:03:17Z,zlibraryofficial/zlib-official-fr-mr,zlibraryofficial,0,0,region:us; z-library; official-domain
+2026-12-15T21:03:19Z,zlibraryofficial/zlib-official-pt-mo,zlibraryofficial,0,0,region:us; z-library; official-domain
+2026-12-15T21:03:42Z,Danilozalazar/tmp-renders-video,Danilozalazar,0,0,region:us
+2026-12-15T21:03:46Z,TheRealDickens/record-test,TheRealDickens,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-15T21:04:38Z,dev-assets-storage/nds-bins,dev-assets-storage,0,0,region:us
+2026-12-15T21:05:34Z,allenai/toyblocks-v2-1M-data,allenai,0,0,task_categories:robotics; license:odc-by; size_categories:100M<n<1B; region:us; LeRobot; toyblocks; robotics; manipulation; franka; simulation
+2026-12-15T21:09:46Z,toxicdreamsnederland/toby-xtts-ref-tmp,toxicdreamsnederland,0,0,region:us
+2026-12-15T21:14:17Z,adfafaa/Annoy-PyEdu-Rs,adfafaa,0,0,region:us
+2026-12-15T21:14:18Z,adfafaa/Annoy-PyEdu-Rs-Raw,adfafaa,0,0,region:us
+2026-12-15T21:14:32Z,ASDZXBNMCXV/Annoy-PyEdu-Rs-Raw,ASDZXBNMCXV,0,0,region:us
+2026-12-15T21:14:32Z,ASDZXBNMCXV/Annoy-PyEdu-Rs,ASDZXBNMCXV,0,0,region:us
+2026-12-15T21:14:32Z,yanxiaodong/Annoy-PyEdu-Rs,yanxiaodong,0,0,region:us
+2026-12-15T21:14:39Z,Assads1SAD/Annoy-PyEdu-Rs,Assads1SAD,0,0,region:us
+2026-12-15T21:14:40Z,Assads1SAD/Annoy-PyEdu-Rs-Raw,Assads1SAD,0,0,region:us
+2026-12-15T21:14:48Z,yanxiaodong/Annoy-PyEdu-Rs-Raw,yanxiaodong,0,0,region:us
+2026-12-15T21:15:00Z,sadfsafasr/Annoy-PyEdu-Rs,sadfsafasr,0,0,region:us
+2026-12-15T21:15:01Z,sadfsafasr/Annoy-PyEdu-Rs-Raw,sadfsafasr,0,0,region:us
+2026-12-15T21:15:03Z,bhakmn/steer-clear-assets,bhakmn,0,0,region:us
+2026-12-15T21:15:26Z,Lazycode747/bsai-store-v2,Lazycode747,0,0,region:us
+2026-12-15T21:16:46Z,spacejourney/contemplative-public-itineraries-dataset,spacejourney,0,0,region:us
+2026-12-15T21:17:06Z,uselsess3Dmesh/unbound-refs,uselsess3Dmesh,0,0,region:us
+2026-12-15T21:18:05Z,MipowHF/abd-mipowretail,MipowHF,0,0,region:us
+2026-12-15T21:18:16Z,MPE-Pahuut420/ai-influencer-persona-images,MPE-Pahuut420,0,0,region:us
+2026-12-15T21:18:29Z,MPE-Pahuut420/ai-influencer-caption-training-data,MPE-Pahuut420,0,0,region:us
