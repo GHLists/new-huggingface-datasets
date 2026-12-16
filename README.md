@@ -9,109 +9,112 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 08:20 UTC
+## Latest list — 2026-12-16 09:20 UTC
 
-New datasets created between 2026-12-16 07:20 UTC and 2026-12-16 08:20 UTC.
+New datasets created between 2026-12-16 08:20 UTC and 2026-12-16 09:20 UTC.
 
-[Full CSV](data/new-datasets-2026-12-16T08-20-29-518289Z.csv)
+[Full CSV](data/new-datasets-2026-12-16T09-20-13-183327Z.csv)
 
 | Created (UTC) | Dataset | Author | Downloads | Likes | Tags |
 | :------------ | :------ | :----- | --------: | ----: | :--- |
-| 2026-12-16 07:22:57 | [kokoclm99/d2026112707063977f9345a-65](https://huggingface.co/kokoclm99/d2026112707063977f9345a-65) | kokoclm99 | 0 | 0 | size_categories:1K<n<10K; format:imagefolder; modality:imag… |
-| 2026-12-16 07:25:16 | [spiegelspike/nuplan-v1.1-sensorless](https://huggingface.co/spiegelspike/nuplan-v1.1-sensorless) | spiegelspike | 0 | 0 | license:other; arxiv:2106.11810; region:us; nuplan; autonom… |
-| 2026-12-16 07:25:22 | [SII-ZhangYiFei/OpenETA-ShareRUA](https://huggingface.co/SII-ZhangYiFei/OpenETA-ShareRUA) | SII-ZhangYiFei | 0 | 0 | task_categories:robotics; language:en; size_categories:n<1K… |
-| 2026-12-16 07:27:39 | [APOLLUWV/DO-YOU-KNOW-WHO-DESTROYED-THE-WORLD](https://huggingface.co/APOLLUWV/DO-YOU-KNOW-WHO-DESTROYED-THE-WORLD) | APOLLUWV | 0 | 0 | region:us |
-| 2026-12-16 07:29:09 | [devpictaq/items_prompts_lite](https://huggingface.co/devpictaq/items_prompts_lite) | devpictaq | 0 | 0 | size_categories:10K<n<100K; format:parquet; modality:text;… |
-| 2026-12-16 07:29:44 | [yhong96/nudge-plus-pi05-libero-rollout-cache](https://huggingface.co/yhong96/nudge-plus-pi05-libero-rollout-cache) | yhong96 | 0 | 0 | region:us |
-| 2026-12-16 07:30:04 | [ak47321/SO101_finetune_mix](https://huggingface.co/ak47321/SO101_finetune_mix) | ak47321 | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
-| 2026-12-16 07:30:51 | [AutoRLBench/armnet_e27-c27b-rlt-c01-day-ep400-c03-day_ood_0](https://huggingface.co/AutoRLBench/armnet_e27-c27b-rlt-c01-day-ep400-c03-day_ood_0) | AutoRLBench | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
-| 2026-12-16 07:31:21 | [fundednext2027/fundednext2027](https://huggingface.co/fundednext2027/fundednext2027) | fundednext2027 | 0 | 0 | region:us |
-| 2026-12-16 07:32:18 | [fundednext2027/thefundednext2027](https://huggingface.co/fundednext2027/thefundednext2027) | fundednext2027 | 0 | 0 | region:us |
-| 2026-12-16 07:32:56 | [llmclash/llm-clash-battles](https://huggingface.co/llmclash/llm-clash-battles) | llmclash | 0 | 0 | task_categories:text-generation; language:en; license:cc-by… |
-| 2026-12-16 07:33:27 | [AwaleSagar/gpio-llm-lumen-transitions](https://huggingface.co/AwaleSagar/gpio-llm-lumen-transitions) | AwaleSagar | 0 | 0 | language:en; size_categories:10K<n<100K; format:parquet; mo… |
-| 2026-12-16 07:33:57 | [Supriya35/IndicKLAR](https://huggingface.co/Supriya35/IndicKLAR) | Supriya35 | 0 | 0 | task_categories:question-answering; task_categories:text-ge… |
-| 2026-12-16 07:35:05 | [Leeyounggi/crashlab_pick_and_place](https://huggingface.co/Leeyounggi/crashlab_pick_and_place) | Leeyounggi | 0 | 0 | region:us |
-| 2026-12-16 07:35:26 | [usvz-ccu/so101_basket_trim](https://huggingface.co/usvz-ccu/so101_basket_trim) | usvz-ccu | 0 | 0 | size_categories:10K<n<100K; format:parquet; modality:tabula… |
-| 2026-12-16 07:36:01 | [adhipatya03/naukrishield-job-offers](https://huggingface.co/adhipatya03/naukrishield-job-offers) | adhipatya03 | 0 | 0 | task_categories:text-classification; task_categories:text-g… |
-| 2026-12-16 07:36:37 | [irmgrsy/kitti-car-within-20m-area20-v2](https://huggingface.co/irmgrsy/kitti-car-within-20m-area20-v2) | irmgrsy | 0 | 0 | license:cc-by-nc-sa-3.0; region:us; depth-estimation; car;… |
-| 2026-12-16 07:37:07 | [mojoz/pcguy_r](https://huggingface.co/mojoz/pcguy_r) | mojoz | 0 | 0 | size_categories:n<1K; format:text; modality:text; library:d… |
-| 2026-12-16 07:37:24 | [ghcomputable/germanische-heilkunde-computable](https://huggingface.co/ghcomputable/germanische-heilkunde-computable) | ghcomputable | 0 | 0 | task_categories:tabular-classification; task_categories:gra… |
-| 2026-12-16 07:39:37 | [APOLLUWV/THAT-IS-A-NON-SEQUITIR](https://huggingface.co/APOLLUWV/THAT-IS-A-NON-SEQUITIR) | APOLLUWV | 0 | 0 | region:us |
-| 2026-12-16 07:39:39 | [mapleprimeff/themapleprime](https://huggingface.co/mapleprimeff/themapleprime) | mapleprimeff | 0 | 0 | region:us |
-| 2026-12-16 07:39:58 | [chessy795/loneliness-mortality-nhefs](https://huggingface.co/chessy795/loneliness-mortality-nhefs) | chessy795 | 0 | 0 | language:en; license:cc-by-4.0; size_categories:n<1K; forma… |
-| 2026-12-16 07:40:12 | [mapleprimeff/mapleprime2027](https://huggingface.co/mapleprimeff/mapleprime2027) | mapleprimeff | 0 | 0 | region:us |
-| 2026-12-16 07:41:57 | [abalajikamalesh/items_raw_full](https://huggingface.co/abalajikamalesh/items_raw_full) | abalajikamalesh | 0 | 0 | size_categories:100K<n<1M; format:parquet; modality:tabular… |
-| 2026-12-16 07:43:06 | [abalajikamalesh/items_raw_lite](https://huggingface.co/abalajikamalesh/items_raw_lite) | abalajikamalesh | 0 | 0 | size_categories:10K<n<100K; format:parquet; modality:tabula… |
-| 2026-12-16 07:44:15 | [panyuanx/usquant-bootstrap-20261216d](https://huggingface.co/panyuanx/usquant-bootstrap-20261216d) | panyuanx | 0 | 0 | region:us |
-| 2026-12-16 07:45:19 | [wolframko/dota2-pubs-raw](https://huggingface.co/wolframko/dota2-pubs-raw) | wolframko | 0 | 0 | size_categories:n<1K; format:json; modality:tabular; modali… |
-| 2026-12-16 07:50:38 | [1231adadadsa/syn360](https://huggingface.co/1231adadadsa/syn360) | 1231adadadsa | 0 | 0 | license:apache-2.0; region:us |
-| 2026-12-16 07:51:52 | [Serj/mts-dialog-course](https://huggingface.co/Serj/mts-dialog-course) | Serj | 0 | 0 | task_categories:summarization; language:en; license:cc-by-4… |
-| 2026-12-16 07:52:11 | [zlibraryofficial/zlib-official-nag](https://huggingface.co/zlibraryofficial/zlib-official-nag) | zlibraryofficial | 0 | 0 | size_categories:n<1K; format:text; modality:text; library:d… |
-| 2026-12-16 07:52:13 | [zlibraryofficial/zlib-official-kha](https://huggingface.co/zlibraryofficial/zlib-official-kha) | zlibraryofficial | 0 | 0 | size_categories:n<1K; format:text; modality:text; library:d… |
-| 2026-12-16 07:52:15 | [zlibraryofficial/zlib-official-grt](https://huggingface.co/zlibraryofficial/zlib-official-grt) | zlibraryofficial | 0 | 0 | size_categories:n<1K; format:text; modality:text; library:d… |
-| 2026-12-16 07:52:17 | [zlibraryofficial/zlib-official-trp](https://huggingface.co/zlibraryofficial/zlib-official-trp) | zlibraryofficial | 0 | 0 | size_categories:n<1K; format:text; modality:text; library:d… |
-| 2026-12-16 07:53:04 | [zlibraryofficial/zlib-official-knc](https://huggingface.co/zlibraryofficial/zlib-official-knc) | zlibraryofficial | 0 | 0 | size_categories:n<1K; format:text; modality:text; library:d… |
-| 2026-12-16 07:53:06 | [zlibraryofficial/zlib-official-fuv](https://huggingface.co/zlibraryofficial/zlib-official-fuv) | zlibraryofficial | 0 | 0 | size_categories:n<1K; format:text; modality:text; library:d… |
-| 2026-12-16 07:53:54 | [jungsin3/d-247c](https://huggingface.co/jungsin3/d-247c) | jungsin3 | 0 | 0 | region:us |
-| 2026-12-16 07:53:56 | [pkj1702/put_apple_on_plate_random](https://huggingface.co/pkj1702/put_apple_on_plate_random) | pkj1702 | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
-| 2026-12-16 07:54:01 | [sadasfff44/Annoy-PyEdu-Rs](https://huggingface.co/sadasfff44/Annoy-PyEdu-Rs) | sadasfff44 | 0 | 0 | region:us |
-| 2026-12-16 07:54:14 | [sadD12DSZX/Annoy-PyEdu-Rs](https://huggingface.co/sadD12DSZX/Annoy-PyEdu-Rs) | sadD12DSZX | 0 | 0 | region:us |
-| 2026-12-16 07:54:15 | [sadD12DSZX/Annoy-PyEdu-Rs-Raw](https://huggingface.co/sadD12DSZX/Annoy-PyEdu-Rs-Raw) | sadD12DSZX | 0 | 0 | region:us |
-| 2026-12-16 07:54:32 | [sadasfff44/Annoy-PyEdu-Rs-Raw](https://huggingface.co/sadasfff44/Annoy-PyEdu-Rs-Raw) | sadasfff44 | 0 | 0 | region:us |
-| 2026-12-16 07:54:36 | [luikdb/cup-stacking-demos](https://huggingface.co/luikdb/cup-stacking-demos) | luikdb | 0 | 0 | size_categories:10K<n<100K; format:parquet; modality:tabula… |
-| 2026-12-16 07:54:55 | [moltherm5/olmo-mirror-dolma3-mix-150b-1025](https://huggingface.co/moltherm5/olmo-mirror-dolma3-mix-150b-1025) | moltherm5 | 0 | 0 | task_categories:text-generation; language:en; license:odc-b… |
-| 2026-12-16 07:56:21 | [RuoliuYang/nautilus-scl-rescue-1216](https://huggingface.co/RuoliuYang/nautilus-scl-rescue-1216) | RuoliuYang | 0 | 0 | region:us |
-| 2026-12-16 07:56:40 | [APOLLUWV/AND-THAT-IS-HOW-YOU-DESTROYED-THE-WORLD](https://huggingface.co/APOLLUWV/AND-THAT-IS-HOW-YOU-DESTROYED-THE-WORLD) | APOLLUWV | 0 | 0 | region:us |
-| 2026-12-16 07:57:08 | [aaaaaajay/9d7534751ee24d1e907983d5ebb0248c](https://huggingface.co/aaaaaajay/9d7534751ee24d1e907983d5ebb0248c) | aaaaaajay | 0 | 0 | region:us |
-| 2026-12-16 07:58:13 | [zyhovo/Annoy-PyEdu-Rs-Raw](https://huggingface.co/zyhovo/Annoy-PyEdu-Rs-Raw) | zyhovo | 0 | 0 | region:us |
-| 2026-12-16 07:58:13 | [zyhovo/Annoy-PyEdu-Rs](https://huggingface.co/zyhovo/Annoy-PyEdu-Rs) | zyhovo | 0 | 0 | region:us |
-| 2026-12-16 08:01:01 | [drakkeng/us-leather-climate-atlas-2026](https://huggingface.co/drakkeng/us-leather-climate-atlas-2026) | drakkeng | 0 | 0 | task_categories:tabular-classification; language:en; licens… |
-| 2026-12-16 08:01:02 | [drakkeng/us-leather-transparency-2026](https://huggingface.co/drakkeng/us-leather-transparency-2026) | drakkeng | 0 | 0 | task_categories:tabular-classification; language:en; licens… |
-| 2026-12-16 08:01:48 | [AJEEZ1983/gst-invoice-report](https://huggingface.co/AJEEZ1983/gst-invoice-report) | AJEEZ1983 | 0 | 0 | format:csv; library:datasets; library:pandas; library:polar… |
-| 2026-12-16 08:03:13 | [qilong1647/reelpenny](https://huggingface.co/qilong1647/reelpenny) | qilong1647 | 0 | 0 | license:cc-by-4.0; region:us |
-| 2026-12-16 08:03:34 | [xijinpig/Trav-RGBD](https://huggingface.co/xijinpig/Trav-RGBD) | xijinpig | 0 | 0 | region:us; robotics; lidar |
-| 2026-12-16 08:03:38 | [leeyx123/red-signal](https://huggingface.co/leeyx123/red-signal) | leeyx123 | 0 | 0 | region:us |
-| 2026-12-16 08:03:39 | [zephyr-robot/takeawaybag-pick-place-v1](https://huggingface.co/zephyr-robot/takeawaybag-pick-place-v1) | zephyr-robot | 0 | 1 | license:apache-2.0; region:us |
-| 2026-12-16 08:05:06 | [heloe-io/b2b-cold-email-sales-signals-benchmark-2026](https://huggingface.co/heloe-io/b2b-cold-email-sales-signals-benchmark-2026) | heloe-io | 0 | 0 | task_categories:tabular-classification; task_categories:tex… |
-| 2026-12-16 08:06:29 | [binmu203-toolathlon/Annoy-PyEdu-Rs](https://huggingface.co/binmu203-toolathlon/Annoy-PyEdu-Rs) | binmu203-toolathlon | 0 | 0 | region:us |
-| 2026-12-16 08:06:59 | [binmu203-toolathlon/Annoy-PyEdu-Rs-Raw](https://huggingface.co/binmu203-toolathlon/Annoy-PyEdu-Rs-Raw) | binmu203-toolathlon | 0 | 0 | region:us |
-| 2026-12-16 08:07:12 | [Tadesse/PsyCoT-Explainable](https://huggingface.co/Tadesse/PsyCoT-Explainable) | Tadesse | 0 | 0 | task_categories:text-classification; language:am; language:… |
-| 2026-12-16 08:08:02 | [ASD12AD123DSA/Annoy-PyEdu-Rs](https://huggingface.co/ASD12AD123DSA/Annoy-PyEdu-Rs) | ASD12AD123DSA | 0 | 0 | region:us |
-| 2026-12-16 08:08:06 | [dfsfsdg5657/Annoy-PyEdu-Rs](https://huggingface.co/dfsfsdg5657/Annoy-PyEdu-Rs) | dfsfsdg5657 | 0 | 0 | region:us |
-| 2026-12-16 08:08:07 | [dfsfsdg5657/Annoy-PyEdu-Rs-Raw](https://huggingface.co/dfsfsdg5657/Annoy-PyEdu-Rs-Raw) | dfsfsdg5657 | 0 | 0 | region:us |
-| 2026-12-16 08:08:12 | [ASD12AD123DSA/Annoy-PyEdu-Rs-Raw](https://huggingface.co/ASD12AD123DSA/Annoy-PyEdu-Rs-Raw) | ASD12AD123DSA | 0 | 0 | region:us |
-| 2026-12-16 08:08:13 | [eigen-evaler/Annoy-PyEdu-Rs](https://huggingface.co/eigen-evaler/Annoy-PyEdu-Rs) | eigen-evaler | 0 | 0 | region:us |
-| 2026-12-16 08:08:14 | [eigen-evaler/Annoy-PyEdu-Rs-Raw](https://huggingface.co/eigen-evaler/Annoy-PyEdu-Rs-Raw) | eigen-evaler | 0 | 0 | region:us |
-| 2026-12-16 08:09:11 | [hdghdaoghdh/carvoicebench](https://huggingface.co/hdghdaoghdh/carvoicebench) | hdghdaoghdh | 0 | 0 | task_categories:other; language:zh; language:en; language:j… |
-| 2026-12-16 08:09:47 | [APOLLUWV/YOU-WERE-JUST-A-ROOKIE](https://huggingface.co/APOLLUWV/YOU-WERE-JUST-A-ROOKIE) | APOLLUWV | 0 | 0 | region:us |
-| 2026-12-16 08:10:21 | [AutoRLBench/armnet_e27-c27b-dit-c03-night-ep800-c03-day_ood_11](https://huggingface.co/AutoRLBench/armnet_e27-c27b-dit-c03-night-ep800-c03-day_ood_11) | AutoRLBench | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
-| 2026-12-16 08:10:24 | [Ridopandi/movies-text2cypher-en-id-r4](https://huggingface.co/Ridopandi/movies-text2cypher-en-id-r4) | Ridopandi | 0 | 0 | task_categories:text-generation; source_datasets:neo4j/text… |
-| 2026-12-16 08:10:49 | [sads1xcz21esa/Annoy-PyEdu-Rs](https://huggingface.co/sads1xcz21esa/Annoy-PyEdu-Rs) | sads1xcz21esa | 0 | 0 | region:us |
-| 2026-12-16 08:10:50 | [sads1xcz21esa/Annoy-PyEdu-Rs-Raw](https://huggingface.co/sads1xcz21esa/Annoy-PyEdu-Rs-Raw) | sads1xcz21esa | 0 | 0 | region:us |
-| 2026-12-16 08:11:28 | [ASDCXZ12DSA/Annoy-PyEdu-Rs](https://huggingface.co/ASDCXZ12DSA/Annoy-PyEdu-Rs) | ASDCXZ12DSA | 0 | 0 | region:us |
-| 2026-12-16 08:11:29 | [ASDCXZ12DSA/Annoy-PyEdu-Rs-Raw](https://huggingface.co/ASDCXZ12DSA/Annoy-PyEdu-Rs-Raw) | ASDCXZ12DSA | 0 | 0 | region:us |
-| 2026-12-16 08:11:39 | [sad12edaw/Annoy-PyEdu-Rs](https://huggingface.co/sad12edaw/Annoy-PyEdu-Rs) | sad12edaw | 0 | 0 | region:us |
-| 2026-12-16 08:11:40 | [sad12edaw/Annoy-PyEdu-Rs-Raw](https://huggingface.co/sad12edaw/Annoy-PyEdu-Rs-Raw) | sad12edaw | 0 | 0 | region:us |
-| 2026-12-16 08:11:40 | [asfsdavcf/Annoy-PyEdu-Rs](https://huggingface.co/asfsdavcf/Annoy-PyEdu-Rs) | asfsdavcf | 0 | 0 | region:us |
-| 2026-12-16 08:11:40 | [asfsdavcf/Annoy-PyEdu-Rs-Raw](https://huggingface.co/asfsdavcf/Annoy-PyEdu-Rs-Raw) | asfsdavcf | 0 | 0 | region:us |
-| 2026-12-16 08:13:06 | [liufeng145/Annoy-PyEdu-Rs](https://huggingface.co/liufeng145/Annoy-PyEdu-Rs) | liufeng145 | 0 | 0 | region:us |
-| 2026-12-16 08:13:07 | [liufeng145/Annoy-PyEdu-Rs-Raw](https://huggingface.co/liufeng145/Annoy-PyEdu-Rs-Raw) | liufeng145 | 0 | 0 | region:us |
-| 2026-12-16 08:14:02 | [ASCXZ12EDXSA/Annoy-PyEdu-Rs](https://huggingface.co/ASCXZ12EDXSA/Annoy-PyEdu-Rs) | ASCXZ12EDXSA | 0 | 0 | region:us |
-| 2026-12-16 08:14:03 | [ASCXZ12EDXSA/Annoy-PyEdu-Rs-Raw](https://huggingface.co/ASCXZ12EDXSA/Annoy-PyEdu-Rs-Raw) | ASCXZ12EDXSA | 0 | 0 | region:us |
-| 2026-12-16 08:14:58 | [LouisChang/cup_pyramid_lastcup200](https://huggingface.co/LouisChang/cup_pyramid_lastcup200) | LouisChang | 0 | 0 | size_categories:1K<n<10K; format:parquet; modality:tabular;… |
-| 2026-12-16 08:15:14 | [moltherm3/olmo-mirror-dolma3-mix-150b-1025](https://huggingface.co/moltherm3/olmo-mirror-dolma3-mix-150b-1025) | moltherm3 | 0 | 0 | region:us |
-| 2026-12-16 08:15:28 | [APOLLUWV/WAS-THE-MATRIX-EVER-REAL](https://huggingface.co/APOLLUWV/WAS-THE-MATRIX-EVER-REAL) | APOLLUWV | 0 | 0 | region:us |
-| 2026-12-16 08:15:28 | [azizisaeh87/video-tarian-temp](https://huggingface.co/azizisaeh87/video-tarian-temp) | azizisaeh87 | 0 | 0 | region:us |
-| 2026-12-16 08:15:53 | [umgbhalla/frontend-repair-rl](https://huggingface.co/umgbhalla/frontend-repair-rl) | umgbhalla | 0 | 0 | language:en; size_categories:n<1K; format:parquet; modality… |
-| 2026-12-16 08:16:41 | [APOLLUWV/SO-EVERYBODY-HAS-TO-TAKE-PILLS](https://huggingface.co/APOLLUWV/SO-EVERYBODY-HAS-TO-TAKE-PILLS) | APOLLUWV | 0 | 0 | region:us |
-| 2026-12-16 08:16:48 | [Animesh07gupta/sync](https://huggingface.co/Animesh07gupta/sync) | Animesh07gupta | 0 | 0 | region:us |
-| 2026-12-16 08:16:50 | [DanielNguyen121/SATC-MOT](https://huggingface.co/DanielNguyen121/SATC-MOT) | DanielNguyen121 | 0 | 0 | region:us |
-| 2026-12-16 08:18:43 | [sriram1983007/riskgate-arena-results](https://huggingface.co/sriram1983007/riskgate-arena-results) | sriram1983007 | 0 | 0 | region:us |
-| 2026-12-16 08:19:07 | [ASD1212321/Annoy-PyEdu-Rs](https://huggingface.co/ASD1212321/Annoy-PyEdu-Rs) | ASD1212321 | 0 | 0 | region:us |
-| 2026-12-16 08:19:08 | [ASD1212321/Annoy-PyEdu-Rs-Raw](https://huggingface.co/ASD1212321/Annoy-PyEdu-Rs-Raw) | ASD1212321 | 0 | 0 | region:us |
-| 2026-12-16 08:19:11 | [sfsfff22/Annoy-PyEdu-Rs](https://huggingface.co/sfsfff22/Annoy-PyEdu-Rs) | sfsfff22 | 0 | 0 | region:us |
-| 2026-12-16 08:19:13 | [AutoRLBench/armnet_e27-c27b-dit-c03-night-ep600-c03-day_ood_0](https://huggingface.co/AutoRLBench/armnet_e27-c27b-dit-c03-night-ep600-c03-day_ood_0) | AutoRLBench | 0 | 0 | task_categories:robotics; license:apache-2.0; region:us; Le… |
-| 2026-12-16 08:19:42 | [sfsfff22/Annoy-PyEdu-Rs-Raw](https://huggingface.co/sfsfff22/Annoy-PyEdu-Rs-Raw) | sfsfff22 | 0 | 0 | region:us |
+| 2026-12-16 08:22:31 | [APOLLUWV/THE-MATRIX-WAS-JUST-A-DRUG-TRIP](https://huggingface.co/APOLLUWV/THE-MATRIX-WAS-JUST-A-DRUG-TRIP) | APOLLUWV | 0 | 0 | region:us |
+| 2026-12-16 08:22:37 | [alexvarela/openbind_zika_playmolecule](https://huggingface.co/alexvarela/openbind_zika_playmolecule) | alexvarela | 0 | 0 | size_categories:n<1K; modality:document; library:datasets;… |
+| 2026-12-16 08:23:08 | [YuvrajSingh9886/rtx4050-laptop-benchmark-llamacpp-gpu](https://huggingface.co/YuvrajSingh9886/rtx4050-laptop-benchmark-llamacpp-gpu) | YuvrajSingh9886 | 0 | 0 | task_categories:text-generation; license:cc-by-4.0; size_ca… |
+| 2026-12-16 08:23:09 | [sad21dsasad11/Annoy-PyEdu-Rs](https://huggingface.co/sad21dsasad11/Annoy-PyEdu-Rs) | sad21dsasad11 | 0 | 0 | region:us |
+| 2026-12-16 08:23:10 | [sad21dsasad11/Annoy-PyEdu-Rs-Raw](https://huggingface.co/sad21dsasad11/Annoy-PyEdu-Rs-Raw) | sad21dsasad11 | 0 | 0 | region:us |
+| 2026-12-16 08:23:10 | [DSD1231/Annoy-PyEdu-Rs](https://huggingface.co/DSD1231/Annoy-PyEdu-Rs) | DSD1231 | 0 | 0 | region:us |
+| 2026-12-16 08:23:10 | [DSD1231/Annoy-PyEdu-Rs-Raw](https://huggingface.co/DSD1231/Annoy-PyEdu-Rs-Raw) | DSD1231 | 0 | 0 | region:us |
+| 2026-12-16 08:24:34 | [hzzmonet/AweYuki](https://huggingface.co/hzzmonet/AweYuki) | hzzmonet | 0 | 0 | region:us |
+| 2026-12-16 08:25:59 | [paragonelitefight/paragon-latent-context-observations](https://huggingface.co/paragonelitefight/paragon-latent-context-observations) | paragonelitefight | 0 | 0 | language:en; language:de; license:cc-by-4.0; size_categorie… |
+| 2026-12-16 08:27:52 | [NakanoHu/openarm_open_box](https://huggingface.co/NakanoHu/openarm_open_box) | NakanoHu | 0 | 0 | task_categories:robotics; size_categories:10K<n<100K; forma… |
+| 2026-12-16 08:30:47 | [sc11112/github-issues](https://huggingface.co/sc11112/github-issues) | sc11112 | 0 | 0 | size_categories:1K<n<10K; format:parquet; modality:tabular;… |
+| 2026-12-16 08:34:49 | [libertymundo/crs-status-2027](https://huggingface.co/libertymundo/crs-status-2027) | libertymundo | 0 | 0 | language:en; license:cc-by-4.0; size_categories:n<1K; forma… |
+| 2026-12-16 08:35:07 | [Artificial33/mulakat_teknikleri](https://huggingface.co/Artificial33/mulakat_teknikleri) | Artificial33 | 0 | 0 | size_categories:n<1K; format:parquet; modality:text; librar… |
+| 2026-12-16 08:35:37 | [AkhmadAsad/quran-refined-sft](https://huggingface.co/AkhmadAsad/quran-refined-sft) | AkhmadAsad | 0 | 0 | task_categories:text-generation; language:ar; language:en;… |
+| 2026-12-16 08:37:46 | [APOLLUWV/DO-YOU-THINK-IT-IS-FUNNY](https://huggingface.co/APOLLUWV/DO-YOU-THINK-IT-IS-FUNNY) | APOLLUWV | 0 | 0 | region:us |
+| 2026-12-16 08:38:26 | [WhitzardAgent/OSHazard](https://huggingface.co/WhitzardAgent/OSHazard) | WhitzardAgent | 0 | 0 | task_categories:other; language:zh; language:en; license:ot… |
+| 2026-12-16 08:38:45 | [haonan11/cs498-track2-results](https://huggingface.co/haonan11/cs498-track2-results) | haonan11 | 0 | 0 | region:us |
+| 2026-12-16 08:39:53 | [AstroAadi/finewiki-100gb](https://huggingface.co/AstroAadi/finewiki-100gb) | AstroAadi | 0 | 0 | task_categories:text-generation; license:cc-by-sa-4.0; lice… |
+| 2026-12-16 08:39:57 | [binhcnle/certification-exam-facts](https://huggingface.co/binhcnle/certification-exam-facts) | binhcnle | 0 | 0 | language:en; license:other; size_categories:n<1K; format:cs… |
+| 2026-12-16 08:40:48 | [KalponicStudio/Ideogram-4.6-Workflows](https://huggingface.co/KalponicStudio/Ideogram-4.6-Workflows) | KalponicStudio | 0 | 0 | region:us; comfyui; workflows; ideogram |
+| 2026-12-16 08:41:28 | [YUSJQQ/mt](https://huggingface.co/YUSJQQ/mt) | YUSJQQ | 0 | 0 | region:us |
+| 2026-12-16 08:42:09 | [mmalicki/olmicro-275m-position-dynamics](https://huggingface.co/mmalicki/olmicro-275m-position-dynamics) | mmalicki | 0 | 0 | language:en; region:us; mechanistic-interpretability; linea… |
+| 2026-12-16 08:42:20 | [LrZhang/Sketch2Backbone-Test](https://huggingface.co/LrZhang/Sketch2Backbone-Test) | LrZhang | 0 | 0 | size_categories:n<1K; format:parquet; modality:image; modal… |
+| 2026-12-16 08:42:25 | [ybounaijat/city-distances](https://huggingface.co/ybounaijat/city-distances) | ybounaijat | 0 | 0 | language:en; license:cc-by-4.0; size_categories:n<1K; forma… |
+| 2026-12-16 08:43:02 | [damonsalvatore123/precog-task](https://huggingface.co/damonsalvatore123/precog-task) | damonsalvatore123 | 0 | 0 | size_categories:10K<n<100K; format:text; modality:text; lib… |
+| 2026-12-16 08:43:08 | [karmen-beatapi/kling-4-5-prompts](https://huggingface.co/karmen-beatapi/kling-4-5-prompts) | karmen-beatapi | 0 | 0 | task_categories:text-to-video; task_categories:image-to-vid… |
+| 2026-12-16 08:43:30 | [fireapproved/us-wui-ordinances](https://huggingface.co/fireapproved/us-wui-ordinances) | fireapproved | 0 | 0 | task_categories:question-answering; language:en; license:cc… |
+| 2026-12-16 08:43:31 | [ntumars/HumanoidWorld](https://huggingface.co/ntumars/HumanoidWorld) | ntumars | 0 | 0 | region:us |
+| 2026-12-16 08:44:50 | [zhaichangzhe/ElasticDecep-Bench](https://huggingface.co/zhaichangzhe/ElasticDecep-Bench) | zhaichangzhe | 0 | 0 | task_categories:text-generation; task_categories:question-a… |
+| 2026-12-16 08:44:59 | [Leslie234/Soulstroke_LantingXu_WangXizhi_CalligraphyTorque](https://huggingface.co/Leslie234/Soulstroke_LantingXu_WangXizhi_CalligraphyTorque) | Leslie234 | 0 | 0 | license:mit; size_categories:n<1K; format:imagefolder; moda… |
+| 2026-12-16 08:45:07 | [proxy302/ai-subscription-dual-isp-benchmarks-2026](https://huggingface.co/proxy302/ai-subscription-dual-isp-benchmarks-2026) | proxy302 | 0 | 0 | task_categories:tabular-classification; language:en; langua… |
+| 2026-12-16 08:46:12 | [tiprlab/openbind-blind-challenge-1-report](https://huggingface.co/tiprlab/openbind-blind-challenge-1-report) | tiprlab | 0 | 0 | region:us |
+| 2026-12-16 08:46:24 | [volki/tmp-yerli-mali-video](https://huggingface.co/volki/tmp-yerli-mali-video) | volki | 0 | 0 | size_categories:n<1K; modality:video; library:datasets; lib… |
+| 2026-12-16 08:47:33 | [Xense/Assemble_Keycaps_1209](https://huggingface.co/Xense/Assemble_Keycaps_1209) | Xense | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
+| 2026-12-16 08:48:55 | [asenyy/FigmaEval](https://huggingface.co/asenyy/FigmaEval) | asenyy | 0 | 0 | language:en; language:zh; size_categories:n<1K; format:parq… |
+| 2026-12-16 08:49:30 | [isk2005/CWM_Cpp](https://huggingface.co/isk2005/CWM_Cpp) | isk2005 | 0 | 0 | region:us |
+| 2026-12-16 08:49:47 | [YuZhe007/AV-DeltaFLAME](https://huggingface.co/YuZhe007/AV-DeltaFLAME) | YuZhe007 | 0 | 0 | license:other; size_categories:1K<n<10K; format:text; modal… |
+| 2026-12-16 08:51:12 | [latlas-dev/mcp-observatory-open](https://huggingface.co/latlas-dev/mcp-observatory-open) | latlas-dev | 0 | 0 | task_categories:text-generation; task_categories:tabular-cl… |
+| 2026-12-16 08:51:57 | [nk9seo/plant-extra-336](https://huggingface.co/nk9seo/plant-extra-336) | nk9seo | 0 | 0 | region:us |
+| 2026-12-16 08:51:58 | [zbr/used-vs-new-embodied-robot-tco-2026](https://huggingface.co/zbr/used-vs-new-embodied-robot-tco-2026) | zbr | 0 | 0 | task_categories:tabular-classification; task_categories:que… |
+| 2026-12-16 08:52:34 | [Choiszt/Context-for-VLA-Results](https://huggingface.co/Choiszt/Context-for-VLA-Results) | Choiszt | 0 | 0 | language:en; license:apache-2.0; size_categories:100K<n<1M;… |
+| 2026-12-16 08:53:35 | [technion-replearn/hw2-embeddings](https://huggingface.co/technion-replearn/hw2-embeddings) | technion-replearn | 0 | 0 | license:cc-by-4.0; region:us; clip; dinov2; embeddings; ms-… |
+| 2026-12-16 08:53:49 | [ooner8033/e-ticaret-dataset](https://huggingface.co/ooner8033/e-ticaret-dataset) | ooner8033 | 0 | 0 | size_categories:n<1K; format:csv; modality:text; library:da… |
+| 2026-12-16 08:54:26 | [Saitamaikazu/HRMS](https://huggingface.co/Saitamaikazu/HRMS) | Saitamaikazu | 0 | 0 | region:us |
+| 2026-12-16 08:55:20 | [BAAI/Contact3D-dataset](https://huggingface.co/BAAI/Contact3D-dataset) | BAAI | 0 | 0 | language:zh; size_categories:n<1K; format:json; modality:ta… |
+| 2026-12-16 08:55:22 | [IchikaHoshino/vi-connections](https://huggingface.co/IchikaHoshino/vi-connections) | IchikaHoshino | 0 | 0 | task_categories:text-classification; task_categories:multip… |
+| 2026-12-16 08:55:34 | [IchikaHoshino/vi-schedbench](https://huggingface.co/IchikaHoshino/vi-schedbench) | IchikaHoshino | 0 | 0 | task_categories:text-generation; task_categories:question-a… |
+| 2026-12-16 08:55:43 | [IchikaHoshino/vi-rulearena](https://huggingface.co/IchikaHoshino/vi-rulearena) | IchikaHoshino | 0 | 0 | task_categories:question-answering; task_categories:text-cl… |
+| 2026-12-16 08:56:20 | [shdlah/Annoy-PyEdu-Rs](https://huggingface.co/shdlah/Annoy-PyEdu-Rs) | shdlah | 0 | 0 | region:us |
+| 2026-12-16 08:56:22 | [shdlah/Annoy-PyEdu-Rs-Raw](https://huggingface.co/shdlah/Annoy-PyEdu-Rs-Raw) | shdlah | 0 | 0 | region:us |
+| 2026-12-16 08:56:37 | [SOTAagi2030/Annoy-PyEdu-Rs](https://huggingface.co/SOTAagi2030/Annoy-PyEdu-Rs) | SOTAagi2030 | 0 | 0 | region:us |
+| 2026-12-16 08:56:37 | [SOTAagi2030/Annoy-PyEdu-Rs-Raw](https://huggingface.co/SOTAagi2030/Annoy-PyEdu-Rs-Raw) | SOTAagi2030 | 0 | 0 | region:us |
+| 2026-12-16 08:57:02 | [namvung777/hong-duc-tu-tien-assets](https://huggingface.co/namvung777/hong-duc-tu-tien-assets) | namvung777 | 0 | 0 | region:us |
+| 2026-12-16 08:59:27 | [busra38/beslenme-veriseti](https://huggingface.co/busra38/beslenme-veriseti) | busra38 | 0 | 0 | size_categories:n<1K; format:csv; modality:text; library:da… |
+| 2026-12-16 08:59:42 | [LrZhang/Sketch2Backbone](https://huggingface.co/LrZhang/Sketch2Backbone) | LrZhang | 0 | 0 | size_categories:10K<n<100K; format:parquet; modality:image;… |
+| 2026-12-16 09:00:47 | [LrZhang/Sketch2Backbone-Linker](https://huggingface.co/LrZhang/Sketch2Backbone-Linker) | LrZhang | 0 | 0 | size_categories:n<1K; format:parquet; modality:image; modal… |
+| 2026-12-16 09:00:56 | [KavishDeshwal/kd](https://huggingface.co/KavishDeshwal/kd) | KavishDeshwal | 0 | 0 | region:us |
+| 2026-12-16 09:01:00 | [referencesource/federal-figures-by-year](https://huggingface.co/referencesource/federal-figures-by-year) | referencesource | 0 | 0 | task_categories:table-question-answering; language:en; lice… |
+| 2026-12-16 09:01:01 | [referencesource/federal-holidays-and-closings](https://huggingface.co/referencesource/federal-holidays-and-closings) | referencesource | 0 | 0 | task_categories:table-question-answering; language:en; lice… |
+| 2026-12-16 09:01:02 | [referencesource/federal-pay-periods](https://huggingface.co/referencesource/federal-pay-periods) | referencesource | 0 | 0 | task_categories:table-question-answering; language:en; lice… |
+| 2026-12-16 09:01:03 | [referencesource/federal-per-diem-rates](https://huggingface.co/referencesource/federal-per-diem-rates) | referencesource | 0 | 0 | task_categories:table-question-answering; language:en; lice… |
+| 2026-12-16 09:01:28 | [TAPTIC/credit_card_recovery](https://huggingface.co/TAPTIC/credit_card_recovery) | TAPTIC | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
+| 2026-12-16 09:01:57 | [huangchengduo/dmsmolvla](https://huggingface.co/huangchengduo/dmsmolvla) | huangchengduo | 0 | 0 | size_categories:n<1K; modality:video; library:datasets; lib… |
+| 2026-12-16 09:02:04 | [referencesource/general-schedule-pay](https://huggingface.co/referencesource/general-schedule-pay) | referencesource | 0 | 0 | task_categories:table-question-answering; language:en; lice… |
+| 2026-12-16 09:02:06 | [referencesource/medicare-irmaa-brackets](https://huggingface.co/referencesource/medicare-irmaa-brackets) | referencesource | 0 | 0 | task_categories:table-question-answering; language:en; lice… |
+| 2026-12-16 09:03:07 | [referencesource/military-basic-pay](https://huggingface.co/referencesource/military-basic-pay) | referencesource | 0 | 0 | task_categories:table-question-answering; language:en; lice… |
+| 2026-12-16 09:03:08 | [referencesource/va-disability-compensation-rates](https://huggingface.co/referencesource/va-disability-compensation-rates) | referencesource | 0 | 0 | task_categories:table-question-answering; language:en; lice… |
+| 2026-12-16 09:04:01 | [barnes07/art-image-text-v2](https://huggingface.co/barnes07/art-image-text-v2) | barnes07 | 0 | 0 | region:us |
+| 2026-12-16 09:05:26 | [blongking/mexican-loteria-54-cards-bilingual-dataset](https://huggingface.co/blongking/mexican-loteria-54-cards-bilingual-dataset) | blongking | 0 | 0 | language:es; language:en; license:cc-by-4.0; size_categorie… |
+| 2026-12-16 09:05:30 | [CMU-AIRe/Optimist-Molmo-YAM](https://huggingface.co/CMU-AIRe/Optimist-Molmo-YAM) | CMU-AIRe | 0 | 0 | language:en; size_categories:10K<n<100K; format:parquet; mo… |
+| 2026-12-16 09:06:05 | [io-intelligence/Tianji_Marvin_M6CCS_TestTube_TeleXperience](https://huggingface.co/io-intelligence/Tianji_Marvin_M6CCS_TestTube_TeleXperience) | io-intelligence | 0 | 0 | task_categories:robotics; license:other; region:us; lerobot… |
+| 2026-12-16 09:06:35 | [io-intelligence/Tianji_Marvin_M6CCS_TestTube_TeleXperience-raw](https://huggingface.co/io-intelligence/Tianji_Marvin_M6CCS_TestTube_TeleXperience-raw) | io-intelligence | 0 | 0 | task_categories:robotics; license:other; size_categories:n<… |
+| 2026-12-16 09:07:05 | [filesmuggler/so101_vials_lang_big_v1](https://huggingface.co/filesmuggler/so101_vials_lang_big_v1) | filesmuggler | 0 | 0 | size_categories:1K<n<10K; modality:video; library:datasets;… |
+| 2026-12-16 09:07:06 | [BabaOriley/so101_tabletop_sim_smoke](https://huggingface.co/BabaOriley/so101_tabletop_sim_smoke) | BabaOriley | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
+| 2026-12-16 09:08:03 | [academicquant/poker-hand-probabilities](https://huggingface.co/academicquant/poker-hand-probabilities) | academicquant | 0 | 0 | task_categories:question-answering; language:en; license:cc… |
+| 2026-12-16 09:08:51 | [VOIDASI/voidasi-astra-seed](https://huggingface.co/VOIDASI/voidasi-astra-seed) | VOIDASI | 0 | 0 | task_categories:text-generation; language:en; language:ja;… |
+| 2026-12-16 09:09:25 | [VOIDASI/voidasi-gpt-corpus](https://huggingface.co/VOIDASI/voidasi-gpt-corpus) | VOIDASI | 0 | 0 | task_categories:text-generation; language:en; license:gpl-3… |
+| 2026-12-16 09:09:35 | [newmes/open-asr-leaderboard-korean](https://huggingface.co/newmes/open-asr-leaderboard-korean) | newmes | 0 | 0 | task_categories:automatic-speech-recognition; language:ko;… |
+| 2026-12-16 09:10:07 | [Leeyounggi/pick_place_5_1](https://huggingface.co/Leeyounggi/pick_place_5_1) | Leeyounggi | 0 | 0 | region:us |
+| 2026-12-16 09:12:40 | [shasistan/verisetirepo_adi](https://huggingface.co/shasistan/verisetirepo_adi) | shasistan | 0 | 0 | size_categories:n<1K; format:csv; modality:tabular; modalit… |
+| 2026-12-16 09:13:22 | [rainbowrobotics/measure_tape_20261216_155035](https://huggingface.co/rainbowrobotics/measure_tape_20261216_155035) | rainbowrobotics | 0 | 0 | size_categories:10K<n<100K; format:parquet; modality:tabula… |
+| 2026-12-16 09:13:59 | [chirag-implies/pick_place_20261216_143619](https://huggingface.co/chirag-implies/pick_place_20261216_143619) | chirag-implies | 0 | 0 | task_categories:robotics; license:apache-2.0; modality:vide… |
+| 2026-12-16 09:15:48 | [cannonball420/autonoma-scientific-research-briefs](https://huggingface.co/cannonball420/autonoma-scientific-research-briefs) | cannonball420 | 0 | 0 | task_categories:text-generation; task_categories:summarizat… |
+| 2026-12-16 09:16:26 | [DASD12D12SAD/Annoy-PyEdu-Rs](https://huggingface.co/DASD12D12SAD/Annoy-PyEdu-Rs) | DASD12D12SAD | 0 | 0 | region:us |
+| 2026-12-16 09:16:27 | [dfdgh6768/Annoy-PyEdu-Rs-Raw](https://huggingface.co/dfdgh6768/Annoy-PyEdu-Rs-Raw) | dfdgh6768 | 0 | 0 | region:us |
+| 2026-12-16 09:16:27 | [dfdgh6768/Annoy-PyEdu-Rs](https://huggingface.co/dfdgh6768/Annoy-PyEdu-Rs) | dfdgh6768 | 0 | 0 | region:us |
+| 2026-12-16 09:16:29 | [liuff1568/Annoy-PyEdu-Rs-Raw](https://huggingface.co/liuff1568/Annoy-PyEdu-Rs-Raw) | liuff1568 | 0 | 0 | region:us |
+| 2026-12-16 09:16:29 | [liuff1568/Annoy-PyEdu-Rs](https://huggingface.co/liuff1568/Annoy-PyEdu-Rs) | liuff1568 | 0 | 0 | region:us |
+| 2026-12-16 09:16:57 | [ASD12EDSXA/Annoy-PyEdu-Rs](https://huggingface.co/ASD12EDSXA/Annoy-PyEdu-Rs) | ASD12EDSXA | 0 | 0 | region:us |
+| 2026-12-16 09:16:57 | [DASD12D12SAD/Annoy-PyEdu-Rs-Raw](https://huggingface.co/DASD12D12SAD/Annoy-PyEdu-Rs-Raw) | DASD12D12SAD | 0 | 0 | region:us |
+| 2026-12-16 09:16:58 | [ASD12EDSXA/Annoy-PyEdu-Rs-Raw](https://huggingface.co/ASD12EDSXA/Annoy-PyEdu-Rs-Raw) | ASD12EDSXA | 0 | 0 | region:us |
+| 2026-12-16 09:16:59 | [dlion168/spoken_stereoset](https://huggingface.co/dlion168/spoken_stereoset) | dlion168 | 0 | 0 | region:us |
+| 2026-12-16 09:17:20 | [ASD12CXZ/Annoy-PyEdu-Rs](https://huggingface.co/ASD12CXZ/Annoy-PyEdu-Rs) | ASD12CXZ | 0 | 0 | region:us |
+| 2026-12-16 09:17:21 | [ASD12CXZ/Annoy-PyEdu-Rs-Raw](https://huggingface.co/ASD12CXZ/Annoy-PyEdu-Rs-Raw) | ASD12CXZ | 0 | 0 | region:us |
+| 2026-12-16 09:18:33 | [LouisChang/cup_pyramid_lastcup200_sliced](https://huggingface.co/LouisChang/cup_pyramid_lastcup200_sliced) | LouisChang | 0 | 0 | region:us |
+| 2026-12-16 09:18:46 | [cqroberts1992/music-audio-text-2024](https://huggingface.co/cqroberts1992/music-audio-text-2024) | cqroberts1992 | 0 | 0 | license:cc-by-4.0; region:us; dataset; music; audio-text |
+| 2026-12-16 09:20:07 | [SDABASD/Annoy-PyEdu-Rs](https://huggingface.co/SDABASD/Annoy-PyEdu-Rs) | SDABASD | 0 | 0 | region:us |
+| 2026-12-16 09:20:08 | [SDABASD/Annoy-PyEdu-Rs-Raw](https://huggingface.co/SDABASD/Annoy-PyEdu-Rs-Raw) | SDABASD | 0 | 0 | region:us |
 
 ## Data source
 
