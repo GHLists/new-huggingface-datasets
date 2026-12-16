@@ -1,0 +1,150 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-16T13:21:50Z,SakinaSaif/Arabic-Company-Reviews-Cleaned,SakinaSaif,0,0,license:cc-by-sa-4.0; region:us
+2026-12-16T13:21:54Z,hwngo/vlm-social-real-dataset,hwngo,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-16T13:22:15Z,WANGAndyYucheng/robodojo-cross-embodiment-franka-demos,WANGAndyYucheng,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sh…
+2026-12-16T13:22:15Z,WANGAndyYucheng/robodojo-fable5-code-agent-rollouts,WANGAndyYucheng,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sh…
+2026-12-16T13:22:15Z,WANGAndyYucheng/robodojo-fluid-granular-manipulation-demos,WANGAndyYucheng,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sh…
+2026-12-16T13:22:36Z,kudretkaya/ortaasya,kudretkaya,0,0,region:us
+2026-12-16T13:23:29Z,Jash700/forecast-arena,Jash700,0,0,task_categories:tabular-classification; task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; forecasting; probabilistic-forecasting; calibrati…
+2026-12-16T13:23:37Z,clips-hub/mteb-nl-bbsard-v2,clips-hub,0,0,region:us
+2026-12-16T13:24:26Z,Jash700/forecast-arena-sft,Jash700,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-16T13:25:47Z,kyrgyz-ai/numbers_ky_dataset,kyrgyz-ai,0,0,task_categories:text-to-speech; task_categories:automatic-speech-recognition; language:ky; size_categories:1M<n<10M; format:parquet; modality:audio; modality:tabular; modality:text; library:datasets;…
+2026-12-16T13:26:40Z,linhcodethue/tts-ngochuyen-v2,linhcodethue,0,0,license:apache-2.0; region:us
+2026-12-16T13:27:34Z,ASDD12DSA/Annoy-PyEdu-Rs,ASDD12DSA,194,0,region:us
+2026-12-16T13:27:35Z,ASDD12DSA/Annoy-PyEdu-Rs-Raw,ASDD12DSA,205,0,region:us
+2026-12-16T13:28:39Z,Amannier/v1-visual-reconstruction,Amannier,0,0,language:zh; region:us; image-reconstruction; computational-neuroscience; ablation
+2026-12-16T13:29:06Z,asdsa132dsa/Annoy-PyEdu-Rs,asdsa132dsa,92,0,region:us
+2026-12-16T13:29:17Z,youjinhuang258/ConsistNet,youjinhuang258,0,0,license:mit; region:us
+2026-12-16T13:29:36Z,asdsa132dsa/Annoy-PyEdu-Rs-Raw,asdsa132dsa,92,0,region:us
+2026-12-16T13:29:49Z,ZZRI/Feihua-dataset-v4,ZZRI,0,0,task_categories:text-generation; language:zh; language:en; region:us; feihua; distillation; agent; tool-calling; chinese; instruction-echo-cleaned; normal-context
+2026-12-16T13:30:55Z,everyinfra/retail-grocery-price-dataset,everyinfra,0,0,size_categories:100M<n<1B; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; retail; ecommerce; pricing; parquet; grocery
+2026-12-16T13:31:20Z,ridcyber/brieflock-arch-audit,ridcyber,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; a…
+2026-12-16T13:32:45Z,LatestPromoCode/viral-vue-coupon-code-december-2026,LatestPromoCode,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-16T13:33:14Z,Xense/optical-module-insertion-1202,Xense,365,0,task_categories:robotics; license:apache-2.0; modality:video; region:us; LeRobot
+2026-12-16T13:33:56Z,tungluu2203/ur5-policy-learning-toy,tungluu2203,0,0,task_categories:robotics; region:us; metaworld; offline-rl; imitation-learning
+2026-12-16T13:34:50Z,Bohaska/nationstates-census,Bohaska,0,0,license:cc0-1.0; region:us
+2026-12-16T13:35:35Z,InriaXagriscienceFM/african_plum_grading_unlabeled,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-sa-4.0; size_categories:1K<n<10K; region:us; agml; agriculture; observation-level-post-harvest
+2026-12-16T13:35:37Z,LatestPromoCode/viral-vue-discount-code-december-2026,LatestPromoCode,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us
+2026-12-16T13:35:38Z,SDCXZ12DSA/Annoy-PyEdu-Rs,SDCXZ12DSA,171,0,region:us
+2026-12-16T13:35:38Z,SDCXZ12DSA/Annoy-PyEdu-Rs-Raw,SDCXZ12DSA,167,0,region:us
+2026-12-16T13:36:12Z,everyinfra/ai-community-discussions-dataset,everyinfra,0,0,region:us; ai; llm; developers; reddit; stackexchange; parquet
+2026-12-16T13:37:09Z,InriaXagriscienceFM/riseholme_strawberry_2021_classification,InriaXagriscienceFM,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:1K<n<10K; arxiv:2109.10135; region:us; agml; agriculture; observation-level-organ
+2026-12-16T13:37:40Z,everyinfra/social-creator-metrics-dataset,everyinfra,0,0,region:us; tiktok; youtube; creator-economy; social-media; parquet
+2026-12-16T13:37:50Z,Bivec/open-norms-es,Bivec,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:es; license:cc-by-4.0; size_categories:n<1K; region:us; psychometrics; psicometria; spanish; mental-health; phq-9;…
+2026-12-16T13:38:14Z,Ahmadyhya7/drnerdlectures,Ahmadyhya7,0,0,region:us
+2026-12-16T13:38:25Z,LatestPromoCode/viral-vue-ai-promo-code-december-2026,LatestPromoCode,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us
+2026-12-16T13:38:42Z,InriaXagriscienceFM/multimodal_tomato_disease_detection,InriaXagriscienceFM,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:n<1K; region:us; agml; agriculture; observation-level-leaf
+2026-12-16T13:39:03Z,open-data-benchmarks/china-listed-company-filings,open-data-benchmarks,0,0,region:us; finance; china-stocks; cninfo; filings; parquet
+2026-12-16T13:39:30Z,open-data-benchmarks/nostr-zaps-social-graph,open-data-benchmarks,0,0,region:us; nostr; bitcoin; lightning; social-graph; parquet
+2026-12-16T13:39:34Z,Bstar-regime/runA_iter12_dat_11_labelled_parts,Bstar-regime,0,0,region:us
+2026-12-16T13:40:31Z,LatestPromoCode/viral-vue-ai-coupon-code-december-2026,LatestPromoCode,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us
+2026-12-16T13:40:50Z,everyinfra/civitai-ai-image-engagement-dataset,everyinfra,0,0,region:us; civitai; stable-diffusion; flux; ai-art; parquet
+2026-12-16T13:41:39Z,hwngo/vlm-social-sim-dataset,hwngo,0,0,region:us
+2026-12-16T13:41:47Z,avacado-a/instanthmr-commercial-video-preview,avacado-a,0,0,task_categories:image-to-3d; license:cc-by-4.0; region:us; human-mesh-recovery; 3d-pose; mhr; commercial-clean
+2026-12-16T13:41:59Z,InriaXagriscienceFM/tomatowur_segmentation,InriaXagriscienceFM,0,0,task_categories:image-segmentation; license:cc-by-sa-4.0; size_categories:n<1K; region:us; agml; agriculture; observation-level-plant
+2026-12-16T13:42:00Z,everyinfra/bluesky-ai-posts-dataset,everyinfra,0,0,region:us; bluesky; social-media; ai; parquet
+2026-12-16T13:42:14Z,LatestPromoCode/viral-vue-ai-discount-code-december-2026,LatestPromoCode,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us
+2026-12-16T13:43:09Z,everyinfra/hackernews-ai-discussions-dataset,everyinfra,0,0,region:us; hackernews; ai; llm; developers; parquet
+2026-12-16T13:44:31Z,everyinfra/mastodon-ai-posts-dataset,everyinfra,0,0,region:us; mastodon; fediverse; ai; parquet
+2026-12-16T13:45:20Z,everyinfra/discourse-ai-forums-dataset,everyinfra,0,0,region:us; discourse; forums; ai; parquet
+2026-12-16T13:46:28Z,everyinfra/reddit-ai-discussions-dataset,everyinfra,0,0,region:us; reddit; ai; llm; sentiment; parquet
+2026-12-16T13:47:02Z,InriaXagriscienceFM/cassava_tapioca_cassavaroot_cassava_root_necrosis_segmen_seg,InriaXagriscienceFM,0,0,task_categories:image-segmentation; license:cc-by-4.0; size_categories:1K<n<10K; region:us; agml; agriculture; observation-level-organ
+2026-12-16T13:47:38Z,Bugstarzmedia/space-cadet-db,Bugstarzmedia,0,0,license:mit; region:us; space-cadet; prince-hall-institute; education
+2026-12-16T13:47:57Z,everyinfra/steam-ai-game-reviews-dataset,everyinfra,0,0,region:us; steam; gaming; reviews; ai; parquet
+2026-12-16T13:48:12Z,auros-ai/egyptian-arabic-sample,auros-ai,0,0,task_categories:automatic-speech-recognition; annotations_creators:expert-generated; language_creators:crowdsourced; multilinguality:monolingual; source_datasets:original; language:arz; language:ar;…
+2026-12-16T13:49:19Z,khoavucao2511/ambench-push-slider-160-diversified,khoavucao2511,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot
+2026-12-16T13:49:25Z,Edudro/memorysrt-pictures,Edudro,0,0,license:cc-by-nc-sa-3.0; license:cc-by-4.0; size_categories:n<1K; region:us; psychology; cognitive-science; memory; object-recognition; line-drawings; stimuli
+2026-12-16T13:50:50Z,everyinfra/github-robot-issues-dataset,everyinfra,0,0,size_categories:10M<n<100M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; github; issues; ai-agents; software-engineering; parquet
+2026-12-16T13:51:19Z,Shadow0482/caramel2-voice-dataset,Shadow0482,0,0,size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-16T13:53:36Z,sad12esa21edqxwsa/Annoy-PyEdu-Rs,sad12esa21edqxwsa,0,0,region:us
+2026-12-16T13:53:55Z,sad12esa21edqxwsa/Annoy-PyEdu-Rs-Raw,sad12esa21edqxwsa,0,0,region:us
+2026-12-16T13:54:16Z,sadaasf/Annoy-PyEdu-Rs,sadaasf,0,0,region:us
+2026-12-16T13:54:26Z,evalstate/okf-benchmark,evalstate,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; library:harbor; region:us; harbor; agents; data-discovery; evalua…
+2026-12-16T13:54:35Z,open-data-benchmarks/global-household-spending-dataset,open-data-benchmarks,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; economics; macroeconomics; household-spen…
+2026-12-16T13:54:39Z,sadaasf/Annoy-PyEdu-Rs-Raw,sadaasf,0,0,region:us
+2026-12-16T13:55:11Z,sdfeawqf/annoy-license-test,sdfeawqf,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-16T13:55:19Z,open-data-benchmarks/scientific-data-papers-catalog,open-data-benchmarks,0,0,size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dataset; parquet; scientific-data; open-science; research;…
+2026-12-16T13:56:05Z,open-data-benchmarks/abs-top-business-journals-dataset,open-data-benchmarks,0,0,size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dataset; parquet; bibliometrics; economics; finance; academi…
+2026-12-16T13:57:09Z,everyinfra/ai-quant-trading-discussions-dataset,everyinfra,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dataset; parquet; quant; algorithmic-tra…
+2026-12-16T13:57:40Z,everyinfra/ai-math-research-discussions-dataset,everyinfra,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dataset; parquet; mathematics; llm; reas…
+2026-12-16T13:58:43Z,open-data-benchmarks/nature-journals-bibliography-dataset,open-data-benchmarks,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dataset; parquet; nature; science; bibliometrics; academic;…
+2026-12-16T13:59:16Z,zhangchenx/latent,zhangchenx,0,0,license:apache-2.0; region:us
+2026-12-16T13:59:19Z,sdafasf2222222/Annoy-PyEdu-Rs,sdafasf2222222,0,0,region:us
+2026-12-16T13:59:20Z,sdafasf2222222/Annoy-PyEdu-Rs-Raw,sdafasf2222222,0,0,region:us
+2026-12-16T13:59:41Z,open-data-benchmarks/china-grain-staple-prices-dataset,open-data-benchmarks,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dataset; parquet; agriculture; commodities; china; pricing;…
+2026-12-16T13:59:42Z,sddsdf44/Annoy-PyEdu-Rs,sddsdf44,0,0,region:us
+2026-12-16T13:59:48Z,open-data-benchmarks/world-risk-poll-microdata,open-data-benchmarks,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dataset; parquet; survey; risk; social-science; microdata;…
+2026-12-16T14:00:05Z,sddsdf44/Annoy-PyEdu-Rs-Raw,sddsdf44,0,0,region:us
+2026-12-16T14:00:32Z,open-data-benchmarks/china-certified-agri-products-dataset,open-data-benchmarks,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dataset; parquet; agriculture; food; china; duckdb
+2026-12-16T14:00:38Z,mimbres/qce,mimbres,0,0,region:us
+2026-12-16T14:01:09Z,ShawnChamberlain/enlightenment-progress,ShawnChamberlain,0,0,language:zh; license:cc-by-4.0; region:us
+2026-12-16T14:01:46Z,everyinfra/china-product-recalls-dataset,everyinfra,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dataset; parquet; product-recalls; compliance; ecommerce; ch…
+2026-12-16T14:02:57Z,LegendNoob/palm-coast-downloads,LegendNoob,0,0,region:us
+2026-12-16T14:03:09Z,open-data-benchmarks/global-environmental-permits-dataset,open-data-benchmarks,0,0,region:us; dataset; parquet; esg; environment; permits; climate; duckdb
+2026-12-16T14:03:41Z,taylorseries/coldstart-sid,taylorseries,0,0,region:us
+2026-12-16T14:04:05Z,open-data-benchmarks/fao-global-food-balance-sheets,open-data-benchmarks,0,0,region:us; dataset; parquet; fao; agriculture; food-security; macroeconomics; duckdb
+2026-12-16T14:04:26Z,open-data-benchmarks/fao-desert-locust-observations,open-data-benchmarks,0,0,modality:geospatial; region:us; dataset; parquet; geospatial; fao; ecology; agriculture; duckdb
+2026-12-16T14:04:42Z,open-data-benchmarks/prindex-global-property-rights-microdata,open-data-benchmarks,0,0,region:us; dataset; parquet; real-estate; property-rights; microdata; economics; duckdb
+2026-12-16T14:05:01Z,casinomaker/non-gamstop-casinos-uk-2026-payout-data,casinomaker,0,0,license:mit; region:us
+2026-12-16T14:05:53Z,liufeqww1154/Annoy-PyEdu-Rs,liufeqww1154,0,0,region:us
+2026-12-16T14:05:53Z,open-data-benchmarks/global-maritime-transshipment-events,open-data-benchmarks,0,0,modality:geospatial; region:us; dataset; parquet; maritime; shipping; supply-chain; geospatial; duckdb
+2026-12-16T14:05:59Z,asdsdSADASD1/Annoy-PyEdu-Rs,asdsdSADASD1,0,0,region:us
+2026-12-16T14:05:59Z,asdsdSADASD1/Annoy-PyEdu-Rs-Raw,asdsdSADASD1,0,0,region:us
+2026-12-16T14:05:59Z,asd1cxzq12eds/Annoy-PyEdu-Rs,asd1cxzq12eds,0,0,region:us
+2026-12-16T14:06:02Z,everyinfra/global-attractions-family-ticket-pricing,everyinfra,0,0,region:us; dataset; parquet; travel; pricing; tourism; ecommerce; duckdb
+2026-12-16T14:06:23Z,liufeqww1154/Annoy-PyEdu-Rs-Raw,liufeqww1154,0,0,region:us
+2026-12-16T14:06:23Z,casinomaker/non-gamstop-casinos-uk-payout-data,casinomaker,0,0,task_categories:tabular-classification; language:en; license:mit; region:us; finance; analytics
+2026-12-16T14:06:27Z,asd1cxzq12eds/Annoy-PyEdu-Rs-Raw,asd1cxzq12eds,0,0,region:us
+2026-12-16T14:06:33Z,afdeasdfad/Annoy-PyEdu-Rs,afdeasdfad,0,0,region:us
+2026-12-16T14:06:33Z,afdeasdfad/Annoy-PyEdu-Rs-Raw,afdeasdfad,0,0,region:us
+2026-12-16T14:07:21Z,open-data-benchmarks/global-hospital-visiting-policies-dataset,open-data-benchmarks,0,0,region:us; dataset; parquet; healthcare; hospitals; nlp; policy; duckdb
+2026-12-16T14:07:40Z,Simaihub/open-robot-data-audit,Simaihub,0,0,license:cc-by-4.0; region:us; robotics; data-quality; audit; imitation-learning; humanoid; lerobot
+2026-12-16T14:07:58Z,open-data-benchmarks/global-geographical-indication-foods,open-data-benchmarks,0,0,region:us; dataset; parquet; food; agriculture; geographical-indication; duckdb
+2026-12-16T14:08:04Z,open-data-benchmarks/global-tropical-cyclone-tracks-1980-2026,open-data-benchmarks,0,0,modality:geospatial; region:us; dataset; parquet; climate; weather; typhoon; geospatial; duckdb
+2026-12-16T14:08:50Z,chhatramani/ankascan-bench,chhatramani,0,0,language:ne; language:en; license:mit; region:us
+2026-12-16T14:08:57Z,open-data-benchmarks/antarctic-iceberg-daily-tracks-dataset,open-data-benchmarks,0,0,modality:geospatial; region:us; dataset; parquet; climate; antarctica; geospatial; science; duckdb
+2026-12-16T14:09:10Z,ftd-redirect-lab-13bb/dep,ftd-redirect-lab-13bb,0,0,region:us
+2026-12-16T14:09:13Z,open-data-benchmarks/el-nino-global-sst-anomalies-dataset,open-data-benchmarks,0,0,region:us; dataset; parquet; climate; oceanography; el-nino; science; duckdb
+2026-12-16T14:09:19Z,open-data-benchmarks/historical-milky-seas-observations,open-data-benchmarks,0,0,region:us; dataset; parquet; oceanography; science; historical; duckdb
+2026-12-16T14:09:24Z,open-data-benchmarks/upu-world-postage-stamps-registry,open-data-benchmarks,0,0,region:us; dataset; parquet; collectibles; culture; history; open-data; duckdb
+2026-12-16T14:09:43Z,LionCnb/ai-video-cost-benchmark,LionCnb,0,0,task_categories:text-to-video; task_categories:image-to-video; language:en; language:zh; language:ja; language:es; language:pt; language:ko; language:de; language:fr; license:mit; size_categories:n<1…
+2026-12-16T14:09:52Z,Odeinjul/shine-hnsw-layouts,Odeinjul,0,0,region:us
+2026-12-16T14:10:05Z,open-data-benchmarks/wikidata-film-shooting-vs-narrative-cities,open-data-benchmarks,0,0,modality:geospatial; region:us; dataset; parquet; movies; wikidata; geospatial; culture; duckdb
+2026-12-16T14:10:12Z,open-data-benchmarks/nasa-global-fireball-bolide-impacts,open-data-benchmarks,0,0,modality:geospatial; region:us; dataset; parquet; astronomy; space; geospatial; science; duckdb
+2026-12-16T14:10:48Z,open-data-benchmarks/chinese-historical-recipes-corpus,open-data-benchmarks,0,0,region:us; dataset; parquet; chinese-nlp; food; recipes; culture; duckdb
+2026-12-16T14:11:07Z,YUSJQQ/MTdata,YUSJQQ,0,0,region:us
+2026-12-16T14:11:58Z,everyinfra/top-1000-tiktok-creators-dataset,everyinfra,0,0,region:us; dataset; parquet; tiktok; influencers; creator-economy; social-media; duckdb
+2026-12-16T14:12:04Z,everyinfra/top-twitch-streamers-metrics-dataset,everyinfra,0,0,region:us; dataset; parquet; twitch; streaming; gaming; creator-economy; duckdb
+2026-12-16T14:12:51Z,everyinfra/amazon-fine-food-reviews-parquet,everyinfra,0,0,region:us; dataset; parquet; amazon; ecommerce; reviews; nlp; sentiment; duckdb
+2026-12-16T14:12:56Z,rlix/metateambench-v11,rlix,0,0,language:en; region:us; evaluation; collaboration; metacognition
+2026-12-16T14:13:55Z,dlthub/schema_test058954516c15253e8a84ffaaa7218bac_data_202612160213547387,dlthub,0,0,region:us
+2026-12-16T14:14:08Z,dlthub/droppable_data_202612160214071253,dlthub,0,0,region:us
+2026-12-16T14:14:10Z,dlthub/test_read_interfaces_filesystem_202612160214096964,dlthub,0,0,region:us
+2026-12-16T14:14:10Z,everyinfra/tripadvisor-hotel-reviews-dataset,everyinfra,0,0,region:us; dataset; parquet; tripadvisor; hotels; travel; reviews; sentiment; duckdb
+2026-12-16T14:14:10Z,dlthub/iteration8eec0d741df0f493036577d97a4145d0_202612160214097651,dlthub,0,0,region:us
+2026-12-16T14:14:20Z,dlthub/State_test_634230adf34b59f0aa503a16b51cd8dD,dlthub,0,0,region:us
+2026-12-16T14:14:20Z,dlthub/join_crm_202612160214202000,dlthub,0,0,region:us
+2026-12-16T14:14:54Z,everyinfra/stockx-sneaker-resale-prices-dataset,everyinfra,0,0,region:us; dataset; parquet; sneakers; ecommerce; pricing; resale; duckdb
+2026-12-16T14:15:09Z,dlthub/read_test_202612160215082951,dlthub,0,0,region:us
+2026-12-16T14:15:29Z,everyinfra/apple-appstore-apps-catalog-dataset,everyinfra,0,0,region:us; dataset; parquet; appstore; ios; mobile-apps; saas; duckdb
+2026-12-16T14:15:29Z,dlthub/state_test_3c87673cdf34f4a0efcac389b0cdb958,dlthub,0,0,region:us
+2026-12-16T14:15:37Z,En0dr/Pripara,En0dr,0,0,region:us
+2026-12-16T14:16:00Z,ayusugi/salad-util-assets,ayusugi,0,0,region:us
+2026-12-16T14:16:13Z,zlibraryofficial/zlib-official-apc,zlibraryofficial,0,0,region:us; z-library; official-domain
+2026-12-16T14:16:15Z,yuva9514/adaption-food-search-v3,yuva9514,0,0,source_datasets:original; size_categories:1K<n<10K; region:us; adaption; instruction-tuning
+2026-12-16T14:16:29Z,dlthub/test_auto_refresh_views_202612160216293013,dlthub,0,0,region:us
+2026-12-16T14:16:31Z,mojoz/pcguy_r,mojoz,0,0,region:us
+2026-12-16T14:17:15Z,zlibraryofficial/zlib-official-acm,zlibraryofficial,0,0,region:us; z-library; official-domain
+2026-12-16T14:17:17Z,zlibraryofficial/zlib-official-aeb,zlibraryofficial,0,0,region:us; z-library; official-domain
+2026-12-16T14:17:26Z,open-data-benchmarks/cs2-skin-market-price-history-2013-2026,open-data-benchmarks,0,0,region:us; dataset; parquet; cs2; gaming; pricing; virtual-economy; duckdb
+2026-12-16T14:18:10Z,zlibraryofficial/zlib-official-lzh,zlibraryofficial,0,0,region:us; z-library; official-domain
+2026-12-16T14:18:17Z,everyinfra/synthetic-vs-human-reddit-comments,everyinfra,0,0,region:us; dataset; parquet; reddit; ai-detection; llm; nlp; duckdb
+2026-12-16T14:18:29Z,dlthub/read_test_202612160218284068,dlthub,0,0,region:us
+2026-12-16T14:18:42Z,zlibraryofficial/zlib-official-cjy,zlibraryofficial,0,0,region:us; z-library; official-domain
+2026-12-16T14:18:44Z,zlibraryofficial/zlib-official-hsn,zlibraryofficial,0,0,region:us
+2026-12-16T14:18:45Z,deepsearchapp/phone-scam-statistics,deepsearchapp,0,0,license:cc-by-4.0; region:us
+2026-12-16T14:18:48Z,deepsearchapp/identity-theft-statistics,deepsearchapp,0,0,license:cc-by-4.0; region:us
+2026-12-16T14:18:48Z,deepsearchapp/data-breach-statistics,deepsearchapp,0,0,license:cc-by-4.0; region:us
+2026-12-16T14:18:48Z,chuufi/reel-audio-tmp,chuufi,0,0,region:us
+2026-12-16T14:18:54Z,everyinfra/llm-prompt-injection-malignant-dataset,everyinfra,0,0,region:us; dataset; parquet; llm-security; prompt-injection; ai-safety; benchmark; duckdb
+2026-12-16T14:19:04Z,open-data-benchmarks/michelin-guide-global-restaurants-dataset,open-data-benchmarks,0,0,region:us
