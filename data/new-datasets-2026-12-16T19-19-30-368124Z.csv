@@ -1,0 +1,49 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-16T18:19:58Z,invi-bhagyesh/auditing-sabotage-bench-parity,invi-bhagyesh,0,0,size_categories:n<1K; modality:tabular; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-16T18:21:55Z,m-prabhu/aisecbrain-cybersecurity-v1,m-prabhu,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-16T18:23:16Z,drgsresearch/drgs-results,drgsresearch,0,0,size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-16T18:23:34Z,sejzu0123/85ba6943-4674-4ed4-983e-9f3ae2431afe,sejzu0123,0,0,region:us
+2026-12-16T18:24:22Z,OmniHM-5M-0/bk20261216,OmniHM-5M-0,0,0,region:us
+2026-12-16T18:30:09Z,muark/head-ref-temp,muark,0,0,region:us
+2026-12-16T18:30:58Z,Gurbani-AI-sevadaar/gurbani-kirtan-v3,Gurbani-AI-sevadaar,0,0,task_categories:automatic-speech-recognition; language:pa; size_categories:100K<n<1M; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissan…
+2026-12-16T18:31:36Z,shradha2507/adaption-india-student-opportunities,shradha2507,0,0,multilinguality:monolingual; language:en; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; adaption; instruction…
+2026-12-16T18:31:48Z,soundai2016/itdmap,soundai2016,0,0,task_categories:other; license:cc-by-4.0; size_categories:n<1K; modality:audio; region:us; audio; spatial-audio; binaural; hrtf; brir; acoustics; sofa
+2026-12-16T18:32:39Z,kishorbaagul/weex-promo-code-back20-save-50-on-trading-fees-unlock-30000-in-welcome-rewards-2026,kishorbaagul,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-16T18:34:15Z,Zakaria95400/maison-mbadjini-refs,Zakaria95400,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-16T18:35:52Z,glbg/64,glbg,0,0,license:cc0-1.0; region:us
+2026-12-16T18:37:49Z,Vladick102/nlp_hw2_artifacts,Vladick102,0,0,region:us
+2026-12-16T18:38:36Z,tas-un89/video-text-data76,tas-un89,0,0,license:apache-2.0; region:us; dataset; satellite; video-text
+2026-12-16T18:38:55Z,tas-un89/wildlife-collection,tas-un89,0,0,license:cc-by-4.0; region:us; dataset; wildlife; audio-text
+2026-12-16T18:40:51Z,Yuco53/gecici-ses-parcalari,Yuco53,0,0,region:us
+2026-12-16T18:41:01Z,sejzu0123/150ae63b-7979-4cc9-bb33-5a55b2b3cfc0,sejzu0123,0,0,region:us
+2026-12-16T18:43:22Z,hercyna/hercyna,hercyna,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; agent-memory; benchmark; llm-agents; evaluation; synthetic
+2026-12-16T18:45:11Z,aryalestari/news-media-data,aryalestari,0,0,license:mit; region:us; dataset; news-media; video-text
+2026-12-16T18:46:14Z,kokoai179/d20261127070631d413e095-63,kokoai179,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-16T18:47:06Z,kokoclm99/d2026112707063977f9345a-66,kokoclm99,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-16T18:47:09Z,spheron/kv-cache-quantization-long-context,spheron,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; libra…
+2026-12-16T18:50:55Z,ale-mac/ale-tasks-mac,ale-mac,0,0,region:us
+2026-12-16T18:50:57Z,ale-mac/ale-tasks-mac-runs,ale-mac,0,0,region:us
+2026-12-16T18:51:06Z,yukthiii/ai-reliability-incident-register,yukthiii,0,0,license:cc-by-nc-4.0; region:us
+2026-12-16T18:51:22Z,JohnCarlAI/Flight404-Featuring-Captain-Hansel-Comedy-Roleplay-by-JCAI,JohnCarlAI,0,0,license:apache-2.0; region:us
+2026-12-16T18:52:11Z,suhanimehta12/Movie-Poster-WebURL-Dataset-1874-2025,suhanimehta12,0,0,size_categories:100K<n<1M; format:parquet; format:optimized-parquet; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-16T18:52:59Z,DangerLabs/bytemonarch-500m-results,DangerLabs,0,0,region:us
+2026-12-16T18:55:06Z,Drochindicate/Video,Drochindicate,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-16T18:55:13Z,learningpath2027/TinyLlama-dataset,learningpath2027,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-16T18:56:13Z,Gggghy888uhgg/Jsjsjs,Gggghy888uhgg,0,0,region:us
+2026-12-16T18:57:35Z,Radarbg/x402-pay-per-call-api-catalog,Radarbg,0,0,language:en; license:other; region:us; x402; mcp; ai-agents; api-catalog; pay-per-call; usdc; model-context-protocol
+2026-12-16T18:57:37Z,RunTheSim/media-4c3df85ec574,RunTheSim,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-16T18:57:51Z,refreshdotdev/highcamps,refreshdotdev,0,0,license:other; region:us; agents; computer-use; video-editing
+2026-12-16T18:58:17Z,Makarnacimeto/frankie-voice,Makarnacimeto,0,0,license:cc-by-nc-nd-4.0; region:us
+2026-12-16T19:00:43Z,kitisss/karagoz-hacivat-dosyalar,kitisss,0,0,size_categories:n<1K; format:audiofolder; modality:audio; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-16T19:01:22Z,awsref/Annoy-PyEdu-Rs,awsref,0,0,region:us
+2026-12-16T19:01:23Z,awsref/Annoy-PyEdu-Rs-Raw,awsref,0,0,region:us
+2026-12-16T19:05:41Z,Assads1SAD/Annoy-PyEdu-Rs,Assads1SAD,0,0,region:us
+2026-12-16T19:06:11Z,Assads1SAD/Annoy-PyEdu-Rs-Raw,Assads1SAD,0,0,region:us
+2026-12-16T19:06:36Z,abdo666666666/quran-muaalem-ghunnah-madd-dataset,abdo666666666,0,0,region:us
+2026-12-16T19:13:40Z,Karmane/kalshi-open-markets-snapshot-2026-12,Karmane,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:100K<n<1M; region:us; kalshi; prediction-markets; betting; order-book; snap…
+2026-12-16T19:14:04Z,CaiYuanhao/MST-plus-plus,CaiYuanhao,0,0,task_categories:image-to-image; size_categories:1K<n<10K; arxiv:2204.07908; region:us; hyperspectral; spectral-reconstruction; spectral-superresolution; arad-1k; ntire2022; mst-plus-plus; arxiv:2204.…
+2026-12-16T19:15:48Z,nordkayson73482/probe_ds_0638,nordkayson73482,0,0,region:us
+2026-12-16T19:17:02Z,mIbrahimSalman/quran16line-audio,mIbrahimSalman,0,0,language:ar; license:other; region:us
+2026-12-16T19:17:21Z,Gggghy888uhgg/Jzjas,Gggghy888uhgg,0,0,region:us
+2026-12-16T19:17:31Z,Gggghy888uhgg/Huhsjs,Gggghy888uhgg,0,0,region:us
+2026-12-16T19:19:23Z,sphita/aajkaal,sphita,0,0,region:us
