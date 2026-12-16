@@ -1,0 +1,47 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-16T02:20:57Z,AtClllll/persona-diversity-results,AtClllll,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-16T02:21:41Z,AutoRLBench/armnet_e27-c27b-rlt-c01-day-ep400-c03-night_ood_56,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; modality:video; region:us; LeRobot
+2026-12-16T02:21:46Z,AutoRLBench/armnet_e27-c27b-rlt-c01-day-ep400-c01-night_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-16T02:22:12Z,jamesjiadazhan/massmatcher-metorigindb,jamesjiadazhan,0,0,size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; chemistry; metabolomics; mass-spectrometry
+2026-12-16T02:22:12Z,jamesjiadazhan/massmatcher-pubchem,jamesjiadazhan,0,0,size_categories:10M<n<100M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; chemistry; metabolomics; mass-spectrometry
+2026-12-16T02:24:05Z,zils-ai/z3-flash-w51-decision-index,zils-ai,0,0,region:us
+2026-12-16T02:24:10Z,omar81939/inkling-mathhandwriting-benchmark,omar81939,0,0,language:en; license:cc-by-nc-sa-4.0; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcr…
+2026-12-16T02:26:34Z,riaandebeer/dsfb,riaandebeer,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-16T02:27:33Z,komokomo7/record_act_tactile_sciurus17_V-O-BY-HH-replay_2026_1216_110828_9ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-16T02:29:22Z,g1n0st/04d00a55d441b5ef18df8cb2d47800f2137262fe,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-16T02:30:21Z,rahul7star/reel,rahul7star,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-16T02:32:39Z,cangminghaizuzhi/deepsea-world-engine-causal-gates-v1-1,cangminghaizuzhi,0,0,language:en; language:zh; license:cc-by-4.0; size_categories:n<1K; modality:document; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; ai-safety; deterministic-world-e…
+2026-12-16T02:34:04Z,AutoRLBench/armnet_e27-c27b-rlt-c01-day-ep600-c01-night_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-16T02:34:11Z,jibsn/openbind,jibsn,0,0,license:apache-2.0; region:us
+2026-12-16T02:34:50Z,g1n0st/aa93485d7a1c2c640116ee3a03913466dd979694,g1n0st,0,0,region:us
+2026-12-16T02:35:54Z,DecompGym/arxiv-v1-campaigns,DecompGym,0,0,language:en; license:cc-by-4.0; size_categories:100K<n<1M; arxiv:2610.38175; region:us; benchmark; llm-agents; operations-research; benders-decomposition; column-generation; code-generation
+2026-12-16T02:36:36Z,rickyhouhk/content-structure-prompt-benchmark,rickyhouhk,0,0,region:us
+2026-12-16T02:38:14Z,junhol/silver_metaD,junhol,0,0,license:mit; region:us; chemistry; materials; molecular-dynamics; enhanced-sampling; metadynamics; umbrella-sampling; committor; machine-learning-potential; nanoclusters; silver
+2026-12-16T02:39:17Z,winston-junjie-feng/rollout_orange-stressball_haoyuan2025_smolvla_fixed_20261216_103140,winston-junjie-feng,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-16T02:41:36Z,Yu222111/WWW_rebuttal,Yu222111,0,0,size_categories:1K<n<10K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-16T02:43:34Z,kk-Ducker/Remote_Sensing_v6_3,kk-Ducker,0,0,size_categories:1K<n<10K; modality:text; region:us
+2026-12-16T02:44:40Z,bob18/dual-piper-pick-red-blue-cubes-200-eps-224x224,bob18,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-16T02:45:55Z,wuweizhe256/GEditBench-v2-E3,wuweizhe256,0,0,language:en; language:zh; region:us
+2026-12-16T02:47:19Z,Bugstarzmedia/institute-archive,Bugstarzmedia,0,0,license:cc-by-4.0; region:us; institute-archive; parapsychology-of-the-christ-light; prince-hall-institute
+2026-12-16T02:49:48Z,buithok3/newsmner-gmner,buithok3,0,0,size_categories:10K<n<100K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-16T02:50:04Z,ZonMoore/living-eden-frameworks-open-archive,ZonMoore,0,0,language:en; license:cc-by-4.0; region:us; prior-art; defensive-publication; ai-architecture; cognitive-graphs; topological-dynamics; educational-diagnostics; constitutional-ai
+2026-12-16T02:51:54Z,zhishuixue/structural-concept-set,zhishuixue,0,0,language:en; language:zh; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; structural-concepts; c…
+2026-12-16T02:58:08Z,blongking/loot-box-drop-rates,blongking,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; video-games; loot-boxes; drop-rates; microtransactions; probability; consumer-transparency; gacha; pity-mechanics; pegi; behavioral-ec…
+2026-12-16T02:59:54Z,liangmlu/Geo_BeyondCaptioning,liangmlu,0,0,task_categories:image-text-to-text; task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:100K<n<1M; modality:image; modality:geospatial; region:us; geospatial; remote-s…
+2026-12-16T03:00:57Z,drkvcsstvn/smearshare_cumulative_distribution_lims_fast,drkvcsstvn,0,0,region:us
+2026-12-16T03:00:58Z,drkvcsstvn/smearshare_monthly_cumulative_lims_fast,drkvcsstvn,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-16T03:01:21Z,riaandebeer/zentropy,riaandebeer,0,0,region:us
+2026-12-16T03:03:09Z,veripazari/distilabel-intel-orca-dpo-pairs-tr,veripazari,0,0,task_categories:text-classification; task_categories:token-classification; task_categories:table-question-answering; task_categories:question-answering; task_categories:zero-shot-classification; task…
+2026-12-16T03:03:29Z,khoavucao2511/ambench-lemon-harvesting-160-diversified,khoavucao2511,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot
+2026-12-16T03:03:31Z,AutoRLBench/armnet_e27-c27b-rlt-c01-day-ep600-c03-night_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-16T03:04:51Z,Himajasri/wallpaper-upscale,Himajasri,0,0,region:us
+2026-12-16T03:10:29Z,taica-physical-ai-2026fw/toy-blocks-color-matching-01-all-bridge,taica-physical-ai-2026fw,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; modality:video; library:datasets; library:dask; library:mlcroissant; region:us
+2026-12-16T03:11:04Z,nonbaohiemthangloi/in-mu-bao-hiem-tai-hcm,nonbaohiemthangloi,0,0,region:us
+2026-12-16T03:11:05Z,Bugstarzmedia/bigstarzmedia,Bugstarzmedia,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; bigstarzmedia; brand-kit; prince-hall-institute
+2026-12-16T03:12:01Z,riaandebeer/libxml-rs,riaandebeer,0,0,region:us
+2026-12-16T03:12:39Z,ZiyunPOLYU/northern-forest-phenology-results,ZiyunPOLYU,0,0,size_categories:n<1K; format:imagefolder; modality:image; modality:geospatial; library:datasets; library:mlcroissant; region:us; geospatial; climate; phenology; geotiff
+2026-12-16T03:15:53Z,Bugstarzmedia/sky-mineral-atlas,Bugstarzmedia,0,0,license:cc-by-4.0; region:us; sky-atlas; arizona-minerals; ephemeris; institute
+2026-12-16T03:16:28Z,emsciage/openbind-zika-report,emsciage,0,0,size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-16T03:16:51Z,g1n0st/d13670bdf192a79279f375cb95f162be92e4f5a7,g1n0st,0,0,region:us
+2026-12-16T03:18:02Z,REALTRUTASETUDIOS/frutinovelas-videos,REALTRUTASETUDIOS,0,0,region:us
+2026-12-16T03:18:07Z,Anoxiom/some_of_le_math,Anoxiom,0,0,region:us
