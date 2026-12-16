@@ -1,0 +1,73 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-16T03:21:46Z,taylorseries/coldstart-features,taylorseries,0,0,region:us
+2026-12-16T03:22:30Z,fujianjiyan/Beijing_Capital_IntegratedAssessmentofCrustalHeterogeneity,fujianjiyan,0,0,size_categories:1M<n<10M; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-16T03:23:07Z,chronosia/time-humano-x-ia-whatsapp,chronosia,0,0,language:pt; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; whatsapp; sales; ai-agent; sdr; conversion; brazil
+2026-12-16T03:23:52Z,riaandebeer/vole-audio,riaandebeer,0,0,region:us
+2026-12-16T03:24:35Z,pratikgx/nemotron-3.5-decision-8b-m5-pro-mac-mini-bench,pratikgx,0,0,language:en; license:cc-by-4.0; region:us; benchmark; apple-silicon; mlx; decision-model; nvidia; nemotron-3.5
+2026-12-16T03:25:28Z,tmp8568/qwen4-heretic-transfer,tmp8568,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-16T03:25:38Z,caoyezheng/lerobot_train_data,caoyezheng,0,0,license:mit; region:us
+2026-12-16T03:25:52Z,jiayuebb/imgbed2-ed9,jiayuebb,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-16T03:26:32Z,prodigylegend71662/sinoplemix-v1-fixed,prodigylegend71662,0,0,region:us
+2026-12-16T03:27:01Z,komokomo7/eval_act_tactile_sciurus17_V-O-BY-HH_2026_1216_121837_8ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-16T03:27:02Z,ieee-cs-nu/chesspad_dataset,ieee-cs-nu,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-16T03:28:15Z,dsfds4566/Annoy-PyEdu-Rs,dsfds4566,0,0,region:us
+2026-12-16T03:28:16Z,dsfds4566/Annoy-PyEdu-Rs-Raw,dsfds4566,0,0,region:us
+2026-12-16T03:28:39Z,AutoRLBench/armnet_e27-c27b-rlt-c01-day-ep600-c01-night_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-16T03:28:43Z,rlix/metateambench-v8,rlix,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2505.11556; arxiv:2605.25200; arxiv:2404.1…
+2026-12-16T03:29:30Z,tabisora3d/japan-airliners-3d,tabisora3d,0,0,language:ja; language:en; license:other; size_categories:n<1K; format:imagefolder; modality:3d; modality:image; library:datasets; library:mlcroissant; region:us; 3d; gltf; glb; threejs; aviation; air…
+2026-12-16T03:29:44Z,apimodels/kling-4-5-prompts-553,apimodels,0,0,task_categories:text-to-video; task_categories:image-to-video; language:en; language:ja; language:zh; language:ko; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:tex…
+2026-12-16T03:30:22Z,MonsterMMORPG/SECourses-Local-AI-GPU-Benchmarks,MonsterMMORPG,0,0,task_categories:tabular-classification; task_categories:text-to-video; task_categories:text-to-image; task_categories:text-to-speech; task_categories:automatic-speech-recognition; language:en; size_c…
+2026-12-16T03:33:30Z,dsfsf445/Annoy-PyEdu-Rs-Raw,dsfsf445,0,0,region:us
+2026-12-16T03:33:30Z,dsfsf445/Annoy-PyEdu-Rs,dsfsf445,0,0,region:us
+2026-12-16T03:34:44Z,ahmed225005/XQTI-001-SHRVN2-Sample,ahmed225005,0,1,task_categories:tabular-classification; task_categories:reinforcement-learning; task_categories:question-answering; language:en; license:other; size_categories:n<1K; modality:tabular; modality:text;…
+2026-12-16T03:35:44Z,sads1xcz21esa/Annoy-PyEdu-Rs,sads1xcz21esa,0,0,region:us
+2026-12-16T03:36:01Z,sads1xcz21esa/Annoy-PyEdu-Rs-Raw,sads1xcz21esa,0,0,region:us
+2026-12-16T03:36:48Z,komokomo7/eval_act_tactile_sciurus17_V-O-BY-HH_2026_1216_122747_8ep,komokomo7,0,0,region:us
+2026-12-16T03:37:33Z,thong-47/test,thong-47,0,0,size_categories:10K<n<100K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-16T03:37:56Z,g1n0st/196114c33a562a5d7083c8c730f4eb04ab09ba16,g1n0st,0,0,region:us
+2026-12-16T03:39:44Z,RMARKD/tmp-img-edit,RMARKD,0,0,region:us
+2026-12-16T03:40:14Z,DSACT1HJ46A/deepscaler_verl_temp,DSACT1HJ46A,0,0,region:us
+2026-12-16T03:40:24Z,asfdasdaaa/Annoy-PyEdu-Rs-Raw,asfdasdaaa,0,0,region:us
+2026-12-16T03:40:24Z,asfdasdaaa/Annoy-PyEdu-Rs,asfdasdaaa,0,0,region:us
+2026-12-16T03:45:07Z,loofare/kaikouba-english-speaking-1080,loofare,0,0,task_categories:translation; language:zh; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-16T03:45:53Z,chiseng-cheang/knowledge-recall-vs-truthfulness,chiseng-cheang,0,0,license:cc0-1.0; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-16T03:47:00Z,komokomo7/eval_act_tactile_sciurus17_V-O-BY-HH-replay_2026_1216_123751_7ep,komokomo7,0,0,modality:video; region:us
+2026-12-16T03:48:54Z,jaeikkim/jake-server-migration-artifacts-20261216,jaeikkim,0,0,region:us
+2026-12-16T03:49:22Z,AutoRLBench/armnet_e27-c27b-rlt-c01-day-ep600-c03-night_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-16T03:51:05Z,buhflipexplode/extra-bin,buhflipexplode,0,0,region:us
+2026-12-16T03:53:52Z,Manelvenha/temp-audio-transcricao,Manelvenha,0,0,region:us
+2026-12-16T03:55:25Z,OVT-NPU/EgoHands_small,OVT-NPU,0,0,task_categories:object-detection; language:en; license:other; region:us; tinyML; hand-detection; egohands; object-detection
+2026-12-16T03:57:06Z,winston-junjie-feng/rollout_orange-stressball_haoyuan2025_smolvla_fixed_brighter_20261216_115506,winston-junjie-feng,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-16T03:59:29Z,asd12dsa21dsa21dsa/Annoy-PyEdu-Rs,asd12dsa21dsa21dsa,0,0,region:us
+2026-12-16T03:59:34Z,asd12dsa21dsa21dsa/Annoy-PyEdu-Rs-Raw,asd12dsa21dsa21dsa,0,0,region:us
+2026-12-16T04:02:38Z,stevenchen0405/cup-stacking-c6-iter1,stevenchen0405,0,0,modality:image; region:us
+2026-12-16T04:02:47Z,mojoz/pcguy_r,mojoz,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-16T04:03:37Z,CatAstroThink/SPICE-RACS-DR2,CatAstroThink,0,0,license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-16T04:04:03Z,Nortaq1/roswell-17618564-source-files,Nortaq1,0,0,region:us
+2026-12-16T04:04:09Z,safafaf4546/Annoy-PyEdu-Rs,safafaf4546,0,0,region:us
+2026-12-16T04:04:10Z,safafaf4546/Annoy-PyEdu-Rs-Raw,safafaf4546,0,0,region:us
+2026-12-16T04:04:42Z,komokomo7/eval_act_tactile_sciurus17_V-O-BY-HH-replay_2026_1216_125233_6ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-16T04:04:49Z,cheahour/KhmerEduDoc-Parsed,cheahour,0,0,region:us
+2026-12-16T04:06:46Z,ale-openrsi-neuroscience/ale-tasks-neuroscience-runs,ale-openrsi-neuroscience,0,0,region:us
+2026-12-16T04:08:02Z,SAD12E21/Annoy-PyEdu-Rs,SAD12E21,0,0,region:us
+2026-12-16T04:08:14Z,SAD12E21/Annoy-PyEdu-Rs-Raw,SAD12E21,0,0,region:us
+2026-12-16T04:12:00Z,enterprise-rd/openrsi-tasks-enterprise-rd,enterprise-rd,0,0,region:us
+2026-12-16T04:12:01Z,enterprise-rd/openrsi-tasks-enterprise-rd-runs,enterprise-rd,0,0,region:us
+2026-12-16T04:12:34Z,Joseph525/madebykr-open-data,Joseph525,0,0,language:en; language:ko; license:cc-by-4.0; region:us; korean-cinema; film-credits; taxonomy; movies
+2026-12-16T04:12:35Z,Joseph525/hiretrace-insights,Joseph525,0,0,language:ko; language:en; license:cc-by-4.0; region:us; korea; jobs; hiring; labor-market
+2026-12-16T04:12:38Z,DAHGJSAD/Annoy-PyEdu-Rs,DAHGJSAD,0,0,region:us
+2026-12-16T04:12:39Z,DAHGJSAD/Annoy-PyEdu-Rs-Raw,DAHGJSAD,0,0,region:us
+2026-12-16T04:13:52Z,apanvalkar2026/downline-cli,apanvalkar2026,0,0,region:us
+2026-12-16T04:14:46Z,justin0711/taiwan-mandarin-tts-24k,justin0711,0,0,task_categories:text-to-speech; task_categories:automatic-speech-recognition; multilinguality:monolingual; language:zh; license:cc-by-sa-4.0; size_categories:10K<n<100K; modality:audio; region:us; ta…
+2026-12-16T04:15:07Z,Somanyaura/fps-assets,Somanyaura,0,0,region:us
+2026-12-16T04:15:13Z,TommyShen/dex24-data,TommyShen,0,0,license:other; region:us; reinforcement-learning; robotics; dexterous-manipulation
+2026-12-16T04:16:00Z,rlix/metateambench-v9,rlix,0,0,language:en; size_categories:n<1K; format:csv; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2610.34107; arxiv:2601.…
+2026-12-16T04:16:18Z,Diegocask/tmp-img-ref,Diegocask,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-16T04:16:52Z,sfafas2234/Annoy-PyEdu-Rs,sfafas2234,0,0,region:us
+2026-12-16T04:16:53Z,sfafas2234/Annoy-PyEdu-Rs-Raw,sfafas2234,0,0,region:us
+2026-12-16T04:16:54Z,DSACXZ12EDSA/Annoy-PyEdu-Rs,DSACXZ12EDSA,0,0,region:us
+2026-12-16T04:16:54Z,DSACXZ12EDSA/Annoy-PyEdu-Rs-Raw,DSACXZ12EDSA,0,0,region:us
+2026-12-16T04:18:23Z,ak47321/final_dataset_rs_20261216_105939,ak47321,0,0,region:us
+2026-12-16T04:18:49Z,sad1csa21dsa/Annoy-PyEdu-Rs,sad1csa21dsa,0,0,region:us
+2026-12-16T04:18:50Z,sad1csa21dsa/Annoy-PyEdu-Rs-Raw,sad1csa21dsa,0,0,region:us
+2026-12-16T04:19:08Z,ASD12CXZ/Annoy-PyEdu-Rs,ASD12CXZ,0,0,region:us
