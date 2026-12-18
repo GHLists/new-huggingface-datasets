@@ -1,0 +1,51 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-18T20:22:40Z,g1n0st/d861b358cad288011c02c9e8955515453cfb4bad,g1n0st,0,0,region:us
+2026-12-18T20:23:15Z,Dino179/tugas2-abd-2026-dataset,Dino179,0,0,size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-18T20:26:52Z,Lilastudio/lila-mobile-release-config,Lilastudio,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-18T20:27:50Z,asreesaila/omx-home-agent-eval,asreesaila,0,0,task_categories:text-generation; task_categories:question-answering; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissa…
+2026-12-18T20:28:19Z,Stasidze/lang-obs-v88,Stasidze,0,0,task_categories:text-generation; language:ru; license:mit; size_categories:1K<n<10K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; until-we-meet-my-ai; philosophical-d…
+2026-12-18T20:28:19Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-18T20:28:19Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-18T20:29:40Z,shamotskyi/fineweb-10b-p00,shamotskyi,0,0,size_categories:10M<n<100M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-18T20:30:34Z,Benthemen1999/glm-5.3-flash-function-calling-multiturn,Benthemen1999,0,0,region:us
+2026-12-18T20:32:05Z,sordi-ai/industrial-point-cloud-part-10-dataset,sordi-ai,0,1,license:mit; region:us; synthetic; industrial
+2026-12-18T20:33:54Z,Javaidahmed/goat-well-frame,Javaidahmed,0,0,region:us
+2026-12-18T20:37:03Z,fireapproved/us-wildfire-law,fireapproved,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; librar…
+2026-12-18T20:37:22Z,Radiotomy/p78553probe,Radiotomy,0,0,region:us
+2026-12-18T20:37:23Z,craigxiangfu/regulatory-compensation,craigxiangfu,0,0,task_categories:tabular-regression; license:mit; region:us; genomics; functional-genomics; mpra; regulatory-elements; epistasis; malinois; cnn
+2026-12-18T20:37:51Z,Mohamed-eng939/clear-post-images,Mohamed-eng939,0,0,region:us
+2026-12-18T20:38:08Z,borueihuang/pusht_carve_1216,borueihuang,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-18T20:39:13Z,haveanidia/natural-writing,haveanidia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-18T20:39:35Z,Dario-Shit100/dataset-72a7bac726365f5e08825414bd1e64b0,Dario-Shit100,0,0,region:us
+2026-12-18T20:41:19Z,cabhinaba/compute-trace-analysis-traces,cabhinaba,0,0,license:cc-by-4.0; region:us; profiling; gpu; nsight-compute; pytorch; jax
+2026-12-18T20:43:15Z,darkpsx/Avengers-Doomsday-2026-VOSTJ,darkpsx,0,0,region:us
+2026-12-18T20:43:34Z,rudynaAI/mizan-reports,rudynaAI,0,0,region:us
+2026-12-18T20:44:36Z,Janady07/declaration-and-persistent-state-change,Janady07,0,0,language:en; license:cc-by-nc-nd-4.0; size_categories:n<1K; format:csv; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxi…
+2026-12-18T20:45:04Z,SiebeCluyts/ninjago,SiebeCluyts,0,0,region:us
+2026-12-18T20:47:59Z,g1n0st/373fd3b95ba36ab2a2e4881fd23af780be651360,g1n0st,0,0,region:us
+2026-12-18T20:48:15Z,sordi-ai/industrial-point-cloud-part-11-dataset,sordi-ai,0,1,license:mit; region:us; synthetic; industrial
+2026-12-18T20:50:35Z,sdkjhk/Annoy-PyEdu-Rs,sdkjhk,0,0,region:us
+2026-12-18T20:50:36Z,sdkjhk/Annoy-PyEdu-Rs-Raw,sdkjhk,0,0,region:us
+2026-12-18T20:52:23Z,Dario-Shit100/dataset-e1151bbca1c07bd43de1d31ec417e4ff,Dario-Shit100,0,0,region:us
+2026-12-18T20:54:22Z,PatoFlamejanteTV/BR-AI-Dataset-NonCode,PatoFlamejanteTV,0,0,region:us
+2026-12-18T20:54:33Z,Sacrifi/RobRun,Sacrifi,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-18T20:54:33Z,Melodramas/OPENTEAM,Melodramas,0,0,license:mit; region:us; agents; multi-agent; trajectories
+2026-12-18T20:55:50Z,fomofamily/already-signed-up-for-fomo-code10,fomofamily,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:pol…
+2026-12-18T20:58:26Z,Dario-Shit100/dataset-b4d93e5394118b9cd0a522dc275c66ef,Dario-Shit100,0,0,region:us
+2026-12-18T20:58:42Z,ccburgess/west-texas-roofing-reference,ccburgess,0,0,task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-12-18T21:00:00Z,japandesk/japan-24-solar-terms-kigo-2027,japandesk,0,0,language:en; language:ja; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; japan…
+2026-12-18T21:02:50Z,superciccio30000000/blendkit-cc0,superciccio30000000,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-18T21:03:58Z,ASNJGGDFSA/Annoy-PyEdu-Rs,ASNJGGDFSA,0,0,region:us
+2026-12-18T21:03:59Z,ASNJGGDFSA/Annoy-PyEdu-Rs-Raw,ASNJGGDFSA,0,0,region:us
+2026-12-18T21:04:01Z,Viviannnyang/VidSTG-caption-action-temporal-val,Viviannnyang,0,0,language:en; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; video-captioning; video-object-segmentation; ground…
+2026-12-18T21:05:05Z,Dario-Shit100/dataset-d17fb124ceb79983fb44add0ba21fefd,Dario-Shit100,0,0,region:us
+2026-12-18T21:06:57Z,sordi-ai/industrial-point-cloud-part-12-dataset,sordi-ai,0,1,license:mit; region:us; synthetic; industrial
+2026-12-18T21:09:22Z,zhenyu-lei/gpufp-dataset,zhenyu-lei,0,0,region:us
+2026-12-18T21:11:38Z,Dario-Shit100/dataset-2ac7cfa4b6556fd789ff1f20b9f57cd8,Dario-Shit100,0,0,region:us
+2026-12-18T21:13:50Z,sordi-ai/industrial-rooms-lr-dataset,sordi-ai,0,1,license:mit; modality:image; region:us; synthetic; industrial
+2026-12-18T21:16:30Z,shihab1zx/123,shihab1zx,0,0,region:us
+2026-12-18T21:16:39Z,c4tdr0ut/grok-oss-sft,c4tdr0ut,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-18T21:17:40Z,Samreth/ssv2-features-pooled,Samreth,0,0,region:us
+2026-12-18T21:19:13Z,Khalidsattam/abu-khalil-video-out,Khalidsattam,0,0,region:us
+2026-12-18T21:19:26Z,Dario-Shit100/dataset-5a309f8cb499b8a8c0ba2f240d956d86,Dario-Shit100,0,0,region:us
+2026-12-18T21:19:43Z,UUUooUUU/tiva-kg-exp,UUUooUUU,0,0,region:us
