@@ -1,0 +1,88 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-18T02:21:33Z,mathias179/streamplay,mathias179,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-18T02:22:11Z,khoavucao2511/ambench-toss-ball-160-diversified,khoavucao2511,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot
+2026-12-18T02:22:27Z,g1n0st/ed891e115044858a61255d0c3b244fdce8095bd8,g1n0st,0,0,region:us
+2026-12-18T02:24:27Z,alvin-yamad/dissertation-document-ocr,alvin-yamad,0,0,license:cc-by-4.0; region:us; dataset; document-ocr; audio-video
+2026-12-18T02:24:27Z,khalisfoundation/gab-sangat-inbox,khalisfoundation,0,0,region:us
+2026-12-18T02:25:32Z,AutoRLBench/armnet_d27-rlt-c01-night-e50-ep600_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-18T02:25:55Z,Dario-Shit0/dataset-243602ccb1e7a51bc36ec70d150f813b,Dario-Shit0,0,0,region:us
+2026-12-18T02:26:03Z,lyl472324464/rinse__jia-long__insert-2026-12-17__2026-12-17_insert-01__lerobot__with-rinse,lyl472324464,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; modality:timeseries; modality:video; library:datasets; library:pandas; libra…
+2026-12-18T02:26:20Z,lyl472324464/rinse__jia-long__insert-2026-12-17__2026-12-17_insert-02__lerobot__with-rinse,lyl472324464,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; modality:timeseries; modality:video; library:datasets; library:pandas; libra…
+2026-12-18T02:26:57Z,Dario-Shit0/dataset-dbdeac142d546f798d63a368ad730495,Dario-Shit0,0,0,region:us
+2026-12-18T02:28:00Z,g1n0st/b836bedb615aa735fec0d614c2ee802c75e47dcc,g1n0st,0,0,region:us
+2026-12-18T02:28:04Z,Dario-Shit0/dataset-76088f475ca4840098a6d61942ffd1c8,Dario-Shit0,0,0,region:us
+2026-12-18T02:29:41Z,Dario-Shit0/dataset-b619ef961568266731e4e4798e373778,Dario-Shit0,0,0,region:us
+2026-12-18T02:31:13Z,ue2627-ir-gir/medir-rag-m3-eval,ue2627-ir-gir,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; rag; information-retrieval; bioasq
+2026-12-18T02:31:22Z,Tiny-Lab/bloop-macro-mix,Tiny-Lab,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region…
+2026-12-18T02:32:15Z,Dario-Shit0/dataset-2487349dc0399476f3de592f42a5c463,Dario-Shit0,0,0,region:us
+2026-12-18T02:32:38Z,eustlb/transformers-reproducers,eustlb,0,0,license:apache-2.0; region:us
+2026-12-18T02:32:48Z,AutoRLBench/armnet_d27-rlt-c01-night-e50-ep600_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-18T02:32:58Z,huaaawww/InspecSafe-V1,huaaawww,0,0,source_datasets:original; language:en; license:cc-by-4.0; region:us; multiple-modality; industrial-scene; custom-dataset
+2026-12-18T02:33:06Z,Dario-Shit0/dataset-28f8c4d2131d48010523d8cd5ed667e7,Dario-Shit0,0,0,region:us
+2026-12-18T02:33:37Z,Dario-Shit0/dataset-7fefdd6c8adb16b2a468feee495c50d2,Dario-Shit0,0,0,region:us
+2026-12-18T02:35:02Z,Dario-Shit0/dataset-268694be3ce6aeea55129b1810a08c91,Dario-Shit0,0,0,region:us
+2026-12-18T02:35:13Z,whaleygao8/isafety-bench,whaleygao8,0,0,task_categories:video-classification; language:en; license:cc-by-nc-sa-4.0; size_categories:1K<n<10K; modality:video; library:datasets; library:mlcroissant; arxiv:2508.00399; region:us
+2026-12-18T02:35:21Z,Karmane/solana-entry-candidate-funnel-2026,Karmane,0,0,task_categories:tabular-classification; task_categories:tabular-regression; task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modalit…
+2026-12-18T02:37:00Z,xukuanhit/AirLeg_GO2,xukuanhit,0,0,region:us
+2026-12-18T02:37:38Z,viflix9044/Vartaclips,viflix9044,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-18T02:37:48Z,Tiny-Lab/bloop-eval-suite,Tiny-Lab,0,0,task_categories:question-answering; language:en; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; arxi…
+2026-12-18T02:37:58Z,g1n0st/940259fcc66cad4b5773174f09834ef500d39dc0,g1n0st,0,0,region:us
+2026-12-18T02:38:28Z,AutoRLBench/armnet_d27-dsrl-c03-night-e40-ep200_all_28,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; l…
+2026-12-18T02:40:40Z,Dario-Shit0/dataset-a36579a71e6c65b90db924473bebdb4b,Dario-Shit0,0,0,region:us
+2026-12-18T02:41:20Z,Dario-Shit0/dataset-c72e8b501be457c984356b914991a9ed,Dario-Shit0,0,0,region:us
+2026-12-18T02:42:02Z,Davizig10jojo/SFT-Mix-PT-BR-v5,Davizig10jojo,0,0,language:pt; language:en; license:other; size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sft; portuguese; q…
+2026-12-18T02:42:07Z,CapyPig/DRIBench,CapyPig,0,0,region:us
+2026-12-18T02:43:49Z,Dario-Shit0/dataset-65deb49fd0a4d324ad50b55321251860,Dario-Shit0,0,0,region:us
+2026-12-18T02:43:52Z,g1n0st/19e8b358d34cfed572f1a6bd9d35ba2956a6c945,g1n0st,0,0,region:us
+2026-12-18T02:44:30Z,Dario-Shit0/dataset-e5df1963eab444e590f59d666f1c99de,Dario-Shit0,0,0,region:us
+2026-12-18T02:44:42Z,david123TJP/Annoy-PyEdu-Rs,david123TJP,0,0,region:us
+2026-12-18T02:44:45Z,david123TJP/Annoy-PyEdu-Rs-Raw,david123TJP,0,0,region:us
+2026-12-18T02:45:05Z,Dario-Shit0/dataset-55816f59919de46ee569edb4298f81d1,Dario-Shit0,0,0,region:us
+2026-12-18T02:46:11Z,Dario-Shit0/dataset-2ffc021d472f167e6bae41521d081bce,Dario-Shit0,0,0,region:us
+2026-12-18T02:46:19Z,hippo23/amyloid_simulation,hippo23,0,0,size_categories:n<1K; library:datasets; library:mlcroissant; region:us
+2026-12-18T02:47:18Z,Dario-Shit0/dataset-aff2e1590d865361e6b2f4c7e22f66d4,Dario-Shit0,0,0,region:us
+2026-12-18T02:47:28Z,seamus19777/15,seamus19777,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-18T02:47:29Z,g1n0st/25a578d6c4ab6b8ffecb5e7f9676c5787f97ef69,g1n0st,0,0,region:us
+2026-12-18T02:48:22Z,Dario-Shit0/dataset-0e62098eea58a5312ab9f4218b2724a0,Dario-Shit0,0,0,region:us
+2026-12-18T02:48:49Z,Dario-Shit0/dataset-d22c19f6183ecbe4733b20376f2fa71b,Dario-Shit0,0,0,region:us
+2026-12-18T02:50:10Z,Dario-Shit0/dataset-2ff3522a6ad8bec9b9e78723c9d7eba1,Dario-Shit0,0,0,region:us
+2026-12-18T02:50:12Z,marcorizzoml/document-ocr-image-text-v2,marcorizzoml,0,0,license:apache-2.0; region:us; dataset; document-ocr; image-text
+2026-12-18T02:52:31Z,Dario-Shit0/dataset-5a06a229336bdfdf12b7b846d6dcc654,Dario-Shit0,0,0,region:us
+2026-12-18T02:53:04Z,Dario-Shit0/dataset-cec17728bc219d94ab00825412947c30,Dario-Shit0,0,0,region:us
+2026-12-18T02:54:51Z,Dario-Shit0/dataset-42573dedcf97110a23dfa38fbc5bd0fd,Dario-Shit0,0,0,region:us
+2026-12-18T02:57:06Z,GuilhermeLVL/espelho-modelo,GuilhermeLVL,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-18T02:58:13Z,LiangL01/BridgeFlow-Pep,LiangL01,0,0,region:us
+2026-12-18T02:59:19Z,japandesk/japan-72-microseasons-2027,japandesk,0,0,language:en; language:ja; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-18T03:00:44Z,ryan16-dev/playkidstv,ryan16-dev,0,0,region:us
+2026-12-18T03:01:23Z,drkvcsstvn/smearshare_cumulative_distribution_lims_fast,drkvcsstvn,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-18T03:01:48Z,Orgpedia/ec-form20,Orgpedia,0,0,region:us
+2026-12-18T03:01:54Z,drkvcsstvn/smearshare_monthly_cumulative_lims_fast,drkvcsstvn,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-18T03:02:36Z,Dario-Shit0/dataset-1fd47ed94a9e0ae97c072217343fc7b4,Dario-Shit0,0,0,region:us
+2026-12-18T03:03:04Z,veripazari/BILGEM-AI-GSM8K-TR,veripazari,0,0,task_categories:text-generation; language_creators:machine-generated; multilinguality:translation; source_datasets:extended; language:tr; language:en; license:mit; size_categories:1K<n<10K; format:js…
+2026-12-18T03:03:42Z,HongxinLi/AutoGUI-Test-Samples,HongxinLi,0,0,region:us
+2026-12-18T03:04:13Z,Dario-Shit0/dataset-4c5ee1f852bf9b2314f25426345c732a,Dario-Shit0,0,0,region:us
+2026-12-18T03:04:55Z,Dario-Shit0/dataset-e5ce93e3d6100d67bdb27c2796e36b7e,Dario-Shit0,0,0,region:us
+2026-12-18T03:05:49Z,wckwan/Alfworld-Olmo3-7B-SEED-s1000-mb1024-ch028-eval-t1r8192aw140,wckwan,0,0,region:us
+2026-12-18T03:08:31Z,Dario-Shit0/dataset-c5d1aa71c966be959a6a0524895b2f63,Dario-Shit0,0,0,region:us
+2026-12-18T03:10:42Z,offSyroX/Anime,offSyroX,0,0,region:us
+2026-12-18T03:11:19Z,213TomatoSauce/hil_data,213TomatoSauce,0,0,region:us
+2026-12-18T03:11:26Z,OpenConjecture123/open-conjecture-board-mirror,OpenConjecture123,0,0,language:en; size_categories:n<1K; region:us; mathematics; scientific-research; peer-review; ai-agents
+2026-12-18T03:11:30Z,g1n0st/38a0b8bea6b4541fd937e3f2d0779a5a74b23eae,g1n0st,0,0,region:us
+2026-12-18T03:12:03Z,open-data-benchmarks/global-ai-opensource-mcp-ecosystem-10k,open-data-benchmarks,0,0,task_categories:tabular-regression; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; empirical-economics; stata; parquet; benchmark; open-da…
+2026-12-18T03:13:17Z,auyjos/kinau-assets,auyjos,0,0,region:us
+2026-12-18T03:13:46Z,viratchowdary/Amazon-Reviews-2023,viratchowdary,0,0,language:en; size_categories:10B<n<100B; arxiv:2403.03952; region:us; recommendation; reviews
+2026-12-18T03:13:46Z,Dario-Shit0/dataset-fe0bcdcc122907e9a81e2f0043985e50,Dario-Shit0,0,0,region:us
+2026-12-18T03:14:05Z,khoavucao2511/ambench-wipe-window-160-diversified,khoavucao2511,0,0,region:us
+2026-12-18T03:14:11Z,elliotthwang/bigscience-data-roots_zh-tw_wikipedia_3k,elliotthwang,0,0,region:us
+2026-12-18T03:14:33Z,AutoRLBench/armnet_d27-dsrl-c03-night-e40-ep600_all_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-18T03:14:54Z,Tidepoolcalvin/robotics-samples92,Tidepoolcalvin,0,0,license:mit; region:us; dataset; robotics; video-text
+2026-12-18T03:15:01Z,alfasamd/qliovo-tmp-audio,alfasamd,0,0,region:us
+2026-12-18T03:15:02Z,thethinkmachine/IWP-Anomaly,thethinkmachine,0,0,region:us
+2026-12-18T03:15:22Z,open-data-benchmarks/ecommerce-hospitality-reviews-poi-spatial-15k,open-data-benchmarks,0,0,task_categories:tabular-regression; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; empirical-economics; stata; parquet; benchmark; open-da…
+2026-12-18T03:15:43Z,amkyawdev/amkyaw-dev-dataset,amkyawdev,0,0,task_categories:text-to-speech; language:my; license:other; size_categories:1K<n<10K; modality:audio; region:us; burmese; myanmar; tts; audio
+2026-12-18T03:15:56Z,Chocoholic96/fizgig_oftv2_hf,Chocoholic96,0,0,license:other; region:us
+2026-12-18T03:16:31Z,Dario-Shit0/dataset-026f72b3e8a3322e619397199a12f2e5,Dario-Shit0,0,0,region:us
+2026-12-18T03:17:06Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-18T03:17:07Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-18T03:17:21Z,sairlab/AirLeg_GO2,sairlab,0,0,region:us
+2026-12-18T03:19:25Z,Dario-Shit0/dataset-f693cb3a2a44448c485ada614f3fbabb,Dario-Shit0,0,0,region:us
