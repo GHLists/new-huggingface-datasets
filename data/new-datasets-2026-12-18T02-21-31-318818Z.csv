@@ -1,0 +1,45 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-18T01:23:53Z,travisdwhite/satellite-dataset,travisdwhite,0,0,license:mit; region:us; dataset; satellite; image-depth
+2026-12-18T01:24:55Z,IWSLT/iwslt2027-metrics-audio-output-train-dev,IWSLT,0,0,license:other; size_categories:n<1K; format:parquet; modality:audio; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-18T01:26:37Z,SADCXZ21EDSA/Annoy-PyEdu-Rs,SADCXZ21EDSA,0,0,region:us
+2026-12-18T01:26:37Z,SADCXZ21EDSA/Annoy-PyEdu-Rs-Raw,SADCXZ21EDSA,0,0,region:us
+2026-12-18T01:26:45Z,safafe2234/Annoy-PyEdu-Rs,safafe2234,0,0,region:us
+2026-12-18T01:27:15Z,safafe2234/Annoy-PyEdu-Rs-Raw,safafe2234,0,0,region:us
+2026-12-18T01:27:30Z,esimpingce/esim-smartphone-compatibility,esimpingce,0,0,language:zh; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; esim; smartphone; comp…
+2026-12-18T01:28:24Z,AgentBehaviorBench/trajectory,AgentBehaviorBench,0,0,license:mit; region:us
+2026-12-18T01:29:38Z,xxmf81/pz-runtime,xxmf81,0,0,license:other; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-18T01:31:45Z,AutoRLBench/armnet_d27-dsrl-c03-night-e40-ep100_all_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-18T01:34:31Z,zengarden/tinyexp-assets,zengarden,0,0,task_categories:audio-classification; language:en; license:cc-by-4.0; arxiv:1804.03209; region:us; keyword-spotting; tinyexp
+2026-12-18T01:35:45Z,zhongqy/SafeGuide,zhongqy,0,0,task_categories:text-generation; language:zh; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars;…
+2026-12-18T01:38:10Z,afrhugn1/easywinpe,afrhugn1,0,0,region:us
+2026-12-18T01:39:08Z,hedada993/Claude-Fable-5-5500x,hedada993,0,0,task_categories:text-generation; annotations_creators:machine-generated; language:ru; language:en; license:unknown; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pan…
+2026-12-18T01:40:12Z,VibeCuisine/bottle-knock-over,VibeCuisine,0,0,task_categories:robotics; region:us; lerobot; vibe-data-studio; vibepi
+2026-12-18T01:42:31Z,FlowdaAI/scrape-antibot-dataset-v1,FlowdaAI,0,0,language:en; license:mit; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; scrape; web-scraping; anti-bot; captcha; b…
+2026-12-18T01:43:07Z,FlowdaAI/scrape-platform-dataset-v1,FlowdaAI,0,0,language:en; license:mit; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; scrape; web-scraping; e-commerce; benchmark
+2026-12-18T01:44:02Z,Otterallen/image-text-corpus,Otterallen,0,0,license:mit; region:us; dataset; sports; image-text
+2026-12-18T01:45:28Z,elenagsierra/VegBench,elenagsierra,0,0,license:cc-by-4.0; region:us
+2026-12-18T01:47:55Z,Swatanabe1997/image-text-samples,Swatanabe1997,0,0,license:apache-2.0; region:us; dataset; traffic; image-text
+2026-12-18T01:49:05Z,Gaviou/tmp-invitacion-1202,Gaviou,0,0,region:us
+2026-12-18T01:49:07Z,khoavucao2511/ambench-press-button-160-diversified,khoavucao2511,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot
+2026-12-18T01:49:53Z,prodigylegend71662/sinoplemix-corpus-v1,prodigylegend71662,0,0,region:us
+2026-12-18T01:51:51Z,khoavucao2511/ambench-pull-lever-160-diversified,khoavucao2511,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot
+2026-12-18T01:51:58Z,yanxiaodong/Annoy-PyEdu-Rs-Raw,yanxiaodong,0,0,region:us
+2026-12-18T01:51:58Z,yanxiaodong/Annoy-PyEdu-Rs,yanxiaodong,0,0,region:us
+2026-12-18T01:53:52Z,BusinessObligations/california-business-obligations,BusinessObligations,0,0,license:mit; region:us
+2026-12-18T01:54:27Z,minato534/multimodal3-samples-2024,minato534,0,0,license:apache-2.0; region:us; dataset; traffic; multimodal3
+2026-12-18T01:56:21Z,AutoRLBench/armnet_d27-dsrl-c03-night-e40-ep200_all_0,AutoRLBench,0,0,region:us
+2026-12-18T01:56:51Z,JianYuanJianXing/yunpan_tags,JianYuanJianXing,0,0,license:apache-2.0; region:us
+2026-12-18T01:58:47Z,flintglass/PrismCFN-Hard-Corpus,flintglass,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlc…
+2026-12-18T02:00:27Z,zaceditspvp/zacfx-quality-releases,zaceditspvp,0,0,region:us
+2026-12-18T02:04:02Z,openrobobench/so101-cube3cm-into-box,openrobobench,0,0,task_categories:robotics; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libra…
+2026-12-18T02:04:39Z,mfd2141/invariant-ranking-z3,mfd2141,0,0,license:mit; region:us; program-verification; loop-invariants; z3; ranking
+2026-12-18T02:05:57Z,g1n0st/95f29cdbb3f1cc7ff4eaf0807429bc98fc57d94a,g1n0st,0,0,region:us
+2026-12-18T02:07:54Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-18T02:07:55Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-18T02:11:20Z,toolathlon-eval-07/Annoy-PyEdu-Rs,toolathlon-eval-07,0,0,region:us
+2026-12-18T02:11:50Z,toolathlon-eval-07/Annoy-PyEdu-Rs-Raw,toolathlon-eval-07,0,0,region:us
+2026-12-18T02:12:13Z,hbycswt/PointGauss,hbycswt,0,0,region:us
+2026-12-18T02:16:28Z,g1n0st/15892d170df062a0f10731c779ae9e547972f7c3,g1n0st,0,0,region:us
+2026-12-18T02:18:43Z,hf-intelligence-index/marketplace-messages,hf-intelligence-index,0,0,task_categories:text-classification; language:en; size_categories:10K<n<100K; region:us
+2026-12-18T02:19:17Z,timztech31/ce-toolkit-us-previews,timztech31,0,0,region:us
+2026-12-18T02:20:42Z,lyl472324464/rinse__jia-long__insert-2026-12-17__2026-12-17_insert-03__lerobot__with-rinse,lyl472324464,0,0,region:us
