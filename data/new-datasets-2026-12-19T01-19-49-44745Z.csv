@@ -1,0 +1,50 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-19T00:19:48Z,darkpsx/Iamodelgpt,darkpsx,0,0,region:us
+2026-12-19T00:20:05Z,ghostcitadel/the-missing-evidence,ghostcitadel,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ml-intern; synthetic-…
+2026-12-19T00:21:40Z,g1n0st/de0fc27473872af1752a06528055303a7bcb90d2,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-19T00:21:57Z,g1n0st/bd1a2d0f4100184b3407ab23f680003e75921ec9,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-19T00:22:24Z,anondata1/mapcraftbench,anondata1,0,0,modality:geospatial; region:us; geospatial; benchmark; agents
+2026-12-19T00:23:15Z,Gggghy888uhgg/Hawiwu,Gggghy888uhgg,0,0,region:us
+2026-12-19T00:24:28Z,HumanCOIN/l1_industrial_warehouse_organize_task_1600x1300_30fps_2views,HumanCOIN,0,0,language:en; language:zh; license:cc-by-nc-4.0; region:us; HumanCOIN; L1; egocentric; multi-sensor; organize_task
+2026-12-19T00:25:11Z,fomofamily/new-latest-fomo-referral-code-code10,fomofamily,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:pol…
+2026-12-19T00:25:57Z,g1n0st/8ce12578a1ea8b14fb32b12614c45af1e1d6dc13,g1n0st,0,0,region:us
+2026-12-19T00:27:56Z,HumanCOIN/l1_restaurant_move_task_1600x1300_30fps_2views,HumanCOIN,0,0,language:en; language:zh; license:cc-by-nc-4.0; region:us; HumanCOIN; L1; egocentric; multi-sensor; move_task
+2026-12-19T00:28:31Z,nanidafvck/2026-12-17_21-19-53_box350g_force30_tablerand_ft,nanidafvck,0,0,region:us
+2026-12-19T00:28:32Z,g1n0st/0b86cbd9e0199119422a33cabcdde473c2fd976c,g1n0st,0,0,region:us
+2026-12-19T00:29:49Z,OSAILABS/model1-pretrain-science,OSAILABS,0,0,task_categories:text-generation; language:en; language:multilingual; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; lib…
+2026-12-19T00:29:56Z,g1n0st/97d231810a141ff9a2f40350de457d4ca95eb6aa,g1n0st,0,0,region:us
+2026-12-19T00:30:23Z,g1n0st/908789843cc95aa6ab7d41de02a485e0d43bd2f9,g1n0st,0,0,region:us
+2026-12-19T00:31:18Z,nanidafvck/pose_estimator_dec18,nanidafvck,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-19T00:32:29Z,rigstudio/packs,rigstudio,0,0,license:other; region:us
+2026-12-19T00:32:30Z,gixno/faa-ap-study-qa-v2,gixno,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; libra…
+2026-12-19T00:32:57Z,nanidafvck/box350g_tablerand_student_delay0-150,nanidafvck,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-19T00:34:17Z,HumanCOIN/l1_workroom_peel_task_1600x1300_30fps_2views,HumanCOIN,0,0,language:en; language:zh; license:cc-by-nc-4.0; region:us; HumanCOIN; L1; egocentric; multi-sensor; peel_task
+2026-12-19T00:34:52Z,g1n0st/553b16814a7f9243edfe75706f066d02555b0bb4,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-19T00:35:31Z,s3cubic/lean,s3cubic,0,1,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T00:36:00Z,salamander75/67.11MP_Minimax_H3_Image_8x8_sheet,salamander75,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-19T00:40:56Z,Gggghy888uhgg/Jhohbi,Gggghy888uhgg,0,0,region:us
+2026-12-19T00:42:27Z,flintglass/PrismOPA-Hard-Corpus,flintglass,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-19T00:44:00Z,g1n0st/69e133d3f120b8752b0cf0e793cace6e826b4f03,g1n0st,0,0,region:us
+2026-12-19T00:46:21Z,Airbility-AssetLab/winter-sar-eo-lwir-preview,Airbility-AssetLab,0,0,task_categories:image-segmentation; task_categories:object-detection; language:en; language:ko; license:other; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; l…
+2026-12-19T00:46:25Z,edithatogo/digitalequity-mobile-audit,edithatogo,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; australia; digital-equity; mobile-coverage
+2026-12-19T00:49:00Z,AiAsistent/agora-models-as-themselves,AiAsistent,0,0,language:en; license:cc-by-4.0; region:us; preprint-supplementary; multi-agent-systems; ai-forum; deference; sycophancy; framing
+2026-12-19T00:50:57Z,yuqingchi/robot-agent-v1,yuqingchi,0,0,size_categories:1K<n<10K; format:json; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T00:53:05Z,g1n0st/9349223c9bec8f662c921f9ff1dc4052be69f378,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-19T00:53:13Z,g1n0st/d49d2a42184ff39fa73f47b942e2950945be89ca,g1n0st,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-19T00:53:20Z,g1n0st/e8daac4011a24932a4200544bc2c565a616a4510,g1n0st,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-19T00:54:14Z,g1n0st/f480b86042ae6e3e71d8be31a5fe4280c6029c72,g1n0st,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-19T00:55:19Z,Dario-Shit100/dataset-0b44649b0e7e92358c08a7291bf36ac4,Dario-Shit100,0,0,region:us
+2026-12-19T00:55:34Z,baranau912/tiktok-videos,baranau912,0,0,region:us
+2026-12-19T00:57:22Z,mamadasio/mo,mamadasio,0,0,region:us
+2026-12-19T00:58:39Z,gavinlaw/robot-duplex-agent-baseline-evals,gavinlaw,0,0,license:mit; region:us; robotics; libero; libero-max; pi0.5; evaluation
+2026-12-19T00:59:32Z,aklein4/PersonalityQuizBench,aklein4,0,0,language:en; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; personalization; multi…
+2026-12-19T01:03:46Z,FeraTerra/polymarket-hyperliquid-l2-traces,FeraTerra,0,0,task_categories:time-series-forecasting; task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets;…
+2026-12-19T01:04:28Z,g1n0st/7497b328f0c2ce1afd0bc4f4f448ff5b9065bbc7,g1n0st,0,0,region:us
+2026-12-19T01:05:00Z,doannvptit/hocmay,doannvptit,0,0,region:us
+2026-12-19T01:08:31Z,Azzindani/RAW_AT_JUDIKATUR,Azzindani,0,0,region:us
+2026-12-19T01:09:52Z,mawbbot/humor_coarse,mawbbot,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T01:12:01Z,g1n0st/8f6cf5fd5c522a0391b5d7d7567f424d0f2c454b,g1n0st,0,0,region:us
+2026-12-19T01:12:16Z,Iamworq1ng/pkg,Iamworq1ng,0,0,region:us
+2026-12-19T01:15:20Z,RockTheBoat/po_ptokach_2b,RockTheBoat,0,1,source_datasets:stepfun-ai/Step-3.5-Flash-SFT; license:apache-2.0; license:cc-by-nc-2.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:…
+2026-12-19T01:15:22Z,khaines178/Apollov2-data,khaines178,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; spatial-reasoning; room-layout; tool-use; synthetic
+2026-12-19T01:18:35Z,khaines178/spatialai-voyager-pretraining-v2,khaines178,0,0,region:us
