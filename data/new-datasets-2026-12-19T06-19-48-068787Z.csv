@@ -1,0 +1,53 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-19T05:20:36Z,optimisc/AgentSentry-main231,optimisc,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T05:20:41Z,nataqaliseo/local-search-english-roman-urdu,nataqaliseo,0,0,language:en; language:ur; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; question-answering; synthetic
+2026-12-19T05:23:37Z,Nandhini9193/shieldupi-indic-dataset,Nandhini9193,0,0,task_categories:text-classification; task_categories:text-generation; language:en; language:hi; language:ta; language:te; language:kn; license:mit; region:us; scam-detection; upi; phishing; hinglish;…
+2026-12-19T05:24:02Z,aoxo/t2a-research-pc-clean,aoxo,0,0,license:other; region:us
+2026-12-19T05:24:14Z,stevenchen0405/cup-stacking-c6-iter2,stevenchen0405,0,0,size_categories:n<1K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-19T05:27:17Z,youhongq/wssuuy,youhongq,0,0,region:us
+2026-12-19T05:28:14Z,Dario-Shit100/dataset-2eb1d21c9a12acf498fda8e02f32e68f,Dario-Shit100,0,0,region:us
+2026-12-19T05:30:39Z,anujayavidmal2002/venumi,anujayavidmal2002,0,0,region:us
+2026-12-19T05:34:33Z,Cracksoft66/gem,Cracksoft66,0,0,license:gemma; region:us
+2026-12-19T05:34:50Z,sdgb-ai/ui-test-discovery,sdgb-ai,0,0,language:en; license:mit; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; softw…
+2026-12-19T05:35:08Z,Dario-Shit100/dataset-3ba60c9a26103cf909f2f18b9627ff4c,Dario-Shit100,0,0,region:us
+2026-12-19T05:37:21Z,retaliationcheck/us-workplace-retaliation-statutes,retaliationcheck,0,1,task_categories:text-classification; task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; doi:10.57967/hf/12573; region:us; legal; employment-law; hr-compliance; wor…
+2026-12-19T05:38:10Z,rbtrprjkt/HAN10E-install_plus60_20261218_223401,rbtrprjkt,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-19T05:40:36Z,11-47/coherent.444m,11-47,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T05:41:29Z,pebov14416/test1,pebov14416,0,0,region:us
+2026-12-19T05:41:34Z,kaio-compute/us-grid-demand-hourly,kaio-compute,0,0,task_categories:time-series-forecasting; license:other; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissan…
+2026-12-19T05:42:13Z,toubanjan/my_test_data,toubanjan,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T05:42:40Z,CarbonICN/india-credit-watch,CarbonICN,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; carbon-credits…
+2026-12-19T05:42:48Z,kaio-compute/gwhd-2021-splits,kaio-compute,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2105.07660;…
+2026-12-19T05:43:41Z,Echo9Zulu/urbandict,Echo9Zulu,0,0,license:apache-2.0; region:us
+2026-12-19T05:45:26Z,CompressedGemma/Wid-Quantum-Emulator,CompressedGemma,0,0,region:us
+2026-12-19T05:45:32Z,AkiyamaHanabi/yumi-lora-staging,AkiyamaHanabi,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-19T05:45:34Z,Dario-Shit100/dataset-a9dff6640b9f1205840a2d1b78ed038e,Dario-Shit100,0,0,region:us
+2026-12-19T05:53:47Z,Physical-AI-G3-2026-Fall/cup_stacking_4A,Physical-AI-G3-2026-Fall,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-19T05:53:49Z,kobayashi1225/record-test_22_20261219_142610,kobayashi1225,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-19T05:54:03Z,Dario-Shit100/dataset-777cf6374631e831026bc349602ca1f9,Dario-Shit100,0,0,region:us
+2026-12-19T05:55:21Z,borisww/g1-box-turn-sim,borisww,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; unitree-g1; simulation
+2026-12-19T05:55:22Z,japandesk/japan-2027-festivals-matsuri,japandesk,0,0,language:en; language:ja; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; japan; festivals; matsu…
+2026-12-19T05:56:35Z,afadfaq/Annoy-PyEdu-Rs,afadfaq,0,0,region:us
+2026-12-19T05:57:00Z,afadfaq/Annoy-PyEdu-Rs-Raw,afadfaq,0,0,region:us
+2026-12-19T05:58:23Z,koushik716/gov_myscheme,koushik716,0,0,language:en; license:apache-2.0; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us; legal
+2026-12-19T06:00:08Z,liufe7848/Annoy-PyEdu-Rs,liufe7848,0,0,region:us
+2026-12-19T06:00:09Z,liufe7848/Annoy-PyEdu-Rs-Raw,liufe7848,0,0,region:us
+2026-12-19T06:00:30Z,spwatkins/windchaser-wind-by-month,spwatkins,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; wind; climate; kit…
+2026-12-19T06:04:21Z,Dario-Shit100/dataset-41c0e6698271d6b6b546f1fab9b9ad70,Dario-Shit100,0,0,region:us
+2026-12-19T06:06:11Z,thanthienhai/dvc-function-calling-v3,thanthienhai,0,0,task_categories:text-generation; language:vi; license:other; size_categories:1K<n<10K; region:us; function-calling; tool-use; vietnamese; public-administration; lora; qwen
+2026-12-19T06:06:24Z,loremi/estonian-llm-benchmark-2026,loremi,0,0,task_categories:text-generation; language:et; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-19T06:08:45Z,Elliote99/MIND-training-datasets,Elliote99,0,0,region:us
+2026-12-19T06:09:07Z,sattar99894/RE180_von_karmen_2d_circle,sattar99894,0,0,region:us
+2026-12-19T06:10:56Z,wxk11111/miha_v2_1218,wxk11111,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-19T06:11:17Z,lieprobe-audit/probe-audit-bench,lieprobe-audit,0,0,region:us
+2026-12-19T06:11:35Z,Dario-Shit100/dataset-917998b8fda8744324783c8dc18c3bcb,Dario-Shit100,0,0,region:us
+2026-12-19T06:12:56Z,agentlans/animagine-xl-4.0-random,agentlans,0,0,region:us
+2026-12-19T06:16:03Z,jungwook2358/mecka-ots-10h-rby1-wuji-huro,jungwook2358,0,0,task_categories:robotics; license:other; region:us; human-to-robot; egocentric; rby1; wuji-hand
+2026-12-19T06:17:18Z,polybotindex/prediction-market-and-crypto-bot-benchmarks-2026,polybotindex,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; finance; crypto;…
+2026-12-19T06:17:39Z,reyqiao/dual-arm-pouring-150,reyqiao,0,0,license:apache-2.0; region:us
+2026-12-19T06:18:07Z,IndoHealth-NLP/apotek-indonesia-pharmacy-dialogues,IndoHealth-NLP,0,0,task_categories:text-generation; language:id; license:other; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; medical…
+2026-12-19T06:18:29Z,hyu-nlp-eva-team-31/20261219_adaptive-gamma-p50-pass-b_lr2e-6-warmup10_rar-med4314-nonneg_qwen3-4b_s42_0to400,hyu-nlp-eva-team-31,0,0,region:us
+2026-12-19T06:18:34Z,hyu-nlp-eva-team-29/20261219_static-grpo_lr2e-6-warmup10_rar-med4314-nonneg_qwen3-4b_s42_0to400,hyu-nlp-eva-team-29,0,0,region:us
+2026-12-19T06:18:39Z,hyu-nlp-eva-team-30/20261219_static-grpo_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to400,hyu-nlp-eva-team-30,0,0,region:us
+2026-12-19T06:18:39Z,hyu-nlp-eva-team-32/20261219_adaptive-gamma-p50-pass-b_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to400,hyu-nlp-eva-team-32,0,0,region:us
+2026-12-19T06:19:30Z,AloneRider3994/adaption-hinglish-support-policy,AloneRider3994,0,0,region:us
