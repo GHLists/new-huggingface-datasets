@@ -1,0 +1,61 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-19T10:21:12Z,bhagspals/PopQA,bhagspals,0,0,size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T10:21:59Z,xd00x/Neurolenin,xd00x,0,0,language:ru; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T10:23:06Z,mojoz/pcguy_r,mojoz,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-19T10:23:10Z,sadSD13213/Annoy-PyEdu-Rs-Raw,sadSD13213,0,0,region:us
+2026-12-19T10:23:10Z,sadSD13213/Annoy-PyEdu-Rs,sadSD13213,0,0,region:us
+2026-12-19T10:23:54Z,SADSA21DSA21/Annoy-PyEdu-Rs,SADSA21DSA21,0,0,region:us
+2026-12-19T10:23:55Z,SADSA21DSA21/Annoy-PyEdu-Rs-Raw,SADSA21DSA21,0,0,region:us
+2026-12-19T10:24:16Z,CairnLab/cairn-verifiable-eval-traces,CairnLab,0,0,task_categories:text-generation; language:en; license:apache-2.0; region:us; cairn; rlvr; entropy; anti-cheat; coding-evaluation; parquet
+2026-12-19T10:24:37Z,OneLegend/av-drives-2026-12-08-part1,OneLegend,0,0,region:us
+2026-12-19T10:24:56Z,usr256864/ablation_negative,usr256864,0,0,region:us
+2026-12-19T10:25:23Z,Dario-Shit100/dataset-8566eb7a68a811dfd59c28c9c5a7589c,Dario-Shit100,0,0,region:us
+2026-12-19T10:25:24Z,daxlerboii/Khasi-English-Parallel-Corpus,daxlerboii,0,1,task_categories:translation; task_categories:text-generation; language:kha; language:en; license:other; region:us
+2026-12-19T10:25:28Z,its-autumn/burmese-paragraph,its-autumn,0,0,task_categories:text-generation; language:my; license:cc-by-4.0; region:us; burmese; myanmar; pretraining; paragraphs; epub
+2026-12-19T10:25:48Z,usr256864/ablation_pool,usr256864,0,0,region:us
+2026-12-19T10:26:30Z,OpenAdapt/open-skill-commons,OpenAdapt,0,0,task_categories:reinforcement-learning; language:en; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; l…
+2026-12-19T10:28:42Z,kokoclm99/d2026112707063977f9345a-70,kokoclm99,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-19T10:31:10Z,Alan-physical/cup-stacking-50,Alan-physical,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-19T10:33:41Z,afeafaa/Annoy-PyEdu-Rs,afeafaa,0,0,region:us
+2026-12-19T10:33:42Z,afeafaa/Annoy-PyEdu-Rs-Raw,afeafaa,0,0,region:us
+2026-12-19T10:33:46Z,adewqf/Annoy-PyEdu-Rs,adewqf,0,0,region:us
+2026-12-19T10:33:46Z,adewqf/Annoy-PyEdu-Rs-Raw,adewqf,0,0,region:us
+2026-12-19T10:35:17Z,Huyt/smartcity-cctv-demo-data,Huyt,0,0,language:vi; language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; modality:video; region:us; video; cctv; video-retrieval; moment-retrieval
+2026-12-19T10:36:35Z,ahsennazir/UWHD,ahsennazir,0,0,region:us
+2026-12-19T10:38:23Z,ShanHolo/artex-detection-engineering-benchmark,ShanHolo,0,0,task_categories:multiple-choice; language:en; license:cc-by-nc-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; librar…
+2026-12-19T10:38:28Z,rohith083/chartlie-vlm-dataset,rohith083,0,0,task_categories:image-text-to-text; task_categories:visual-question-answering; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:dask; library:pol…
+2026-12-19T10:39:05Z,cvlab-rppg/MEX-Drive,cvlab-rppg,0,0,arxiv:2609.36607; arxiv:2605.04397; region:us; rppg; heart-rate-estimation; multi-exposure-fusion; driver-monitoring; physiological-sensing
+2026-12-19T10:39:05Z,cvlab-rppg/ExpDrive,cvlab-rppg,0,0,arxiv:2605.04397; arxiv:2609.36607; region:us; rppg; heart-rate-estimation; exposure-control; driver-monitoring; physiological-sensing
+2026-12-19T10:39:32Z,classical-cat-dh-lab/lewis-and-short,classical-cat-dh-lab,0,0,language:la; language:en; language:grc; license:cc-by-sa-4.0; size_categories:100K<n<1M; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-12-19T10:39:40Z,rahul7star/ohamlab-harness-pro,rahul7star,0,0,size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T10:40:38Z,kayas/numerical-asr-fidelity,kayas,0,0,task_categories:automatic-speech-recognition; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars;…
+2026-12-19T10:40:41Z,JonaszPotoniec/dowcipy-polish-jokes-tagged,JonaszPotoniec,0,0,task_categories:text-generation; language:pl; license:mit; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcrois…
+2026-12-19T10:40:42Z,kayas/numerical-asr-fidelity-espeak,kayas,0,0,task_categories:automatic-speech-recognition; language:en; license:gpl-3.0; size_categories:n<1K; format:parquet; modality:audio; modality:text; library:datasets; library:pandas; library:polars; libr…
+2026-12-19T10:41:11Z,kayas/numerical-asr-fidelity-audio,kayas,0,0,region:us
+2026-12-19T10:41:20Z,KnighTec/pexels-10k-manifest,KnighTec,0,0,size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; reproducibility; image-to-image; neural-rendering
+2026-12-19T10:41:36Z,Dario-Shit100/dataset-6f3f84915f80cac8a921d588fe8ef928,Dario-Shit100,0,0,region:us
+2026-12-19T10:42:47Z,heyanzhuo/Japanese-UpperPortrait-400K-pose-3dmask,heyanzhuo,0,0,task_categories:image-to-image; task_categories:image-segmentation; task_categories:keypoint-detection; license:other; size_categories:100K<n<1M; format:parquet; modality:image; modality:text; modali…
+2026-12-19T10:45:12Z,daveokpare/healthbench-meta-eval-opus-traces,daveokpare,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T10:46:00Z,ARIUMX/so101-wrist-v2-green-video,ARIUMX,0,0,region:us
+2026-12-19T10:50:51Z,dlthub/read_test_202612191050502402,dlthub,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T10:51:04Z,dlthub/read_test_202612191051026256,dlthub,0,0,size_categories:1K<n<10K; modality:tabular; modality:text; region:us
+2026-12-19T10:51:05Z,Salam73/side_a,Salam73,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-19T10:51:09Z,dlthub/overlap_test_202612191051090647,dlthub,0,0,region:us
+2026-12-19T10:51:27Z,rickkdev/german-mittelstand-erp-eval,rickkdev,0,0,task_categories:text-generation; task_categories:text-classification; task_categories:token-classification; language:de; license:apache-2.0; size_categories:n<1K; format:parquet; modality:text; libra…
+2026-12-19T10:52:09Z,otisberg/j_sft_merged,otisberg,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars…
+2026-12-19T10:54:16Z,leolin65/cup-stacking-b2-balanced,leolin65,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-19T10:55:01Z,acedemymm/burmese,acedemymm,0,0,task_categories:text-generation; language:my; license:cc-by-4.0; size_categories:1M<n<10M; format:text; modality:text; library:datasets; library:mlcroissant; region:us; burmese; myanmar; pretraining;…
+2026-12-19T10:55:07Z,JohnLuuuu/epi-tirf-public-7f3a9c,JohnLuuuu,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-19T10:56:24Z,ascorbic/pmg-za-hansard,ascorbic,0,0,task_categories:text-classification; task_categories:text-generation; language:en; language:af; language:zu; language:xh; language:st; language:tn; language:ts; language:nso; language:ss; language:ve…
+2026-12-19T10:56:25Z,hardikuik/autoco-tmp,hardikuik,0,0,region:us
+2026-12-19T10:58:48Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-19T10:58:48Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-19T11:01:31Z,Juunge/gammeldansk,Juunge,0,0,language:da; region:us; historical-text; danish
+2026-12-19T11:01:38Z,maxipetro/natural-logic-corpus,maxipetro,0,0,task_categories:text-classification; task_ids:natural-language-inference; language:en; license:cc-by-nc-sa-4.0; size_categories:1M<n<10M; format:json; modality:text; library:datasets; library:pandas;…
+2026-12-19T11:01:51Z,maxipetro/natural-logic-philosophy,maxipetro,0,0,task_categories:text-classification; task_ids:natural-language-inference; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; lib…
+2026-12-19T11:03:19Z,Dario-Shit100/dataset-43e23a0dbbe5ae538fd1527d1b482fec,Dario-Shit100,0,0,region:us
+2026-12-19T11:06:52Z,vpraise00/vla-run-data-archive-3,vpraise00,0,0,region:us
+2026-12-19T11:07:23Z,ug1010/llama-server-t4-cuda13,ug1010,0,0,license:mit; region:us
+2026-12-19T11:09:04Z,lcktime666666666666/CMOSE,lcktime666666666666,0,0,license:cc-by-sa-4.0; region:us; Engagement
+2026-12-19T11:16:05Z,icaic-upd/icaic-tabular-demo,icaic-upd,0,0,modality:text; region:us
+2026-12-19T11:18:36Z,Dario-Shit100/dataset-780bfeabe4eb83b84a1a97f6c08265fa,Dario-Shit100,0,0,region:us
