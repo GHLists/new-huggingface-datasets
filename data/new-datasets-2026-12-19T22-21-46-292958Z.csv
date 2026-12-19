@@ -1,0 +1,86 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-19T21:24:11Z,ltuncay/chime-minds14,ltuncay,0,0,license:cc-by-4.0; modality:text; modality:audio; library:webdataset; region:us; audio; webdataset; chime; prepared-candidate
+2026-12-19T21:24:11Z,ltuncay/chime-kennedy-children,ltuncay,0,0,license:cc-by-4.0; modality:text; modality:audio; library:webdataset; region:us; audio; webdataset; chime; prepared-candidate
+2026-12-19T21:24:25Z,ltuncay/chime-groove-midi,ltuncay,0,0,license:cc-by-4.0; modality:audio; library:webdataset; region:us; audio; webdataset; chime; prepared-candidate
+2026-12-19T21:25:05Z,RanaGaber/qalb15_dev_preds_AraBART_QALB15_ZEUBUC_TCM_nopnx_10e,RanaGaber,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T21:25:13Z,NimoSocial/happy-forest-song-files,NimoSocial,0,0,region:us
+2026-12-19T21:25:31Z,ltuncay/chime-edansa-2019,ltuncay,0,0,license:cc-by-4.0; modality:text; modality:audio; library:webdataset; region:us; audio; webdataset; chime; prepared-candidate
+2026-12-19T21:25:56Z,Axlote/VideoEdit-Materials_5,Axlote,0,0,region:us
+2026-12-19T21:26:16Z,Axlote/VideoEdit-Materials_6,Axlote,0,0,region:us
+2026-12-19T21:28:41Z,SOTAagi2030/TerraceMap-RawTiles,SOTAagi2030,0,0,region:us
+2026-12-19T21:28:42Z,SOTAagi2030/TerraceMap-SynthQA,SOTAagi2030,0,0,region:us
+2026-12-19T21:28:50Z,HyeonSang/exp050_astra_ext25,HyeonSang,0,0,size_categories:n<1K; format:parquet; modality:audio; modality:document; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T21:29:47Z,aptologia/estudios-united-states-housing-market-and-home-values-1a2c56,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-19T21:30:35Z,LuckAlgorithms/bk,LuckAlgorithms,0,1,license:mit; region:us
+2026-12-19T21:32:15Z,dlthub/test_read_interfaces_filesystem_202612190932145033,dlthub,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T21:32:19Z,dlthub/iteration050d881692cdee7d84bd33394a9da734_202612190932190189,dlthub,0,0,region:us
+2026-12-19T21:32:41Z,dlthub/State_test_8bf9cc7e3c5d870c0cf8af25bcdf3ff7,dlthub,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T21:33:14Z,g1n0st/f51b4bd69d099d7937661a91a71ba3930e1b8680,g1n0st,0,0,region:us
+2026-12-19T21:33:21Z,XSI-61/FORBIDDEN-SCIENCE,XSI-61,0,0,region:us
+2026-12-19T21:33:47Z,aptologia/estudios-united-states-rent-and-apartments-1af659,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-19T21:34:24Z,dlthub/droppable_data_202612190934240917,dlthub,0,0,region:us
+2026-12-19T21:34:28Z,dlthub/join_relational_202612190934277049,dlthub,0,0,region:us
+2026-12-19T21:34:29Z,0x4132/supertalk-archive,0x4132,0,0,region:us; web-archive; forum
+2026-12-19T21:34:38Z,PlanCaliber/us-floor-plan-cad-templates-80,PlanCaliber,0,0,task_categories:tabular-regression; task_categories:text-generation; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:p…
+2026-12-19T21:35:00Z,g1n0st/0b1a2d566aaf91ce5487c57a6dbc05a1c86ec6af,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-19T21:35:23Z,dlthub/test_auto_refresh_views_202612190935231217,dlthub,0,0,region:us
+2026-12-19T21:35:33Z,ranashoaib009/go_emotions,ranashoaib009,0,0,task_categories:text-classification; task_ids:multi-class-classification; task_ids:multi-label-classification; annotations_creators:crowdsourced; language_creators:found; multilinguality:monolingual;…
+2026-12-19T21:36:54Z,dlthub/read_test_202612190936529390,dlthub,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T21:37:31Z,aptologia/estudios-united-states-zip-codes-1f01b2,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-19T21:37:34Z,ltuncay/chime-slurp,ltuncay,0,0,license:cc-by-nc-4.0; modality:text; modality:audio; library:webdataset; region:us; audio; webdataset; chime; prepared-candidate
+2026-12-19T21:37:42Z,naiss-se/sv-kulturkanon-bench-v1,naiss-se,0,0,task_categories:question-answering; task_categories:text-generation; language:sv; license:cc0-1.0; region:us; swedish; cultural-knowledge; kulturkanon; benchmark; sou-2025-92; evaluation
+2026-12-19T21:37:55Z,g1n0st/978fb0faf54d6ae850ec8540851097e9c281eaf3,g1n0st,0,0,region:us
+2026-12-19T21:39:36Z,g1n0st/a2e45455d4048339334b566a609eb030d9d978cc,g1n0st,0,0,region:us
+2026-12-19T21:40:09Z,g1n0st/ed829607bb1e72934901f8a44296a75e547b7969,g1n0st,0,0,region:us
+2026-12-19T21:40:14Z,aptologia/estudios-united-states-rent-and-apartments-1d2e4d,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-19T21:40:42Z,Dario-Shit100/dataset-55361708a316671b853e67bc3e22a2a3,Dario-Shit100,0,0,region:us
+2026-12-19T21:41:21Z,david-thrower/HelixLM-pretrain-20B-2048-store,david-thrower,0,0,region:us
+2026-12-19T21:41:31Z,ltuncay/chime-samromur-children,ltuncay,0,0,license:cc-by-4.0; modality:text; modality:audio; library:webdataset; region:us; audio; webdataset; chime; prepared-candidate
+2026-12-19T21:42:04Z,g1n0st/2e46f0850b1abb52dc6415e16b16bbac9c2ac5cc,g1n0st,0,0,region:us
+2026-12-19T21:43:58Z,MamaMazal/trip-widget-images,MamaMazal,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-19T21:44:59Z,zeiad-elhlow/zoz-wa,zeiad-elhlow,0,0,region:us
+2026-12-19T21:45:27Z,aptologia/estudios-united-states-population-207184,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-19T21:46:08Z,melal2093/mc-yard-temp,melal2093,0,0,region:us
+2026-12-19T21:47:56Z,nhmacwan/test_123,nhmacwan,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-19T21:50:25Z,recap-library/darkloop-animation,recap-library,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-19T21:50:38Z,g1n0st/c529803e0924b2b8eaa9a88b02cd044055177102,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-19T21:50:44Z,g1n0st/f353b844e19673ffe74fabb2e95af4e2e946b184,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-19T21:54:59Z,david-thrower/HelixLM-pretrain-3B-2048-store,david-thrower,0,0,region:us
+2026-12-19T21:58:44Z,g1n0st/b97b18a778d9761781570ee10fbad716f38111a7,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T22:01:10Z,g1n0st/7b1ce74c02249828bb5bf526de8a968e7824974c,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T22:01:42Z,dlthub/schema_testfa861db3fa12a255c10c7027e37ee91b_data_202612191001407825,dlthub,0,0,region:us
+2026-12-19T22:01:59Z,dlthub/iteration92b9ad080a6079d5297afd71508defd2_202612191001584794,dlthub,0,0,region:us
+2026-12-19T22:02:25Z,dlthub/test_auto_refresh_views_202612191002251736,dlthub,0,0,region:us
+2026-12-19T22:02:59Z,aptologia/estudios-united-states-rent-and-apartments-1f4cd7,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-19T22:03:13Z,moltherm3/olmo-mirror-dolmino-mix-1124,moltherm3,0,0,region:us
+2026-12-19T22:05:22Z,PiXelManKao/cup_stacking_r5,PiXelManKao,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; library:lerobot; region:us; rob…
+2026-12-19T22:05:49Z,c1ph3re/gardefou-fr,c1ph3re,0,0,task_categories:text-classification; language:fr; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-19T22:06:12Z,g1n0st/d25d24f14a64a550e9085d71b43ddcfada754e31,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T22:06:35Z,dlthub/join_relational_202612191006346157,dlthub,0,0,region:us
+2026-12-19T22:06:42Z,yanyanzhang/MoveBench,yanyanzhang,0,0,task_categories:robotics; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; library:lerobot; region:us;…
+2026-12-19T22:08:42Z,aptologia/estudios-united-states-housing-market-and-home-values-20d3a3,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-19T22:08:44Z,dlthub/read_test_202612191008435725,dlthub,0,0,region:us
+2026-12-19T22:11:07Z,jhzin3030/evolux-game-atualizacao,jhzin3030,0,0,region:us
+2026-12-19T22:11:18Z,g1n0st/38c149e5868b7cadc680f53f57281c3ca440ff3c,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T22:11:18Z,nikolasbeck/blackjack-basic-strategy-ev,nikolasbeck,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:tabular; region:us; blackjack; probability; game-theory; monte-carlo; tabular
+2026-12-19T22:12:10Z,BeyondFrontier/umi-household,BeyondFrontier,0,0,task_categories:robotics; license:cc-by-4.0; size_categories:1M<n<10M; region:us; umi; bimanual; manipulation; egocentric; depth; household
+2026-12-19T22:14:14Z,deivid-2315xd/fr10-fotos-temp,deivid-2315xd,0,0,region:us
+2026-12-19T22:14:14Z,g1n0st/c06412be88899d99764bd73ff56ea91aff715b39,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-19T22:15:27Z,OldenNedlo/application-ontology,OldenNedlo,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T22:16:30Z,Karmane/solana-memecoin-pm2-tick-tape-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-19T22:16:31Z,otto-95/fr3-pick-and-place-joints,otto-95,0,0,task_categories:robotics; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; robot-learning; imitation-learning; vla; franka; fr3; gaze…
+2026-12-19T22:16:34Z,Karmane/solana-memecoin-dyn-legacy-ticks-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-19T22:16:37Z,Karmane/solana-memecoin-pm3-tick-tape-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-19T22:16:41Z,Karmane/solana-memecoin-dyn-tick-tape-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-19T22:17:20Z,Karmane/solana-memecoin-pm3-early-ticks-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-19T22:17:28Z,Karmane/solana-memecoin-axiom-update-tape-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-19T22:17:46Z,GFM-Bench/RIMBench,GFM-Bench,0,0,region:us
+2026-12-19T22:18:32Z,Karmane/solana-memecoin-holder-tape-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-19T22:19:22Z,OldenNedlo/agog-creator,OldenNedlo,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; application-generator; code-generation; architecture;…
+2026-12-19T22:19:35Z,Karmane/solana-memecoin-pm4-model-points-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-19T22:19:37Z,Karmane/solana-bonding-curve-sample-tape-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-19T22:19:39Z,Karmane/solana-memecoin-execution-market-tape-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-19T22:19:43Z,Karmane/solana-memecoin-dyn-model-points-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-19T22:19:49Z,h1testrightmeow/h1x7-f,h1testrightmeow,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T22:20:20Z,h1testrightmeow-h1x7/f,h1testrightmeow-h1x7,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-19T22:21:23Z,nairaxo/plt-bible,nairaxo,0,0,region:us
