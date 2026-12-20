@@ -1,0 +1,76 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-20T07:26:00Z,shohruhakang89/dx-1,shohruhakang89,0,0,task_categories:text-to-speech; task_categories:automatic-speech-recognition; language:en; license:other; modality:audio; library:webdataset; region:us; webdataset; hifitts-2; librivox; audio
+2026-12-20T07:27:03Z,tecknovice/items_raw_full,tecknovice,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-20T07:27:19Z,aptologia/estudios-united-states-rent-and-apartments-3d7a61,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T07:28:00Z,g1n0st/62e24268c62dbadd38f9123d9bdbb9b2c08cb60e,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-20T07:28:09Z,g1n0st/404b2425958c53d1458b47e0fe9f5a20363b8671,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-20T07:29:32Z,vinodjadhav/tmp-arsenal-short,vinodjadhav,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-20T07:29:53Z,Ujwal112233/asr-04-indic-transcribe-pilot,Ujwal112233,0,0,task_categories:automatic-speech-recognition; language:ne; license:mit; size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-20T07:33:05Z,tecknovice/items_raw_lite,tecknovice,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-20T07:33:23Z,aptologia/estudios-united-states-property-taxes-402384,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T07:34:53Z,awsref/Annoy-PyEdu-Rs,awsref,0,0,region:us
+2026-12-20T07:35:22Z,awsref/Annoy-PyEdu-Rs-Raw,awsref,0,0,region:us
+2026-12-20T07:36:16Z,aptologia/estudios-united-states-rent-and-apartments-3f9b33,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T07:38:44Z,befoin/ifs-temp-ref,befoin,0,0,region:us
+2026-12-20T07:39:05Z,aptologia/estudios-united-states-population-4051ed,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T07:39:46Z,phonsobon/codeswitch,phonsobon,0,0,task_categories:automatic-speech-recognition; task_categories:text-to-speech; language:km; size_categories:10K<n<100K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; l…
+2026-12-20T07:41:42Z,Jerry9999/rsi-lane-xfer,Jerry9999,0,0,region:us
+2026-12-20T07:42:50Z,mis2/WorldIDE-Annotations,mis2,0,0,task_categories:visual-question-answering; task_categories:video-text-to-text; language:en; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:das…
+2026-12-20T07:42:53Z,aptologia/estudios-united-states-zip-codes-40ef23,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T07:43:10Z,Dario-Shit100/dataset-f050ed8f205312d300d636bcf73e3c1d,Dario-Shit100,0,0,region:us
+2026-12-20T07:43:47Z,PassForAI/passarch-bench,PassForAI,0,0,task_categories:text-generation; language:en; language:zh; license:cc-by-4.0; size_categories:n<1K; region:us; ai-safety; agent-security; mcp; prompt-injection; data-minimization; benchmark; owasp-mcp
+2026-12-20T07:44:01Z,Twixse/TwixserSAMP,Twixse,0,0,license:bsl-1.0; region:us
+2026-12-20T07:44:37Z,developerlouis/english-database,developerlouis,0,0,region:us
+2026-12-20T07:45:27Z,Dario-Shit100/dataset-895377d96034d281d624ee5f1f237ebf,Dario-Shit100,0,0,region:us
+2026-12-20T07:45:40Z,aptologia/estudios-united-states-rent-and-apartments-41ba2f,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T07:46:12Z,Dario-Shit100/dataset-4c57c467226cdc3b11a2f7d69506ba44,Dario-Shit100,0,0,region:us
+2026-12-20T07:46:45Z,yx321/dujian,yx321,0,0,region:us
+2026-12-20T07:48:29Z,aptologia/estudios-united-states-housing-market-and-home-values-422fe1,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T07:48:36Z,tisrisu/ci-time-machine,tisrisu,0,0,license:bsd-3-clause; license:mit; size_categories:10M<n<100M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; softw…
+2026-12-20T07:48:57Z,SADNMCVC/Annoy-PyEdu-Rs,SADNMCVC,0,0,region:us
+2026-12-20T07:48:58Z,SADNMCVC/Annoy-PyEdu-Rs-Raw,SADNMCVC,0,0,region:us
+2026-12-20T07:50:40Z,weio-ops/rag-faithfulness-eval-100,weio-ops,0,0,task_categories:text-classification; language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; rag;…
+2026-12-20T07:50:54Z,weio-ops/sql-query-safety-eval-100,weio-ops,0,0,task_categories:text-classification; language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sql;…
+2026-12-20T07:51:20Z,aptologia/estudios-united-states-housing-market-and-home-prices-424a2a,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T07:51:33Z,Dario-Shit100/dataset-d59aa94cea2af42a6501364b13f65d72,Dario-Shit100,0,0,region:us
+2026-12-20T07:53:36Z,g1n0st/872c5ca60a367e9fd0dcd0f3287fe96158b608a1,g1n0st,0,0,region:us
+2026-12-20T07:54:41Z,DaojiePENG/wb-interact,DaojiePENG,0,0,region:us
+2026-12-20T07:54:46Z,safafa456/Annoy-PyEdu-Rs,safafa456,0,0,region:us
+2026-12-20T07:55:12Z,safafa456/Annoy-PyEdu-Rs-Raw,safafa456,0,0,region:us
+2026-12-20T07:55:44Z,g1n0st/05b5e6cc8550e31f63fb94dd9b96d469b8e094b1,g1n0st,0,0,region:us
+2026-12-20T07:55:52Z,aptologia/estudios-united-states-rent-and-apartments-43f5d4,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T07:55:57Z,Fahad1806/crypto-market-data,Fahad1806,0,0,size_categories:10M<n<100M; format:parquet; modality:tabular; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-20T07:56:10Z,Dario-Shit100/dataset-7a937cacede5441cfc6146eac02768b7,Dario-Shit100,0,0,region:us
+2026-12-20T07:56:19Z,epicgames123456/asl-now-fingerspelling,epicgames123456,0,0,language:en; license:mit; size_categories:10K<n<100K; modality:tabular; region:us
+2026-12-20T07:57:24Z,Volhack1988/heatgun-pcb-schematic,Volhack1988,0,0,region:us
+2026-12-20T07:57:59Z,Jerry9999/RSIChallenge-archive2,Jerry9999,0,0,region:us
+2026-12-20T07:58:30Z,realberry/socialpost,realberry,0,0,region:us
+2026-12-20T07:59:13Z,sksrjs06j/rjs-open-canva-templates,sksrjs06j,0,0,task_categories:text-to-image; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; graph…
+2026-12-20T08:01:22Z,Aravindhan11/nulbit-benchmark,Aravindhan11,0,0,task_categories:other; license:apache-2.0; region:us; ai-safety; backdoor-detection; unlearning; safetensors; ed25519
+2026-12-20T08:02:02Z,aptologia/estudios-united-states-mortgage-calculator-and-home-payments-447c46,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T08:02:08Z,kob0105/rollout_paper_IR_test_new_20261220_165633,kob0105,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-20T08:02:09Z,Dario-Shit100/dataset-db3dffcee558cfdde6caa1a4de8181fb,Dario-Shit100,0,0,region:us
+2026-12-20T08:02:22Z,sangamdas/AI-Safety-Secure-Semiconductor-Architecture,sangamdas,0,0,language:en; license:cc-by-nc-4.0; size_categories:n<1K; modality:document; modality:text; library:datasets; library:mlcroissant; doi:10.57967/hf/12600; region:us; ai-safety; ai-security; trustworthy…
+2026-12-20T08:02:31Z,karmaxteq/Annoy-PyEdu-Rs,karmaxteq,0,0,region:us
+2026-12-20T08:03:01Z,karmaxteq/Annoy-PyEdu-Rs-Raw,karmaxteq,0,0,region:us
+2026-12-20T08:04:26Z,g1n0st/a9fe19be9a991ea9e806f43c5f8d49df0544ef57,g1n0st,0,0,region:us
+2026-12-20T08:05:31Z,Tabahi/influencer-speak,Tabahi,0,0,region:us
+2026-12-20T08:05:35Z,fahmidiqbal/tlink_adversarial_corrupted,fahmidiqbal,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-20T08:06:20Z,xzpAM/AP2-VLA-Data,xzpAM,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; mobile-mani…
+2026-12-20T08:06:25Z,ricardoandujar/swiftq4-light-standard-eval,ricardoandujar,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; evaluation; lm-eval-harness; qwen; nvfp4; local-llm
+2026-12-20T08:06:48Z,aptologia/estudios-united-states-rent-and-apartments-462e60,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T08:07:02Z,ricardoandujar/probe-do-not-use,ricardoandujar,0,0,region:us
+2026-12-20T08:08:06Z,Jomanne3/Annoy-PyEdu-Rs,Jomanne3,0,0,region:us
+2026-12-20T08:08:07Z,PassForAI/passport,PassForAI,0,0,task_categories:question-answering; task_categories:text-classification; language:en; language:zh; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pa…
+2026-12-20T08:08:13Z,Jomanne3/Annoy-PyEdu-Rs-Raw,Jomanne3,0,0,region:us
+2026-12-20T08:08:13Z,Czeslawliet/half-devil_suit_nikaidou_dorohedoro,Czeslawliet,0,0,license:creativeml-openrail-m; size_categories:n<1K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-20T08:08:19Z,nayfei/my-ledger,nayfei,0,0,region:us
+2026-12-20T08:09:34Z,weio-ops/code-security-eval-100,weio-ops,0,0,region:us
+2026-12-20T08:09:39Z,aptologia/estudios-united-states-rent-affordability-47ffa4,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T08:10:13Z,MohammadJafari01/minit2i-sft-5k,MohammadJafari01,0,0,task_categories:text-to-image; task_categories:image-to-text; language:en; license:other; size_categories:1K<n<10K; format:parquet; modality:image; modality:tabular; modality:text; library:datasets;…
+2026-12-20T08:12:42Z,devintel-io/public-company-locations-sample,devintel-io,0,0,language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; modality:geospatial; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; f…
+2026-12-20T08:12:43Z,devintel-io/entity-relationships-sample,devintel-io,0,0,language:en; license:other; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; finance; corporate-ownership; entity-res…
+2026-12-20T08:14:38Z,aptologia/estudios-united-states-cost-of-living-48417b,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-20T08:16:11Z,GooseLeGoose/skelm-backdrop-guides,GooseLeGoose,0,0,region:us
+2026-12-20T08:16:27Z,cpcvoice/china-policy-tracker-data,cpcvoice,0,0,license:cc-by-4.0; region:us
+2026-12-20T08:17:29Z,kob0105/rollout_paper_IR_lihght1_test_new_20261220_171057,kob0105,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
