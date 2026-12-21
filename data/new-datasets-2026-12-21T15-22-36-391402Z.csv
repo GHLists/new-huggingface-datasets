@@ -1,0 +1,106 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-21T14:20:21Z,XCZhang/g1h-trials,XCZhang,0,0,region:us
+2026-12-21T14:22:30Z,Pantherrr14/Logicore-Spreadsheet-Formulas,Pantherrr14,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; libra…
+2026-12-21T14:23:21Z,encoder-lab/playground-civil-protection-it,encoder-lab,0,0,task_categories:sentence-similarity; task_categories:feature-extraction; language:it; license:cc-by-4.0; region:us; retrieval; rag; embeddings; encoderlab; playground
+2026-12-21T14:24:40Z,FranMC23/pizarra-lean-assets,FranMC23,0,0,region:us
+2026-12-21T14:26:59Z,sinchan1234/eclipse-updates,sinchan1234,0,0,region:us
+2026-12-21T14:27:05Z,RASLAB/test,RASLAB,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-21T14:27:19Z,tkiratli/turkish-core-verified,tkiratli,0,0,task_categories:text-generation; task_categories:question-answering; language:tr; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; librar…
+2026-12-21T14:27:38Z,zero6555/zero-sign-language-corpus,zero6555,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-21T14:27:56Z,binariescc/binaries,binariescc,0,0,license:apache-2.0; region:us
+2026-12-21T14:29:00Z,bmdk140/conference-colon,bmdk140,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-21T14:29:01Z,Nischayydv/NY-momos,Nischayydv,0,0,license:mit; region:us
+2026-12-21T14:29:35Z,dlthub/droppable_data_202612210229342706,dlthub,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-21T14:29:40Z,4Bros/FinSTAR-HOSE48,4Bros,0,0,task_categories:text-classification; task_categories:text-generation; language:vi; license:cc-by-nc-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; modality:timeserie…
+2026-12-21T14:29:50Z,dlthub/test_read_interfaces_filesystem_202612210229492761,dlthub,0,0,region:us
+2026-12-21T14:29:52Z,Nischayydv/nymomos,Nischayydv,0,0,size_categories:100M<n<1B; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T14:30:09Z,AlephFunk/overnight-games-4way-01-curated,AlephFunk,0,0,task_categories:text-generation; language:en; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; r…
+2026-12-21T14:30:13Z,dlthub/State_test_1358085f48649a462b2c27c1e08b1c7A,dlthub,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-21T14:30:14Z,boltwave/house-rules,boltwave,0,0,task_categories:text-generation; task_categories:reinforcement-learning; language:en; license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pan…
+2026-12-21T14:30:36Z,teckedd/trellis-studio-assets,teckedd,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-21T14:31:51Z,dlthub/read_test_202612210231495055,dlthub,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T14:33:48Z,LECART/potager,LECART,0,0,region:us
+2026-12-21T14:35:33Z,LazSINO/bebuilder-retouche-temp,LazSINO,0,0,region:us
+2026-12-21T14:37:27Z,sagepond/phrases,sagepond,0,0,size_categories:100K<n<1M; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T14:39:34Z,yuyaow/nextunit-bench-parity-experiments,yuyaow,0,0,region:us
+2026-12-21T14:39:57Z,suicca/a2r-bimanual-reset-banks,suicca,0,0,region:us
+2026-12-21T14:40:28Z,suicca/a2r-e10-demos,suicca,0,0,size_categories:n<1K; format:imagefolder; modality:image; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-21T14:40:51Z,Seimup/cat_class,Seimup,0,0,size_categories:n<1K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-21T14:41:22Z,kantesti/insight-decision-50k,kantesti,0,0,task_categories:text-classification; language:en; language:he; language:de; language:fr; language:es; language:it; language:tr; language:pt; language:nl; language:ar; language:ru; language:uk; langua…
+2026-12-21T14:42:15Z,cheyyaneen/MAGIC-RIG-Evaluation,cheyyaneen,0,0,region:us
+2026-12-21T14:42:35Z,ZXC1ESACXZCAS/Annoy-PyEdu-Rs,ZXC1ESACXZCAS,0,0,region:us
+2026-12-21T14:43:06Z,ZXC1ESACXZCAS/Annoy-PyEdu-Rs-Raw,ZXC1ESACXZCAS,0,0,region:us
+2026-12-21T14:44:37Z,v391ai/d202611270706228a34ea93-73,v391ai,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-21T14:47:11Z,xcz2czasd2/Annoy-PyEdu-Rs,xcz2czasd2,0,0,region:us
+2026-12-21T14:47:12Z,aptologia/estudios-united-states-zip-code-profile-c4d696,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T14:47:12Z,xcz2czasd2/Annoy-PyEdu-Rs-Raw,xcz2czasd2,0,0,region:us
+2026-12-21T14:47:45Z,Ghosty2003/UVA_supplements_a,Ghosty2003,0,0,region:us
+2026-12-21T14:47:57Z,mojoz/pcguy_r,mojoz,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-21T14:48:37Z,Iamitgupta/indian-addresses-raw,Iamitgupta,0,0,task_categories:token-classification; task_categories:text-generation; language:en; license:apache-2.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; li…
+2026-12-21T14:49:32Z,Orgfatty53/bathroom-temp,Orgfatty53,0,0,region:us
+2026-12-21T14:50:12Z,aptologia/estudios-united-states-rent-and-apartments-c5fc3f,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T14:50:57Z,RanaGaber/qalb15_dev_preds_AraBart,RanaGaber,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T14:51:18Z,amoralesruiz78/cocina-renders,amoralesruiz78,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-21T14:52:04Z,vivicc1121/d2026112707064549605108-72,vivicc1121,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-21T14:52:54Z,Carrotkingdom/opencsp,Carrotkingdom,0,0,license:cc-by-4.0; region:us
+2026-12-21T14:53:17Z,drksci/minetl,drksci,0,0,region:us
+2026-12-21T14:53:21Z,drksci/minetl-sources,drksci,0,0,region:us
+2026-12-21T14:53:23Z,ScaleDataSG/ScaleData-LongSWE,ScaleDataSG,0,0,language:en; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; software-engineering; coding-agent; evaluation
+2026-12-21T14:54:04Z,aptologia/estudios-united-states-housing-market-and-home-prices-c7ee43,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T14:54:44Z,XCZhang/g1-harbor-archive,XCZhang,0,0,region:us
+2026-12-21T14:55:00Z,dlthub/iteration6ffa4e27f1387568b47a43487c5e2820_202612210255002092,dlthub,0,0,region:us
+2026-12-21T14:55:06Z,dlthub/join_crm_202612210255058593,dlthub,0,0,region:us
+2026-12-21T14:55:15Z,dlthub/State_test_2abde711ce4b88eb7cb5b99c36ed067B,dlthub,0,0,region:us
+2026-12-21T14:55:32Z,mobilint/whisper-tiny.en_CalibrationDataset,mobilint,0,0,task_categories:automatic-speech-recognition; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; modality:audio; library:datasets; library:pandas; library:pola…
+2026-12-21T14:57:00Z,aptologia/estudios-united-states-housing-market-and-home-values-c7f6fd,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T14:57:33Z,usvz-ccu/so101_sort_yb_colour_v1,usvz-ccu,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-21T14:57:41Z,dlthub/read_test_202612210257402811,dlthub,0,0,region:us
+2026-12-21T14:57:59Z,dlthub/overlap_test_202612210257594261,dlthub,0,0,region:us
+2026-12-21T14:58:08Z,dlthub/test_auto_refresh_views_202612210258085390,dlthub,0,0,region:us
+2026-12-21T14:58:29Z,Pantherrr14/Logicore-Regex-Reasoning,Pantherrr14,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; libra…
+2026-12-21T14:58:42Z,haveanidia/Impromptu-KTO,haveanidia,0,0,size_categories:1K<n<10K; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T15:00:16Z,aisafe-io/hf-tests16,aisafe-io,0,0,region:us
+2026-12-21T15:00:18Z,aisafe-io/hf-tests17,aisafe-io,0,0,region:us
+2026-12-21T15:00:21Z,aisafe-io/hf-tests18,aisafe-io,0,0,size_categories:n<1K; modality:tabular; library:datasets; library:mlcroissant; region:us
+2026-12-21T15:00:37Z,grisun0/smol-swarm-tasks,grisun0,0,0,size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; region:us
+2026-12-21T15:02:39Z,aptologia/estudios-united-states-rent-and-apartments-c8103b,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T15:02:44Z,M-hv1/Titan-Teacher-Avatar,M-hv1,0,0,license:mit; size_categories:n<1K; format:imagefolder; modality:3d; modality:image; library:datasets; library:mlcroissant; region:us; 3d; gltf; avatar; education
+2026-12-21T15:03:29Z,Gggghy888uhgg/Dftttr37i,Gggghy888uhgg,0,0,region:us
+2026-12-21T15:03:35Z,Gggghy888uhgg/Jtjr8t,Gggghy888uhgg,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-21T15:03:47Z,8Astral8/Skynet_Halogen_Sim_train,8Astral8,0,0,license:apache-2.0; region:us
+2026-12-21T15:04:46Z,miladgholami/sort_rel_v3_eval,miladgholami,0,0,size_categories:n<1K; format:imagefolder; modality:image; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-21T15:05:35Z,aptologia/estudios-united-states-property-taxes-c82418,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T15:05:40Z,8Astral8/Skynet_Halogen_Sim_val,8Astral8,0,0,license:apache-2.0; region:us
+2026-12-21T15:05:56Z,Chunavupdate/india-election-results-open-data,Chunavupdate,0,0,language:en; language:hi; license:cc-by-4.0; size_categories:n<1K; region:us; elections; india; politics; government; lok-sabha; vidhan-sabha; panchayat; open-data
+2026-12-21T15:06:39Z,Pantherrr14/Logicore-DevOps-Config,Pantherrr14,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1M<n<10M; region:us; devops; linux; bash; cron; semver; unix-permissions; reasonin…
+2026-12-21T15:08:07Z,SADD1DSA21DSA/Annoy-PyEdu-Rs,SADD1DSA21DSA,0,0,region:us
+2026-12-21T15:08:08Z,SADD1DSA21DSA/Annoy-PyEdu-Rs-Raw,SADD1DSA21DSA,0,0,region:us
+2026-12-21T15:08:10Z,evaleval/EEE_datastore_items,evaleval,0,0,task_categories:other; license:mit; region:us; evaluation; benchmarks; model-evaluation; instance-level; evalevalai
+2026-12-21T15:08:11Z,evaleval/EEE_datastore_traces,evaleval,0,0,task_categories:other; license:mit; region:us; evaluation; benchmarks; model-evaluation; agent-traces; atif; evalevalai
+2026-12-21T15:08:34Z,aptologia/estudios-united-states-rent-and-apartments-ca3ab4,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T15:10:11Z,justinblaufeld/patent-sparse-coverage-indexes,justinblaufeld,0,0,task_categories:text-retrieval; language:en; license:cc-by-4.0; arxiv:2608.16918; region:us; patents; sparse-retrieval; semantic-centers; information-retrieval
+2026-12-21T15:10:44Z,Pantherrr14/Logicore-Data-Structures,Pantherrr14,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1M<n<10M; region:us; data-structures; algorithms; computer-science; code; python;…
+2026-12-21T15:11:32Z,aptologia/estudios-united-states-zip-codes-cb688b,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T15:11:39Z,NDFGSFGSDGFS/old,NDFGSFGSDGFS,0,0,region:us
+2026-12-21T15:11:58Z,Fomoreferralcodes/fomo-referral-code-8,Fomoreferralcodes,0,0,task_categories:tabular-classification; language:en; size_categories:n<1K; region:us; fomo; referral-code; copy-trading; trading-fees; social-trading
+2026-12-21T15:12:07Z,dariabelll/uml-code-consistency,dariabelll,0,0,license:other; region:us; uml; software-engineering; benchmark
+2026-12-21T15:12:13Z,Fomoreferralcodes/fomo-referral-code-9,Fomoreferralcodes,0,0,task_categories:tabular-classification; language:en; size_categories:n<1K; region:us; fomo; referral-code; pnl; break-even; trading-fees
+2026-12-21T15:12:16Z,Fomoreferralcodes/fomo-app-referral-code-5,Fomoreferralcodes,0,0,task_categories:tabular-classification; language:en; size_categories:n<1K; region:us; fomo; referral-code; login; sign-in; onboarding
+2026-12-21T15:12:19Z,Fomoreferralcodes/fomo-app-referral-code-2027-4,Fomoreferralcodes,0,0,task_categories:tabular-classification; language:en; size_categories:n<1K; region:us; fomo; referral-code; fomo-2027; trading-fees; fee-schedule
+2026-12-21T15:12:42Z,liu123545/Annoy-PyEdu-Rs,liu123545,0,0,region:us
+2026-12-21T15:12:46Z,liu123545/Annoy-PyEdu-Rs-Raw,liu123545,0,0,region:us
+2026-12-21T15:13:23Z,Fomoreferralcodes/fomo-family-referral-code-4,Fomoreferralcodes,0,0,task_categories:tabular-classification; language:en; size_categories:n<1K; region:us; fomo; referral-code; fomo-family; referral-program; creator-rewards
+2026-12-21T15:14:56Z,toolathlon-eval-06/Annoy-PyEdu-Rs-Raw,toolathlon-eval-06,0,0,region:us
+2026-12-21T15:14:56Z,toolathlon-eval-06/Annoy-PyEdu-Rs,toolathlon-eval-06,0,0,region:us
+2026-12-21T15:15:58Z,EntropyDrop/SKIN-20M-HQ-100K,EntropyDrop,0,0,license:mit; region:us
+2026-12-21T15:16:52Z,neurodados/observatorio,neurodados,0,0,language:pt; license:cc-by-4.0; size_categories:10K<n<100K; region:us; neurodesenvolvimento; autismo; transtorno do espectro autista; deficiência; indicadores; educação especial; saúde; assistência s…
+2026-12-21T15:17:38Z,csoai/csoai-gspc-35axis-plectic-2027,csoai,0,0,task_categories:text-classification; task_categories:tabular-classification; license:apache-2.0; region:us; ai-safety; ai-governance; post-quantum-cryptography; ml-dsa-65; slh-dsa; lean4; x402; eu-ai…
+2026-12-21T15:17:51Z,shdlah/Annoy-PyEdu-Rs,shdlah,0,0,region:us
+2026-12-21T15:18:02Z,apohllo/pl-slm-competition-2026,apohllo,0,0,region:us
+2026-12-21T15:18:18Z,shdlah/Annoy-PyEdu-Rs-Raw,shdlah,0,0,region:us
+2026-12-21T15:18:24Z,Berhanu/Amharic-Medical-RAG,Berhanu,0,0,task_categories:text-retrieval; task_categories:question-answering; language:am; license:cc-by-4.0; size_categories:n<1K; region:us
+2026-12-21T15:19:00Z,ghjtyyhappy/swi_dec,ghjtyyhappy,0,0,region:us
+2026-12-21T15:19:08Z,mobilint/whisper-small_CalibrationDataset,mobilint,0,0,task_categories:automatic-speech-recognition; license:apache-2.0; modality:audio; region:us; calibration; quantization; audio
+2026-12-21T15:19:42Z,XSI-61/THE-RECURRENT-RESIDUAL,XSI-61,0,0,region:us
+2026-12-21T15:20:26Z,david123TJP/Annoy-PyEdu-Rs,david123TJP,0,0,region:us
+2026-12-21T15:20:28Z,david123TJP/Annoy-PyEdu-Rs-Raw,david123TJP,0,0,region:us
