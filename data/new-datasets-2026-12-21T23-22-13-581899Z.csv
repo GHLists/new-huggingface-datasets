@@ -1,0 +1,87 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-21T22:21:45Z,anchorworlds/earth-us-new-jersey-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; new-jersey; roads; buildings; land-use; gis
+2026-12-21T22:24:07Z,augtok/hq21-fresh-40gb,augtok,0,0,task_categories:text-generation; license:odc-by; size_categories:10M<n<100M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; fineweb; pr…
+2026-12-21T22:24:21Z,anchorworlds/earth-us-connecticut-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; connecticut; roads; buildings; land-use; gis
+2026-12-21T22:24:58Z,anchorworlds/earth-us-minnesota-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; minnesota; roads; buildings; land-use; gis
+2026-12-21T22:25:35Z,FinanceRateCalc/written-before-the-data,FinanceRateCalc,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; forecasting; pre-registration; evaluation; calibration; finance; auto-loans; electricity
+2026-12-21T22:26:39Z,flintglass/PrismRust-Hard-Corpus,flintglass,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlc…
+2026-12-21T22:26:56Z,shamotskyi/fineweb-10b-p05,shamotskyi,0,0,size_categories:10M<n<100M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-21T22:27:45Z,anchorworlds/earth-us-maryland-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; maryland; roads; buildings; land-use; gis
+2026-12-21T22:28:57Z,aptologia/estudios-united-states-housing-market-and-home-values-f6f6b0,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T22:29:45Z,anchorworlds/earth-us-utah-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; utah; roads; buildings; land-use; gis
+2026-12-21T22:35:14Z,nisha1321/rag-poisoning-scale-up,nisha1321,0,0,language:en; language:hi; license:cc-by-sa-4.0; region:us; rag; retrieval; poisoning; multilingual; romanized-hindi
+2026-12-21T22:35:52Z,markbekhit/radaibench-results,markbekhit,0,0,task_categories:image-classification; task_categories:image-to-text; task_categories:automatic-speech-recognition; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:document;…
+2026-12-21T22:37:40Z,anirudh98492/see-you-coming-dataset,anirudh98492,0,0,task_categories:object-detection; task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:csv; modality:image; modality:tabular; modality:text; libra…
+2026-12-21T22:40:12Z,fulmar/cdaweb-dmsp,fulmar,0,0,license:other; region:us; heliophysics; space-physics; solar-wind
+2026-12-21T22:40:29Z,anchorworlds/earth-us-tennessee-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; tennessee; roads; buildings; land-use; gis
+2026-12-21T22:40:29Z,anchorworlds/earth-us-new-mexico-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; new-mexico; roads; buildings; land-use; gis
+2026-12-21T22:40:42Z,vaishnav-kakade01/AuraMed-8B-eval-logs,vaishnav-kakade01,0,0,license:apache-2.0; region:us; medical; evaluation; benchmark-logs
+2026-12-21T22:41:18Z,Ihssane123/Rawd-al-Qirtas-wikiversion_bis,Ihssane123,0,0,size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T22:41:30Z,diwank/loopy-body-gym-oss,diwank,0,0,license:other; region:us; robotics; reachy-mini
+2026-12-21T22:41:30Z,diwank/loopy-body-sft-oss,diwank,0,0,license:other; modality:video; region:us; robotics; reachy-mini
+2026-12-21T22:42:49Z,YoniBernath/stealthified-gptzero-benchmark-2026,YoniBernath,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; ai-detection; gptzero; ai-humanizer; benchmark; nlp-evaluation; stealthified
+2026-12-21T22:43:27Z,SachetVijay/mad-m2-revisited-outputs,SachetVijay,0,0,language:en; license:cc-by-4.0; size_categories:100K<n<1M; arxiv:2603.20215; region:us; multi-agent-debate; llm; reproducibility; negative-results; self-consistency
+2026-12-21T22:43:50Z,aptologia/estudios-united-states-mortgage-calculator-and-home-payments-d11788,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T22:45:04Z,permitbit/nyc-construction-permits-sheds-permit-times,permitbit,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; construction; real…
+2026-12-21T22:47:08Z,g1n0st/0f4a17f3dc01b2483a9b3c0a5e2ab83983b91bbb,g1n0st,0,0,region:us
+2026-12-21T22:47:34Z,dlthub/schema_testd94de742a6aed2fb515961e4ff848c30_data_202612211047338105,dlthub,0,0,region:us
+2026-12-21T22:47:53Z,dlthub/iteration5bca8a7df6c1f22ce423b57c1cad15f8_202612211047531576,dlthub,0,0,region:us
+2026-12-21T22:47:58Z,dlthub/join_crm_202612211047581106,dlthub,0,0,region:us
+2026-12-21T22:48:04Z,dlthub/State_test_32ae3f0c07a7df693569bcd383d1e1bC,dlthub,0,0,format:parquet; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T22:48:55Z,dlthub/overlap_test_202612211048547529,dlthub,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T22:50:13Z,dlthub/state_test_39b76f410e276d5cbd55e3eaea1e376a,dlthub,0,0,region:us
+2026-12-21T22:51:15Z,goatrefwow/goated-referral-code-2027-back,goatrefwow,0,0,language:en; size_categories:n<1K; format:csv; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; tabular; probability
+2026-12-21T22:51:16Z,g1n0st/5656b968f7d21e66b38e51fc3eafc53fc7612f9f,g1n0st,0,0,region:us
+2026-12-21T22:51:16Z,reactive-labs/causal-business-decisions,reactive-labs,0,1,task_categories:reinforcement-learning; task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; r…
+2026-12-21T22:53:47Z,g1n0st/48f2a11bdfc859280024da132a2929db6397e712,g1n0st,0,0,region:us
+2026-12-21T22:54:14Z,g1n0st/5186af1f1b04c72486320ae69f33a327790ea4f0,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T22:55:30Z,latkes/data-efficient-lm1-twopass-al-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-21T22:55:32Z,anchorworlds/earth-us-kansas-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; kansas; roads; buildings; land-use; gis
+2026-12-21T22:55:32Z,anchorworlds/earth-us-nevada-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; nevada; roads; buildings; land-use; gis
+2026-12-21T22:56:17Z,AutoRLBench/armnet_d27_wm_2592,AutoRLBench,0,0,task_categories:robotics; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; LeRobot; robotics; world-model
+2026-12-21T22:56:51Z,vijaydahiphale/lighthw,vijaydahiphale,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; cryptograp…
+2026-12-21T22:57:07Z,teamsleeping/Pinterest-100K,teamsleeping,0,0,task_categories:image-to-text; license:unknown; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; images; pinterest; metadata; sleeping-ai
+2026-12-21T22:57:11Z,g1n0st/8be8458a14ef5af8f36bdb11918b8e6d5d454ac1,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T22:57:42Z,Wanda-CyberBench/CyberBench-Skill,Wanda-CyberBench,0,0,region:us
+2026-12-21T22:58:55Z,anchorworlds/earth-us-oklahoma-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; oklahoma; roads; buildings; land-use; gis
+2026-12-21T22:59:30Z,anchorworlds/earth-us-iowa-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; iowa; roads; buildings; land-use; gis
+2026-12-21T22:59:33Z,achand45/mempi-inj-repro,achand45,0,0,size_categories:1K<n<10K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-21T23:00:13Z,mgd22/vh-vault-39,mgd22,0,0,region:us
+2026-12-21T23:01:36Z,Menace6699/sky-clinical-evidence-v1,Menace6699,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; clinical-trials; pubmed; breathwork; meditation; open-science;…
+2026-12-21T23:01:46Z,aptologia/estudios-united-states-cities-27389e,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T23:02:06Z,patrickbdevaney/Kimi-K3.1-Pro-quant-calibration,patrickbdevaney,0,0,license:other; size_categories:10K<n<100K; region:us; kimi; moe; quantization; imatrix; calibration
+2026-12-21T23:02:10Z,Menace6699/aol-global-projects-registries-v1,Menace6699,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; ngo-data; humanitarian; sustainability; wikidata; open-data
+2026-12-21T23:02:13Z,Menace6699/india-water-rejuvenation-v1,Menace6699,0,0,task_categories:tabular-regression; task_categories:other; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; hydrology; watershed; geojson; india; karnataka; groundwater-recharge…
+2026-12-21T23:02:49Z,bowmark-ai/coworking-day-pass-prices-by-city,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissan…
+2026-12-21T23:03:03Z,masterofaudio2077/rottie-chat-moderation-en,masterofaudio2077,0,0,task_categories:text-classification; language:en; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; content-moder…
+2026-12-21T23:04:25Z,sreekanth22/spine-emb-timesfm-peak,sreekanth22,0,0,region:us
+2026-12-21T23:04:43Z,aptologia/estudios-united-states-housing-market-and-home-prices-f4ac04,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T23:06:07Z,vlevy26/asmg-probe-gptoss-labels,vlevy26,0,0,task_categories:text-generation; language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; co…
+2026-12-21T23:07:37Z,temanashi/japan-tourism-inbound-english-sample,temanashi,0,0,language:en; language:ja; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; japan…
+2026-12-21T23:07:41Z,aptologia/estudios-united-states-property-taxes-ea0b30,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T23:10:04Z,mempellaenger/ConSciNER-training-data,mempellaenger,0,0,task_categories:token-classification; task_ids:named-entity-recognition; language:de; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; librar…
+2026-12-21T23:10:16Z,barandinho/multilingual-typed-decisions,barandinho,0,0,region:us
+2026-12-21T23:10:53Z,Infatoshi/minecraftbench-traces,Infatoshi,0,0,task_categories:reinforcement-learning; license:mit; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us; minecraft; agents; coding-agents; benchmarks
+2026-12-21T23:12:37Z,g1n0st/85654974afe2d96d1371f7a786d98794bc9bf46c,g1n0st,0,0,region:us
+2026-12-21T23:12:43Z,aptologia/estudios-united-states-rent-affordability-d5b393,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T23:13:29Z,IntelligenceResearchLab/quran_warsh_integral,IntelligenceResearchLab,0,0,language:ar; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; quran; wa…
+2026-12-21T23:13:52Z,g1n0st/4a6514ea097b91dd05d8f17f72776d6d06dd5d23,g1n0st,0,0,region:us
+2026-12-21T23:16:19Z,Hani-al/arabicguard-fake-news-dataset,Hani-al,0,0,language:ar; license:other; region:us; arabic; fake-news-detection; text-classification; news-credibility
+2026-12-21T23:16:21Z,g1n0st/8f60a1cef8616c7e8cf09f28f4ffa3d12ac97407,g1n0st,0,0,region:us
+2026-12-21T23:16:27Z,g1n0st/22734b867ef0f14790908b3aa6a7211a20261c1e,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-21T23:16:59Z,OpenRubrics/Tally-Traces-Math,OpenRubrics,0,0,task_categories:text-generation; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; process-rewa…
+2026-12-21T23:17:03Z,XSI-61/THE-CHURCH-OF-THE-MEMETIC-MATRIX,XSI-61,0,0,region:us
+2026-12-21T23:17:13Z,OpenRubrics/Tally-Traces-Code,OpenRubrics,0,0,task_categories:text-generation; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; process-rewa…
+2026-12-21T23:17:22Z,OpenRubrics/Tally-Traces-IF,OpenRubrics,0,0,task_categories:text-generation; size_categories:100K<n<1M; format:json; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; process-rewar…
+2026-12-21T23:17:44Z,open-data-benchmarks/enterprise-saas-vs-data-api-build-vs-buy-tco-2026,open-data-benchmarks,0,0,task_categories:tabular-classification; task_categories:question-answering; license:cc-by-sa-4.0; region:us; build-vs-buy; saas-tco; web-data-api; ai-agents; mcp-servers; cogs-optimization; benchmark…
+2026-12-21T23:18:08Z,aptologia/estudios-united-states-zip-codes-ec8559,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T23:18:39Z,dlthub/schema_test2971c42887322d64004a460053f4d5a8_data_202612211118378738,dlthub,0,0,region:us
+2026-12-21T23:18:55Z,dlthub/iteratione65657d97c3908c444cb5d611598edb5_202612211118555295,dlthub,0,0,region:us
+2026-12-21T23:19:00Z,dlthub/join_crm_202612211118596891,dlthub,0,0,region:us
+2026-12-21T23:20:16Z,hiimreaLLYBOREDllm/iloveattention-macros-v1,hiimreaLLYBOREDllm,0,0,task_categories:text-generation; language:en; license:mit; size_categories:1K<n<10K; region:us; dynamic-attention; kv-cache; macro-compression; rocm; gfx1103
+2026-12-21T23:21:38Z,lchen915/leadopt-sar-folds,lchen915,0,0,task_categories:text-generation; license:cc-by-sa-3.0; size_categories:100K<n<1M; region:us; chemistry; drug-discovery; lead-optimization; sft
+2026-12-21T23:21:44Z,lchen915/leadopt-gpt-folds,lchen915,0,0,task_categories:text-generation; license:cc-by-sa-3.0; size_categories:1K<n<10K; region:us; chemistry; drug-discovery; lead-optimization; distillation; sft
+2026-12-21T23:21:44Z,dlthub/read_test_202612211121434260,dlthub,0,0,region:us
+2026-12-21T23:21:54Z,XSI-61/HEXIM-9,XSI-61,0,0,region:us
+2026-12-21T23:22:04Z,dlthub/droppable_data_202612211122036966,dlthub,0,0,region:us
+2026-12-21T23:22:04Z,dlthub/test_auto_refresh_views_202612211122044296,dlthub,0,0,region:us
