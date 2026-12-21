@@ -1,0 +1,213 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-21T01:21:11Z,fulmar/cdaweb-messenger,fulmar,0,0,license:other; region:us; heliophysics; space-physics; solar-wind
+2026-12-21T01:21:18Z,K-Ai-Official/Kosei-6-SFT,K-Ai-Official,0,1,task_categories:text-generation; language:id; language:en; language:ja; license:other; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; librar…
+2026-12-21T01:21:46Z,AL-mozahem/NLP-07-Arabic-Semantic-Pairs,AL-mozahem,0,0,task_categories:sentence-similarity; language:ar; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; re…
+2026-12-21T01:21:47Z,Dario-Shit100/dataset-eb68a0f6451664839b078b2620728850,Dario-Shit100,0,0,region:us
+2026-12-21T01:22:29Z,Dario-Shit100/dataset-5dc8d19e098e6cf548be3c9655332d9e,Dario-Shit100,0,0,region:us
+2026-12-21T01:23:04Z,aptologia/estudios-united-states-rent-and-apartments-81bfdd,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T01:23:10Z,Dario-Shit100/dataset-d1473426f3dfb201b4f163591f72c70b,Dario-Shit100,0,0,region:us
+2026-12-21T01:26:00Z,ztauteoli/splat-field,ztauteoli,0,0,region:us
+2026-12-21T01:27:16Z,Dario-Shit100/dataset-115436043e9eb58b45b4f9c364ce2b43,Dario-Shit100,0,0,region:us
+2026-12-21T01:27:23Z,couto/petrobras-bench,couto,0,0,task_categories:question-answering; language:pt; license:mit; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant;…
+2026-12-21T01:27:37Z,aptologia/estudios-united-states-property-taxes-83cecb,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T01:27:57Z,Dario-Shit100/dataset-bd0150109f35715ab432ce7256c1f0b7,Dario-Shit100,0,0,region:us
+2026-12-21T01:27:59Z,anirudhpfraunhofer/job_cause-datagen-300b,anirudhpfraunhofer,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T01:28:43Z,Dario-Shit100/dataset-e10adc23035d4a49131edfa1b2e6615b,Dario-Shit100,0,0,region:us
+2026-12-21T01:29:08Z,HyperionGrayAI/cybermodels-v0.3,HyperionGrayAI,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; cybersecurity; defensive-securi…
+2026-12-21T01:29:15Z,Brightpostio/short-video-playbooks-2026,Brightpostio,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:document; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; marketing; social…
+2026-12-21T01:30:41Z,Unjuno/midi-gpt-experiment-archive-2,Unjuno,0,0,region:us
+2026-12-21T01:31:10Z,latkes/data-efficient-lm1-twopass-w-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-21T01:31:34Z,khanh45454/v1,khanh45454,0,0,region:us
+2026-12-21T01:33:29Z,MilanMagik/AstroDenoiseStarRemoval,MilanMagik,0,0,task_categories:image-to-image; language:zh; region:us; astronomy; knowledge-distillation; denoising; star-removal; linear-rgb
+2026-12-21T01:34:38Z,woopmedia/cosmize-crypto-presale-status,woopmedia,0,0,license:cc-by-4.0; region:us
+2026-12-21T01:35:02Z,evolving-machines/trajectory-analysis-index-dev,evolving-machines,0,0,task_categories:text-classification; task_categories:question-answering; language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars;…
+2026-12-21T01:36:08Z,feelikezhu/CelebA-faces,feelikezhu,0,0,size_categories:100K<n<1M; format:parquet; modality:image; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-21T01:36:26Z,iqihui-autoparts/iqihui-auto-parts-oe-packaging-benchmarks,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-parts; oem-cross-r…
+2026-12-21T01:36:28Z,AL-mozahem/NLP-08-Arabic-Topics-Data,AL-mozahem,0,0,task_categories:text-classification; language:ar; license:cc-by-sa-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-21T01:36:30Z,iqihui-autoparts/iqihui-dorman-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:36:34Z,iqihui-autoparts/iqihui-nty-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:36:39Z,iqihui-autoparts/iqihui-esen-skv-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; automotive; auto-parts; oem-cross-reference; aftermarket; esen-skv; benchmark
+2026-12-21T01:36:57Z,iqihui-autoparts/iqihui-metzger-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; automotive; auto-parts; oem-cross-reference; aftermarket; metzger; benchmark
+2026-12-21T01:36:59Z,Dario-Shit100/dataset-3f3498aa13d3a2d55d04a718e5a837a0,Dario-Shit100,0,0,region:us
+2026-12-21T01:37:41Z,Dario-Shit100/dataset-98ecd8cb731ce1e9f5d22f81427424f1,Dario-Shit100,0,0,region:us
+2026-12-21T01:37:47Z,iqihui-autoparts/iqihui-vemo-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:37:51Z,iqihui-autoparts/iqihui-standard-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:37:54Z,iqihui-autoparts/iqihui-ridex-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:37:59Z,iqihui-autoparts/iqihui-maxgear-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:38:03Z,iqihui-autoparts/iqihui-meat-doria-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:38:37Z,iqihui-autoparts/iqihui-abakus-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:38:41Z,iqihui-autoparts/iqihui-topran-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:38:45Z,iqihui-autoparts/iqihui-depo-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:38:49Z,iqihui-autoparts/iqihui-febi-bilstein-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:38:53Z,iqihui-autoparts/iqihui-skp-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:39:28Z,team-sobits/sobit_light_sim-pnp_tomato_trash_mix_hdr_only-scripted-400ep,team-sobits,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; LeRobot; sobit-light; isaac-sim; scripted
+2026-12-21T01:39:58Z,iqihui-autoparts/iqihui-frankberg-oe-crossref-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:40:17Z,iqihui-autoparts/iqihui-vag-oe-packaging-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:40:21Z,iqihui-autoparts/iqihui-toyota-lexus-oe-packaging-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:40:25Z,iqihui-autoparts/iqihui-gm-oe-packaging-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:40:30Z,iqihui-autoparts/iqihui-hyundai-kia-oe-packaging-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:40:45Z,yunjuyoung64/smolvla_hang_cup_silver_handle_225ep_overlay,yunjuyoung64,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-21T01:41:04Z,iqihui-autoparts/iqihui-ford-lincoln-oe-packaging-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; automotive; auto-parts; oem; packaging-density; ford-lincoln; benchmark
+2026-12-21T01:41:54Z,iqihui-autoparts/iqihui-bmw-mini-oe-packaging-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:41:55Z,hyu-nlp-eva-team-37/20261220_gamma-selective_lr2e-6-warmup10_rar-med4314-nonneg_qwen3-4b_s42_0to400,hyu-nlp-eva-team-37,0,0,region:us
+2026-12-21T01:42:29Z,iqihui-autoparts/iqihui-chrysler-jeep-ram-oe-packaging-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:42:33Z,iqihui-autoparts/iqihui-honda-acura-oe-packaging-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:42:37Z,iqihui-autoparts/iqihui-nissan-infiniti-renault-oe-packaging-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:42:42Z,iqihui-autoparts/iqihui-stellantis-eu-oe-packaging-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:42:43Z,SolveOvernight/solve-overnight-bench,SolveOvernight,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; benchmark; evalua…
+2026-12-21T01:42:46Z,iqihui-autoparts/iqihui-mercedes-sprinter-oe-packaging-benchmark,iqihui-autoparts,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; automotive; auto-…
+2026-12-21T01:42:51Z,hyperneocloud/Laura,hyperneocloud,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; persona; neobookkeeper
+2026-12-21T01:43:15Z,hyu-nlp-eva-team-38/20261219_adaptive-gamma-p50-pass-b_lr2e-6-warmup10_rar-med4314-nonneg_qwen3-4b_s42_0to400,hyu-nlp-eva-team-38,0,0,region:us
+2026-12-21T01:43:15Z,hyperneocloud/Nancy,hyperneocloud,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; persona; neobookkeeper
+2026-12-21T01:43:15Z,hyperneocloud/Beatrice,hyperneocloud,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; persona; neobookkeeper
+2026-12-21T01:43:16Z,hyperneocloud/Claire,hyperneocloud,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; persona; neobookkeeper
+2026-12-21T01:44:49Z,sttkw/real_terrain,sttkw,0,0,task_categories:image-to-image; license:cc-by-nc-sa-4.0; size_categories:n<1K; format:parquet; format:optimized-parquet; modality:image; modality:text; library:datasets; library:pandas; library:polar…
+2026-12-21T01:45:04Z,Eduardo7449/capiivara-pretrain-100b-v3,Eduardo7449,0,0,task_categories:text-generation; source_datasets:Eduardo7449/capiivara-pretrain-100b; language:pt; language:en; license:other; region:us; capiivara; pretraining; portuguese; code; math; tokenized
+2026-12-21T01:45:57Z,automationkasey/simp-inkling-sft,automationkasey,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T01:46:38Z,Dario-Shit100/dataset-b52fa60ad1244afe86a0d3d2a921df07,Dario-Shit100,0,0,region:us
+2026-12-21T01:47:09Z,Dario-Shit100/dataset-c5ee2ab74b2e9c04d66d3547ef7112ed,Dario-Shit100,0,0,region:us
+2026-12-21T01:47:11Z,Dario-Shit100/dataset-4a46220c3ab9e20750646be97e0ffaa5,Dario-Shit100,0,0,region:us
+2026-12-21T01:47:40Z,MingxiangLi/FrontierPhysicsOpensourceAlternative,MingxiangLi,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T01:47:40Z,aptologia/estudios-united-states-rent-and-apartments-83d700,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T01:48:54Z,lingao001/iflytek_piper_daimon_tactile,lingao001,0,0,license:apache-2.0; region:us
+2026-12-21T01:50:12Z,Dario-Shit100/dataset-987088a42401b58cb0d600a1377d79f6,Dario-Shit100,0,0,region:us
+2026-12-21T01:50:24Z,Radarbg/defi-arb-funding-depeg-poller-24-7,Radarbg,0,0,language:en; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mcp; x402; defi; hyperl…
+2026-12-21T01:50:53Z,Dario-Shit100/dataset-75b15256b18d7c775fb2e0949c7e9602,Dario-Shit100,0,0,region:us
+2026-12-21T01:50:57Z,aletheon/aml-synthetic-transactions,aletheon,0,0,region:us
+2026-12-21T01:51:12Z,optimisc/AgentSentry-main266,optimisc,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T01:53:30Z,pkj1702/put_green_bell_pepper_on_plate,pkj1702,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:image; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; libra…
+2026-12-21T01:53:53Z,optimisc/AgentSentry-balanced231,optimisc,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T01:54:31Z,qiaosj/decision-index-results,qiaosj,0,0,license:apache-2.0; region:us
+2026-12-21T01:56:09Z,Gabrijel/what-happens-next-physics-101,Gabrijel,0,0,task_categories:other; license:mit; size_categories:1K<n<10K; region:us; point-tracking; motion-prediction; trajectory-generation; physics; physics-101; real-videos
+2026-12-21T01:56:56Z,david-thrower/HelixLM-pretrain-1B-raw-balanced-5M-corrected-structure,david-thrower,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T01:57:28Z,Spark-core/edge-benchmarks,Spark-core,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; benchmark; edge-ai…
+2026-12-21T01:58:20Z,rooty2020/tangram_261221,rooty2020,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-21T01:59:16Z,aptologia/estudios-united-states-housing-market-and-home-values-85a134,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T02:00:45Z,MingxiangLi/frontierphysics-alt-tl-078-rh-hydroformylation-flex-02,MingxiangLi,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; physics; scientific-research; benchmark; frontie…
+2026-12-21T02:00:51Z,rohithxm/elrobot_peg_insertion,rohithxm,0,0,task_categories:robotics; license:other; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-21T02:00:51Z,Dario-Shit100/dataset-1e4f7dd9bb7979128bf8fd7dd6a1306f,Dario-Shit100,0,0,region:us
+2026-12-21T02:02:17Z,mykitok/cineforge-master-uji,mykitok,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-21T02:03:06Z,MingxiangLi/frontierphysics-alt-tl-068-shapiro-odd-steps-02,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:05:04Z,aptologia/estudios-united-states-rent-and-apartments-85ec7b,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T02:05:32Z,Dario-Shit100/dataset-d728dd169a6171fb310f7417a8744625,Dario-Shit100,0,0,region:us
+2026-12-21T02:06:45Z,ahmerkhan011/healthcare-disease-knowledge,ahmerkhan011,0,0,task_categories:text-retrieval; task_categories:document-question-answering; task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text;…
+2026-12-21T02:06:46Z,Dario-Shit100/dataset-27870f34298d15c2118a819aca02f5d6,Dario-Shit100,0,0,region:us
+2026-12-21T02:06:47Z,Dario-Shit100/dataset-9106c4d6438b4e4fcf6110836e369b04,Dario-Shit100,0,0,region:us
+2026-12-21T02:07:02Z,rainbowrobotics/vlarl_real_20261221_110631,rainbowrobotics,0,0,region:us
+2026-12-21T02:08:15Z,Ghosty2003/UVA_validation_b,Ghosty2003,0,0,size_categories:n<1K; format:json; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T02:08:19Z,kin3tiq/kin3tiq-hands,kin3tiq,0,0,task_categories:robotics; task_categories:video-classification; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; modality:video; library:datasets; library:pandas…
+2026-12-21T02:09:04Z,MingxiangLi/frontierphysics-alt-tl-067-oer-electrodep-repeats-02,MingxiangLi,0,0,license:mit; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:10:11Z,sumankrsh/agent-tool-permission-scenarios,sumankrsh,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-21T02:12:20Z,rbtrprjkt/tape_cut_100,rbtrprjkt,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-21T02:12:38Z,you778899/11,you778899,0,0,region:us
+2026-12-21T02:12:43Z,Fcr09/mrc-robot-assets,Fcr09,0,0,license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; simulation
+2026-12-21T02:13:51Z,shjkv/strata-v-q1-safe-harbor-audit-receipt-rail-gold,shjkv,0,0,region:us
+2026-12-21T02:14:46Z,MingxiangLi/frontierphysics-alt-sg-seed1-diff8,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:14:47Z,MingxiangLi/frontierphysics-alt-sg-seed0-diff6,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:14:47Z,MingxiangLi/frontierphysics-alt-sg-seed10-diff10,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:14:50Z,MingxiangLi/frontierphysics-alt-sg-seed104-diff8,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:14:50Z,MingxiangLi/frontierphysics-alt-sg-seed101-diff9,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:14:50Z,MingxiangLi/frontierphysics-alt-sg-seed11-diff6,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:14:53Z,MingxiangLi/frontierphysics-alt-sg-seed111-diff3,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:14:53Z,MingxiangLi/frontierphysics-alt-sg-seed1108-diff2,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:14:53Z,MingxiangLi/frontierphysics-alt-sg-seed12-diff5,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:14:56Z,MingxiangLi/frontierphysics-alt-sg-seed1206-diff2,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:15:20Z,akray2005/recruiter-demo-files,akray2005,0,0,region:us
+2026-12-21T02:15:27Z,MingxiangLi/frontierphysics-alt-sg-seed122-diff10,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:15:27Z,MingxiangLi/frontierphysics-alt-sg-seed125-diff10,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:15:27Z,MingxiangLi/frontierphysics-alt-sg-seed121-diff3,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:15:30Z,MingxiangLi/frontierphysics-alt-sg-seed129-diff3,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:15:31Z,MingxiangLi/frontierphysics-alt-sg-seed13-diff10,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:15:34Z,MingxiangLi/frontierphysics-alt-sg-seed14-diff10,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:15:35Z,MingxiangLi/frontierphysics-alt-sg-seed1457-diff2,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:15:37Z,MingxiangLi/frontierphysics-alt-sg-seed146-diff9,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:15:39Z,MingxiangLi/frontierphysics-alt-sg-seed15-diff5,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:15:40Z,MingxiangLi/frontierphysics-alt-sg-seed1508-diff2,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:16:30Z,MingxiangLi/frontierphysics-alt-sg-seed1560-diff2,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:16:31Z,MingxiangLi/frontierphysics-alt-sg-seed1665-diff2,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:16:31Z,MingxiangLi/frontierphysics-alt-sg-seed16-diff4,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:16:34Z,MingxiangLi/frontierphysics-alt-sg-seed1743-diff2,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:16:34Z,MingxiangLi/frontierphysics-alt-sg-seed17-diff8,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:16:42Z,YunmaoLeo/vehicle_china,YunmaoLeo,0,0,region:us
+2026-12-21T02:16:43Z,MingxiangLi/frontierphysics-alt-sg-seed18-diff7,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:16:43Z,MingxiangLi/frontierphysics-alt-sg-seed176-diff9,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:16:46Z,MingxiangLi/frontierphysics-alt-sg-seed19-diff6,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:16:49Z,MingxiangLi/frontierphysics-alt-sg-seed196-diff10,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:04Z,MingxiangLi/frontierphysics-alt-sg-seed197-diff10,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:27Z,MingxiangLi/frontierphysics-alt-sg-seed20-diff3,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:27Z,MingxiangLi/frontierphysics-alt-sg-seed2-diff6,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:27Z,MingxiangLi/frontierphysics-alt-sg-seed21-diff5,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:30Z,Dario-Shit100/dataset-bbfcbf7e8142dadd9783839684e0b459,Dario-Shit100,0,0,region:us
+2026-12-21T02:17:30Z,MingxiangLi/frontierphysics-alt-sg-seed210-diff2,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:31Z,MingxiangLi/frontierphysics-alt-sg-seed22-diff4,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:31Z,MingxiangLi/frontierphysics-alt-sg-seed23-diff6,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:34Z,MingxiangLi/frontierphysics-alt-sg-seed24-diff6,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:35Z,MingxiangLi/frontierphysics-alt-sg-seed25-diff4,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:38Z,MingxiangLi/frontierphysics-alt-sg-seed27-diff5,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:38Z,MingxiangLi/frontierphysics-alt-sg-seed26-diff5,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:17:40Z,physis-lang/physis-v1.4.7,physis-lang,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; physis; formal-language; conservation-laws; physics; thermodynamics; landauer-principle; ai-verification; scientific-reasoning; benchm…
+2026-12-21T02:17:42Z,MinhDuk/asd,MinhDuk,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-21T02:18:05Z,MingxiangLi/frontierphysics-alt-sg-seed28-diff8,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:18:05Z,MingxiangLi/frontierphysics-alt-sg-seed3-diff4,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:18:05Z,MingxiangLi/frontierphysics-alt-sg-seed29-diff3,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:18:09Z,MingxiangLi/frontierphysics-alt-sg-seed300016-diff1,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:18:09Z,MingxiangLi/frontierphysics-alt-sg-seed30-diff3,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:18:12Z,MingxiangLi/frontierphysics-alt-sg-seed300025-diff1,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:18:13Z,MingxiangLi/frontierphysics-alt-sg-seed300042-diff1,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:18:24Z,MingxiangLi/frontierphysics-alt-sg-seed300069-diff1,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:18:24Z,MingxiangLi/frontierphysics-alt-sg-seed300060-diff1,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:18:27Z,Jun1801/successor-criticality,Jun1801,0,0,license:mit; size_categories:n<1K; region:us; robotics; test-time-search; vision-language-action; libero; robosuite
+2026-12-21T02:18:35Z,MingxiangLi/frontierphysics-alt-sg-seed300078-diff1,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:19:27Z,MingxiangLi/frontierphysics-alt-sg-seed300087-diff1,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:19:28Z,MingxiangLi/frontierphysics-alt-sg-seed300092-diff1,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:19:28Z,MingxiangLi/frontierphysics-alt-sg-seed300116-diff1,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:19:31Z,MingxiangLi/frontierphysics-alt-sg-seed300119-diff1,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:19:31Z,MingxiangLi/frontierphysics-alt-sg-seed31-diff8,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:19:34Z,MingxiangLi/frontierphysics-alt-sg-seed32-diff5,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:19:35Z,MingxiangLi/frontierphysics-alt-sg-seed33-diff7,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:19:38Z,MingxiangLi/frontierphysics-alt-sg-seed34-diff4,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:19:39Z,MingxiangLi/frontierphysics-alt-sg-seed35-diff3,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:19:41Z,MingxiangLi/frontierphysics-alt-sg-seed36-diff8,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:01Z,MingxiangLi/frontierphysics-alt-sg-seed39-diff7,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:02Z,MingxiangLi/frontierphysics-alt-sg-seed37-diff7,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:02Z,MingxiangLi/frontierphysics-alt-sg-seed38-diff4,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:03Z,SOTAagi2030/Annoy-PyEdu-Rs,SOTAagi2030,0,0,region:us
+2026-12-21T02:20:04Z,SOTAagi2030/Annoy-PyEdu-Rs-Raw,SOTAagi2030,0,0,region:us
+2026-12-21T02:20:05Z,MingxiangLi/frontierphysics-alt-sg-seed40-diff7,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:05Z,MingxiangLi/frontierphysics-alt-sg-seed42-diff6,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:05Z,MingxiangLi/frontierphysics-alt-sg-seed41-diff9,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:08Z,MingxiangLi/frontierphysics-alt-sg-seed43-diff7,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:08Z,MingxiangLi/frontierphysics-alt-sg-seed44-diff2,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:12Z,MingxiangLi/frontierphysics-alt-sg-seed45-diff4,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:12Z,MingxiangLi/frontierphysics-alt-sg-seed46-diff7,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:39Z,MingxiangLi/frontierphysics-alt-sg-seed49-diff5,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:39Z,MingxiangLi/frontierphysics-alt-sg-seed48-diff4,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:39Z,MingxiangLi/frontierphysics-alt-sg-seed47-diff7,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:42Z,MingxiangLi/frontierphysics-alt-sg-seed5-diff10,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:43Z,MingxiangLi/frontierphysics-alt-sg-seed500003-diff9,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:44Z,MingxiangLi/frontierphysics-alt-sg-seed500004-diff7,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:46Z,MingxiangLi/frontierphysics-alt-sg-seed500008-diff9,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:47Z,MingxiangLi/frontierphysics-alt-sg-seed500060-diff9,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:47Z,MingxiangLi/frontierphysics-alt-sg-seed500065-diff9,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:20:49Z,MingxiangLi/frontierphysics-alt-sg-seed503-diff2,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:21Z,MingxiangLi/frontierphysics-alt-sg-seed54-diff6,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:21Z,MingxiangLi/frontierphysics-alt-sg-seed53-diff5,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:21Z,MingxiangLi/frontierphysics-alt-sg-seed51-diff9,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:24Z,MingxiangLi/frontierphysics-alt-sg-seed58-diff5,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:24Z,MingxiangLi/frontierphysics-alt-sg-seed55-diff8,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:27Z,MingxiangLi/frontierphysics-alt-sg-seed6-diff4,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:28Z,MingxiangLi/frontierphysics-alt-sg-seed60-diff3,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:30Z,MingxiangLi/frontierphysics-alt-sg-seed64-diff6,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:30Z,MingxiangLi/frontierphysics-alt-sg-seed63-diff6,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:32Z,MingxiangLi/frontierphysics-alt-sg-seed7-diff7,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:48Z,MingxiangLi/frontierphysics-alt-sg-seed75-diff3,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:48Z,MingxiangLi/frontierphysics-alt-sg-seed8-diff4,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:48Z,MingxiangLi/frontierphysics-alt-sg-seed82-diff10,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:51Z,MingxiangLi/frontierphysics-alt-sg-seed84-diff8,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:51Z,MingxiangLi/frontierphysics-alt-sg-seed89-diff10,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:51Z,MingxiangLi/frontierphysics-alt-sg-seed9-diff5,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:55Z,MingxiangLi/frontierphysics-alt-sg-seed91-diff8,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:55Z,MingxiangLi/frontierphysics-alt-sg-seed95-diff8,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:55Z,MingxiangLi/frontierphysics-alt-sg-seed93-diff9,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:21:58Z,MingxiangLi/frontierphysics-alt-sg-seed96-diff3,MingxiangLi,0,0,license:cc-by-4.0; region:us; physics; scientific-research; benchmark; frontierphysics-alternative
+2026-12-21T02:22:03Z,cheahour/test_setB,cheahour,0,0,region:us
