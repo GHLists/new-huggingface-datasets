@@ -1,0 +1,72 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-21T04:21:14Z,Dario-Shit100/dataset-64f04d63038ab044f2cc8766453a212a,Dario-Shit100,0,0,region:us
+2026-12-21T04:22:27Z,Dario-Shit100/dataset-5e30f90d697c46f6307081545f503158,Dario-Shit100,0,0,region:us
+2026-12-21T04:26:12Z,Radarbg/ecom-growth-compliance-poller-24-7,Radarbg,0,0,language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mcp; x402; ecommerce; app-reviews; app-st…
+2026-12-21T04:26:27Z,wybxc/Irodori-TTS-v5-Small-Watanare,wybxc,0,0,task_categories:text-to-speech; language:ja; size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-21T04:27:18Z,Dario-Shit100/dataset-a2309c8264baf729e02102a1e0a8b51f,Dario-Shit100,0,0,region:us
+2026-12-21T04:28:04Z,airastudieo/butterfly-academy-cdn,airastudieo,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-21T04:28:57Z,somnangveth/Khmer-IPA,somnangveth,0,0,region:us
+2026-12-21T04:29:58Z,dougalldeepmind/2026-12-21-mask-glimmer-0-da-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:mask; model:glimmer_0_da_15_a; mode:think
+2026-12-21T04:30:16Z,ducido/aloha_left_open_top_drawer_place_blue_drops_20261221,ducido,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T04:31:34Z,latkes/data-efficient-lm1-twopass-vocab-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-21T04:31:38Z,rooty2020/pnp_straw_261221,rooty2020,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-21T04:31:52Z,aptologia/estudios-united-states-rent-and-apartments-8c38c1,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T04:36:08Z,merhawit-gidey/Tigrigna-English-Voice-Dataset,merhawit-gidey,0,0,region:us
+2026-12-21T04:36:15Z,future-agi/omega-sota-benchmarks-2026,future-agi,0,0,task_categories:text-generation; task_categories:question-answering; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-21T04:36:43Z,bowmark-ai/airbnb-nightly-prices-by-city,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissan…
+2026-12-21T04:37:40Z,wei0516/entry-balanced-200-v60e,wei0516,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-21T04:37:50Z,Zhengtongxu/UniTdata_OXT,Zhengtongxu,0,0,arxiv:2408.06481; region:us; robotics; tactile; teleoperation; open-x-tactile
+2026-12-21T04:38:26Z,puito123/binance-klines-3m-5m-10m-30m,puito123,0,0,region:us
+2026-12-21T04:39:16Z,SOTAagi2030/Annoy-PyEdu-Rs,SOTAagi2030,0,0,region:us
+2026-12-21T04:39:17Z,SOTAagi2030/Annoy-PyEdu-Rs-Raw,SOTAagi2030,0,0,region:us
+2026-12-21T04:40:59Z,Bugstarzmedia/prince-hall-vc-list,Bugstarzmedia,0,0,language:en; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; venture-capital; fundra…
+2026-12-21T04:41:31Z,Moenupa/CaresAgentBench-Full,Moenupa,0,0,region:us
+2026-12-21T04:42:28Z,noahdeangelis/Stepped-Python-Reasoning,noahdeangelis,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-21T04:43:02Z,ToolathlonBot/Annoy-PyEdu-Rs,ToolathlonBot,0,0,region:us
+2026-12-21T04:43:03Z,ToolathlonBot/Annoy-PyEdu-Rs-Raw,ToolathlonBot,0,0,region:us
+2026-12-21T04:43:31Z,stevezkw/evidence-ledgers-mini,stevezkw,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-21T04:46:27Z,aptologia/estudios-united-states-cost-of-living-8cc29b,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T04:47:15Z,thebenmerlin/bodytype-assets,thebenmerlin,0,0,license:other; modality:3d; region:us; anatomy; 3d; glb; education; meshopt
+2026-12-21T04:48:41Z,Gurdjieff-Trader/potestia,Gurdjieff-Trader,0,0,task_categories:text-classification; language:es; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissa…
+2026-12-21T04:49:24Z,Ydfhhhsh526/madam-voice,Ydfhhhsh526,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-21T04:50:13Z,WANG123YIZHEN/A4,WANG123YIZHEN,0,0,region:us
+2026-12-21T04:51:29Z,Dario-Shit100/dataset-c794373a24adaf959260a45d7a84e76d,Dario-Shit100,0,0,region:us
+2026-12-21T04:52:04Z,tmtdev/ViLegal-Multitask-Dataset-V4,tmtdev,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T04:53:33Z,pratikgx/apple-flito-m5-pro-mac-mini-bench,pratikgx,0,0,language:en; license:cc-by-4.0; region:us; benchmark; apple-silicon; apple; flito; image-to-3d; gaussian-splatting; pytorch
+2026-12-21T04:54:41Z,Nason/epa-echo-database,Nason,0,0,task_categories:tabular-classification; task_categories:tabular-regression; license:other; size_categories:1M<n<10M; region:us; epa; echo; environment; compliance; enforcement; facilities; frs; clean…
+2026-12-21T04:55:55Z,yingxichen15/microperf-parity-experiments,yingxichen15,0,0,region:us
+2026-12-21T04:55:57Z,linminzhi/thesis-weights-20261221,linminzhi,0,0,region:us
+2026-12-21T04:56:06Z,danny2507/edr-tier2-baselines-results-dung,danny2507,0,0,region:us; edr; reasoning; benchmark; evaluation
+2026-12-21T05:00:25Z,cherryyan/sunopull-provenance-benchmark,cherryyan,0,0,size_categories:n<1K; format:json; modality:document; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T05:01:09Z,datastock/llc-fees-deadlines,datastock,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; llc; small-business; business-format…
+2026-12-21T05:02:00Z,SIRYUZERION/web-access-log-anomalies,SIRYUZERION,0,0,license:mit; size_categories:n<1K; region:us; observability; anomaly-detection; web-logs
+2026-12-21T05:02:01Z,SIRYUZERION/it-governance-capability-sample,SIRYUZERION,0,0,license:mit; size_categories:n<1K; region:us; it-governance; cobit; capability-assessment
+2026-12-21T05:02:02Z,SIRYUZERION/openapi-petstore-endpoint-catalog,SIRYUZERION,0,0,license:mit; size_categories:n<1K; region:us; openapi; rest-api
+2026-12-21T05:02:03Z,SIRYUZERION/mcdm-decision-matrix-example,SIRYUZERION,0,0,license:mit; size_categories:n<1K; region:us; mcdm; topsis; ahp; saw
+2026-12-21T05:02:34Z,SIRYUZERION/eruzerion-public-repository-catalog,SIRYUZERION,0,0,license:cc0-1.0; size_categories:n<1K; region:us; github; open-source; metadata
+2026-12-21T05:03:20Z,jenny-mmb/undertow-surge-harbor,jenny-mmb,0,0,size_categories:1K<n<10K; format:text; modality:text; library:datasets; library:mlcroissant; library:harbor; region:us; godot; harbor; embodied-ai; docker; reinforcement-learning
+2026-12-21T05:03:57Z,ASD3122R2432/Annoy-PyEdu-Rs,ASD3122R2432,0,0,region:us
+2026-12-21T05:03:57Z,ASD3122R2432/Annoy-PyEdu-Rs-Raw,ASD3122R2432,0,0,region:us
+2026-12-21T05:04:09Z,Ghosty2003/UVA_validation_a,Ghosty2003,0,0,region:us
+2026-12-21T05:05:10Z,kinetix-data/egocentric-bimanual-manipulation,kinetix-data,0,0,language:en; license:other; size_categories:n<1K; format:parquet; modality:image; modality:text; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissa…
+2026-12-21T05:05:16Z,aptologia/estudios-united-states-rent-and-apartments-8e5f9f,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T05:08:02Z,farhanmunshi/proofshore-remediation-evidence,farhanmunshi,0,0,task_categories:text-classification; language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; evalua…
+2026-12-21T05:08:47Z,SADCXZ12DSA/Annoy-PyEdu-Rs,SADCXZ12DSA,0,0,region:us
+2026-12-21T05:08:48Z,SADCXZ12DSA/Annoy-PyEdu-Rs-Raw,SADCXZ12DSA,0,0,region:us
+2026-12-21T05:09:42Z,longlanfx3/bingface,longlanfx3,0,0,region:us
+2026-12-21T05:09:57Z,LeoWalker88/PolaRGB,LeoWalker88,0,0,task_categories:image-to-image; language:en; license:cc-by-nc-4.0; size_categories:10K<n<100K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; arxiv:2503.18055; region:us;…
+2026-12-21T05:15:00Z,Bugstarzmedia/starznakedtarot-db,Bugstarzmedia,0,0,language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; starznakedtarot; atlas; community; live-db
+2026-12-21T05:15:58Z,arbo-team/plat-id-ocr-synth-30k,arbo-team,0,0,task_categories:image-to-text; language:id; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:mlcr…
+2026-12-21T05:16:02Z,Dario-Shit100/dataset-9d0eacb4697e5b0d9acef234a01a22c8,Dario-Shit100,0,0,region:us
+2026-12-21T05:16:04Z,geonmin-kim/brils-seat-button-press-gcr5-pressend,geonmin-kim,0,0,task_categories:robotics; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:m…
+2026-12-21T05:16:15Z,quran-light-editions/quran-light-editions-8kbps,quran-light-editions,0,0,task_categories:audio-classification; language:ar; license:other; size_categories:1K<n<10K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-21T05:16:19Z,duy95/uav_v425_baselines,duy95,0,0,region:us
+2026-12-21T05:16:48Z,kakinotane5/so101_grasp_20261221_141303,kakinotane5,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T05:17:46Z,arbo-team/jawa-ocr-synth-45k,arbo-team,0,0,task_categories:image-to-text; language:jv; license:apache-2.0; region:us; ocr; javanese; aksara-jawa; unicode; synthetic; arbo-team
+2026-12-21T05:18:12Z,Dario-Shit100/dataset-75bc6b83e330a8f4b2df7c09f19bbe80,Dario-Shit100,0,0,region:us
+2026-12-21T05:18:31Z,mojoz/pcguy_r,mojoz,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-21T05:19:44Z,toolathlon-eval-11/verify-eval-1000,toolathlon-eval-11,0,0,modality:text; region:us
+2026-12-21T05:20:01Z,Nason/cms-dmepos-fees-history-database,Nason,0,0,task_categories:tabular-classification; task_categories:tabular-regression; license:other; size_categories:10M<n<100M; region:us; cms; medicare; dmepos; fee-schedule; hcpcs; durable-medical-equipment…
+2026-12-21T05:20:20Z,geonmin-kim/brils-seat-button-press-gcr5-pressend-eval,geonmin-kim,0,0,task_categories:robotics; license:other; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:mlc…
+2026-12-21T05:20:46Z,aptologia/estudios-united-states-rent-affordability-8e89de,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T05:21:42Z,gabo700/arxiv_blockchain_crypto_papers,gabo700,0,0,license:mit; region:us
