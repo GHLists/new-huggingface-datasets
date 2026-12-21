@@ -1,0 +1,191 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-21T05:22:20Z,nauq-hna/ssss,nauq-hna,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-21T05:22:40Z,usvz-ccu/so101_sort_yb_v1,usvz-ccu,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-21T05:24:07Z,hyzac/boxtray,hyzac,0,0,license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; library:ler…
+2026-12-21T05:24:13Z,hyzac/twohandedsortv3,hyzac,0,0,license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; library:ler…
+2026-12-21T05:24:17Z,hyzac/twohandedsortv2,hyzac,0,0,license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; library:ler…
+2026-12-21T05:24:21Z,hyzac/twohandedsortv2_overview,hyzac,0,0,license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; library:ler…
+2026-12-21T05:24:45Z,aptologia/estudios-united-states-rent-and-apartments-90991f,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T05:24:55Z,hyzac/twohandedsortv4,hyzac,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; specialist-sim
+2026-12-21T05:24:59Z,hyzac/twohandedsortv5,hyzac,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; specialist-sim
+2026-12-21T05:25:03Z,hyzac/twohandedsortv10,hyzac,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; specialist-sim
+2026-12-21T05:25:17Z,WoojongKim/eval_pi05_policy_omy_4c_chipP_all_20261221_140427_GelTrue_chipP,WoojongKim,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-21T05:25:53Z,vertexnova/so101_rubber_duck_simple_20261221_002320,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T05:26:01Z,hyzac/twohandedsortv6,hyzac,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; specialist-sim
+2026-12-21T05:26:27Z,Karmane/solana-wallet-token-inventory-snapshot-2026,Karmane,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:dataset…
+2026-12-21T05:26:34Z,hyzac/twohandedsortv7,hyzac,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; specialist-sim
+2026-12-21T05:27:25Z,hyzac/twohandedsortv8,hyzac,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; specialist-sim
+2026-12-21T05:28:33Z,hyzac/twohandedsortv9,hyzac,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; specialist-sim
+2026-12-21T05:28:59Z,vertexnova/so101_rubber_duck_simple_20261221_002629,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T05:29:01Z,evaltest/ta088ec7eac356-Annoy-PyEdu-Rs,evaltest,0,0,region:us
+2026-12-21T05:29:05Z,evaltest/ta088ec7eac356-ta088ec7eac356-Annoy-PyEdu-Rs-Raw,evaltest,0,0,region:us
+2026-12-21T05:30:04Z,hyzac/sortpile_rightall,hyzac,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; specialist-sim
+2026-12-21T05:30:14Z,fulmar/cdaweb-ace,fulmar,0,0,license:other; region:us; heliophysics; space-physics; solar-wind
+2026-12-21T05:31:07Z,anonyaa/gta-v2-20261221,anonyaa,0,0,region:us
+2026-12-21T05:31:11Z,DHSakura/EMODIS,DHSakura,0,1,language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2511.07193; region:us; benchmark; e…
+2026-12-21T05:32:12Z,hyzac/sortpile_rightov,hyzac,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; specialist-sim
+2026-12-21T05:32:41Z,vertexnova/so101_rubber_duck_simple_20261221_003017,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T05:33:05Z,Officialcode/bingxreferralcode2027,Officialcode,0,0,region:us
+2026-12-21T05:33:22Z,Physical-AI-G3-2026-Fall/juggling-videos,Physical-AI-G3-2026-Fall,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us; robotics; MuJoCo; franka-fr3; juggling
+2026-12-21T05:33:55Z,Officialcode/bestbingxreferralcode,Officialcode,0,0,region:us
+2026-12-21T05:34:25Z,Officialcode/whatbingxreferralcode2027,Officialcode,0,0,region:us
+2026-12-21T05:34:43Z,quocex2/bingface,quocex2,0,0,size_categories:100K<n<1M; format:parquet; modality:image; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-21T05:35:14Z,hyzac/sortpile_rightov_v2,hyzac,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; specialist-sim
+2026-12-21T05:36:10Z,Y-Jang/seasoned-place,Y-Jang,0,0,modality:3d; modality:text; region:us
+2026-12-21T05:36:37Z,Officialcode/bybitreferralcode2027,Officialcode,0,0,region:us
+2026-12-21T05:36:46Z,Yoha2ol/PhysFauna,Yoha2ol,0,0,task_categories:other; license:cc-by-nc-sa-4.0; size_categories:10K<n<100K; region:us; quadruped; 3d-motion; animal-motion; skeleton; aim3d
+2026-12-21T05:36:49Z,vertexnova/so101_rubber_duck_simple_20261221_003424,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; modality:tabular; modality:timeseries; modality:video; region:us; LeRobot
+2026-12-21T05:37:52Z,Karthikeshwar2007/role-radar-dataset,Karthikeshwar2007,0,0,task_categories:text-classification; language:en; license:apache-2.0; size_categories:10K<n<100K; region:us; job-matching; india; resume-scoring
+2026-12-21T05:38:17Z,patrickamadeus/cultural-translation,patrickamadeus,0,0,language:en; language:es; language:id; language:ja; license:other; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-21T05:39:14Z,thebespokenotebooks/notebook-paper-cutting,thebespokenotebooks,0,0,language:en; language:zh; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; manuf…
+2026-12-21T05:39:17Z,Officialcode/newbybitreferralcode,Officialcode,0,0,region:us
+2026-12-21T05:39:39Z,vertexnova/so101_rubber_duck_simple_20261221_003716,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T05:39:53Z,Officialcode/whatbybit2027,Officialcode,0,0,region:us
+2026-12-21T05:40:30Z,Officialcode/bitgetereferralcode2027,Officialcode,0,0,region:us
+2026-12-21T05:41:07Z,Officialcode/bestbitgetin2027,Officialcode,0,0,region:us
+2026-12-21T05:41:43Z,zhuoyang20/pear-real-robot-evals-oar,zhuoyang20,0,0,task_categories:robotics; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T05:41:43Z,Officialcode/newbitget2027,Officialcode,0,0,region:us
+2026-12-21T05:42:00Z,mohit-prajapat-lr/openfoodfacts_enriched.jsonl,mohit-prajapat-lr,0,0,license:mit; region:us
+2026-12-21T05:42:51Z,0xtigerclaw/finguard-v3-results,0xtigerclaw,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; finance; evalu…
+2026-12-21T05:43:39Z,vertexnova/so101_rubber_duck_simple_20261221_004118,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T05:44:16Z,WoojongKim/eval_pi05_policy_omy_4c_chipP_all_nogel_20261221_142700_GelTrue_chipP,WoojongKim,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-21T05:45:11Z,RuokeZhang/nmrarena-parity-experiments,RuokeZhang,0,0,region:us
+2026-12-21T05:46:37Z,aptologia/estudios-united-states-population-919cc3,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T05:47:04Z,vertexnova/so101_rubber_duck_simple_20261221_004438,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T05:48:13Z,dikshah28/adaption-diverse-qa-pairs,dikshah28,0,0,multilinguality:monolingual; source_datasets:original; language:en; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:m…
+2026-12-21T05:48:53Z,rbtrprjkt/l-shape-tracing_100,rbtrprjkt,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libra…
+2026-12-21T05:50:51Z,vertexnova/so101_rubber_duck_simple_20261221_004748,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T05:51:44Z,shenchao-ai/lerobot_shenchao_dataset_1221,shenchao-ai,0,0,region:us
+2026-12-21T05:51:47Z,Dario-Shit100/dataset-96352454a0e8ed40c6521447f8d13141,Dario-Shit100,0,0,region:us
+2026-12-21T05:52:10Z,Dario-Shit100/dataset-b954df6c752ae26eb3068fb8476ad1b4,Dario-Shit100,0,0,region:us
+2026-12-21T05:52:10Z,Dario-Shit100/dataset-068f7c2129ec2ee795ea7d3a2509c7e0,Dario-Shit100,0,0,region:us
+2026-12-21T05:52:24Z,OpenPhysics-Bench/three-body-stability,OpenPhysics-Bench,0,0,license:cc-by-4.0; region:us; three-body problem; computer-assisted proof; interval arithmetic; KAM theory; celestial mechanics
+2026-12-21T05:52:28Z,Dario-Shit100/dataset-5a6115a0389a1099d78b0aa74cb929a6,Dario-Shit100,0,0,region:us
+2026-12-21T05:53:16Z,Dario-Shit100/dataset-a9fec275744467ad1e48f4ffe2ce89b6,Dario-Shit100,0,0,region:us
+2026-12-21T05:53:38Z,vertexnova/so101_rubber_duck_simple_20261221_005114,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T05:53:38Z,WoojongKim/eval_pi05_policy_omy_4c_chipP_all_20261221_144714_GelTrue_chipP,WoojongKim,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T05:54:14Z,guangzhaoli/DragAV-500K,guangzhaoli,0,0,language:en; license:other; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; modality:video; modality:audio; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-12-21T05:54:37Z,MuThetaLabs/open-eval-receipts,MuThetaLabs,0,0,task_categories:text-generation; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; quantization;…
+2026-12-21T05:56:09Z,flashdata-dev/audioset-reference-sample,flashdata-dev,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; audio-metadata; video-metadata…
+2026-12-21T05:56:32Z,vertexnova/so101_rubber_duck_simple_20261221_005416,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T05:56:57Z,Angwyn/stochastic-qwen3-1.7b-data-v13,Angwyn,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T05:57:44Z,DSACZX1231EDAS/Annoy-PyEdu-Rs,DSACZX1231EDAS,0,0,region:us
+2026-12-21T05:57:45Z,DSACZX1231EDAS/Annoy-PyEdu-Rs-Raw,DSACZX1231EDAS,0,0,region:us
+2026-12-21T05:58:42Z,Andrewlucas06/it-training-career-resources,Andrewlucas06,0,0,size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-21T06:00:21Z,vertexnova/so101_rubber_duck_simple_20261221_005759,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T06:00:40Z,DANGTUANANH/UAV-OBB,DANGTUANANH,0,0,region:us
+2026-12-21T06:01:30Z,nicolesplaining/robocasa-pastrydisplay-carry-splits,nicolesplaining,0,0,language:en; size_categories:1K<n<10K; region:us; robotics; manipulation; simulation; robocasa
+2026-12-21T06:02:58Z,vertexnova/so101_rubber_duck_simple_20261221_010043,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T06:03:05Z,0xtigerclaw/finguard-v3,0xtigerclaw,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; finance;…
+2026-12-21T06:03:55Z,AutoRLBench/armnet_d27-rlt-c01-day-vn0-ep600_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T06:04:16Z,lawful-good-project/norm-change-ru-v52-kev-native,lawful-good-project,0,0,task_categories:text-classification; language:ru; license:other; size_categories:10K<n<100K; region:us; legal; law; russian; norm-change; kev; calibration; decision-model
+2026-12-21T06:06:16Z,osworld-auth-sec27/OSWorld-Auth,osworld-auth-sec27,0,0,task_categories:image-text-to-text; task_categories:robotics; language:en; language:zh; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:dask; librar…
+2026-12-21T06:06:36Z,vertexnova/so101_rubber_duck_simple_20261221_010415,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T06:06:52Z,fisherman611/x-e8b18d,fisherman611,0,0,region:us
+2026-12-21T06:06:52Z,fisherman611/x-f393f6,fisherman611,0,0,region:us
+2026-12-21T06:07:24Z,minhkhoa23/Factify2,minhkhoa23,0,0,license:apache-2.0; region:us
+2026-12-21T06:07:25Z,GeertWang/g1-pipette-p3-p4,GeertWang,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; library:lerobot; region:us; rob…
+2026-12-21T06:07:49Z,rainbowrobotics/vlarl_real_20261221_144645,rainbowrobotics,0,0,task_categories:robotics; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; library:lerobot; re…
+2026-12-21T06:08:12Z,Kogkoo/Photo,Kogkoo,0,0,region:us
+2026-12-21T06:08:19Z,AutoRLBench/armnet_d27-rlt-c01-day-vn0-ep600_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-21T06:09:08Z,rainbowrobotics/vlarl_real_20261221_150840,rainbowrobotics,0,0,task_categories:robotics; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; library:l…
+2026-12-21T06:09:40Z,bowmark-ai/target-vs-amazon-prices,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissan…
+2026-12-21T06:10:22Z,vertexnova/so101_rubber_duck_simple_20261221_010807,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T06:11:18Z,Physical-AI-G3-2026-Fall/juggling-v2-round1-2,Physical-AI-G3-2026-Fall,0,0,size_categories:10K<n<100K; format:parquet; modality:image; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-21T06:11:25Z,aptologia/estudios-united-states-housing-market-and-home-prices-9244ae,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T06:11:35Z,Kivalino/Code-de-parrainage-OKX-BONUS2027-Reduisez-vos-frais-de-trading-sur-la-bourse-OKX,Kivalino,0,0,region:us
+2026-12-21T06:11:35Z,codigodepariange/Varvningskod-Bybit-SAVEBONUS20-sakerstall-ratt-kod-for-EU-plattformen,codigodepariange,0,0,region:us
+2026-12-21T06:11:38Z,codigodepariange/Ma-gioi-thieu-Bybit-SAVEBONUS20-Huong-dan-dang-ky-app-va-nhan-thuong-global,codigodepariange,0,0,region:us
+2026-12-21T06:11:38Z,Kivalino/Bybit-Referral-Code-SAVEBONUS20-Secure-your-exclusive-spot-rewards-EU,Kivalino,0,0,region:us
+2026-12-21T06:11:40Z,Kivalino/Ma-gioi-thieu-Bybit-SAVEBONUS20-Nhan-thuong-giao-dich-tien-ma-hoa-toan-cau-global,Kivalino,0,0,region:us
+2026-12-21T06:11:40Z,codigodepariange/Codigo-de-referido-MEXC-mexc-bonus2027-descuentos-y-recompensas,codigodepariange,0,0,region:us
+2026-12-21T06:11:58Z,Kivalino/MEXC-referral-code-mexc-bonus2027-claim-your-fee-discount-today,Kivalino,0,0,region:us
+2026-12-21T06:11:58Z,codigodepariange/BingX-Referral-Code-WELCOMEBONUS-Claim-Trading-Fee-Discounts-and-Starter-Tasks,codigodepariange,0,0,region:us
+2026-12-21T06:12:01Z,codigodepariange/Bitget-Empfehlungscode-BITGET101-Sparen-bei-Krypto-Gebuhren-und-Willkommensbonus,codigodepariange,0,0,region:us
+2026-12-21T06:12:01Z,Kivalino/Codigo-promocional-BingX-WELCOMEBONUS-guia-definitiva-de-registro-y-ahorro-en,Kivalino,0,0,region:us
+2026-12-21T06:12:04Z,codigodepariange/Codigo-de-indicacao-Binance-BONUSVIP-erros-comuns-ao-criar-conta,codigodepariange,0,0,region:us
+2026-12-21T06:12:04Z,Kivalino/Bitget-Referral-Code-BITGET101-Claim-10-Percent-Fee-Discount-and-Rewards-Package,Kivalino,0,0,region:us
+2026-12-21T06:12:12Z,AutoRLBench/armnet_d27-rlt-c03-day-vn1-ep200_all_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T06:13:02Z,vertexnova/so101_rubber_duck_simple_20261221_011044,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T06:13:04Z,codigodepariange/Kodikos-Prosklisis-OKX-BONUS2027-fee-rebate-guide,codigodepariange,0,0,region:us
+2026-12-21T06:13:04Z,Kivalino/Codigo-de-referencia-Binance-BONUSVIP-activar-tareas-de-bienvenida-y-Rewards-Hub,Kivalino,0,0,region:us
+2026-12-21T06:13:12Z,Kivalino/Codice-promozionale-OKX-BONUS2027-Guida-completa-al-rimborso-delle-commissioni-sulla,Kivalino,0,0,region:us
+2026-12-21T06:13:12Z,codigodepariange/Doorverwijzingscode-Bybit-SAVEBONUS20-beloningen-tot-30-USDC-voor-spot-taken-EU,codigodepariange,0,0,region:us
+2026-12-21T06:13:30Z,Dario-Shit100/dataset-226182d044334cf0d6f6b10517f5bbab,Dario-Shit100,0,0,region:us
+2026-12-21T06:13:44Z,codigodepariange/Referral-Code-Bybit-SAVEBONUS20-app-registration-global,codigodepariange,0,0,region:us
+2026-12-21T06:13:44Z,Kivalino/Codigo-de-referido-Bybit-SAVEBONUS20-obten-recompensas-de-hasta-30-USDC-en-spot-EU,Kivalino,0,0,region:us
+2026-12-21T06:13:59Z,Kivalino/Referral-Code-Bybit-SAVEBONUS20-welcome-tasks-global,Kivalino,0,0,region:us
+2026-12-21T06:14:26Z,Dario-Shit100/dataset-c0c5734dc9069637686acc9d6516a708,Dario-Shit100,0,0,region:us
+2026-12-21T06:14:30Z,Kivalino/Codigo-de-indicacao-MEXC-mexc-bonus2027-economia-em-taxas,Kivalino,0,0,region:us
+2026-12-21T06:14:37Z,AutoRLBench/armnet_d27-dsrl-c01-day-vn2-ep200_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T06:14:41Z,cobotory/coborobobench-results,cobotory,0,0,license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; edge-ai; benchmark; n…
+2026-12-21T06:14:42Z,DineVina/vector-DB,DineVina,0,0,region:us
+2026-12-21T06:14:44Z,codigodepariange/Codice-di-riferimento-MEXC-mexc-bonus2027-guida-alle-commissioni-ridotte-e-premi,codigodepariange,0,0,region:us
+2026-12-21T06:14:56Z,Personazh/gringots-zhuma-audio,Personazh,0,0,size_categories:n<1K; format:text; modality:audio; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-21T06:14:58Z,codigodepariange/Codigo-de-referencia-BingX-WELCOMEBONUS-cupom-e-vantagens-na-corretora,codigodepariange,0,0,region:us
+2026-12-21T06:15:10Z,codigodepariange/Bitget-Referral-Code-BITGET101-10-Percent-Fee-Discount-and-Rewards-Hub-Package,codigodepariange,0,0,region:us
+2026-12-21T06:15:32Z,Kivalino/Code-de-parrainage-BingX-WELCOMEBONUS-reduction-sur-les-frais-et-taches-du-Rewards,Kivalino,0,0,region:us
+2026-12-21T06:15:35Z,Kivalino/Codigo-de-indicacao-Bitget-BITGET101-taxas-reduzidas-e-bonus-de-boas-vindas,Kivalino,0,0,region:us
+2026-12-21T06:15:43Z,Kivalino/Referral-Code-Binance-BONUSVIP-welcome-tasks,Kivalino,0,0,region:us
+2026-12-21T06:15:46Z,Kivalino/Codigo-de-referencia-OKX-BONUS2027-desconto-em-comissoes-na-bolsa-OKX,Kivalino,0,0,region:us
+2026-12-21T06:15:49Z,Kivalino/Codigo-de-indicacao-Bybit-SAVEBONUS20-ganhe-ate-30-USDC-com-tarefas-spot-EU,Kivalino,0,0,region:us
+2026-12-21T06:15:51Z,vertexnova/so101_rubber_duck_simple_20261221_011328,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T06:15:53Z,Kivalino/Referalnyy-kod-Bybit-SAVEBONUS20-rewards-guide-global,Kivalino,0,0,region:us
+2026-12-21T06:15:56Z,Kivalino/MEXC-Empfehlungscode-mexc-bonus2027-Handelskosten-sparen-und-Aufgaben-sichern,Kivalino,0,0,region:us
+2026-12-21T06:15:59Z,Kivalino/Codice-promozionale-BingX-WELCOMEBONUS-sconti-sulle-commissioni-e-premi-nel-Rewards,Kivalino,0,0,region:us
+2026-12-21T06:16:04Z,Kivalino/Code-de-parrainage-Bitget-BITGET101-reduction-sur-les-frais-et-bonus,Kivalino,0,0,region:us
+2026-12-21T06:16:06Z,Kivalino/Referral-Code-Binance-BONUSVIP-welcome-tasks-ko-2,Kivalino,0,0,region:us
+2026-12-21T06:16:09Z,Kivalino/OKX-verwijscode-BONUS2027-Aanmelden-en-handelskosten-besparen,Kivalino,0,0,region:us
+2026-12-21T06:16:11Z,codigodepariange/Codigo-de-referido-Binance-BONUSVIP-guia-para-reclamar-tareas-y-bonos,codigodepariange,0,0,region:us
+2026-12-21T06:16:18Z,Kivalino/Codice-di-referral-Bybit-SAVEBONUS20-ottieni-premi-spot-fino-a-30-USDC-EU,Kivalino,0,0,region:us
+2026-12-21T06:16:20Z,codigodepariange/OKX-referans-kodu-BONUS2027-Kripto-borsasinda-komisyon-iadesi-rehberi,codigodepariange,0,0,region:us
+2026-12-21T06:16:33Z,AutoRLBench/armnet_d27-dsrl-c01-day-vn2-ep200_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-21T06:16:34Z,codigodepariange/Kod-za-preporaka-Bybit-SAVEBONUS20-rewards-guide-EU,codigodepariange,0,0,region:us
+2026-12-21T06:16:36Z,codigodepariange/Referalnyy-kod-Bybit-SAVEBONUS20-sign-up-steps-global,codigodepariange,0,0,region:us
+2026-12-21T06:16:36Z,Kivalino/Bybit-Global-Tavsiye-Kodu-SAVEBONUS20-Kuresel-Borsada-Kayit-Rehberi-ve-Oduller,Kivalino,0,0,region:us
+2026-12-21T06:16:50Z,WoojongKim/eval_pi05_policy_omy_4c_chipP_all_20261221_145530_GelTrue_chipP,WoojongKim,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-21T06:17:14Z,codigodepariange/Kod-polecajacy-MEXC-mexc-bonus2027-roczne-oszczednosci-na-prowizjach-dla-traderow,codigodepariange,0,0,region:us
+2026-12-21T06:17:16Z,codigodepariange/Codigo-de-referido-BingX-WELCOMEBONUS-descuento-y-Rewards-Hub,codigodepariange,0,0,region:us
+2026-12-21T06:17:19Z,codigodepariange/Codigo-de-indicacao-Bitget-BITGET101-10-porcento-de-desconto-em-taxas-e-recompensas,codigodepariange,0,0,region:us
+2026-12-21T06:17:22Z,codigodepariange/Referral-Code-Binance-BONUSVIP-app-registration,codigodepariange,0,0,region:us
+2026-12-21T06:17:23Z,Sy-t/gsm8k,Sy-t,0,0,task_categories:text-generation; annotations_creators:crowdsourced; language_creators:crowdsourced; multilinguality:monolingual; source_datasets:original; language:en; license:mit; size_categories:10…
+2026-12-21T06:17:25Z,ngiemboon/menkin_take2,ngiemboon,0,0,task_categories:automatic-speech-recognition; language:nnh; license:cc-by-nc-sa-4.0; size_categories:n<1K; format:parquet; modality:text; modality:audio; library:datasets; library:pandas; library:pol…
+2026-12-21T06:17:26Z,Kivalino/Referalnyy-kod-MEXC-mexc-bonus2027-rewards-guide,Kivalino,0,0,region:us
+2026-12-21T06:17:41Z,AutoRLBench/armnet_d27-dsrl-c03-day-vn1-ep600_all_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T06:18:01Z,Kivalino/BingX-Promocode-WELCOMEBONUS-Handelsgebuhren-sparen-und-Rewards-Hub-nutzen,Kivalino,0,0,region:us
+2026-12-21T06:18:15Z,Dhruvang292/voyager-animation-frames,Dhruvang292,0,0,region:us
+2026-12-21T06:18:16Z,Kivalino/Referalnyy-kod-Bitget-BITGET101-rewards-guide,Kivalino,0,0,region:us
+2026-12-21T06:18:18Z,Kivalino/Referalnyy-kod-Binance-BONUSVIP-guide,Kivalino,0,0,region:us
+2026-12-21T06:18:22Z,codigodepariange/Referalnyy-kod-OKX-BONUS2027-rewards-guide,codigodepariange,0,0,region:us
+2026-12-21T06:18:24Z,Kivalino/Doporucovaci-kod-OKX-BONUS2027-ziskejte-slevu-na-poplatky,Kivalino,0,0,region:us
+2026-12-21T06:18:27Z,codigodepariange/Kod-polecajacy-Bybit-SAVEBONUS20-harmonogram-nagrod-do-30-USDC-za-zadania-spot-EU,codigodepariange,0,0,region:us
+2026-12-21T06:18:30Z,codigodepariange/Bybit-Referans-Kodu-SAVEBONUS20-Kuresel-Borsada-KYC-ve-Odul-Rehberi-global,codigodepariange,0,0,region:us
+2026-12-21T06:18:33Z,codigodepariange/Utilisation-du-code-de-parrainage-MEXC-mexc-bonus2027-Optimisez-vos-frais-de-trading,codigodepariange,0,0,region:us
+2026-12-21T06:18:35Z,codigodepariange/Code-de-parrainage-BingX-WELCOMEBONUS-acces-aux-recompenses-et-reductions,codigodepariange,0,0,region:us
+2026-12-21T06:18:38Z,codigodepariange/Code-de-parrainage-Bitget-BITGET101-Avantages-exclusifs-et-pack-de-recompenses,codigodepariange,0,0,region:us
+2026-12-21T06:18:40Z,vertexnova/so101_rubber_duck_simple_20261221_011619,vertexnova,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-21T06:18:56Z,finvector/edgartool-triplets-2026,finvector,0,0,region:us
+2026-12-21T06:19:12Z,Paphanin/ThaiVoice-GUIBench,Paphanin,0,0,language:th; language:en; license:other; size_categories:n<1K; format:parquet; modality:audio; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; re…
+2026-12-21T06:19:14Z,nicolesplaining/robocasa-bottle-carry-outcomes,nicolesplaining,0,0,language:en; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; imitation-learning
+2026-12-21T06:19:20Z,mojoz/pcguy_r,mojoz,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-21T06:19:20Z,Kivalino/Bybit-regisztracios-kod-SAVEBONUS20-spot-jutalmak-es-reszletek-EU,Kivalino,0,0,region:us
+2026-12-21T06:19:37Z,codigodepariange/Referral-Code-Binance-BONUSVIP-app-registration-ko-2,codigodepariange,0,0,region:us
+2026-12-21T06:19:40Z,codigodepariange/Ma-gioi-thieu-OKX-BONUS2027-Huong-dan-nhan-hoan-phi-giao-dich-tren-san-OKX,codigodepariange,0,0,region:us
+2026-12-21T06:19:42Z,codigodepariange/Code-de-parrainage-Bybit-SAVEBONUS20-Optimisez-vos-premiers-pas-sur-la-plateforme-EU,codigodepariange,0,0,region:us
+2026-12-21T06:19:45Z,codigodepariange/Bybit-referral-code-SAVEBONUS20-Unlock-exclusive-trading-rewards-global,codigodepariange,0,0,region:us
+2026-12-21T06:20:20Z,Kivalino/Bybit-Global-Referral-Code-SAVEBONUS20-Ultimate-Sign-Up-Guide-Rewards,Kivalino,0,0,region:us
+2026-12-21T06:20:22Z,Kivalino/Ma-gioi-thieu-MEXC-mexc-bonus2027-Giam-20-phan-tram-phi-giao-dich-va-uu-dai,Kivalino,0,0,region:us
+2026-12-21T06:20:45Z,codigodepariange/MEXC-referral-code-mexc-bonus2027-20-percent-discount-on-trading-fees,codigodepariange,0,0,region:us
+2026-12-21T06:20:48Z,codigodepariange/Codice-promozionale-BingX-WELCOMEBONUS-per-risparmiare-sulle-commissioni-di-trading,codigodepariange,0,0,region:us
+2026-12-21T06:20:51Z,codigodepariange/Referalnyy-kod-Bitget-BITGET101-sign-up-steps,codigodepariange,0,0,region:us
+2026-12-21T06:20:55Z,Kivalino/Kod-polecajacy-BingX-WELCOMEBONUS-rejestracja-i-znizka-na-prowizje,Kivalino,0,0,region:us
+2026-12-21T06:20:58Z,Kivalino/Ma-gioi-thieu-Bitget-BITGET101-nhan-giam-10-phan-tram-phi-giao-dich-va-goi-thuong,Kivalino,0,0,region:us
+2026-12-21T06:21:00Z,Kivalino/Ma-gioi-thieu-Binance-BONUSVIP-huong-dan-hoan-tat-xac-minh-danh-tinh-va-nhan-thuong,Kivalino,0,0,region:us
+2026-12-21T06:21:03Z,Kivalino/Codul-de-recomandare-OKX-BONUS2027-Ghid-pentru-reducerea-comisioanelor-pe-bursa-OKX,Kivalino,0,0,region:us
+2026-12-21T06:21:20Z,AutoRLBench/armnet_d27-dit-c01-day-vr-ep100_id_0,AutoRLBench,0,0,region:us
+2026-12-21T06:21:24Z,Kivalino/Doporucovaci-kod-Bybit-SAVEBONUS20-ziskejte-odmeny-az-30-USDC-za-spotove-ukoly-EU,Kivalino,0,0,region:us
+2026-12-21T06:21:26Z,Kivalino/Referral-Code-Bybit-SAVEBONUS20-rewards-guide-global,Kivalino,0,0,region:us
+2026-12-21T06:21:29Z,Kivalino/Referral-Code-MEXC-mexc-bonus2027-rewards-guide,Kivalino,0,0,region:us
+2026-12-21T06:21:31Z,Kivalino/Referalnyy-kod-BingX-WELCOMEBONUS-rewards-guide,Kivalino,0,0,region:us
+2026-12-21T06:21:53Z,codigodepariange/Referalnyy-kod-Binance-BONUSVIP-guide-uk-2,codigodepariange,0,0,region:us
+2026-12-21T06:21:56Z,codigodepariange/Kod-referral-OKX-BONUS2027-panduan-registrasi-aplikasi-seluler-untuk-diskon-trading,codigodepariange,0,0,region:us
