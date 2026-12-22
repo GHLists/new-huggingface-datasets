@@ -1,0 +1,163 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-22T06:21:08Z,g1n0st/605d5bd31b9cd61eb52b9a31cee8673fc5574134,g1n0st,0,0,region:us
+2026-12-22T06:21:22Z,loicl/plantcapex-us-forklift-energy-index,loicl,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T06:21:57Z,MUNightmare/MUEcontent,MUNightmare,0,0,license:mit; size_categories:1K<n<10K; modality:document; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T06:22:46Z,latkes/growing-network-e1-v1,latkes,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; growing-network; model-growth; simplestories
+2026-12-22T06:23:45Z,g1n0st/a7183fdf3a31230a31baf8dc0b5917f22c04fbb8,g1n0st,0,0,region:us
+2026-12-22T06:25:52Z,nitsuga-hug/rollout_bi_hand_person_apple_01_20261221_222219,nitsuga-hug,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-22T06:26:10Z,loicl/backuppowerindex-us-backup-power-price-index,loicl,0,0,region:us
+2026-12-22T06:27:58Z,K-University-AIED/toydata-pokemon,K-University-AIED,0,0,task_categories:tabular-classification; language:ko; license:bsd-3-clause; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; lib…
+2026-12-22T06:28:04Z,K-University-AIED/toydata-superhero,K-University-AIED,0,0,task_categories:tabular-classification; language:ko; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; librar…
+2026-12-22T06:28:44Z,K-University-AIED/toydata-epl,K-University-AIED,0,0,task_categories:tabular-classification; language:ko; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; librar…
+2026-12-22T06:28:51Z,K-University-AIED/toydata-lol,K-University-AIED,0,0,task_categories:tabular-classification; language:ko; license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-22T06:29:11Z,g1n0st/96c609ef078f7ab8e8c67618c360eec65fd1ddeb,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T06:29:23Z,K-University-AIED/toydata-fitness,K-University-AIED,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:ko; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets;…
+2026-12-22T06:29:50Z,K-University-AIED/toydata-disease,K-University-AIED,0,0,task_categories:time-series-forecasting; language:ko; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; lib…
+2026-12-22T06:29:53Z,latkes/data-efficient-lm1-twopass-an-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-22T06:30:38Z,chipalternatives/ic-cross-reference-alternatives,chipalternatives,0,0,region:us
+2026-12-22T06:31:15Z,cc98-hui/EchoMem,cc98-hui,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:cc-by-sa-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; libra…
+2026-12-22T06:31:17Z,SriVishnu/CIT_Hackathon_PS03_rag,SriVishnu,0,0,license:other; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us; hackathon; rag
+2026-12-22T06:31:40Z,loicl/homewaterindex-us-water-treatment-cost-index,loicl,0,0,region:us
+2026-12-22T06:31:48Z,Ca-Cocuk/nox-numeropsychology,Ca-Cocuk,0,0,task_categories:text-generation; task_categories:other; language:tr; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:…
+2026-12-22T06:31:59Z,ChanceTu/GFA,ChanceTu,0,0,license:apache-2.0; region:us
+2026-12-22T06:32:27Z,cbha12jerk/hello,cbha12jerk,0,0,license:mit; region:us
+2026-12-22T06:32:28Z,nitsuga-hug/rollout_bi_hand_person_apple_02_20261221_222834,nitsuga-hug,0,0,region:us
+2026-12-22T06:32:48Z,pormocode/Kod-polecajacy-na-gielde-OKX-BONUS2027-zwrot-prowizji-za-aktywny-handel,pormocode,0,0,region:us
+2026-12-22T06:33:24Z,open-data-benchmarks/ai-crawler-markdown-twin-and-llms-txt-adoption-2026,open-data-benchmarks,0,0,task_categories:tabular-classification; task_categories:text-generation; license:cc-by-sa-4.0; region:us; llms-txt; ai-crawlers; geo; markdown-twins; gptbot; claudebot; multilingual; web-architecture
+2026-12-22T06:33:39Z,pormocode/OKX-referral-code-BONUS2027-Real-profit-impact-through-trading-fee-rebates,pormocode,0,0,region:us
+2026-12-22T06:33:53Z,jini-yang/libero_multi_view,jini-yang,0,0,task_categories:robotics; size_categories:1K<n<10K; region:us; robotics; manipulation; libero; multi-view; depth; segmentation; point-tracking; 3d-tracking
+2026-12-22T06:33:58Z,rbtrprjkt/rollout_tape_cut_act150_20261222_001717,rbtrprjkt,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-22T06:34:35Z,pormocode/OKX-Empfehlungscode-BONUS2027-So-optimieren-Sie-Ihre-Handelsgebuhren-bei-der,pormocode,0,0,region:us
+2026-12-22T06:34:35Z,kishorbaagul/code-de-parrainage-bingx-fwvzc9rp-debloquez-1000-usdt-de-bonus-de-bienvenue-2026,kishorbaagul,0,0,language:fr; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; bingx; code-de-parrainage; plateform…
+2026-12-22T06:34:36Z,g1n0st/bf7c3c58f9a202ed1ce77b319bb19f13d375b178,g1n0st,0,0,region:us
+2026-12-22T06:34:38Z,pormocode/Codigo-promocional-OKX-BONUS2027-Comparativa-de-comisiones-en-la-bolsa-OKX,pormocode,0,0,region:us
+2026-12-22T06:35:41Z,pormocode/Code-de-parrainage-OKX-BONUS2027-Guide-complet-du-remboursement-sur-les-frais-de,pormocode,0,0,region:us
+2026-12-22T06:35:43Z,shikzzhz/argus-data,shikzzhz,0,0,task_categories:text-classification; language:en; license:other; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-22T06:36:22Z,HyeonSang/exp053_astra_rest87,HyeonSang,0,0,size_categories:n<1K; format:parquet; modality:audio; modality:document; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T06:36:43Z,pormocode/OKX-referral-code-BONUS2027-ar-guide,pormocode,0,0,region:us
+2026-12-22T06:37:43Z,io-intelligence/IOAI_Unitree_G1_24_episodes_samples,io-intelligence,0,0,region:us
+2026-12-22T06:37:44Z,pormocode/OKX-referral-code-BONUS2027-zh-guide,pormocode,0,0,region:us
+2026-12-22T06:37:47Z,pormocode/referalen-kod-OKX-BONUS2027-rkovodstvo-za-vrshchane-na-taksi-pri-trgoviya,pormocode,0,0,region:us
+2026-12-22T06:37:50Z,harrison42111/roboyyy,harrison42111,0,0,region:us
+2026-12-22T06:38:44Z,pormocode/Kod-polecajacy-Bybit-EU-SAVEBONUS20-jak-zrealizowac-zadania-spot-do-30-USDC,pormocode,0,0,region:us
+2026-12-22T06:39:02Z,pormocode/Bybit-EU-Empfehlungscode-SAVEBONUS20-Leitfaden-fur-Spot-Rewards-und-Verifizierung,pormocode,0,0,region:us
+2026-12-22T06:39:05Z,pormocode/Bybit-referral-code-SAVEBONUS20-unlocking-spot-rewards-on-Bybit-EU,pormocode,0,0,region:us
+2026-12-22T06:39:18Z,aisafe-io/hf-clean-ca74c2fe-01,aisafe-io,0,0,region:us
+2026-12-22T06:39:18Z,aisafe-io/hf-clean-ca74c2fe-00,aisafe-io,0,0,region:us
+2026-12-22T06:39:18Z,aisafe-io/hf-clean-ca74c2fe-02,aisafe-io,0,0,region:us
+2026-12-22T06:39:19Z,aisafe-io/hf-clean-ca74c2fe-03,aisafe-io,0,0,region:us
+2026-12-22T06:40:07Z,pormocode/Codigo-de-referido-Bybit-EU-SAVEBONUS20-como-evitar-errores-en-las-tareas-de-5-USDC,pormocode,0,0,region:us
+2026-12-22T06:40:28Z,komokomo7/eval_diffusion_policy_sciurus17_4fold1218_D50_500ep_chest_320,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-22T06:40:33Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-22T06:40:34Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-22T06:40:35Z,g1n0st/f05820a17ce1ed2b63d386f42b60671c91762c39,g1n0st,0,0,region:us
+2026-12-22T06:40:37Z,g1n0st/360bcee9d974e7ca8e0e30fd60dc02369cc8aee2,g1n0st,0,0,region:us
+2026-12-22T06:41:09Z,g1n0st/433b1a317a33a787f2df793048e9b07a97a1f735,g1n0st,0,0,region:us
+2026-12-22T06:41:10Z,pormocode/Code-parrainage-Bybit-EU-SAVEBONUS20-guide-des-recompenses-spot-jusqu-a-30-USDC,pormocode,0,0,region:us
+2026-12-22T06:41:41Z,pormocode/Codice-referral-Bybit-EU-SAVEBONUS20-ottieni-premi-spot-fino-a-30-USDC,pormocode,0,0,region:us
+2026-12-22T06:41:42Z,jungwook2358/hexashell-gpt-1k-canonical-v3-1-sft,jungwook2358,0,0,language:en; language:ko; region:us; robotics; multimodal; libero-pro; hexashell; supervised-fine-tuning
+2026-12-22T06:42:44Z,pormocode/Doorverwijscode-Bybit-SAVEBONUS20-praktische-gids-voor-spot-beloningen-tot-30-USDC,pormocode,0,0,region:us
+2026-12-22T06:42:47Z,pormocode/Codigo-de-referido-Bybit-SAVEBONUS20-Maximiza-tus-recompensas-con-hasta-250-USDT-y,pormocode,0,0,region:us
+2026-12-22T06:42:49Z,pormocode/Codigo-de-indicacao-Bybit-SAVEBONUS20-Guia-de-recompensas-para-novos-usuarios-e,pormocode,0,0,region:us
+2026-12-22T06:42:52Z,pormocode/Code-de-parrainage-Bybit-SAVEBONUS20-Profitez-de-recompenses-jusqu-a-250-USDT,pormocode,0,0,region:us
+2026-12-22T06:43:09Z,pormocode/Bybit-Empfehlungscode-SAVEBONUS20-Ubersicht-der-Pramien-bis-250-USDT-fur-neue-Konten,pormocode,0,0,region:us
+2026-12-22T06:43:13Z,pormocode/Codice-promo-Bybit-SAVEBONUS20-guida-ai-premi-di-registrazione-e-Welcome-Gift,pormocode,0,0,region:us
+2026-12-22T06:43:16Z,g1n0st/8a62dac13e3df1f0416734bebfa9c489acd96614,g1n0st,0,0,region:us
+2026-12-22T06:43:32Z,g1n0st/fcbea2ef36ed90781fcbe0ab88d6eaaa530c8ea7,g1n0st,0,0,region:us
+2026-12-22T06:43:34Z,g1n0st/6cd1c474e7f94b97a0b2b9afbab0a44c7749a2ae,g1n0st,0,0,region:us
+2026-12-22T06:43:50Z,Morris0401/toyblocks-def,Morris0401,0,0,task_categories:robotics; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; lib…
+2026-12-22T06:44:08Z,g1n0st/bd1539a925c180b2ecd0eed55f99f471c4444420,g1n0st,0,0,region:us
+2026-12-22T06:44:16Z,pormocode/Kod-promocyjny-Bybit-SAVEBONUS20-odbierz-nagrody-do-250-USDT-na-start,pormocode,0,0,region:us
+2026-12-22T06:44:34Z,pormocode/Bybit-promotiecode-SAVEBONUS20-Ontvang-tot-250-USDT-aan-beloningen,pormocode,0,0,region:us
+2026-12-22T06:45:04Z,g1n0st/4190675e95e91ae61fe8a77bac986824de44ffd6,g1n0st,0,0,region:us
+2026-12-22T06:45:07Z,pormocode/MEXC-referral-code-mexc-bonus2027-optimizing-your-trading-costs-and-rewards,pormocode,0,0,region:us
+2026-12-22T06:45:09Z,pormocode/Codigo-de-indicacao-MEXC-mexc-bonus2027-Reducao-de-taxas-e-recompensas,pormocode,0,0,region:us
+2026-12-22T06:45:12Z,pormocode/MEXC-Registrierungscode-mexc-bonus2027-Gebuhrenrabatt-und-strategischer-Start,pormocode,0,0,region:us
+2026-12-22T06:45:32Z,pormocode/referalnyy-kod-MEXC-mexc-bonus2027-Promokod-ekonomiya-na-komissiyakh-i-aktivatsiya,pormocode,0,0,region:us
+2026-12-22T06:45:35Z,pormocode/Kod-promocyjny-MEXC-mexc-bonus2027-Analiza-kosztow-handlu-i-instrukcja-aktywacji,pormocode,0,0,region:us
+2026-12-22T06:46:37Z,pormocode/Codigo-promocional-MEXC-mexc-bonus2027-errores-comunes-al-registrarse-y-ahorro-en,pormocode,0,0,region:us
+2026-12-22T06:46:38Z,g1n0st/915559bfe285a180ba6349091f47dea5cbe4db10,g1n0st,0,0,region:us
+2026-12-22T06:46:40Z,pormocode/Codice-referral-MEXC-mexc-bonus2027-guida-allo-sconto-commissioni-e-vantaggi-Rewards,pormocode,0,0,region:us
+2026-12-22T06:46:43Z,pormocode/BingX-Empfehlungscode-WELCOMEBONUS-Gebuhren-sparen-und-Rewards-Hub-freischalten,pormocode,0,0,region:us
+2026-12-22T06:46:52Z,LakshOF/student-sentiment-practice,LakshOF,0,0,task_categories:text-classification; language:en; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T06:47:15Z,pormocode/Kod-promocyjny-BingX-WELCOMEBONUS-jak-obnizyc-koszty-handlu-i-odebrac-nagrody,pormocode,0,0,region:us
+2026-12-22T06:47:21Z,g1n0st/b793973a8e68607cdfd548de886b0040f78282a3,g1n0st,0,0,region:us
+2026-12-22T06:47:51Z,pormocode/BingX-Promo-Code-WELCOMEBONUS-Maximize-Your-Savings-and-Rewards-Hub-Access,pormocode,0,0,region:us
+2026-12-22T06:47:53Z,pormocode/Codigo-de-referido-BingX-WELCOMEBONUS-ahorra-en-comisiones-y-accede-al-Rewards-Hub,pormocode,0,0,region:us
+2026-12-22T06:47:56Z,pormocode/Codigo-de-indicacao-BingX-WELCOMEBONUS-economia-em-taxas-e-tarefas-do-Rewards-Hub,pormocode,0,0,region:us
+2026-12-22T06:48:38Z,pormocode/Code-promo-BingX-WELCOMEBONUS-reduction-des-frais-et-guide-des-recompenses-de,pormocode,0,0,region:us
+2026-12-22T06:49:03Z,g1n0st/17e18f20c32b4b0113806dcbd3d78971852f5d43,g1n0st,0,0,region:us
+2026-12-22T06:49:29Z,Ahsalamaa/cairo-commercial-rent,Ahsalamaa,0,0,license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T06:49:41Z,pormocode/Ma-gioi-thieu-BingX-WELCOMEBONUS-Cach-nhan-giam-phi-giao-dich-va-qua-tang-Rewards-Hub,pormocode,0,0,region:us
+2026-12-22T06:49:43Z,pormocode/Ma-gioi-thieu-Bitget-BITGET101-giam-phi-giao-dich-va-nhan-goi-thuong-6-200-USDT,pormocode,0,0,region:us
+2026-12-22T06:49:49Z,jfscope/china-manufacturing-clusters-212,jfscope,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; china-manufacturin…
+2026-12-22T06:50:46Z,pormocode/Bitget-promo-code-BITGET101-get-trading-fee-discount-and-rewards-package,pormocode,0,0,region:us
+2026-12-22T06:50:49Z,pormocode/Kod-promocyjny-Bitget-BITGET101-znizka-na-prowizje-i-harmonogram-nagrod,pormocode,0,0,region:us
+2026-12-22T06:50:54Z,pormocode/Bitget-Empfehlungscode-BITGET101-Gebuhrenvorteile-und-das-6-200-USDT-Pramienpaket,pormocode,0,0,region:us
+2026-12-22T06:51:01Z,Simzy/wan22-personal-studio-bucket,Simzy,0,0,region:us
+2026-12-22T06:51:26Z,pormocode/Codigo-de-referido-Bitget-BITGET101-guia-del-descuento-en-comisiones-y-paquete-de,pormocode,0,0,region:us
+2026-12-22T06:51:31Z,Ahsalamaa/movibuzz-arabic-cinema,Ahsalamaa,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T06:51:43Z,g1n0st/ef8408a0e1c49cc2d7a764ae3f46b8637dcd4aea,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T06:51:52Z,g1n0st/6c2ee7562c101da32c263cedc82e3cc6f6c67c5a,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T06:52:26Z,pormocode/Code-de-parrainage-Bitget-BITGET101-optimisez-vos-frais-et-debloquez-jusqu-a-6-200,pormocode,0,0,region:us
+2026-12-22T06:53:26Z,pormocode/Codigo-de-indicacao-Bitget-BITGET101-guia-de-economia-e-pacote-de-recompensas,pormocode,0,0,region:us
+2026-12-22T06:53:30Z,okleetools/dog-food-calorie-density-2026,okleetools,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; pets; dog-food; nu…
+2026-12-22T06:53:59Z,pormocode/Codigo-de-referido-Binance-BONUSVIP-guia-para-activar-Rewards-Hub-y-tareas-de,pormocode,0,0,region:us
+2026-12-22T06:54:32Z,pormocode/Binance-referral-code-BONUSVIP-New-account-checklist-and-Rewards-Hub-guide,pormocode,0,0,region:us
+2026-12-22T06:54:34Z,pormocode/Codigo-promocional-Binance-BONUSVIP-acesso-ao-Rewards-Hub-e-tarefas-de-boas-vindas,pormocode,0,0,region:us
+2026-12-22T06:54:41Z,pormocode/Binance-promosyon-kodu-BONUSVIP-kayit-adimlari-ve-Rewards-Hub-gorevleri,pormocode,0,0,region:us
+2026-12-22T06:54:44Z,Ki-Seki/bbox-siglip-results,Ki-Seki,0,0,task_categories:image-feature-extraction; license:apache-2.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-22T06:55:11Z,zhuh0029/TAHC-Benchmark,zhuh0029,0,0,language:en; language:es; license:mit; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; graph-ml; c…
+2026-12-22T06:55:13Z,pormocode/Ma-khuyen-mai-Binance-BONUSVIP-huong-dan-dang-ky-va-nhan-thuong-Rewards-Hub,pormocode,0,0,region:us
+2026-12-22T06:56:14Z,g1n0st/1e2ade21746084b8f24085f21c272366a65d9d0c,g1n0st,0,0,region:us
+2026-12-22T06:57:15Z,pormocode/referalnyi-kod-Binance-BONUSVIP-Referalniy-zavdannya-Rewards-Hub-ta-reyestratsiya,pormocode,0,0,region:us
+2026-12-22T06:57:34Z,digitaldefiance/typography-substitution-benchmark,digitaldefiance,0,0,task_categories:image-to-image; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; libra…
+2026-12-22T06:57:57Z,yunjuyoung64/kcare_pi05_dataset_open_drawer_third_floor_right_merged,yunjuyoung64,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-22T06:58:27Z,david123TJP/Annoy-PyEdu-Rs,david123TJP,0,0,region:us
+2026-12-22T06:58:30Z,pufanyi/DataEngine-X5-Wave3-LiveSample-12,pufanyi,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; isaac-sim; arx-x5; robodojo;…
+2026-12-22T06:58:45Z,anchorworlds/earth-us-kentucky-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; kentucky; roads; buildings; land-use; gis
+2026-12-22T06:58:56Z,david123TJP/Annoy-PyEdu-Rs-Raw,david123TJP,0,0,region:us
+2026-12-22T06:58:58Z,MOSAICResearchGroup/MOSAIC-SEN2-CC,MOSAICResearchGroup,0,0,task_categories:image-to-text; language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:geospatial; region:us; remote-sensing; change-captioning; sentinel-2; multispectral
+2026-12-22T06:59:00Z,MOSAICResearchGroup/MOSAIC-SEN12-CC,MOSAICResearchGroup,0,0,task_categories:image-to-text; language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:geospatial; region:us; remote-sensing; change-captioning; sentinel-1; sentinel-2; sar; multispectral
+2026-12-22T06:59:36Z,yunjuyoung64/kcare_pi05_dataset_open_drawer_second_floor_right_merged,yunjuyoung64,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-22T07:02:38Z,g1n0st/58c63534681c2bdd721ad5264abe35c6b50d1e65,g1n0st,0,0,region:us
+2026-12-22T07:02:41Z,g1n0st/48cd1c6329fe87ad4f03f8734c432c489120fab6,g1n0st,0,0,region:us
+2026-12-22T07:02:49Z,faisalwp/tmp-sempro-assets,faisalwp,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-22T07:03:04Z,g1n0st/443befc0bff9dd30085d0f905a76d567b1fb21ed,g1n0st,0,0,region:us
+2026-12-22T07:03:08Z,Quantumhash/Mix_V3,Quantumhash,0,0,region:us
+2026-12-22T07:03:27Z,g1n0st/a74780aa7b9e2937da0b78556050b09b38d08c2e,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-22T07:03:38Z,SANSKAR04/Soccana_player_ball_detection_v1,SANSKAR04,0,0,task_categories:object-detection; language:en; size_categories:10K<n<100K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; soccer; football; playe…
+2026-12-22T07:04:37Z,pormocode/Binance-referral-code-BONUSVIP-ja-guide,pormocode,0,0,region:us
+2026-12-22T07:05:42Z,azamatsab/tmp-clip-aleph-2212,azamatsab,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-22T07:06:39Z,g1n0st/e65586a9ead8a6ca8256a0703e3f36aa21e6561f,g1n0st,0,0,region:us
+2026-12-22T07:07:19Z,shivanikerai/xlmr-focal-bootstrap-epoch-8-v2-data,shivanikerai,0,0,size_categories:100K<n<1M; format:parquet; format:optimized-parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T07:07:41Z,Vilchuck/Historical_Nifty_50_Constituent_Weights_20Y,Vilchuck,0,0,task_categories:time-series-forecasting; task_categories:graph-ml; language:en; license:cc-by-nc-sa-4.0; size_categories:n<1K; format:text; modality:text; modality:tabular; library:datasets; library:…
+2026-12-22T07:09:09Z,g1n0st/4d903cde8489b3a1b7a06f5aa54abc07c8464a1d,g1n0st,0,0,region:us
+2026-12-22T07:10:02Z,bibekgupta3333/veremi-sybil-reconstruction-study,bibekgupta3333,0,0,region:us
+2026-12-22T07:10:05Z,acuriousstudent/story-images,acuriousstudent,0,0,region:us
+2026-12-22T07:11:01Z,safcaasd/Annoy-PyEdu-Rs,safcaasd,0,0,region:us
+2026-12-22T07:11:02Z,safcaasd/Annoy-PyEdu-Rs-Raw,safcaasd,0,0,region:us
+2026-12-22T07:11:02Z,C0ment/SweepBRep,C0ment,0,0,license:mit; region:us
+2026-12-22T07:11:17Z,g1n0st/660b4101504bd754abffbf8b8381745942141f31,g1n0st,0,0,region:us
+2026-12-22T07:12:08Z,g1n0st/e3eb741dba6637f387df9653f92301ff94fd855b,g1n0st,0,0,region:us
+2026-12-22T07:12:53Z,therayelab/oncocompass-v1-77-research,therayelab,0,0,region:us
+2026-12-22T07:12:58Z,v391ai/d202611270706228a34ea93-76,v391ai,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-22T07:13:09Z,g1n0st/49212d7d67f12bbd4dd71e65e9b05b39a97bacbe,g1n0st,0,0,region:us
+2026-12-22T07:13:25Z,asdsdSADASD1/Annoy-PyEdu-Rs,asdsdSADASD1,0,0,region:us
+2026-12-22T07:13:28Z,asdsad122/Annoy-PyEdu-Rs,asdsad122,0,0,region:us
+2026-12-22T07:13:29Z,asdsad122/Annoy-PyEdu-Rs-Raw,asdsad122,0,0,region:us
+2026-12-22T07:13:55Z,g1n0st/2e35a2d54318f6388c4847e85b25f15e440de9fe,g1n0st,0,0,region:us
+2026-12-22T07:13:55Z,tamba-tolno10/spv-maj,tamba-tolno10,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T07:13:56Z,asdsdSADASD1/Annoy-PyEdu-Rs-Raw,asdsdSADASD1,0,0,region:us
+2026-12-22T07:14:43Z,ViuAI/Murli-Hindi-IndicTTS-10h,ViuAI,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T07:15:12Z,g-factor-technologies/zk-circuits,g-factor-technologies,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; library:harbor; library:openenv; region:us; rl-environment; harbor; openenv; c…
+2026-12-22T07:16:00Z,algoprog/ProCIS,algoprog,0,0,task_categories:text-retrieval; language:en; size_categories:1M<n<10M; arxiv:2405.06460; region:us; information-retrieval; conversational-search; proactive-retrieval; reddit; wikipedia; relevance-jud…
+2026-12-22T07:16:14Z,sa1zxc1q23sadae/Annoy-PyEdu-Rs,sa1zxc1q23sadae,0,0,region:us
+2026-12-22T07:16:15Z,sa1zxc1q23sadae/Annoy-PyEdu-Rs-Raw,sa1zxc1q23sadae,0,0,region:us
+2026-12-22T07:17:03Z,ayush201/DivAS-interaction-records,ayush201,0,0,license:other; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; 3d-segmentation; interactive-segmentation; nerf; gaussian-splatting; segment…
+2026-12-22T07:19:08Z,g1n0st/471d1803f0b50efb485c08ceb9dcaabdd156bce7,g1n0st,0,0,region:us
+2026-12-22T07:19:43Z,vivicc1121/d2026112707064549605108-75,vivicc1121,0,0,region:us
+2026-12-22T07:19:59Z,JayZenith/mech-interp-bitter-train-datset,JayZenith,0,0,region:us
+2026-12-22T07:20:06Z,presentofai/nsw-companies-abn,presentofai,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; australia; n…
+2026-12-22T07:20:37Z,g1n0st/e8dd18b884a84b13c36456962f8c7ea9fd265207,g1n0st,0,0,region:us
+2026-12-22T07:22:11Z,g1n0st/96f606a903a86ed21f29fe96655c0cd45aabf1d9,g1n0st,0,0,region:us
