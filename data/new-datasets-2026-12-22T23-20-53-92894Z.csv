@@ -1,0 +1,52 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-22T22:24:18Z,craftingmod/recognize-anything-tags-ko,craftingmod,0,0,language:ko; license:apache-2.0; size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T22:25:51Z,plantwaterer/sleabhac-data,plantwaterer,0,0,task_categories:text-classification; task_categories:multiple-choice; task_categories:question-answering; language:en; language:multilingual; license:cc-by-sa-4.0; region:us; decision-making; sleabha…
+2026-12-22T22:26:19Z,malcolmrey/wroclove,malcolmrey,0,0,license:apache-2.0; region:us
+2026-12-22T22:31:57Z,XSI-61/IT-WAS-THE-UNIQUENESS-OF-THE-SIGN,XSI-61,0,0,region:us
+2026-12-22T22:34:58Z,XSI-61/DID-HE-ACHIEVE-VICTORY,XSI-61,0,0,region:us
+2026-12-22T22:36:40Z,Tr4m0ryp/gate-binance-tokyo-book-tickers,Tr4m0ryp,0,0,task_categories:time-series-forecasting; license:cc-by-4.0; size_categories:1B<n<10B; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroiss…
+2026-12-22T22:37:09Z,XSI-61/DID-YOU-HELP-HIM,XSI-61,0,0,region:us
+2026-12-22T22:37:33Z,ArsalanKaleem/xrelearn,ArsalanKaleem,0,0,task_categories:text-generation; task_categories:question-answering; language:en; language:ur; language:sd; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets…
+2026-12-22T22:39:02Z,XSI-61/IT-WAS-HIS-SIGN,XSI-61,0,0,region:us
+2026-12-22T22:39:43Z,akaliutau/citynoise,akaliutau,0,0,license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; modality:geospatial; library:datasets; library:dask; library:polars; library:mlcroissant; doi:10.57967/hf/1…
+2026-12-22T22:41:00Z,currnya/hoshimiso-hajimari-long,currnya,0,0,language:ja; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-22T22:44:44Z,eduardowebdev/evenodd,eduardowebdev,0,0,region:us
+2026-12-22T22:44:52Z,XSI-61/IS-THE-DEMON-NOW-FREE,XSI-61,0,0,region:us
+2026-12-22T22:45:20Z,XSI-61/WHAT-IS-THE-DEMON,XSI-61,0,0,region:us
+2026-12-22T22:46:54Z,reactive-labs/robot-fleet-coordination,reactive-labs,0,1,task_categories:robotics; task_categories:reinforcement-learning; language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; region:u…
+2026-12-22T22:47:21Z,latkes/data-efficient-lm1-twopass-bf-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-22T22:48:39Z,Juunge/gammeldansk-v1.0,Juunge,0,0,task_categories:text-generation; language:da; license:other; size_categories:10M<n<100M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcro…
+2026-12-22T22:49:53Z,zee37zichen/CHASM-Covert_Advertisement_on_RedNote,zee37zichen,0,0,language:zh; license:mit; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; covert advertise…
+2026-12-22T22:49:53Z,unrulyabstractions/covert-differential-treatment,unrulyabstractions,0,0,language:en; license:mit; size_categories:10M<n<100M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2602.22755; arxiv:2…
+2026-12-22T22:50:13Z,mrao9/so101_redblock_20261222_142205,mrao9,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-22T22:51:04Z,XSI-61/HE-DOESNT-KNOW-WHAT-HAPPENED,XSI-61,0,0,region:us
+2026-12-22T22:51:13Z,zee37zichen/Qilin,zee37zichen,0,0,task_categories:question-answering; task_categories:text-classification; task_categories:sentence-similarity; task_categories:text-retrieval; task_categories:image-text-to-text; language:zh; license:…
+2026-12-22T22:53:05Z,dexpoint/syringe-p5-joint-scene100-20261222,dexpoint,0,0,region:us
+2026-12-22T22:53:23Z,dcrawford12345/rootbound-sketches,dcrawford12345,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-22T22:53:45Z,AlignmentResearch/probe-inference-parity-marin-snowball,AlignmentResearch,0,0,license:mit; license:odc-by; license:apache-2.0; license:cc-by-4.0; region:us
+2026-12-22T22:53:51Z,stardigitalau/australian-ai-mention-index,stardigitalau,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ai-search; generat…
+2026-12-22T22:58:06Z,mcduffog71/singing-heads-out3,mcduffog71,0,0,region:us
+2026-12-22T22:59:06Z,yuruny/hop2-sci_verl_s1-data,yuruny,0,0,region:us
+2026-12-22T22:59:35Z,sunweiwei/autoresearch-harbor,sunweiwei,0,0,license:other; region:us
+2026-12-22T23:00:52Z,BeitTigreAI/tigre-cpt-corpus,BeitTigreAI,0,0,task_categories:text-generation; language:tig; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; tigre; tig_Ethi; ge'ez-s…
+2026-12-22T23:01:11Z,Tr4m0ryp/polymarket-btc-feedrace,Tr4m0ryp,0,0,task_categories:time-series-forecasting; license:cc-by-4.0; size_categories:1B<n<10B; region:us; finance; crypto; bitcoin; polymarket; prediction-markets; order-book; lead-lag; latency; market-micros…
+2026-12-22T23:02:03Z,XSI-61/WHY-WOULD-YOU-WANT-TO-SET-A-DEMON-FREE,XSI-61,0,0,region:us
+2026-12-22T23:03:55Z,XSI-61/THE-PRESIDENT-HIMSELF,XSI-61,0,0,region:us
+2026-12-22T23:04:16Z,megatabicl/kumo-prior-generated,megatabicl,0,0,license:apache-2.0; modality:tabular; region:us; tabular; synthetic; in-context-learning; tabular-foundation-model
+2026-12-22T23:04:45Z,yuruny/hop2-abl_alf_react-C_verl_oracle-data,yuruny,0,0,region:us
+2026-12-22T23:05:05Z,XSI-61/ARE-YOU-KIDDING,XSI-61,0,0,region:us
+2026-12-22T23:07:31Z,XSI-61/AND-YOU-DID-THIS-WITH-YOUR-OWN-WIZARDRY,XSI-61,0,0,region:us
+2026-12-22T23:08:44Z,Karmane/polymarket-trade-tape-2026,Karmane,0,0,task_categories:tabular-classification; task_categories:tabular-regression; task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modalit…
+2026-12-22T23:08:50Z,XSI-61/WILL-THE-PEOPLE-PROSPER,XSI-61,0,0,region:us
+2026-12-22T23:10:04Z,XSI-61/I-HAVE-NEVER-HAD-ANYTHING-ACTUALLY-TO-DO-WITH-THIS-PLACE,XSI-61,0,0,region:us
+2026-12-22T23:10:18Z,yuruny/hop2-tw4_rep_f95-data,yuruny,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T23:10:37Z,Parciva1/april-v3-tmp,Parciva1,0,0,region:us
+2026-12-22T23:13:04Z,yuruny/hop2-sci_react_s1-data,yuruny,0,0,region:us
+2026-12-22T23:14:01Z,yuruny/hop2-scico_sci_rep_live-data,yuruny,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T23:15:19Z,yuruny/hop2-dumps-hyd4,yuruny,0,0,region:us
+2026-12-22T23:16:47Z,yyuan244/hop2-src2r_web_react-data,yyuan244,0,0,region:us
+2026-12-22T23:18:42Z,audio-retrieval/english-subset-PI-05,audio-retrieval,0,0,region:us
+2026-12-22T23:19:51Z,yyuan244/hop2-pfgeo2_web_bare_own-data,yyuan244,0,0,region:us
+2026-12-22T23:19:54Z,hershel-robotics/so100-jellybelly-popcorn,hershel-robotics,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-22T23:20:20Z,openssi-dev/frontierai4s-molecular-pretraining-transfer,openssi-dev,0,0,license:cc0-1.0; region:us
+2026-12-22T23:20:35Z,namezz/loop-gptoss-eval-transfer,namezz,0,0,region:us
