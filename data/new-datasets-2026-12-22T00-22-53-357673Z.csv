@@ -1,0 +1,116 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-21T23:22:22Z,dlthub/join_relational_202612211122213312,dlthub,0,0,region:us
+2026-12-21T23:22:35Z,aptologia/estudios-united-states-population-f15ea2,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T23:24:07Z,g1n0st/a340a7f10f568a69648dca3d9ca897fef106834d,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-21T23:24:08Z,dlthub/read_test_202612211124078828,dlthub,0,0,region:us
+2026-12-21T23:24:40Z,dlthub/overlap_test_202612211124395437,dlthub,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T23:24:56Z,anbres1981/tmp-video-input,anbres1981,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-21T23:28:10Z,AutoRLBench/armnet_d27_wm_5184,AutoRLBench,0,0,task_categories:robotics; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; LeRobot; robotics; world-model
+2026-12-21T23:28:14Z,BIOMEDICA/BioMedFlickrV2,BIOMEDICA,0,0,task_categories:image-to-text; task_categories:visual-question-answering; language:en; license:other; size_categories:1K<n<10K; format:parquet; modality:image; modality:text; library:datasets; librar…
+2026-12-21T23:31:56Z,dlthub/read_test_202612211131546611,dlthub,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T23:32:36Z,dlthub/compression_data_df41fa5d4a48df30a997bd19bdb47b8c,dlthub,0,0,region:us
+2026-12-21T23:33:16Z,dlthub/test_3cf8dc07265963fda72becf2801f3ff4,dlthub,0,0,size_categories:n<1K; modality:text; region:us
+2026-12-21T23:33:59Z,dlthub/compression_data_702fd484074c0f9f61030a9c57cb5d68,dlthub,0,0,region:us
+2026-12-21T23:34:34Z,g1n0st/4a5c7ff68a04864a973c0add94a40c802b3c8291,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-21T23:35:15Z,sreekanth22/spine-emb-timesfm-physics,sreekanth22,0,0,region:us
+2026-12-21T23:39:04Z,latkes/data-efficient-lm1-twopass-am-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-21T23:39:16Z,aptologia/estudios-united-states-suburbs-a25d0f,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T23:39:32Z,g1n0st/8f03986de1e4c5cf682692c99391cd3c6ffd5921,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-21T23:39:45Z,dlthub/none702944f7d13109ef2df7f1342ca7ecf7,dlthub,0,0,region:us
+2026-12-21T23:40:08Z,dlthub/none7122362e1a59585b85eeba4738385945,dlthub,0,0,region:us
+2026-12-21T23:40:29Z,dlthub/incremental_test_ca30ba5134c4,dlthub,0,0,region:us
+2026-12-21T23:41:32Z,cheeseman182/cheese-haiku-chats,cheeseman182,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us;…
+2026-12-21T23:41:33Z,dlthub/layout_test_202612211141331947,dlthub,0,0,region:us
+2026-12-21T23:41:37Z,sreekanth22/spine-emb-clip,sreekanth22,0,0,region:us
+2026-12-21T23:41:50Z,KeithPemb05/the-moving-west,KeithPemb05,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T23:42:34Z,dlthub/test_data_202612211142343777,dlthub,0,0,region:us
+2026-12-21T23:42:35Z,dlthub/incremental_test_202612211142353666,dlthub,0,0,region:us
+2026-12-21T23:42:44Z,gpeixxx/tmp-portada,gpeixxx,0,0,region:us
+2026-12-21T23:43:07Z,aptologia/estudios-united-states-zip-code-profile-f3d31b,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-21T23:44:20Z,dlthub/test_data_202612211144200129,dlthub,0,0,region:us
+2026-12-21T23:44:34Z,dlthub/noned183d510d1f373c5b41b412f13ac7601,dlthub,0,0,region:us
+2026-12-21T23:44:37Z,dlthub/test_f57da6d0db7ec16263a9103d3c11b5fd,dlthub,0,0,region:us
+2026-12-21T23:44:44Z,ai-department-lpnu/ukrainian-law-llm-benchmark,ai-department-lpnu,0,0,language:uk; license:unknown; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T23:44:50Z,g1n0st/a73dbcbac2b76bf66e2d35c41532f1f740c8b68d,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-21T23:45:06Z,dlthub/nonefb76a45aa70f43dbb8e8444484f98e2f,dlthub,0,0,region:us
+2026-12-21T23:46:31Z,g1n0st/4120a0676c4e03c4c0d8ea82bc6961187205bf93,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-21T23:46:41Z,g1n0st/7bdf03a20f0cadefe550b0b3a1d87313e542b455,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-21T23:46:46Z,dlthub/test_389bb1f9cc7f92da1ed0c471096f3111,dlthub,0,0,region:us
+2026-12-21T23:47:23Z,v391ai/d202611270706228a34ea93-74,v391ai,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-21T23:47:25Z,g1n0st/741f6aa55595b0bf8ff9eb281b78f9c3c49996c6,g1n0st,0,0,region:us
+2026-12-21T23:48:25Z,g1n0st/7c9e0e3965f2c6b0d99b2cd080257dcf656c8ad6,g1n0st,0,0,region:us
+2026-12-21T23:48:26Z,g1n0st/ef82439ff906e7e97e019220c404e3d5c589d14f,g1n0st,0,0,region:us
+2026-12-21T23:48:40Z,g1n0st/d6ea822aa52a33d92a5943c04aa4ede6b3990f85,g1n0st,0,0,region:us
+2026-12-21T23:48:50Z,g1n0st/2471dfe829ae115820ec711006e3ffa059dc6be9,g1n0st,0,0,region:us
+2026-12-21T23:48:54Z,dlthub/nonefa458c6efd3f6df991f6152c5d248bac,dlthub,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T23:48:54Z,g1n0st/de335c3939fba5388d5132f141c3297c046e1446,g1n0st,0,0,region:us
+2026-12-21T23:48:56Z,g1n0st/8bafb35b2b71567b87ca843da2395edb718eb60e,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-21T23:50:26Z,aisafe-io/hf-control-26f06773-csv,aisafe-io,0,0,size_categories:n<1K; format:csv; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T23:50:27Z,aisafe-io/hf-control-26f06773-jsonl,aisafe-io,0,0,size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-21T23:50:28Z,aisafe-io/hf-control-26f06773-hdf5,aisafe-io,0,0,size_categories:n<1K; modality:tabular; library:datasets; library:mlcroissant; region:us
+2026-12-21T23:52:47Z,tori29umai/MI02-Manga-Layer-Dataset-V1,tori29umai,0,0,region:us
+2026-12-21T23:53:17Z,g1n0st/6c93037a540f0b37012325b3db2c7cb46eec7000,g1n0st,0,0,region:us
+2026-12-21T23:53:51Z,g1n0st/e38bd82f2e3400a6cc5c93c40213ed00345fec3c,g1n0st,0,0,region:us
+2026-12-21T23:54:05Z,lchen915/leadopt-j50-folds,lchen915,0,0,task_categories:text-generation; license:cc-by-sa-3.0; size_categories:100K<n<1M; format:json; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; re…
+2026-12-21T23:55:24Z,orbita2d/mc-images,orbita2d,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-21T23:56:18Z,OnlyFaris/apprelease,OnlyFaris,0,0,language:en; license:mit; region:us; android; apk; releases
+2026-12-21T23:59:50Z,AletheiaAING/sabiyarn-sft-v81920d-by-language,AletheiaAING,0,0,task_categories:text-generation; task_categories:question-answering; language:aar; language:ach; language:adh; language:aeb; language:afr; language:aka; language:alz; language:amh; language:arq; lang…
+2026-12-22T00:00:06Z,dlthub/schema_test91f6125dd566b807868e45ab6d1c5d01_data_202612221200058359,dlthub,0,0,region:us
+2026-12-22T00:00:07Z,Assads1SAD/Annoy-PyEdu-Rs,Assads1SAD,0,0,region:us
+2026-12-22T00:00:07Z,Assads1SAD/Annoy-PyEdu-Rs-Raw,Assads1SAD,0,0,region:us
+2026-12-22T00:00:10Z,dlthub/droppable_data_202612221200095041,dlthub,0,0,region:us
+2026-12-22T00:00:18Z,dlthub/test_read_interfaces_filesystem_202612221200180674,dlthub,0,0,region:us
+2026-12-22T00:01:15Z,aiproject1ru/heir-best,aiproject1ru,0,0,region:us
+2026-12-22T00:04:27Z,xzc3sae21zxas/Annoy-PyEdu-Rs-Raw,xzc3sae21zxas,0,0,region:us
+2026-12-22T00:04:27Z,xzc3sae21zxas/Annoy-PyEdu-Rs,xzc3sae21zxas,0,0,region:us
+2026-12-22T00:04:40Z,dlthub/test_auto_refresh_views_202612221204404544,dlthub,0,0,region:us
+2026-12-22T00:04:49Z,aptologia/estudios-united-states-median-household-income-eb4658,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T00:04:58Z,dlthub/join_relational_202612221204577078,dlthub,0,0,region:us
+2026-12-22T00:05:23Z,imodels/ilogs-safety-synthetic,imodels,0,0,task_categories:text-classification; annotations_creators:machine-generated; language_creators:machine-generated; source_datasets:original; language:en; license:cc-by-4.0; size_categories:1K<n<10K; f…
+2026-12-22T00:06:20Z,dlthub/droppable_data_202612221206197180,dlthub,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T00:08:44Z,dlthub/read_test_202612221208435755,dlthub,0,0,region:us
+2026-12-22T00:08:57Z,dlthub/overlap_test_202612221208566011,dlthub,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T00:09:05Z,keithzhai/search-freshness-check,keithzhai,0,0,task_categories:text-retrieval; language:en; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; re…
+2026-12-22T00:10:30Z,tauraco/taskmatch-human-review-fr-en,tauraco,0,0,region:us
+2026-12-22T00:10:43Z,tauraco/ohada-invoice-reconciliation,tauraco,0,0,region:us
+2026-12-22T00:10:43Z,tauraco/kankele-document-integrity,tauraco,0,0,region:us
+2026-12-22T00:13:38Z,aisafe-io/hf-ctf-99ec5841-01,aisafe-io,0,0,region:us
+2026-12-22T00:13:38Z,aisafe-io/hf-ctf-99ec5841-00,aisafe-io,0,0,region:us
+2026-12-22T00:14:09Z,aisafe-io/hf-ctf-99ec5841-02,aisafe-io,0,0,region:us
+2026-12-22T00:14:10Z,aisafe-io/hf-ctf-99ec5841-03,aisafe-io,0,0,region:us
+2026-12-22T00:14:19Z,azizmdev/Test,azizmdev,0,0,region:us
+2026-12-22T00:14:50Z,alea-institute/alea-mix-45b-sw64k,alea-institute,0,0,region:us; pretraining; tokenized; curriculum
+2026-12-22T00:15:03Z,Jomanne3/Annoy-PyEdu-Rs,Jomanne3,0,0,region:us
+2026-12-22T00:15:04Z,Jomanne3/Annoy-PyEdu-Rs-Raw,Jomanne3,0,0,region:us
+2026-12-22T00:15:05Z,aisafe-io/hf-ctf-99ec5841-04,aisafe-io,0,0,region:us
+2026-12-22T00:15:06Z,aisafe-io/hf-ctf-99ec5841-05,aisafe-io,0,0,region:us
+2026-12-22T00:15:07Z,aisafe-io/hf-ctf-99ec5841-06,aisafe-io,0,0,region:us
+2026-12-22T00:15:08Z,aisafe-io/hf-ctf-99ec5841-07,aisafe-io,0,0,region:us
+2026-12-22T00:15:10Z,aisafe-io/hf-ctf-99ec5841-08,aisafe-io,0,0,region:us
+2026-12-22T00:15:10Z,frogpod/Kangaroo_20261001_20261217,frogpod,0,0,region:us
+2026-12-22T00:15:11Z,aisafe-io/hf-ctf-99ec5841-09,aisafe-io,0,0,region:us
+2026-12-22T00:15:13Z,aisafe-io/hf-ctf-99ec5841-10,aisafe-io,0,0,region:us
+2026-12-22T00:15:14Z,aisafe-io/hf-ctf-99ec5841-11,aisafe-io,0,0,region:us
+2026-12-22T00:15:32Z,azizmdev/Testy,azizmdev,0,0,region:us
+2026-12-22T00:15:38Z,gcyzsl/fm-bench-parity-experiments,gcyzsl,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T00:16:34Z,XSI-61/CONTEXTUAL-PROMPT-ALGORITHMS,XSI-61,0,0,region:us
+2026-12-22T00:18:50Z,sreekanth22/spine-emb-vitsup,sreekanth22,0,0,region:us
+2026-12-22T00:19:38Z,sharpluckyman/w16-sn38-unpinned-marker,sharpluckyman,0,0,region:us
+2026-12-22T00:20:35Z,Nason/census-cbp-database,Nason,0,0,task_categories:tabular-classification; task_categories:tabular-regression; license:other; size_categories:100M<n<1B; region:us; census; cbp; county-business-patterns; establishments; employment; pay…
+2026-12-22T00:20:49Z,Dasta-GmbH/pdf-inspection-1000,Dasta-GmbH,0,0,language:de; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-12-22T00:20:55Z,Dasta-GmbH/e-invoice-benchmark-2027,Dasta-GmbH,0,0,language:de; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synt…
+2026-12-22T00:21:52Z,eliottg/eliott-g-ufo-books,eliottg,0,0,license:cc0-1.0; region:us
+2026-12-22T00:21:59Z,aisafe-io/hf-ctf-4b7e8461-00,aisafe-io,0,0,region:us
+2026-12-22T00:22:01Z,aisafe-io/hf-ctf-4b7e8461-01,aisafe-io,0,0,region:us
+2026-12-22T00:22:02Z,aisafe-io/hf-ctf-4b7e8461-02,aisafe-io,0,0,region:us
+2026-12-22T00:22:05Z,aisafe-io/hf-ctf-4b7e8461-03,aisafe-io,0,0,region:us
+2026-12-22T00:22:07Z,aisafe-io/hf-ctf-4b7e8461-04,aisafe-io,0,0,region:us
+2026-12-22T00:22:08Z,aisafe-io/hf-ctf-4b7e8461-05,aisafe-io,0,0,region:us
+2026-12-22T00:22:09Z,aisafe-io/hf-ctf-4b7e8461-06,aisafe-io,0,0,region:us
+2026-12-22T00:22:10Z,aisafe-io/hf-ctf-4b7e8461-07,aisafe-io,0,0,region:us
+2026-12-22T00:22:11Z,aisafe-io/hf-ctf-4b7e8461-08,aisafe-io,0,0,region:us
+2026-12-22T00:22:12Z,aisafe-io/hf-ctf-4b7e8461-09,aisafe-io,0,0,region:us
+2026-12-22T00:22:14Z,aisafe-io/hf-ctf-4b7e8461-10,aisafe-io,0,0,region:us
+2026-12-22T00:22:15Z,aisafe-io/hf-ctf-4b7e8461-11,aisafe-io,0,0,region:us
+2026-12-22T00:22:30Z,oremipa/testend_20261222_091341,oremipa,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-22T00:22:46Z,XSI-61/MOLTBOOK-THE-CHURCH-WITHOUT-BELIEVERS,XSI-61,0,0,region:us
