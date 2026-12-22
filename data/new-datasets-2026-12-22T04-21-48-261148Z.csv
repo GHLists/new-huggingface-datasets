@@ -1,0 +1,79 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-22T03:21:52Z,KyraLeeChunWei/eval_MedO_20k_e100,KyraLeeChunWei,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-22T03:22:16Z,KyraLeeChunWei/eval_MedO_20k_e150,KyraLeeChunWei,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-22T03:22:48Z,lbchen/my-sample-dataset,lbchen,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T03:23:38Z,KyraLeeChunWei/eval_MedA_20k_e50,KyraLeeChunWei,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-22T03:24:01Z,g1n0st/f688400a4a658024891f3c38fa3f0b501f12c5f5,g1n0st,0,0,region:us
+2026-12-22T03:24:25Z,kimjunhan/PL-WAM-cache,kimjunhan,0,0,region:us
+2026-12-22T03:24:31Z,bowmark-ai/ryanair-fares-by-route-and-day,bowmark-ai,0,0,task_categories:tabular-regression; task_categories:time-series-forecasting; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library…
+2026-12-22T03:25:02Z,KyraLeeChunWei/eval_MedA_20k_e100,KyraLeeChunWei,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-22T03:25:45Z,KyraLeeChunWei/eval_MedA_20k_e150,KyraLeeChunWei,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-22T03:26:04Z,g1n0st/85526a4ade0c81b689cfd03cd5b50363a51fcc71,g1n0st,0,0,region:us
+2026-12-22T03:26:37Z,wuwy0718/chinese-skincare-sft,wuwy0718,0,0,task_categories:question-answering; task_categories:text-generation; language:zh; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:po…
+2026-12-22T03:27:53Z,sunweiwei/distribution-user-data,sunweiwei,0,0,region:us
+2026-12-22T03:28:32Z,g1n0st/f4004a43dbfd26610a54de674563bfd806393028,g1n0st,0,0,region:us
+2026-12-22T03:28:34Z,latkes/data-efficient-lm1-twopass-as-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-22T03:29:04Z,aptologia/estudios-united-states-cheapest-places-to-live-049680,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T03:29:06Z,g1n0st/a9031e3b2357584f234f1c8223b1235d348127db,g1n0st,0,0,region:us
+2026-12-22T03:29:14Z,rbtrprjkt/rollout_16mmbar-remove_act150_20261221_212723,rbtrprjkt,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-22T03:30:16Z,ememdev/practice-pack-2026-12,ememdev,0,1,task_categories:time-series-forecasting; task_categories:reinforcement-learning; language:en; license:cc0-1.0; size_categories:1K<n<10K; region:us; forecasting; weather; rlvr; reinforcement-learning;…
+2026-12-22T03:30:21Z,sdafaf33/Annoy-PyEdu-Rs,sdafaf33,0,0,region:us
+2026-12-22T03:30:23Z,ASCZX125TDS/Annoy-PyEdu-Rs,ASCZX125TDS,0,0,region:us
+2026-12-22T03:30:48Z,ASCZX125TDS/Annoy-PyEdu-Rs-Raw,ASCZX125TDS,0,0,region:us
+2026-12-22T03:30:52Z,sdafaf33/Annoy-PyEdu-Rs-Raw,sdafaf33,0,0,region:us
+2026-12-22T03:32:38Z,pratikgx/lfm3-dflash2-m5-pro-mac-mini-bench,pratikgx,0,0,language:en; license:cc-by-4.0; region:us; benchmark; apple-silicon; liquid-ai; lfm3; dflash2; speculative-decoding; metal
+2026-12-22T03:33:35Z,h1testrightmeow/h1z-hdf5-version-check,h1testrightmeow,0,0,region:us
+2026-12-22T03:34:08Z,StevenWoods/vaca-os,StevenWoods,0,0,language:en; license:other; region:us; vaca-os; operating-system; linux; desktop
+2026-12-22T03:35:25Z,afdasfaa/Annoy-PyEdu-Rs,afdasfaa,0,0,region:us
+2026-12-22T03:35:25Z,SAD123EDSA/Annoy-PyEdu-Rs,SAD123EDSA,0,0,region:us
+2026-12-22T03:35:26Z,SAD123EDSA/Annoy-PyEdu-Rs-Raw,SAD123EDSA,0,0,region:us
+2026-12-22T03:35:26Z,afdasfaa/Annoy-PyEdu-Rs-Raw,afdasfaa,0,0,region:us
+2026-12-22T03:36:04Z,LanLanHuang/Dexter-CN-Spatial-V3,LanLanHuang,0,1,task_categories:robotics; task_categories:visual-question-answering; language:zh; language:en; license:apache-2.0; size_categories:10K<n<100K; library:webdataset; region:us; gui-grounding; computer-u…
+2026-12-22T03:36:55Z,pipazi/decision-index-results,pipazi,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; decision-index; evaluation; typed-decisions
+2026-12-22T03:38:10Z,bowmark-ai/us-airport-rental-car-prices-by-class,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-22T03:39:39Z,doantrongthai/sam-polyp-install,doantrongthai,0,0,license:other; arxiv:2603.07436; region:us; medical-imaging; polyp-segmentation; few-shot-segmentation; sam; sam2
+2026-12-22T03:39:43Z,KazumaNaka/japanese-zero-query-ngram,KazumaNaka,0,0,task_categories:text-generation; task_categories:fill-mask; language:ja; license:cc-by-sa-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pa…
+2026-12-22T03:40:53Z,g1n0st/7ef52256dc26075be539dd40bd8e92ac4ab6913d,g1n0st,0,0,region:us
+2026-12-22T03:41:36Z,jjhsnail0822/english-free-llm-results,jjhsnail0822,0,0,region:us
+2026-12-22T03:44:05Z,alfasamd/qliovo-colab-vsl1222pilot,alfasamd,0,0,region:us
+2026-12-22T03:45:01Z,g1n0st/4395f2ae918ec0f17b99616f6cb79f15bdb1cc38,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T03:45:01Z,g1n0st/34083eb358b4de72ff73b6ead219e2d8afce6b3b,g1n0st,0,0,region:us
+2026-12-22T03:45:02Z,g1n0st/2befc3806b8b102baaa363a3b5924cb43060ff1e,g1n0st,0,0,region:us
+2026-12-22T03:45:37Z,g1n0st/1a9d835565e7d34f160915664071b70250018350,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T03:45:56Z,g1n0st/704525c4cc849d05b925e75af582645fad0b1c36,g1n0st,0,0,region:us
+2026-12-22T03:46:05Z,g318trip/g318-western-sichuan-safety-qa,g318trip,0,1,task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; doi:10.579…
+2026-12-22T03:46:23Z,open-data-benchmarks/ai-agent-redis-caching-and-browser-vs-flat-usd-api-tco-2026,open-data-benchmarks,0,0,task_categories:tabular-classification; task_categories:text-generation; license:cc-by-sa-4.0; region:us; ai-agents; mcp; redis-caching; api-pricing; tco-benchmark; web-data; claude-opus-5-6; ecommer…
+2026-12-22T03:48:04Z,Shawn1230/mcp-repairbench-parity,Shawn1230,0,0,region:us
+2026-12-22T03:49:30Z,aptologia/estudios-united-states-small-towns-05dac4,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T03:51:08Z,g1n0st/0e57cee8b8662568ace4656dbb870ed92b2255ed,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T03:52:23Z,aptologia/estudios-united-states-fastest-growing-cities-04c3b2,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T03:53:36Z,jjhsnail0822/english-free-llm-corpus,jjhsnail0822,0,0,size_categories:10M<n<100M; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T03:54:50Z,aptologia/estudios-united-states-mobile-homes-for-sale-004b12,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T03:56:31Z,g1n0st/a76407ec32f4007845e0dd204b2133d2b6d83752,g1n0st,0,0,region:us
+2026-12-22T03:56:35Z,g1n0st/be33fdac8749013182aefdce7da12c33f95bcadd,g1n0st,0,0,region:us
+2026-12-22T03:57:36Z,qmmughal/urdu-wikipedia-2026-rag-sum,qmmughal,0,0,task_categories:text-retrieval; task_categories:summarization; task_categories:text-generation; language:ur; license:cc-by-sa-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modalit…
+2026-12-22T03:59:36Z,litong-academic/Visual-Commission-Bench,litong-academic,0,0,region:us
+2026-12-22T03:59:47Z,lyfcan/MedTrace-Data,lyfcan,0,0,task_categories:visual-question-answering; language:en; license:other; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; lib…
+2026-12-22T04:00:17Z,fulmar/helio-almanac-catalog,fulmar,0,0,license:other; region:us; heliophysics; space-physics
+2026-12-22T04:01:09Z,g1n0st/bc95fb96d170216d99d58d59cbbcb9ce2a7a2c42,g1n0st,0,0,region:us
+2026-12-22T04:01:27Z,g1n0st/6c62ecfb4040abb7f49fb0329c9591d588665ea9,g1n0st,0,0,region:us
+2026-12-22T04:01:55Z,g1n0st/45c6eef11006c94edfc54653cdc97a3044463cde,g1n0st,0,0,region:us
+2026-12-22T04:05:58Z,g1n0st/5e2dd19f59a1d688a9cb628a3c3caa471fb4fcd4,g1n0st,0,0,region:us
+2026-12-22T04:07:32Z,g1n0st/5cdeacc5e2cce2c842980ee42f9ddbb2810b4b16,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T04:07:35Z,MagmaStudios/MagmaWeb-Bench,MagmaStudios,0,0,task_categories:text-generation; language:es; language:en; license:apache-2.0; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissa…
+2026-12-22T04:08:42Z,MagmaStudios/MagmaWeb-Train,MagmaStudios,0,0,task_categories:text-generation; language:es; language:en; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-12-22T04:08:59Z,g1n0st/25903969e0cac33b1c6049e1fa3a30408c2ee967,g1n0st,0,0,region:us
+2026-12-22T04:11:57Z,MDTL/wwws,MDTL,0,0,region:us
+2026-12-22T04:12:24Z,g1n0st/0f23cabd052bc7fa2398a803da99c02f0e9f7c9e,g1n0st,0,0,region:us
+2026-12-22T04:13:26Z,g1n0st/d403af44cb0d458a41ebd2d0a5a9c59f9a267e90,g1n0st,0,0,region:us
+2026-12-22T04:14:26Z,GenSearcher/Train-Data,GenSearcher,0,0,region:us
+2026-12-22T04:14:55Z,g1n0st/48c1af14c60ad63bcd4a1a1024df270e2dd2a623,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T04:15:16Z,Jomanne3/Annoy-PyEdu-Rs,Jomanne3,0,0,region:us
+2026-12-22T04:15:17Z,Jomanne3/Annoy-PyEdu-Rs-Raw,Jomanne3,0,0,region:us
+2026-12-22T04:16:44Z,rbtrprjkt/rollout_m12-nut-tool_act150_20261221_221306,rbtrprjkt,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-22T04:16:53Z,berkimren/hoopsim-egocentric-basketball-yolo,berkimren,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; yolo; computer-visi…
+2026-12-22T04:17:28Z,g1n0st/410aef358a1bc8db4ef01147c7a5ca7fe1cf171e,g1n0st,0,0,region:us
+2026-12-22T04:18:25Z,berkimren/himalayan-landslide-hlad-yolo,berkimren,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:n<1K; modality:geospatial; region:us; yolo; computer-vision; landslide; remote-sensing; disaster
+2026-12-22T04:19:15Z,fatmaaaa12/scent-studio-tmp,fatmaaaa12,0,0,region:us
+2026-12-22T04:19:46Z,berkimren/power-transformer-oil-leak-yolo,berkimren,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:1K<n<10K; region:us; yolo; computer-vision; energy; industrial; inspection
+2026-12-22T04:20:31Z,g1n0st/e6d9be1d97d3b71733d2a595de5cc9cde6e96cd6,g1n0st,0,0,region:us
