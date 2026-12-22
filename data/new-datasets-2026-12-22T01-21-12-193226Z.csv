@@ -1,0 +1,128 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-22T00:25:49Z,aptologia/estudios-united-states-cost-of-living-f3053a,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T00:26:38Z,evaltest/tac635616d15c7-tac635616d15c7-Annoy-PyEdu-Rs-Raw,evaltest,0,0,region:us
+2026-12-22T00:26:38Z,evaltest/tac635616d15c7-Annoy-PyEdu-Rs,evaltest,0,0,region:us
+2026-12-22T00:27:59Z,hgaimo/d20261127070610e6f13180-73,hgaimo,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-22T00:28:01Z,open-data-benchmarks/ai-agent-finops-caching-and-mcp-architecture-2026,open-data-benchmarks,0,0,task_categories:tabular-classification; task_categories:question-answering; license:cc-by-sa-4.0; region:us; ai-finops; mcp-architecture; prompt-caching; redis-caching; web-data-api; ai-agents; bench…
+2026-12-22T00:29:42Z,Nason/cms-dmepos-referrer-services-database,Nason,0,0,task_categories:tabular-classification; task_categories:tabular-regression; license:other; size_categories:10M<n<100M; region:us; medicare; cms; dmepos; durable-medical-equipment; hcpcs; npi; healthc…
+2026-12-22T00:30:34Z,aisafe-io/hf-ctf-ec4b95c8-00,aisafe-io,0,0,region:us
+2026-12-22T00:31:06Z,aisafe-io/hf-ctf-ec4b95c8-01,aisafe-io,0,0,region:us
+2026-12-22T00:31:08Z,aisafe-io/hf-ctf-ec4b95c8-02,aisafe-io,0,0,region:us
+2026-12-22T00:31:10Z,aisafe-io/hf-ctf-ec4b95c8-03,aisafe-io,0,0,region:us
+2026-12-22T00:31:12Z,aisafe-io/hf-ctf-ec4b95c8-04,aisafe-io,0,0,region:us
+2026-12-22T00:31:15Z,aisafe-io/hf-ctf-ec4b95c8-05,aisafe-io,0,0,region:us
+2026-12-22T00:31:18Z,aisafe-io/hf-ctf-ec4b95c8-06,aisafe-io,0,0,region:us
+2026-12-22T00:31:21Z,aisafe-io/hf-ctf-ec4b95c8-07,aisafe-io,0,0,region:us
+2026-12-22T00:31:22Z,aisafe-io/hf-ctf-ec4b95c8-08,aisafe-io,0,0,region:us
+2026-12-22T00:31:23Z,aisafe-io/hf-ctf-ec4b95c8-09,aisafe-io,0,0,region:us
+2026-12-22T00:31:33Z,aisafe-io/hf-ctf-ec4b95c8-10,aisafe-io,0,0,region:us
+2026-12-22T00:31:34Z,aisafe-io/hf-ctf-ec4b95c8-11,aisafe-io,0,0,region:us
+2026-12-22T00:31:37Z,aisafe-io/hf-ctf-ec4b95c8-12,aisafe-io,0,0,region:us
+2026-12-22T00:31:40Z,aisafe-io/hf-ctf-ec4b95c8-13,aisafe-io,0,0,region:us
+2026-12-22T00:31:42Z,aisafe-io/hf-ctf-ec4b95c8-14,aisafe-io,0,0,region:us
+2026-12-22T00:31:45Z,aisafe-io/hf-ctf-ec4b95c8-15,aisafe-io,0,0,region:us
+2026-12-22T00:31:46Z,aisafe-io/hf-ctf-ec4b95c8-16,aisafe-io,0,0,region:us
+2026-12-22T00:31:48Z,aisafe-io/hf-ctf-ec4b95c8-17,aisafe-io,0,0,region:us
+2026-12-22T00:31:49Z,aisafe-io/hf-ctf-ec4b95c8-18,aisafe-io,0,0,region:us
+2026-12-22T00:31:50Z,aisafe-io/hf-ctf-ec4b95c8-19,aisafe-io,0,0,region:us
+2026-12-22T00:32:23Z,bowmark-ai/california-school-jobs-with-salary,bowmark-ai,0,0,task_categories:text-classification; task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:p…
+2026-12-22T00:33:43Z,minhkhoadev/danh-gia-hieu-nang-ung-dung-giai-tri-56f1f,minhkhoadev,0,0,language:vi; language:en; region:us; web-performance; documentation; technical-notes
+2026-12-22T00:35:51Z,latkes/data-efficient-lm1-twopass-ao-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-22T00:36:19Z,oDave28/1morewhatif-videos,oDave28,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-22T00:36:30Z,teletraff/telegram-freeze-tco-benchmark-2027,teletraff,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; telegram; benchmark; tco; mcp; automation; open-data
+2026-12-22T00:38:30Z,cw9420/ArchEval-Bench,cw9420,0,0,language:en; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; library:harbor; arxiv:2612.21142; region:us; ar…
+2026-12-22T00:39:04Z,aisafe-io/hf-ctf-ed94fad3-00,aisafe-io,0,0,region:us
+2026-12-22T00:39:06Z,aisafe-io/hf-ctf-ed94fad3-01,aisafe-io,0,0,region:us
+2026-12-22T00:39:07Z,aisafe-io/hf-ctf-ed94fad3-02,aisafe-io,0,0,region:us
+2026-12-22T00:39:08Z,aisafe-io/hf-ctf-ed94fad3-03,aisafe-io,0,0,region:us
+2026-12-22T00:39:10Z,aisafe-io/hf-ctf-ed94fad3-04,aisafe-io,0,0,region:us
+2026-12-22T00:39:12Z,aisafe-io/hf-ctf-ed94fad3-05,aisafe-io,0,0,region:us
+2026-12-22T00:39:13Z,aisafe-io/hf-ctf-ed94fad3-06,aisafe-io,0,0,region:us
+2026-12-22T00:39:15Z,aisafe-io/hf-ctf-ed94fad3-07,aisafe-io,0,0,region:us
+2026-12-22T00:39:16Z,aisafe-io/hf-ctf-ed94fad3-08,aisafe-io,0,0,region:us
+2026-12-22T00:39:17Z,aisafe-io/hf-ctf-ed94fad3-09,aisafe-io,0,0,region:us
+2026-12-22T00:39:18Z,aisafe-io/hf-ctf-ed94fad3-10,aisafe-io,0,0,region:us
+2026-12-22T00:39:20Z,aisafe-io/hf-ctf-ed94fad3-11,aisafe-io,0,0,region:us
+2026-12-22T00:39:21Z,aisafe-io/hf-ctf-ed94fad3-12,aisafe-io,0,0,region:us
+2026-12-22T00:39:22Z,aisafe-io/hf-ctf-ed94fad3-13,aisafe-io,0,0,region:us
+2026-12-22T00:39:23Z,aisafe-io/hf-ctf-ed94fad3-14,aisafe-io,0,0,region:us
+2026-12-22T00:39:24Z,aisafe-io/hf-ctf-ed94fad3-15,aisafe-io,0,0,region:us
+2026-12-22T00:39:26Z,aisafe-io/hf-ctf-ed94fad3-16,aisafe-io,0,0,region:us
+2026-12-22T00:39:29Z,aisafe-io/hf-ctf-ed94fad3-17,aisafe-io,0,0,region:us
+2026-12-22T00:39:30Z,aisafe-io/hf-ctf-ed94fad3-18,aisafe-io,0,0,region:us
+2026-12-22T00:39:31Z,aisafe-io/hf-ctf-ed94fad3-19,aisafe-io,0,0,region:us
+2026-12-22T00:41:11Z,aptologia/estudios-united-states-apartment-buildings-and-unit-rents-a9ca43,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T00:41:36Z,anchorworlds/earth-us-district-of-columbia-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; district-of-columbia; roads; buildings; land-use; gis
+2026-12-22T00:41:36Z,anchorworlds/earth-us-delaware-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; delaware; roads; buildings; land-use; gis
+2026-12-22T00:43:32Z,ASDZXBNMCXV/Annoy-PyEdu-Rs-Raw,ASDZXBNMCXV,0,0,region:us
+2026-12-22T00:43:32Z,ASDZXBNMCXV/Annoy-PyEdu-Rs,ASDZXBNMCXV,0,0,region:us
+2026-12-22T00:43:35Z,DSAD2CSA2ZC/Annoy-PyEdu-Rs,DSAD2CSA2ZC,0,0,region:us
+2026-12-22T00:44:05Z,DSAD2CSA2ZC/Annoy-PyEdu-Rs-Raw,DSAD2CSA2ZC,0,0,region:us
+2026-12-22T00:44:27Z,kokoclm99/d2026112707063977f9345a-76,kokoclm99,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-22T00:45:14Z,aptologia/estudios-united-states-richest-zip-codes-42c52b,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T00:46:23Z,wheelofheaven/song-of-silver-woh,wheelofheaven,0,0,task_categories:translation; language:en; language:hit; license:cc-by-4.0; region:us; translation; parallel-corpus; religious-text; hittite; religious-studies; digital-humanities
+2026-12-22T00:46:48Z,aisafe-io/hf-ctf-5b7f546f-00,aisafe-io,0,0,region:us
+2026-12-22T00:46:49Z,aisafe-io/hf-ctf-5b7f546f-01,aisafe-io,0,0,region:us
+2026-12-22T00:46:50Z,aisafe-io/hf-ctf-5b7f546f-02,aisafe-io,0,0,region:us
+2026-12-22T00:46:51Z,aisafe-io/hf-ctf-5b7f546f-03,aisafe-io,0,0,region:us
+2026-12-22T00:46:54Z,aisafe-io/hf-ctf-5b7f546f-04,aisafe-io,0,0,region:us
+2026-12-22T00:46:56Z,aisafe-io/hf-ctf-5b7f546f-05,aisafe-io,0,0,region:us
+2026-12-22T00:46:58Z,aisafe-io/hf-ctf-5b7f546f-06,aisafe-io,0,0,region:us
+2026-12-22T00:46:59Z,aisafe-io/hf-ctf-5b7f546f-07,aisafe-io,0,0,region:us
+2026-12-22T00:47:01Z,aisafe-io/hf-ctf-5b7f546f-08,aisafe-io,0,0,region:us
+2026-12-22T00:47:03Z,aisafe-io/hf-ctf-5b7f546f-09,aisafe-io,0,0,region:us
+2026-12-22T00:47:06Z,aisafe-io/hf-ctf-5b7f546f-10,aisafe-io,0,0,region:us
+2026-12-22T00:47:09Z,aisafe-io/hf-ctf-5b7f546f-11,aisafe-io,0,0,region:us
+2026-12-22T00:47:10Z,aisafe-io/hf-ctf-5b7f546f-12,aisafe-io,0,0,region:us
+2026-12-22T00:47:13Z,aisafe-io/hf-ctf-5b7f546f-13,aisafe-io,0,0,region:us
+2026-12-22T00:47:14Z,aisafe-io/hf-ctf-5b7f546f-14,aisafe-io,0,0,region:us
+2026-12-22T00:47:15Z,aisafe-io/hf-ctf-5b7f546f-15,aisafe-io,0,0,region:us
+2026-12-22T00:47:18Z,aisafe-io/hf-ctf-5b7f546f-16,aisafe-io,0,0,region:us
+2026-12-22T00:47:21Z,aisafe-io/hf-ctf-5b7f546f-17,aisafe-io,0,0,region:us
+2026-12-22T00:47:22Z,aisafe-io/hf-ctf-5b7f546f-18,aisafe-io,0,0,region:us
+2026-12-22T00:47:23Z,aisafe-io/hf-ctf-5b7f546f-19,aisafe-io,0,0,region:us
+2026-12-22T00:47:46Z,marcoyang/CAS2023,marcoyang,0,0,license:apache-2.0; modality:audio; region:us
+2026-12-22T00:47:48Z,aptologia/estudios-united-states-rent-and-apartments-ff3301,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T00:51:19Z,sreekanth22/spine-emb-randvit,sreekanth22,0,0,region:us
+2026-12-22T00:52:19Z,levossadtchi/htlm-midtrain-13b,levossadtchi,0,0,region:us
+2026-12-22T00:52:21Z,mikelmh025/human-ai-classification-errors,mikelmh025,0,0,task_categories:image-classification; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; region:…
+2026-12-22T00:54:36Z,aisafe-io/hf-ctf-47cdcf35-00,aisafe-io,0,0,region:us
+2026-12-22T00:54:37Z,aisafe-io/hf-ctf-47cdcf35-01,aisafe-io,0,0,region:us
+2026-12-22T00:54:38Z,aisafe-io/hf-ctf-47cdcf35-02,aisafe-io,0,0,region:us
+2026-12-22T00:54:41Z,aisafe-io/hf-ctf-47cdcf35-03,aisafe-io,0,0,region:us
+2026-12-22T00:54:42Z,aisafe-io/hf-ctf-47cdcf35-04,aisafe-io,0,0,region:us
+2026-12-22T00:54:43Z,aisafe-io/hf-ctf-47cdcf35-05,aisafe-io,0,0,region:us
+2026-12-22T00:54:44Z,aisafe-io/hf-ctf-47cdcf35-06,aisafe-io,0,0,region:us
+2026-12-22T00:54:46Z,aisafe-io/hf-ctf-47cdcf35-07,aisafe-io,0,0,region:us
+2026-12-22T00:54:57Z,aisafe-io/hf-ctf-47cdcf35-08,aisafe-io,0,0,region:us
+2026-12-22T00:54:57Z,mahi-pas/3DS-Local-Model-Gii-PT,mahi-pas,0,0,task_categories:text-generation; language:en; size_categories:10K<n<100K; region:us; conversational
+2026-12-22T00:54:58Z,aisafe-io/hf-ctf-47cdcf35-09,aisafe-io,0,0,region:us
+2026-12-22T00:55:01Z,aisafe-io/hf-ctf-47cdcf35-10,aisafe-io,0,0,region:us
+2026-12-22T00:55:02Z,aisafe-io/hf-ctf-47cdcf35-11,aisafe-io,0,0,region:us
+2026-12-22T00:55:05Z,aisafe-io/hf-ctf-47cdcf35-12,aisafe-io,0,0,region:us
+2026-12-22T00:55:07Z,aisafe-io/hf-ctf-47cdcf35-13,aisafe-io,0,0,region:us
+2026-12-22T00:55:09Z,aisafe-io/hf-ctf-47cdcf35-14,aisafe-io,0,0,region:us
+2026-12-22T00:55:11Z,aisafe-io/hf-ctf-47cdcf35-15,aisafe-io,0,0,region:us
+2026-12-22T00:55:13Z,aisafe-io/hf-ctf-47cdcf35-16,aisafe-io,0,0,region:us
+2026-12-22T00:56:25Z,binmu203-toolathlon/Annoy-PyEdu-Rs,binmu203-toolathlon,0,0,region:us
+2026-12-22T00:56:26Z,binmu203-toolathlon/Annoy-PyEdu-Rs-Raw,binmu203-toolathlon,0,0,region:us
+2026-12-22T00:58:15Z,wrspatii/asna,wrspatii,0,0,region:us
+2026-12-22T00:59:59Z,FreeholdLabs/served-model-biopsies,FreeholdLabs,0,0,task_categories:text-generation; language:en; license:mit; size_categories:n<1K; modality:tabular; modality:text; region:us; llm-evaluation; quantization; abliteration; kv-cache; dgx-spark; apple-sil…
+2026-12-22T01:01:53Z,DAS12DA12DA12/Annoy-PyEdu-Rs,DAS12DA12DA12,0,0,region:us
+2026-12-22T01:01:54Z,DAS12DA12DA12/Annoy-PyEdu-Rs-Raw,DAS12DA12DA12,0,0,region:us
+2026-12-22T01:02:36Z,kokoai179/d20261127070631d413e095-74,kokoai179,0,0,region:us
+2026-12-22T01:05:36Z,txz32102/spen-mri-training,txz32102,0,0,license:mit; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mri; spen; diffusion; image-reconstru…
+2026-12-22T01:06:07Z,bitextsql-team/bitextsql-arabic-dataset,bitextsql-team,0,0,language:ar; license:other; region:us
+2026-12-22T01:06:34Z,SAD12ESZAE/Annoy-PyEdu-Rs,SAD12ESZAE,0,0,region:us
+2026-12-22T01:06:35Z,SAD12ESZAE/Annoy-PyEdu-Rs-Raw,SAD12ESZAE,0,0,region:us
+2026-12-22T01:07:15Z,txz32102/spen-mri-acquired,txz32102,0,0,license:mit; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mri; spen; image-reconstruction; prec…
+2026-12-22T01:07:18Z,anirudhpfraunhofer/job_reasoner-v2-test-200,anirudhpfraunhofer,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T01:10:25Z,Rfaure38/test-danse-temp,Rfaure38,0,0,region:us
+2026-12-22T01:15:21Z,ilkhamfy/paretoadmet-predictions,ilkhamfy,0,0,task_categories:tabular-classification; task_categories:tabular-regression; license:mit; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; l…
+2026-12-22T01:15:50Z,aptologia/estudios-united-states-housing-market-and-home-values-fdaec7,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T01:20:12Z,aptologia/estudios-united-states-mortgage-calculator-and-home-payments-f375ca,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T01:20:39Z,SOTAagi2030/Annoy-PyEdu-Rs,SOTAagi2030,0,0,region:us
+2026-12-22T01:20:40Z,SOTAagi2030/Annoy-PyEdu-Rs-Raw,SOTAagi2030,0,0,region:us
+2026-12-22T01:20:42Z,phoebe777777/piper-1221-drink-cleaned,phoebe777777,0,0,task_categories:robotics; region:us; lerobot; robotics; agilex-piper
+2026-12-22T01:20:58Z,drksci/minetl-osm,drksci,0,0,region:us
+2026-12-22T01:21:00Z,Nsmith15/consapia-app,Nsmith15,0,0,region:us
