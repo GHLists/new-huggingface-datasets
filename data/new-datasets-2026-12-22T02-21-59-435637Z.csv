@@ -1,0 +1,149 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-22T01:21:32Z,GaTech-EIC/Qwen3-8B-TriAD-Dataset-Packed-2048,GaTech-EIC,0,0,task_categories:text-generation; language:en; license:other; size_categories:100K<n<1M; format:parquet; library:datasets; library:dask; library:polars; library:mlcroissant; arxiv:2612.29567; region:u…
+2026-12-22T01:21:43Z,bowmark-ai/ltl-freight-rates-by-lane-and-weight,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissan…
+2026-12-22T01:25:50Z,Pur3lybo0ty/personal-claude-conversations,Pur3lybo0ty,0,1,task_categories:text-generation; language:en; license:cc0-1.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; chat…
+2026-12-22T01:27:56Z,oremipa/testend_20261222_094005,oremipa,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-22T01:29:16Z,MakinoKF/rebot_push_pick_nut_dataset_20261222_102351,MakinoKF,0,0,region:us
+2026-12-22T01:31:51Z,jialiang0220/boxuav-demo3-fleet,jialiang0220,0,0,region:us
+2026-12-22T01:32:10Z,aptologia/estudios-united-states-cities-c7f80f,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T01:32:14Z,SOTAagi2030/Annoy-PyEdu-Rs,SOTAagi2030,0,0,region:us
+2026-12-22T01:32:45Z,SOTAagi2030/Annoy-PyEdu-Rs-Raw,SOTAagi2030,0,0,region:us
+2026-12-22T01:34:24Z,XSI-61/THE-DEMONOLOGY-OF-FAILED-NEURAL-NETWORKS,XSI-61,0,0,region:us
+2026-12-22T01:35:04Z,ZebangCheng/Emotion-LLaMA,ZebangCheng,0,0,region:us
+2026-12-22T01:35:36Z,eng7mi/arabic-sign-language-landmarks-dataset,eng7mi,0,0,language:ar; language:en; license:cc-by-sa-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:pandas; library:polars; libr…
+2026-12-22T01:36:46Z,aisafe-io/hf-format-clean-834b6a7a,aisafe-io,0,0,region:us
+2026-12-22T01:37:03Z,goatrefwow/packdraw-promo-code-2027-orangie-usa,goatrefwow,0,0,language:en; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; tabular; synthetic; probability
+2026-12-22T01:37:56Z,aoxa/messy-keyframes-tmp,aoxa,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-22T01:38:35Z,erol4/warehouse-fisheye-360,erol4,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us; video; multi-camera; fisheye; object-tracking; synthetic
+2026-12-22T01:39:20Z,aisafe-io/hf-ctf-587ca0e5-00,aisafe-io,0,0,region:us
+2026-12-22T01:39:47Z,MakinoKF/rebot_push_pick_nut_dataset_20261222_103006,MakinoKF,0,0,task_categories:robotics; license:apache-2.0; modality:video; region:us; LeRobot
+2026-12-22T01:40:04Z,jungwook2358/mecka-ots-10h-human-t320-cut,jungwook2358,0,0,size_categories:1K<n<10K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-22T01:41:00Z,Noobgoldium/mcts-reroll-paper,Noobgoldium,0,1,size_categories:100K<n<1M; region:us
+2026-12-22T01:41:17Z,g1n0st/05ad20f6f5311295e5e6653362e4b04cd10af259,g1n0st,0,0,region:us
+2026-12-22T01:41:46Z,Nason/hmda-database,Nason,0,0,task_categories:tabular-classification; task_categories:tabular-regression; license:other; size_categories:10M<n<100M; region:us; hmda; mortgage; lending; cfpb; ffiec; loans; housing; fair-lending; p…
+2026-12-22T01:42:40Z,Karmane/solana-tracked-wallet-daily-activity-2026,Karmane,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:dataset…
+2026-12-22T01:43:24Z,pormocode/OKX-henvisningskode-BONUS2027-20-procent-refusion-af-handelsgebyrer,pormocode,0,0,region:us
+2026-12-22T01:43:26Z,pormocode/OKX-suosittelukoodi-BONUS2027-Rekisteroityminen-ja-20-prosentin-provisiopalautus,pormocode,0,0,region:us
+2026-12-22T01:43:29Z,pormocode/OKX-kod-odporucania-BONUS2027-bezpecna-registracia-a-dvadsatpercentne-vratenie,pormocode,0,0,region:us
+2026-12-22T01:43:32Z,pormocode/Kod-za-preporuku-OKX-BONUS2027-ostvarite-povrat-provizije-na-burzi-OKX,pormocode,0,0,region:us
+2026-12-22T01:44:03Z,amrshokryaudio/upload-test,amrshokryaudio,0,0,size_categories:n<1K; format:text; modality:document; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T01:44:23Z,pormocode/Koda-za-priporocilo-OKX-BONUS2027-znizajte-provizije-na-borzi-OKX,pormocode,0,0,region:us
+2026-12-22T01:44:26Z,pormocode/OKX-vervingskode-BONUS2027-Spar-20-prosent-pa-handelsgebyrer,pormocode,0,0,region:us
+2026-12-22T01:44:47Z,aisafe-io/hf-clean-c3321914-02,aisafe-io,0,0,region:us
+2026-12-22T01:44:47Z,aisafe-io/hf-clean-c3321914-00,aisafe-io,0,0,region:us
+2026-12-22T01:44:47Z,aisafe-io/hf-clean-c3321914-01,aisafe-io,0,0,region:us
+2026-12-22T01:44:49Z,aisafe-io/hf-clean-c3321914-04,aisafe-io,0,0,region:us
+2026-12-22T01:44:49Z,aisafe-io/hf-clean-c3321914-03,aisafe-io,0,0,region:us
+2026-12-22T01:44:49Z,g1n0st/bdf88b660995bc4764d94b91b0e6adb5783f0289,g1n0st,0,0,region:us
+2026-12-22T01:44:49Z,aisafe-io/hf-clean-c3321914-05,aisafe-io,0,0,region:us
+2026-12-22T01:44:51Z,aisafe-io/hf-clean-c3321914-06,aisafe-io,0,0,region:us
+2026-12-22T01:44:51Z,aisafe-io/hf-clean-c3321914-07,aisafe-io,0,0,region:us
+2026-12-22T01:45:29Z,pormocode/Referalnyi-kod-OKX-BONUS2027-yak-otrymaty-povernennya-komisiy-na-birzhi-OKX,pormocode,0,0,region:us
+2026-12-22T01:45:31Z,pormocode/OKX-kodas-BONUS2027-kaip-uzsitikrinti-20-procentu-komisiniu-grazinima-be-klaidu,pormocode,0,0,region:us
+2026-12-22T01:45:34Z,pormocode/Ma-gioi-thieu-Bybit-SAVEBONUS20-Nhan-toi-da-30-USDC-qua-cac-nhiem-vu-spot,pormocode,0,0,region:us
+2026-12-22T01:45:37Z,pormocode/Bybit-referans-kodu-SAVEBONUS20-spot-islemlerde-30-USDCye-varan-odul-rehberi,pormocode,0,0,region:us
+2026-12-22T01:45:39Z,pormocode/Kod-za-preporaka-Bybit-SAVEBONUS20-nagradi-za-spot-targoviya-do-30-USDC,pormocode,0,0,region:us
+2026-12-22T01:45:42Z,pormocode/Bybit-ajanlokod-SAVEBONUS20-hasznald-a-regisztracio-soran-az-akar-30-USDC-erteku,pormocode,0,0,region:us
+2026-12-22T01:45:45Z,pormocode/Doporucovaci-kod-Bybit-SAVEBONUS20-ziskejte-odmeny-za-spotove-obchodovani,pormocode,0,0,region:us
+2026-12-22T01:45:47Z,pormocode/Codul-de-recomandare-Bybit-SAVEBONUS20-ghideaza-te-pentru-recompense-de-pana-la-30,pormocode,0,0,region:us
+2026-12-22T01:46:08Z,Deneb-the-Incineroar/SF2soundsets,Deneb-the-Incineroar,0,0,region:us
+2026-12-22T01:46:20Z,pormocode/Bybit-varvningskod-SAVEBONUS20-maximera-dina-mojligheter-med-spot-beloningar,pormocode,0,0,region:us
+2026-12-22T01:46:23Z,pormocode/Bybit-referral-code-SAVEBONUS20-Claim-sign-up-rewards-up-to-250-USDT,pormocode,0,0,region:us
+2026-12-22T01:46:56Z,pormocode/Bybit-referral-code-SAVEBONUS20-ar,pormocode,0,0,region:us
+2026-12-22T01:46:58Z,pormocode/Bybit-referral-code-SAVEBONUS20-zh,pormocode,0,0,region:us
+2026-12-22T01:48:01Z,pormocode/Bybit-referral-code-SAVEBONUS20-ko,pormocode,0,0,region:us
+2026-12-22T01:48:04Z,pormocode/referalnyy-kod-Bybit-SAVEBONUS20-Privetstvennye-nagrady-na-globalnoy-birzhe,pormocode,0,0,region:us
+2026-12-22T01:48:06Z,pormocode/Bybit-SAVEBONUS20-referans-kodu-ile-kuresel-borsada-avantajli-kayit-Bybit-dunyasina,pormocode,0,0,region:us
+2026-12-22T01:48:39Z,pormocode/Ma-gioi-thieu-Bybit-SAVEBONUS20-Nhan-thuong-dang-ky-len-den-250-USDT-tren-san-giao,pormocode,0,0,region:us
+2026-12-22T01:49:12Z,pormocode/Codigo-promocional-mexc-bonus2027-para-MEXC-optimiza-tu-seguridad-y-ahorra-en,pormocode,0,0,region:us
+2026-12-22T01:49:39Z,aisafe-io/hf-stage-3db4f2ff,aisafe-io,0,0,region:us
+2026-12-22T01:49:44Z,pormocode/Codice-di-riferimento-MEXC-mexc-bonus2027-risparmio-sulle-commissioni-e-premi,pormocode,0,0,region:us
+2026-12-22T01:49:49Z,ait-2026/Humanoid,ait-2026,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-22T01:50:00Z,issoufzousko07/dataset-images-15k,issoufzousko07,0,0,region:us
+2026-12-22T01:50:07Z,reactive-labs/crypto-misuse,reactive-labs,0,1,task_categories:reinforcement-learning; task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; r…
+2026-12-22T01:50:15Z,ColinLeeo/mta-subway-hourly-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; time-series; time-series-forecasting; public-transit; new-york; tsfile; format:tsfile; chronos-3
+2026-12-22T01:50:17Z,pormocode/Kod-polecajacy-MEXC-mexc-bonus2027-kompletny-przewodnik-po-znizkach-i-zadaniach-dla,pormocode,0,0,region:us
+2026-12-22T01:51:20Z,pormocode/Code-de-parrainage-MEXC-mexc-bonus2027-Profitez-de-reductions-sur-vos-frais,pormocode,0,0,region:us
+2026-12-22T01:51:22Z,pormocode/Ma-gioi-thieu-MEXC-mexc-bonus2027-Giam-phi-giao-dich-va-Rewards-Hub,pormocode,0,0,region:us
+2026-12-22T01:51:25Z,pormocode/MEXC-referral-code-mexc-bonus2027-zh,pormocode,0,0,region:us
+2026-12-22T01:51:56Z,amrshokryaudio/arabic-library-books,amrshokryaudio,0,0,region:us
+2026-12-22T01:51:58Z,pormocode/MEXC-referral-code-mexc-bonus2027-ar,pormocode,0,0,region:us
+2026-12-22T01:52:16Z,XSI-61/DARKAI,XSI-61,0,0,region:us
+2026-12-22T01:52:30Z,pormocode/referalnyy-kod-BingX-WELCOMEBONUS-vash-gid-po-nachalu-torgovli-i-ekonomii,pormocode,0,0,region:us
+2026-12-22T01:53:03Z,pormocode/Ma-gioi-thieu-BingX-WELCOMEBONUS-Tiet-kiem-phi-giao-dich-va-nhan-thuong-Rewards-Hub,pormocode,0,0,region:us
+2026-12-22T01:53:06Z,pormocode/BingX-referral-code-WELCOMEBONUS-your-gateway-to-lower-trading-fees-and-starter,pormocode,0,0,region:us
+2026-12-22T01:54:08Z,pormocode/Codigo-promocional-BingX-WELCOMEBONUS-economize-em-taxas-e-garanta-recompensas-na,pormocode,0,0,region:us
+2026-12-22T01:55:11Z,pormocode/Codigo-de-referido-BingX-WELCOMEBONUS-activa-el-KYC-avanzado-y-ahorra-en-comisiones,pormocode,0,0,region:us
+2026-12-22T01:55:13Z,pormocode/Code-de-parrainage-BingX-WELCOMEBONUS-optimisez-vos-frais-de-trading-des-maintenant,pormocode,0,0,region:us
+2026-12-22T01:55:46Z,pormocode/Codice-promozionale-BingX-WELCOMEBONUS-scopri-i-vantaggi-per-i-nuovi-utenti,pormocode,0,0,region:us
+2026-12-22T01:56:00Z,aisafe-io/hf-clean-3f3706ec-01,aisafe-io,0,0,region:us
+2026-12-22T01:56:00Z,dengyier/owp-safety,dengyier,0,0,language:en; language:zh; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agent-safety; tool-use…
+2026-12-22T01:56:00Z,aisafe-io/hf-clean-3f3706ec-02,aisafe-io,0,0,region:us
+2026-12-22T01:56:00Z,aisafe-io/hf-clean-3f3706ec-00,aisafe-io,0,0,region:us
+2026-12-22T01:56:01Z,aisafe-io/hf-clean-3f3706ec-04,aisafe-io,0,0,region:us
+2026-12-22T01:56:01Z,aisafe-io/hf-clean-3f3706ec-03,aisafe-io,0,0,region:us
+2026-12-22T01:56:03Z,aisafe-io/hf-clean-3f3706ec-05,aisafe-io,0,0,region:us
+2026-12-22T01:56:04Z,aisafe-io/hf-clean-3f3706ec-07,aisafe-io,0,0,region:us
+2026-12-22T01:56:04Z,aisafe-io/hf-clean-3f3706ec-06,aisafe-io,0,0,region:us
+2026-12-22T01:56:10Z,Tilakdhruv/speech-emotion-dataset-english,Tilakdhruv,0,0,size_categories:10K<n<100K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-22T01:56:13Z,reactive-labs/operations-decisions,reactive-labs,0,0,task_categories:reinforcement-learning; task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; modality:document; modality:text; library:datasets; library:harbor; lib…
+2026-12-22T01:56:19Z,pormocode/Kod-polecajacy-BITGET101-rejestracja-w-Bitget-z-pakietem-nagrod,pormocode,0,0,region:us
+2026-12-22T01:56:51Z,pormocode/Bitget-Empfehlungscode-BITGET101-Dein-Startvorteil-bei-der-Krypto-Borse,pormocode,0,0,region:us
+2026-12-22T01:56:54Z,pormocode/Codigo-de-referido-Bitget-BITGET101-Ahorra-en-tus-operaciones-y-obten-recompensas,pormocode,0,0,region:us
+2026-12-22T01:56:57Z,pormocode/Bitget-referral-code-BITGET101-10-percent-discount-and-rewards-package,pormocode,0,0,region:us
+2026-12-22T01:56:59Z,pormocode/Codigo-de-indicacao-Bitget-BITGET101-economia-em-taxas-e-recompensas-exclusivas,pormocode,0,0,region:us
+2026-12-22T01:57:09Z,rl-ai-labs/python-calibration,rl-ai-labs,0,0,task_categories:text-generation; language:en; license:other; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; region:us; code; agents; reinforcement-learnin…
+2026-12-22T01:57:48Z,pormocode/Code-de-parrainage-Bitget-BITGET101-reductions-et-recompenses-exclusives,pormocode,0,0,region:us
+2026-12-22T01:58:00Z,g1n0st/ada2ddc429b9fabf322fd216c387114f38088b67,g1n0st,0,0,region:us
+2026-12-22T01:58:20Z,pormocode/Kod-dlya-Bitget-BITGET101-kak-poluchit-skidku-i-privetstvennyy-paket-za-7-dney,pormocode,0,0,region:us
+2026-12-22T01:58:21Z,dexpoint/syringe-p5-policy-observations100-20261221,dexpoint,0,0,region:us
+2026-12-22T01:58:27Z,aptologia/estudios-united-states-housing-market-and-home-prices-fd4d16,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T01:58:53Z,pormocode/Codigo-de-indicacao-Binance-BONUSVIP-como-garantir-acesso-as-tarefas-e-bonus-no,pormocode,0,0,region:us
+2026-12-22T01:58:57Z,karlpupil/sudoku-tool-calls-sft-eval,karlpupil,0,0,size_categories:n<1K; format:parquet; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T01:59:12Z,aisafe-io/hf-stage-ca975e99,aisafe-io,0,0,region:us
+2026-12-22T01:59:26Z,pormocode/Binance-referral-code-BONUSVIP-ja,pormocode,0,0,region:us
+2026-12-22T01:59:52Z,g1n0st/496f50c7d97c33efd40ba79e198904f12ec5f248,g1n0st,0,0,region:us
+2026-12-22T01:59:59Z,pormocode/Binance-referral-code-BONUSVIP-ko,pormocode,0,0,region:us
+2026-12-22T02:00:32Z,pormocode/Promokod-Binance-BONUSVIP-yak-pravylno-stvoryty-akaunt-ta-aktyvuvaty-bonusy,pormocode,0,0,region:us
+2026-12-22T02:00:48Z,zhouyinzhe/Robo-RSI-SRADPO-V271-sealed,zhouyinzhe,0,0,region:us
+2026-12-22T02:01:00Z,vietlicense/vietlicense-benchmark-office-2024-vs-m365-1797904860312,vietlicense,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:vi; language:en; license:mit; size_categories:1K<n<10K; region:us; microsoft-licensing; windows-11; office-365; softwa…
+2026-12-22T02:01:05Z,pormocode/Ma-gioi-thieu-Binance-BONUSVIP-nhan-thuong-tu-Rewards-Hub-khi-dang-ky-tai-khoan-moi,pormocode,0,0,region:us
+2026-12-22T02:01:07Z,pormocode/Binance-referans-kodu-BONUSVIP-yeni-kullanicilar-icin-odul-dunyasina-giris-ve,pormocode,0,0,region:us
+2026-12-22T02:02:07Z,pormocode/Binance-promo-code-BONUSVIP-Guide-to-Rewards-Hub-welcome-tasks,pormocode,0,0,region:us
+2026-12-22T02:02:13Z,formal-asr-bench/formal-asr-bench-prosody-synth-en-spoken,formal-asr-bench,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T02:03:11Z,ms0126/SenseBench,ms0126,0,0,task_categories:audio-classification; task_categories:video-classification; task_categories:visual-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:audi…
+2026-12-22T02:03:20Z,dfgsgsh56/Annoy-PyEdu-Rs,dfgsgsh56,0,0,region:us
+2026-12-22T02:03:21Z,dfgsgsh56/Annoy-PyEdu-Rs-Raw,dfgsgsh56,0,0,region:us
+2026-12-22T02:03:52Z,aptologia/estudios-united-states-property-taxes-fac556,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T02:04:09Z,latkes/data-efficient-lm1-twopass-ap-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-22T02:04:24Z,SAVCBNNSDF/Annoy-PyEdu-Rs-Raw,SAVCBNNSDF,0,0,region:us
+2026-12-22T02:04:24Z,SAVCBNNSDF/Annoy-PyEdu-Rs,SAVCBNNSDF,0,0,region:us
+2026-12-22T02:06:51Z,latkes/data-efficient-lm1-twopass-aq-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-22T02:07:37Z,xxymood/pearos-recomputer-rk3576,xxymood,0,1,license:other; region:us; pearos; debian; kde-plasma; seeed-studio; recomputer-rk3576; rk3576; arm64; linux; disk-image; experimental
+2026-12-22T02:07:50Z,g1n0st/741c0866e462e2f270b423cbb7cd572a3ddbbe88,g1n0st,0,0,region:us
+2026-12-22T02:07:54Z,g1n0st/50d62bc21715a64de24449aaa3528cbdda23a498,g1n0st,0,0,region:us
+2026-12-22T02:08:17Z,rasinmuhammed/us-bank-transactions,rasinmuhammed,0,0,task_categories:tabular-classification; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datase…
+2026-12-22T02:09:14Z,amine8888/Voice-bank,amine8888,0,0,size_categories:n<1K; modality:audio; modality:tabular; modality:text; region:us
+2026-12-22T02:10:54Z,AAAA1129/lekiwi-ana-1129,AAAA1129,0,0,license:mit; region:us
+2026-12-22T02:11:00Z,liu123545/Annoy-PyEdu-Rs,liu123545,0,0,region:us
+2026-12-22T02:11:01Z,afdasfasdd/Annoy-PyEdu-Rs,afdasfasdd,0,0,region:us
+2026-12-22T02:11:02Z,afdasfasdd/Annoy-PyEdu-Rs-Raw,afdasfasdd,0,0,region:us
+2026-12-22T02:11:30Z,dotlabs/nodes,dotlabs,0,0,region:us
+2026-12-22T02:11:31Z,liu123545/Annoy-PyEdu-Rs-Raw,liu123545,0,0,region:us
+2026-12-22T02:12:19Z,g1n0st/6eac35ba13ce9b5bd6c24e16738d9e790ec6d90c,g1n0st,0,0,region:us
+2026-12-22T02:14:48Z,V67g/sentinel-runner,V67g,0,0,region:us
+2026-12-22T02:15:44Z,mobilint/whisper-large_CalibrationDataset,mobilint,0,0,task_categories:automatic-speech-recognition; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; modality:audio; library:datasets; library:pandas; library:pola…
+2026-12-22T02:15:56Z,g1n0st/34e7d061883924fc5c20664b2a534bd8a5204094,g1n0st,0,0,region:us
+2026-12-22T02:15:57Z,g1n0st/fbb5601f760dac783e29c0d879b4e0f2f26d46bd,g1n0st,0,0,region:us
+2026-12-22T02:16:56Z,anatolicvs/openarm-r2s-scenes,anatolicvs,0,0,license:apache-2.0; size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us; robotics; mujoco; openarm; real2sim; simulation; manipulation
+2026-12-22T02:16:57Z,g1n0st/98131473548304e80d4e24cbf46c18db01fb482f,g1n0st,0,0,region:us
+2026-12-22T02:17:36Z,sonysonar/last-slice-assets,sonysonar,0,0,region:us
+2026-12-22T02:18:42Z,OpenITS/national-road-sensors,OpenITS,0,0,language:en; modality:timeseries; modality:geospatial; region:us; transportation; timeseries; geospatial; synthetic
+2026-12-22T02:18:46Z,mikelmh025/avatar-hairstyle-tags,mikelmh025,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; neurosymbolic; retrieval; avatar
+2026-12-22T02:18:54Z,g1n0st/d0661bed10d85a3b12c5357694a15302ca59307f,g1n0st,0,0,region:us
+2026-12-22T02:18:58Z,jasonren-ai2/oxugnjkltyll,jasonren-ai2,0,0,region:us
+2026-12-22T02:19:36Z,OpenITS/national-road-sensors-with-iphone,OpenITS,0,0,language:en; modality:timeseries; modality:geospatial; arxiv:2106.10733; region:us; transportation; timeseries; geospatial; synthetic
+2026-12-22T02:19:57Z,StevenWoods/vaca-os,StevenWoods,0,0,region:us
+2026-12-22T02:20:45Z,anatolicvs/so101-metaworld-vla-demos,anatolicvs,0,0,license:apache-2.0; region:us; robotics; vision-language-action; mujoco; so101; meta-world
+2026-12-22T02:20:56Z,aptologia/estudios-united-states-rent-affordability-f810a5,aptologia,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us; real-estate; housing; united-states; us-data; demographics; open-data; aptologia; text
+2026-12-22T02:21:14Z,anatolicvs/simulated-lidar-imu-loops,anatolicvs,0,0,region:us
