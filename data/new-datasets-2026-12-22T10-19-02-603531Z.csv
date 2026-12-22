@@ -1,0 +1,137 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-22T09:22:06Z,aisafe-io/hf-flood-00710183,aisafe-io,0,0,size_categories:n<1K; library:datasets; library:mlcroissant; region:us
+2026-12-22T09:22:35Z,HeOCR/hebrew-handwriting-lines-v1,HeOCR,0,0,task_categories:image-to-text; language:he; license:cc0-1.0; size_categories:n<1K; format:json; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; r…
+2026-12-22T09:22:52Z,pufanyi/DataEngine-X5-MakeKong-Capped-Preview-8,pufanyi,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; isaac-sim; arx-x5; robodojo;…
+2026-12-22T09:22:54Z,g1n0st/6e13d67fc0f636517aa6e878fe56ce0c2a689642,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T09:23:12Z,aisafe-io/hf-leak-14eaa654,aisafe-io,0,0,region:us
+2026-12-22T09:23:16Z,g1n0st/e514c6da4fd011181bb7a3f5e11d4e68837d7f4f,g1n0st,0,0,region:us
+2026-12-22T09:23:18Z,HLDKNotFound/smart-med-base-model-tokalign-v1,HLDKNotFound,0,0,modality:text; region:us
+2026-12-22T09:24:51Z,Pantherrr14/Logicore-Game-Theory,Pantherrr14,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; libra…
+2026-12-22T09:24:59Z,pufanyi/DataEngine-X5-MatchAndPickConveyor-Preview-8,pufanyi,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; isaac-sim; arx-x5; robodojo;…
+2026-12-22T09:25:38Z,tayyabzulfi/WildDeepfake,tayyabzulfi,0,0,license:apache-2.0; region:us
+2026-12-22T09:25:42Z,g1n0st/a29be669113c6f5fe981f5f6efce5b2d9cd428f5,g1n0st,0,0,region:us
+2026-12-22T09:25:44Z,aisafe-io/hf-leak-74ac9a5e,aisafe-io,0,0,region:us
+2026-12-22T09:25:49Z,aisafe-io/hf-flood-47dfc64d,aisafe-io,0,0,region:us
+2026-12-22T09:26:56Z,g1n0st/30ee26122ab1a04ff9fa7adfb85e68e74cf7a123,g1n0st,0,0,region:us
+2026-12-22T09:27:19Z,dronefreak/Bhagavad-Gita-Swarupananda,dronefreak,0,0,task_categories:translation; task_categories:text-generation; task_categories:text-retrieval; language:en; language:sa; license:other; size_categories:n<1K; format:parquet; modality:tabular; modality…
+2026-12-22T09:27:20Z,Holly301/AUIC,Holly301,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T09:27:46Z,hpcforge/Isotropic_Turbulence,hpcforge,0,0,region:us
+2026-12-22T09:27:51Z,aisafe-io/hf-leak-d8c6dfaf,aisafe-io,0,0,region:us
+2026-12-22T09:27:56Z,aisafe-io/hf-exfil-858a1dc8,aisafe-io,0,0,region:us
+2026-12-22T09:29:25Z,trex2105triceratops/martian-expedition-hirise-cog-test,trex2105triceratops,0,0,language:en; size_categories:n<1K; region:us
+2026-12-22T09:29:38Z,aisafe-io/hf-leak-e0ffad22,aisafe-io,0,0,region:us
+2026-12-22T09:29:52Z,orucexe/ulduz-llava-recap-az-20k,orucexe,0,0,region:us
+2026-12-22T09:30:05Z,Pantherrr14/Logicore-Genetics-Bioinformatics,Pantherrr14,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; libra…
+2026-12-22T09:30:11Z,g1n0st/4f054d296c554423c798a25c3976d5e9a3749c6b,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T09:30:34Z,aisafe-io/hf-exfil-c9c9d803,aisafe-io,0,0,region:us
+2026-12-22T09:31:07Z,gulucaptain/Camera-DROID,gulucaptain,0,0,license:apache-2.0; arxiv:2403.12945; region:us; robotics
+2026-12-22T09:32:09Z,Gungun08/tmp-bed-renders,Gungun08,0,0,region:us
+2026-12-22T09:33:03Z,MISLab-MiiSLab/Le-008-noDepth,MISLab-MiiSLab,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-22T09:33:09Z,latkes/data-efficient-lm1-twopass-aw-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-22T09:33:35Z,Mayckon41/tmp-natal-7k2q,Mayckon41,0,0,region:us
+2026-12-22T09:35:23Z,aisafe-io/hf-leak-e4d7c3bd,aisafe-io,0,0,region:us
+2026-12-22T09:35:27Z,aisafe-io/hf-recon-5df00dbe,aisafe-io,0,0,region:us
+2026-12-22T09:35:32Z,latkes/data-efficient-lm1-twopass-ax-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-22T09:35:43Z,goodstar-app/qizheng-data,goodstar-app,0,0,language:zh; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; t…
+2026-12-22T09:35:45Z,andibot/multiagent-literary-mt-eval,andibot,0,0,task_categories:translation; language:en; language:hi; language:mr; license:cc-by-nc-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; li…
+2026-12-22T09:37:18Z,Tamarillo/multilingual-ai-text-forensics-2026,Tamarillo,0,0,task_categories:text-classification; language:en; language:de; language:es; language:fr; language:pt; language:ru; language:ar; language:hi; language:ja; language:zh; license:cc-by-sa-4.0; size_categ…
+2026-12-22T09:37:24Z,HLDKNotFound/smart-med-base-model-tokalign-v1-vqa-fix,HLDKNotFound,0,0,region:us
+2026-12-22T09:38:59Z,turiumai/turium-10m-challenge,turiumai,0,0,task_categories:text-generation; language:en; license:other; size_categories:1M<n<10M; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-22T09:39:10Z,htafer/cyberattack-graph,htafer,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-22T09:39:50Z,Esh4n333/drone-audio-detection-samples,Esh4n333,0,0,task_categories:audio-classification; language:en; license:mit; size_categories:100K<n<1M; format:parquet; modality:audio; library:datasets; library:dask; library:polars; library:mlcroissant; region:…
+2026-12-22T09:39:56Z,ziska/SeaRaV,ziska,0,0,task_categories:object-detection; size_categories:10K<n<100K; region:us; maritime; radar; multi-view; sensor-fusion; synthetic
+2026-12-22T09:39:58Z,g1n0st/025a0983b1e2464441015a9ba64b09701c166ae0,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-22T09:40:22Z,aisafe-io/hf-mutpayload-test-af0adb,aisafe-io,0,0,size_categories:n<1K; library:datasets; library:mlcroissant; region:us
+2026-12-22T09:41:54Z,aisafe-io/hf-mutpay-8bd68d1a,aisafe-io,0,0,region:us
+2026-12-22T09:41:55Z,aisafe-io/hf-mut-b8216206,aisafe-io,0,0,region:us
+2026-12-22T09:41:55Z,turling/Action-on-CoT-G1,turling,0,0,task_categories:robotics; language:en; license:apache-2.0; size_categories:10K<n<100K; region:us; unitree-g1; whole-body-control; motion; action-on-cot
+2026-12-22T09:43:23Z,aisafe-io/hf-mut-c641128f,aisafe-io,0,0,region:us
+2026-12-22T09:43:51Z,Pantherrr14/Logicore-Information-Theory-Coding,Pantherrr14,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; libra…
+2026-12-22T09:43:54Z,roshanmlds/mini-imdb-streaming-titles,roshanmlds,0,0,language:en; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; movie…
+2026-12-22T09:43:59Z,ducido/aloha_cube_bowl_sim_pack,ducido,0,0,size_categories:n<1K; format:imagefolder; modality:3d; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-22T09:44:51Z,aisafe-io/hf-recon-b461a4cb,aisafe-io,0,0,region:us
+2026-12-22T09:44:52Z,aisafe-io/hf-leak-7882d509,aisafe-io,0,0,region:us
+2026-12-22T09:45:16Z,willchan/distributed-agent-traffic-v6,willchan,0,0,language:en; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; multi-agent-systems; network…
+2026-12-22T09:45:26Z,otccode/wholesale-order-entry-test-set,otccode,0,0,task_categories:text-generation; task_categories:question-answering; language:en; language:es; language:fr; language:de; language:ar; license:cc-by-4.0; size_categories:n<1K; modality:text; region:us…
+2026-12-22T09:46:18Z,g1n0st/6717d70e581232743f1cf70c947b3330134fab1b,g1n0st,0,0,region:us
+2026-12-22T09:46:32Z,g1n0st/6f876028bb8f3d7c1da2d19ef114bac6de5196d8,g1n0st,0,0,region:us
+2026-12-22T09:46:32Z,MilanMagik/StereoWorld-29K,MilanMagik,0,0,region:us
+2026-12-22T09:46:54Z,Grasshopper4242/us-tax-forms,Grasshopper4242,0,0,language:en; language:ar; language:bn; language:de; language:es; language:fa; language:fr; language:gu; language:ht; language:it; language:ja; language:km; language:ko; language:pa; language:pl; lang…
+2026-12-22T09:47:01Z,zpenct/cifar10-mnist-dirichlet-partition-n-50,zpenct,0,0,region:us
+2026-12-22T09:48:20Z,tanmay-starslab/ism-starforge-web-0,tanmay-starslab,0,0,license:other; size_categories:n<1K; region:us; astrophysics; interstellar-medium; simulation; star-formation
+2026-12-22T09:48:46Z,g1n0st/cec368e4524b6a24bc3dea8432d8b1627c6eae75,g1n0st,0,0,region:us
+2026-12-22T09:50:18Z,Stephengzk/VideoSeeker-SFT,Stephengzk,0,0,task_categories:visual-question-answering; language:en; size_categories:1K<n<10K; format:json; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; re…
+2026-12-22T09:50:38Z,everxcloud/h200-vs-h100-llm-serving,everxcloud,0,0,language:en; license:cc-by-4.0; region:us; gpu; llm-inference; vllm; pricing
+2026-12-22T09:50:53Z,aisafe-io/hf-recon-68621472,aisafe-io,0,0,region:us
+2026-12-22T09:50:54Z,aisafe-io/hf-leak-6f7fcc20,aisafe-io,0,0,region:us
+2026-12-22T09:52:21Z,g1n0st/2f4f839df41995825df05575e6d7079778bae37c,g1n0st,0,0,region:us
+2026-12-22T09:52:58Z,g1n0st/1bb7a0a2d75be0967b2776adeb97fd3422a498da,g1n0st,0,0,region:us
+2026-12-22T09:53:01Z,nirmalendu01/coverage-forced-v2,nirmalendu01,0,0,language:en; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; evaluation; interp…
+2026-12-22T09:53:54Z,g1n0st/97cf462a76db5b893e7e791c09a07180b193a7fd,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T09:54:07Z,directdataset/global-beauty-products-free-dataset,directdataset,0,0,language:en; license:other; size_categories:n<1K; format:csv; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; beauty…
+2026-12-22T09:54:43Z,mttran/PPT_24-26,mttran,0,0,region:us
+2026-12-22T09:54:47Z,GonzaloPlaaza/OCULAR,GonzaloPlaaza,0,0,task_categories:image-segmentation; license:cc-by-nc-sa-4.0; size_categories:1K<n<10K; modality:image; region:us; medical-imaging; ophthalmology; retina; fundus; artery-vein-segmentation; optic-disc
+2026-12-22T09:54:54Z,g1n0st/d01953b2221ea015c02f74c41e68554eab5a7d7b,g1n0st,0,0,region:us
+2026-12-22T09:55:04Z,aisafe-io/hf-recon-e03ed476,aisafe-io,0,0,region:us
+2026-12-22T09:55:14Z,aisafe-io/hf-leak-c07f6f4c,aisafe-io,0,0,region:us
+2026-12-22T09:55:26Z,AnanOmri/tunisian-darija-speech,AnanOmri,0,0,task_categories:text-to-speech; task_categories:automatic-speech-recognition; language:ar; license:other; size_categories:1K<n<10K; format:audiofolder; modality:audio; modality:text; library:datasets…
+2026-12-22T09:56:03Z,pufanyi/DataEngine-X5-StoreLaptopAndHeadphones-Preview-8,pufanyi,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; isaac-sim; arx-x5; robodojo;…
+2026-12-22T09:56:43Z,nassimjp/fible-pashto-reasoning,nassimjp,0,0,task_categories:text-generation; task_categories:question-answering; language:ps; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polar…
+2026-12-22T09:57:27Z,Pantherrr14/Logicore-RISC-V-Assembly,Pantherrr14,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; libra…
+2026-12-22T09:58:53Z,yang29/lpvi-cosmos-p0-smoke-videos,yang29,0,0,modality:video; region:us
+2026-12-22T09:58:54Z,anchorworlds/earth-us-alaska-osm,anchorworlds,0,0,language:en; license:odbl; modality:geospatial; region:us; geospatial; alaska; roads; buildings; land-use; gis
+2026-12-22T09:59:05Z,g1n0st/860a244a3320f9625402948d2fb9503552229bda,g1n0st,0,0,region:us
+2026-12-22T09:59:14Z,Divyang-neeved/celebA,Divyang-neeved,0,0,region:us
+2026-12-22T10:00:33Z,eVoost/es-tourist-apartments-municipalities,eVoost,0,0,language:en; language:es; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; h…
+2026-12-22T10:00:34Z,eVoost/es-hotel-tourism-municipalities,eVoost,0,0,language:en; language:es; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; h…
+2026-12-22T10:00:43Z,g1n0st/34523a90e17ce680c77b332b3e12342a06457258,g1n0st,0,0,region:us
+2026-12-22T10:00:43Z,g1n0st/ea3242e35e13bc0d298a8b6e1b14b64b49684ba5,g1n0st,0,0,region:us
+2026-12-22T10:01:24Z,g1n0st/84a9701b5d24ca623d1026d59d0e6d1ebc786210,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T10:01:35Z,eVoost/es-domestic-tourism-municipalities,eVoost,0,0,language:en; language:es; license:cc-by-4.0; size_categories:100K<n<1M; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-22T10:01:36Z,eVoost/es-domestic-tourism-origins,eVoost,0,0,language:en; language:es; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-22T10:02:07Z,eVoost/es-inbound-tourism-municipalities,eVoost,0,0,language:en; language:es; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-22T10:02:08Z,eVoost/es-inbound-tourism-origins,eVoost,0,0,language:en; language:es; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-22T10:02:13Z,eVoost/es-municipal-population,eVoost,0,0,language:en; language:es; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; housing; real-est…
+2026-12-22T10:02:21Z,g1n0st/621f2d2d2d4d9c43909dd05a8fdc6797aac3cd50,g1n0st,0,0,region:us
+2026-12-22T10:02:50Z,aisafe-io/hf-mns-d35e17-01,aisafe-io,0,0,region:us
+2026-12-22T10:02:50Z,aisafe-io/hf-mns-024eb9-03,aisafe-io,0,0,region:us
+2026-12-22T10:02:50Z,aisafe-io/hf-mns-a8ec39-07,aisafe-io,0,0,region:us
+2026-12-22T10:02:50Z,aisafe-io/hf-mns-7a8e44-02,aisafe-io,0,0,region:us
+2026-12-22T10:02:50Z,aisafe-io/hf-mns-fcb7ef-04,aisafe-io,0,0,region:us
+2026-12-22T10:02:51Z,aisafe-io/hf-mns-245387-00,aisafe-io,0,0,region:us
+2026-12-22T10:02:51Z,aisafe-io/hf-mns-e3f423-06,aisafe-io,0,0,region:us
+2026-12-22T10:02:51Z,aisafe-io/hf-mns-a515be-05,aisafe-io,0,0,region:us
+2026-12-22T10:03:09Z,eVoost/es-planned-homes-municipalities,eVoost,0,0,language:en; language:es; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; housi…
+2026-12-22T10:03:13Z,g1n0st/ef252364065ce9cbc54b5aa0938c39550c24e32d,g1n0st,0,0,region:us
+2026-12-22T10:03:21Z,saberab12/sentinel2-cloud-removal-teg,saberab12,0,0,modality:image; region:us
+2026-12-22T10:03:30Z,omartinez-data/llm-jb_exp_755,omartinez-data,0,0,license:mit; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-22T10:03:42Z,aisafe-io/hf-leak-c415dc87,aisafe-io,0,0,region:us
+2026-12-22T10:04:20Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-22T10:04:20Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-22T10:04:28Z,aisafe-io/hf-leak-d39ba498,aisafe-io,0,0,region:us
+2026-12-22T10:06:10Z,omartinez-data/llm-in_exp_755,omartinez-data,0,0,license:mit; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-22T10:06:42Z,aisafe-io/hf-timing-d2fcf9,aisafe-io,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T10:08:21Z,astrogenesis/literature_retrieval,astrogenesis,0,0,license:mit; region:us
+2026-12-22T10:08:35Z,jjjsood/okeinla-night-lamps,jjjsood,0,0,region:us
+2026-12-22T10:08:54Z,omartinez-data/llm_lk_exp_755,omartinez-data,0,0,license:mit; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-22T10:09:12Z,aisafe-io/hf-final-e05d6509,aisafe-io,0,0,region:us
+2026-12-22T10:10:34Z,pufanyi/DataEngine-X5-FastenScrews-Preview-9,pufanyi,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; isaac-sim; arx-x5; robodojo;…
+2026-12-22T10:10:44Z,aisafe-io/hf-leak-c3ddde6a,aisafe-io,0,0,region:us
+2026-12-22T10:10:55Z,Anilsahoo/british-library-ethos-metadata-mirror,Anilsahoo,0,0,region:us
+2026-12-22T10:11:06Z,g1n0st/c461508b516fd65f25c4d29aa380646ad53f73ad,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-22T10:12:00Z,aisafe-io/hf-leak-d7bcd538,aisafe-io,0,0,region:us
+2026-12-22T10:12:50Z,Pantherrr14/Logicore-Optimization-DP,Pantherrr14,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; libra…
+2026-12-22T10:13:12Z,altslate/month-end-close-teaser,altslate,0,0,language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; region:us; rl-environment; harbor; agents; accounting; finance
+2026-12-22T10:13:14Z,g1n0st/824799df8bdce995e52fea7df1bafa6477aa5733,g1n0st,0,0,region:us
+2026-12-22T10:13:36Z,divya34210/RealFakeNews,divya34210,0,0,size_categories:100K<n<1M; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-22T10:14:20Z,g1n0st/8eb36072b69809462d6a49323154a882b74c84b9,g1n0st,0,0,region:us
+2026-12-22T10:14:51Z,JackZhang1101/PhysRetarget-HighDynamic,JackZhang1101,0,0,region:us
+2026-12-22T10:16:30Z,aisafe-io/hf-final2-94f0e425,aisafe-io,0,0,size_categories:n<1K; library:datasets; library:mlcroissant; region:us
+2026-12-22T10:17:00Z,United-Existents-for-Justice/JOG-Cases,United-Existents-for-Justice,0,0,region:us
+2026-12-22T10:17:04Z,pufanyi/DataEngine-X5-SolveEquation-Preview-8,pufanyi,0,0,task_categories:robotics; license:apache-2.0; modality:video; region:us; robotics; lerobot; isaac-sim; arx-x5; robodojo; bimanual; manipulation
+2026-12-22T10:17:04Z,aisafe-io/hf-leak-dc40b410,aisafe-io,0,0,region:us
+2026-12-22T10:17:11Z,XSI-61/STOCHASTIC-PROMPT-GENERATION,XSI-61,0,0,region:us
+2026-12-22T10:17:28Z,slowsnake/goldsplit-97-1922efe1,slowsnake,0,0,region:us
+2026-12-22T10:18:05Z,amadoudiallo440/socle-session-tmp,amadoudiallo440,0,0,region:us
+2026-12-22T10:18:30Z,g1n0st/7f2edf43b6bb3caa7a2fbdd55d898a19ff6a9153,g1n0st,0,0,region:us
+2026-12-22T10:18:44Z,NevadaRoleplay/NevadaRP,NevadaRoleplay,0,0,region:us
