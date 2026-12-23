@@ -1,0 +1,57 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-23T21:23:16Z,labofsahil/ms_buildings,labofsahil,0,0,size_categories:1B<n<10B; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-23T21:24:28Z,sdgjfjkl/Annoy-PyEdu-Rs,sdgjfjkl,0,0,region:us
+2026-12-23T21:24:29Z,sdgjfjkl/Annoy-PyEdu-Rs-Raw,sdgjfjkl,0,0,region:us
+2026-12-23T21:24:29Z,zSQ2WSA/Annoy-PyEdu-Rs,zSQ2WSA,0,0,region:us
+2026-12-23T21:24:30Z,zSQ2WSA/Annoy-PyEdu-Rs-Raw,zSQ2WSA,0,0,region:us
+2026-12-23T21:25:52Z,onlymills/pentominos_3d,onlymills,0,0,license:mit; region:us
+2026-12-23T21:27:01Z,g1n0st/b06e28239f01e54ced8b38e04f156047d4c45c3e,g1n0st,0,0,region:us
+2026-12-23T21:28:10Z,g1n0st/6a24fcc61a2a1bfe65ec71ffc4e0543814e9eb18,g1n0st,0,0,region:us
+2026-12-23T21:28:23Z,g1n0st/0c3b9c254ba4b72439f717531ee6db6a230a6e02,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T21:28:25Z,zk0bot/v5-freeze-v2-sealed-20261222,zk0bot,0,0,task_categories:robotics; language:en; license:cc-by-4.0; region:us; zk0; v5; arm1b; segments; freeze-v2; sealed; lerobot-v3
+2026-12-23T21:29:21Z,g1n0st/35a397c14855ba3b85ac7cc2a975d7017f7cb4a7,g1n0st,0,0,region:us
+2026-12-23T21:30:27Z,maattthiasse/quadrupede-kaggle,maattthiasse,0,0,region:us
+2026-12-23T21:30:42Z,g1n0st/70f15227734cd41879c62a2d1a4dada63c2bf65a,g1n0st,0,0,region:us
+2026-12-23T21:32:37Z,Apparro/quiet-lung,Apparro,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; librar…
+2026-12-23T21:34:42Z,FairSwipe/credit-card-surcharge-laws-by-state,FairSwipe,0,0,task_categories:table-question-answering; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; libr…
+2026-12-23T21:37:19Z,FoolDev/Legion-35B-A3B-MONK-instruct,FoolDev,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; i…
+2026-12-23T21:39:30Z,g1n0st/39f73fd4e1940a420bebd02c0b5bdc98e5f64a8a,g1n0st,0,0,region:us
+2026-12-23T21:40:22Z,James27888/tactical-vision-library,James27888,0,0,license:other; region:us
+2026-12-23T21:41:12Z,g1n0st/58e2596ea9c8c59f12cd8782d1825cd070f5091d,g1n0st,0,0,region:us
+2026-12-23T21:41:21Z,nagur-shareef-shaik/too-many-robot-cooks-lecture,nagur-shareef-shaik,0,0,language:en; license:other; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us; ai-agents; rag; model-context-protocol; lecture; video
+2026-12-23T21:42:25Z,jonas74122/flectar-mail-updates,jonas74122,0,0,region:us
+2026-12-23T21:42:58Z,Bref122133/pack,Bref122133,0,0,region:us
+2026-12-23T21:43:08Z,zk0bot/so101-popos-community-v3,zk0bot,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; lerobot; lerobot-v3; so101; zk0; manipulation; a…
+2026-12-23T21:44:59Z,mettehygge26/gode-rytmer-ved-komfuret,mettehygge26,0,0,region:us
+2026-12-23T21:45:55Z,AndBorn/PDF,AndBorn,0,0,size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-23T21:47:11Z,elimillera/pharma-skills,elimillera,0,0,task_categories:text-generation; language:en; license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant…
+2026-12-23T21:48:37Z,juancopi81/a-puno-y-letra,juancopi81,0,0,language:es; language:en; license:other; size_categories:n<1K; format:parquet; modality:3d; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-23T21:48:55Z,MrK-01/Graph-RAG-of-training-data,MrK-01,0,0,task_categories:text-generation; task_categories:question-answering; language:ja; language:en; license:cc0-1.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; lib…
+2026-12-23T21:49:32Z,Aerograde1964/DATA,Aerograde1964,0,0,license:openrail++; region:us
+2026-12-23T21:51:54Z,fulmar/cdaweb-ulysses,fulmar,0,0,license:other; region:us; heliophysics; space-physics; solar-wind
+2026-12-23T21:52:55Z,AndBorn/tmp-pdf-pages,AndBorn,0,0,region:us
+2026-12-23T21:54:19Z,WarpifyRobotics/inspection-robot-buffer-sizing,WarpifyRobotics,0,0,language:en; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; industrial-inspection; robotics;…
+2026-12-23T21:55:37Z,AlmarCode/abaya-comments,AlmarCode,0,0,task_categories:text-classification; language:ar; language:en; license:other; size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-23T21:56:20Z,CATCamp/binaric-rvsdg-sft-v3,CATCamp,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T21:56:56Z,Connordfh204/portrait-plates,Connordfh204,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-23T21:58:01Z,blueandhack/strix-fast-pelican-runs,blueandhack,0,0,region:us
+2026-12-23T21:58:52Z,Optccopa1/copagpt-data,Optccopa1,0,0,task_categories:text-generation; language:en; license:other; size_categories:100K<n<1M; arxiv:2510.15110; region:us; math; reasoning; small-language-model; from-scratch
+2026-12-23T21:59:46Z,waheeb711/ar-reviews-100k-clean,waheeb711,0,1,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T22:00:59Z,Sagnik606/open-gov-data-layer,Sagnik606,0,0,language:en; license:other; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; product-recalls; government; ope…
+2026-12-23T22:04:18Z,diapsds/cultura_ru_edu,diapsds,0,0,task_categories:text-generation; language:ru; license:apache-2.0; size_categories:100M<n<1B; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region…
+2026-12-23T22:04:43Z,Denniscp8222/claw-verifier,Denniscp8222,0,0,region:us
+2026-12-23T22:05:09Z,g1n0st/4a39c94588059c0ddc32296c3b574e40852e5768,g1n0st,0,0,region:us
+2026-12-23T22:06:19Z,descript/alignbench,descript,0,0,task_categories:automatic-speech-recognition; language:en; license:cc-by-4.0; license:cc-by-3.0; license:cc-by-2.0; license:cc0-1.0; size_categories:n<1K; arxiv:2609.33650; region:us; forced-alignmen…
+2026-12-23T22:08:21Z,tarat122/open-pi-v2-so100-relabels,tarat122,0,0,license:apache-2.0; region:us; robotics; open-pi
+2026-12-23T22:09:14Z,grain64-labs/dynamic-qr-redirect-domains,grain64-labs,0,0,language:en; license:apache-2.0; size_categories:n<1K; region:us; qr-code; url-redirect; short-url; link-checker
+2026-12-23T22:09:27Z,MapleSugarMochi/loc-books-clean,MapleSugarMochi,0,0,task_categories:text-generation; source_datasets:common-pile/library_of_congress; language:en; license:cc-by-4.0; size_categories:100K<n<1M; region:us; books; historical; ocr; pretraining
+2026-12-23T22:10:10Z,Perhovin/so101-tube-to-box,Perhovin,0,0,task_categories:robotics; license:cc-by-4.0; region:us; LeRobot; so101; imitation-learning
+2026-12-23T22:10:53Z,nchuy/introds-m1,nchuy,0,0,language:en; region:us; arxiv; citations; latex; entity-resolution
+2026-12-23T22:11:00Z,albus12/mandarin4_20261223_170856,albus12,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; robotics; lerobot; LeLab
+2026-12-23T22:13:45Z,ericc926/so101_demo,ericc926,0,0,region:us
+2026-12-23T22:15:25Z,TUaxhuiax/Annoy-PyEdu-Rs,TUaxhuiax,0,0,region:us
+2026-12-23T22:15:27Z,TUaxhuiax/Annoy-PyEdu-Rs-Raw,TUaxhuiax,0,0,region:us
+2026-12-23T22:17:36Z,c4tdr0ut/grok-orpo-2,c4tdr0ut,0,0,region:us
+2026-12-23T22:18:29Z,tarat122/open-pi-reasoning-v2,tarat122,0,0,license:apache-2.0; region:us; robotics; open-pi
+2026-12-23T22:19:44Z,milovato2002/tmp-headshot-src,milovato2002,0,0,region:us
+2026-12-23T22:19:52Z,latkes/data-efficient-lm1-written-stories-bb-s0-temp0p7-v1,latkes,0,0,region:us
