@@ -1,0 +1,83 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-23T12:23:19Z,georshan/Ultimate-Offensive-Red-Team,georshan,0,0,task_categories:text-generation; task_categories:question-answering; task_categories:text-classification; language:en; license:mit; size_categories:10K<n<100K; modality:text; region:us; cybersecurity…
+2026-12-23T12:23:30Z,hzjanuary/vi-robust-rag-synthetic,hzjanuary,0,0,task_categories:text-retrieval; language:vi; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic…
+2026-12-23T12:24:35Z,g1n0st/98e5ddaa9a36ea0889b48de73da2e7eea76a74e7,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-23T12:24:35Z,Clrmu/real_two_20261223,Clrmu,0,0,region:us
+2026-12-23T12:24:59Z,shjkv/CorpContagion-1K,shjkv,0,0,size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T12:25:15Z,Pavlshshk/vps-prices-russia,Pavlshshk,0,0,task_categories:tabular-regression; language:ru; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:dask; library:polars; lib…
+2026-12-23T12:25:48Z,MediaAtlas/Nemotron-Post-Training-v1-Slovenian,MediaAtlas,0,0,task_categories:text-generation; task_categories:question-answering; language:sl; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; libra…
+2026-12-23T12:26:03Z,ghost233lism/GeoMosaic-Data,ghost233lism,0,0,license:cc-by-sa-4.0; region:us
+2026-12-23T12:26:28Z,mgd22/vh-vault-43,mgd22,0,0,region:us
+2026-12-23T12:26:38Z,ragavvignes/trace-lane-labels,ragavvignes,0,0,task_categories:image-segmentation; license:cc-by-nc-sa-4.0; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:mlcrois…
+2026-12-23T12:27:18Z,XSI-61/ITS-CALLED-JUMPING-THE-SHARK,XSI-61,0,0,region:us
+2026-12-23T12:27:30Z,aup-anon-2026/LUSim-V5-LLM-cache-Berlin,aup-anon-2026,0,0,region:us
+2026-12-23T12:28:20Z,Vpn1000/VGDD2,Vpn1000,0,0,region:us
+2026-12-23T12:29:32Z,tarikoniz/gecici-gorsel-7k3,tarikoniz,0,0,region:us
+2026-12-23T12:30:07Z,kantesti/LabReportBench-Normalization,kantesti,0,0,task_categories:text-classification; language:en; language:ar; language:az; language:bg; language:bn; language:ca; language:cs; language:da; language:de; language:el; language:es; language:et; langua…
+2026-12-23T12:31:10Z,Karmane/polymarket-daily-weather-temp-markets-2026,Karmane,0,0,task_categories:tabular-classification; task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:d…
+2026-12-23T12:31:42Z,m1im/osworld-verified-scx,m1im,0,0,source_datasets:xlangai/ubuntu_osworld_verified_trajs; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-12-23T12:36:02Z,tosinoye/eu-eudr-traces-geojson-samples,tosinoye,0,0,license:mit; size_categories:n<1K; modality:geospatial; region:us; eudr; geojson; kml; csv; agriculture; compliance; geospatial; cocoa; coffee; supply-chain; esg
+2026-12-23T12:36:13Z,frastefra/B2B-Parts-Rec,frastefra,0,0,license:cc-by-4.0; size_categories:100K<n<1M; format:csv; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; arxiv:2612.36801; region:us; recommender-systems; sequent…
+2026-12-23T12:36:44Z,g1n0st/87d56bf22cbf9a01bad6d76d1d4c2c81300374bc,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-23T12:36:48Z,g1n0st/0a87c1529e10e4fa74579135c7b540de4ebe7f20,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-23T12:37:07Z,nundoluma/nundoluma,nundoluma,0,0,region:us
+2026-12-23T12:37:55Z,g1n0st/a5f378ced487ac2f360d0e783bdf1eb507ea7d5f,g1n0st,0,0,region:us
+2026-12-23T12:38:14Z,oberoi12/india-river-sand-areas,oberoi12,0,0,task_categories:image-classification; task_categories:image-segmentation; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:image; modality:tabular; modality:text; moda…
+2026-12-23T12:38:27Z,g1n0st/c35cb0c9fdf9fb832022284787d9b441620ee6f2,g1n0st,0,0,region:us
+2026-12-23T12:39:15Z,nundoluma/nundolumaOpiniones,nundoluma,0,0,region:us
+2026-12-23T12:39:54Z,shjkv/us-university-hospital-contractor-risk-checkup,shjkv,0,0,region:us
+2026-12-23T12:40:26Z,shjkv/us-carrier-capacity-gap-poach-radar,shjkv,0,0,region:us
+2026-12-23T12:40:28Z,shjkv/erisa-95-99-audit-cliff-rcra-statutory-bait,shjkv,0,0,region:us
+2026-12-23T12:40:39Z,KnightParzivalll/SGEM-2000-R20,KnightParzivalll,0,0,license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mathematics; latex; imag…
+2026-12-23T12:41:10Z,nundoluma/nundolumaResenas,nundoluma,0,0,region:us
+2026-12-23T12:41:50Z,nundoluma/nundolumaPlataforma,nundoluma,0,0,region:us
+2026-12-23T12:42:16Z,nundoluma/nundolumaEsConfiable,nundoluma,0,0,region:us
+2026-12-23T12:42:16Z,rockweb/hindi-ner-processed,rockweb,0,0,task_categories:token-classification; language:hi; license:cc0-1.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region…
+2026-12-23T12:42:27Z,Akiyosh/proof-labeled-evolution-paper,Akiyosh,0,0,size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-23T12:43:16Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,1542,0,region:us
+2026-12-23T12:43:16Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,1462,0,region:us
+2026-12-23T12:43:59Z,KnightParzivalll/SGEM-Stress,KnightParzivalll,0,0,license:apache-2.0; region:us; mathematics; latex; image-matching
+2026-12-23T12:44:29Z,aiswarya9302/448papers,aiswarya9302,0,0,region:us
+2026-12-23T12:44:39Z,Sam7478/Krea2loRA,Sam7478,0,0,region:us
+2026-12-23T12:44:49Z,XSI-61/I-BOUGHT-AN-EBIKE,XSI-61,0,0,region:us
+2026-12-23T12:46:22Z,KnightParzivalll/SGEM-Holdout,KnightParzivalll,0,0,license:apache-2.0; region:us; mathematics; latex; image-matching
+2026-12-23T12:46:30Z,ReefNet/ReefNet-1.0,ReefNet,488,0,license:cc-by-nc-sa-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T12:47:12Z,XSI-61/WHAT-WAS-WRONG-WITH-THE-EBIKE,XSI-61,0,0,region:us
+2026-12-23T12:49:42Z,aiseolabnotes/new-site-bot-requests,aiseolabnotes,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2611.41860; region:us; ai-search; web-cra…
+2026-12-23T12:50:15Z,aiseolabnotes/ai-search-changes,aiseolabnotes,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ai-search; generative-engine-optimiz…
+2026-12-23T12:54:36Z,Kendji336/telecom-nl2sql-fr,Kendji336,0,0,task_categories:table-question-answering; task_categories:text-generation; source_datasets:gretelai/synthetic_text_to_sql; source_datasets:trl-lab/SQaLe-text-to-SQL-dataset; source_datasets:NumbersSt…
+2026-12-23T12:55:37Z,yurunyyr/hop2-off_sci_r2v_rg09-data,yurunyyr,0,0,region:us
+2026-12-23T12:59:16Z,shjkv/omega-auto-018-epa-multifacility-osha-stress-sample,shjkv,0,0,region:us
+2026-12-23T12:59:28Z,miraxios/tinyml-knock-clap-snap,miraxios,0,0,task_categories:audio-classification; license:cc-by-4.0; license:cc-by-sa-3.0; license:cc-by-3.0; license:cc0-1.0; size_categories:1K<n<10K; modality:audio; arxiv:2010.00475; region:us; audio; tinyml…
+2026-12-23T13:00:47Z,g1n0st/ef4a940dce5aa92fe67650d4ad3be3ad75d7211d,g1n0st,0,0,region:us
+2026-12-23T13:01:27Z,Anilsahoo/tracss-conjunction-assessment-verification,Anilsahoo,0,0,region:us
+2026-12-23T13:03:04Z,XSI-61/WHAT-WAS-WRONG-WITH-THE-T20,XSI-61,0,0,region:us
+2026-12-23T13:03:45Z,open-data-benchmarks/2026-156-platform-1583-capability-public-enterprise-devsecops-api-pricing,open-data-benchmarks,0,0,license:cc-by-sa-4.0; region:us; api-pricing; kyb; devsecops; cve; vin-decode; govcon; kalshi; mcp; benchmark
+2026-12-23T13:07:01Z,ISPbenchmark/us-broadband-fcc-dataset,ISPbenchmark,0,0,language:en; license:cc-by-4.0; region:us; broadband; fcc; telecommunications; open-data; united-states; economics
+2026-12-23T13:08:12Z,yurunyyr/hop2-src2_alf_verl-data,yurunyyr,0,0,region:us
+2026-12-23T13:08:37Z,sborkovoi/GIF-TTE,sborkovoi,0,0,license:mit; region:us
+2026-12-23T13:10:02Z,ColinLeeo/bts-flight-on-time-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; format:tsfile; time-series; transportation; chronos-3
+2026-12-23T13:10:19Z,septemlabs/SeptemBench-Code,septemlabs,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T13:10:27Z,septemlabs/SeptemBench-Route,septemlabs,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:apache-2.0; size_categories:n<1K; region:us
+2026-12-23T13:10:33Z,yurunyyr/hop2-src2_alf_react-data,yurunyyr,0,0,region:us
+2026-12-23T13:11:00Z,ColinLeeo/seoul-bike-rentals-tsfile,ColinLeeo,0,0,language:en; language:ko; license:other; region:us; tsfile; format:tsfile; time-series; transportation; chronos-3
+2026-12-23T13:11:20Z,g1n0st/cc6cdd3994243c99c6b44fa5a7328b01097b3cbb,g1n0st,0,0,region:us
+2026-12-23T13:11:33Z,ColinLeeo/ntsb-aviation-accidents-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; format:tsfile; time-series; transportation; chronos-3
+2026-12-23T13:11:34Z,septemlabs/SeptemBench-AgentOOD,septemlabs,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; region:us
+2026-12-23T13:12:51Z,yurunyyr/hop2-sw3_orc-data,yurunyyr,0,0,region:us
+2026-12-23T13:12:55Z,XSI-61/WHAT-HAPPENED-TO-THE-T20,XSI-61,0,0,region:us
+2026-12-23T13:13:59Z,toolathlon-eval-08/Annoy-PyEdu-Rs,toolathlon-eval-08,0,0,region:us
+2026-12-23T13:14:00Z,toolathlon-eval-08/Annoy-PyEdu-Rs-Raw,toolathlon-eval-08,0,0,region:us
+2026-12-23T13:15:10Z,XSI-61/TO-BE-AN-OUTLAW-YOU-FIRST-GOTTA-BE-HYPNOTIZED,XSI-61,0,0,region:us
+2026-12-23T13:15:17Z,yurunyyr/hop2-sw3_unf_full-data,yurunyyr,0,0,region:us
+2026-12-23T13:15:41Z,AutoRLBench/armnet_ns-dit-c01-day_train_100,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-23T13:15:42Z,hypervisible/links-in-ai-answers-2026,hypervisible,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; ai-search; citations; chatgpt; gemini; perplexity; google-ai-overviews; tabular
+2026-12-23T13:16:16Z,Hongxuan111/Annoy-PyEdu-Rs-Raw,Hongxuan111,0,0,region:us
+2026-12-23T13:16:16Z,Hongxuan111/Annoy-PyEdu-Rs,Hongxuan111,0,0,region:us
+2026-12-23T13:16:42Z,tusharimmverse/Arabic_muharaf_pages,tusharimmverse,0,0,region:us
+2026-12-23T13:17:26Z,dish-love-chienck/RESIDE-6K,dish-love-chienck,0,0,region:us
+2026-12-23T13:17:38Z,yurunyyr/hop2-pfgeo_alf_rep-data,yurunyyr,0,0,region:us
+2026-12-23T13:18:03Z,PureOne/Yiohari-II-Recursive-Self-Improvement,PureOne,0,0,language:en; region:us; recursive-self-improvement; artificial-intelligence; robust-optimization; mathematical-proof; formal-verification; uncertainty; adaptive-learning; auditability; research; repr…
+2026-12-23T13:18:45Z,tarat122/open-pi-v2-hydra,tarat122,0,0,license:mit; region:us; robotics; open-pi
+2026-12-23T13:18:57Z,sdad1dsad21d/Annoy-PyEdu-Rs,sdad1dsad21d,0,0,region:us
+2026-12-23T13:18:58Z,sdad1dsad21d/Annoy-PyEdu-Rs-Raw,sdad1dsad21d,0,0,region:us
