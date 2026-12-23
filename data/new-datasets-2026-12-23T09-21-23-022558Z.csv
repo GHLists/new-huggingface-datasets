@@ -1,0 +1,184 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-23T08:22:11Z,yuruny/hop2-off2_alf_v2f_rg09-data,yuruny,0,0,region:us
+2026-12-23T08:22:20Z,moltherm2/zen-agentic-dataset,moltherm2,0,0,region:us
+2026-12-23T08:22:21Z,moltherm2/zen-identity,moltherm2,0,0,region:us
+2026-12-23T08:22:24Z,WarpifyRobotics/facade-cleaning-robot-person-time,WarpifyRobotics,0,0,language:en; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; synthetic; facilities…
+2026-12-23T08:23:28Z,yuruny/hop2-fdpos_web-data,yuruny,0,0,region:us
+2026-12-23T08:23:47Z,saidnabl/arga-3d-ref,saidnabl,0,0,region:us
+2026-12-23T08:23:55Z,yuruny/hop2-fdpos100_web-data,yuruny,0,0,region:us
+2026-12-23T08:24:00Z,moltherm2/tulu-3-sft-mixture,moltherm2,0,0,region:us
+2026-12-23T08:24:01Z,moltherm2/tulu-3-sft-personas-instruction-following,moltherm2,0,0,region:us
+2026-12-23T08:24:02Z,moltherm2/ultrachat_200k,moltherm2,0,0,region:us
+2026-12-23T08:24:03Z,moltherm2/ultrafeedback_binarized,moltherm2,0,0,region:us
+2026-12-23T08:24:04Z,moltherm2/no_robots,moltherm2,0,0,region:us
+2026-12-23T08:24:06Z,moltherm2/OpenHermes-2.5,moltherm2,0,0,region:us
+2026-12-23T08:24:07Z,moltherm2/WildChat-1M,moltherm2,0,0,region:us
+2026-12-23T08:24:08Z,moltherm2/magpie-ultra-v1.0,moltherm2,0,0,region:us
+2026-12-23T08:24:09Z,moltherm2/Magpie-Pro-300K-Filtered,moltherm2,0,0,region:us
+2026-12-23T08:24:11Z,moltherm2/oasst2,moltherm2,0,0,region:us
+2026-12-23T08:24:12Z,moltherm2/OpenMathInstruct-2,moltherm2,0,0,region:us
+2026-12-23T08:24:13Z,moltherm2/paloma,moltherm2,0,0,region:us
+2026-12-23T08:24:15Z,moltherm2/mmlu,moltherm2,0,0,region:us
+2026-12-23T08:24:16Z,moltherm2/gsm8k,moltherm2,0,0,region:us
+2026-12-23T08:24:17Z,moltherm2/hellaswag,moltherm2,0,0,region:us
+2026-12-23T08:24:18Z,moltherm2/ai2_arc,moltherm2,0,0,region:us
+2026-12-23T08:24:20Z,moltherm2/truthful_qa,moltherm2,0,0,region:us
+2026-12-23T08:24:21Z,moltherm2/IFEval,moltherm2,0,0,region:us
+2026-12-23T08:24:35Z,moltherm2/fineweb-edu,moltherm2,0,0,region:us
+2026-12-23T08:24:36Z,moltherm2/dclm-baseline-1.0,moltherm2,0,0,region:us
+2026-12-23T08:24:37Z,moltherm2/cosmopedia-v2,moltherm2,0,0,region:us
+2026-12-23T08:24:38Z,moltherm2/finemath,moltherm2,0,0,region:us
+2026-12-23T08:24:39Z,moltherm2/open-web-math,moltherm2,0,0,region:us
+2026-12-23T08:25:39Z,nyxx1221/hot18-videos,nyxx1221,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-23T08:25:41Z,yuruny/hop2-dumps-xf6,yuruny,0,0,region:us
+2026-12-23T08:25:52Z,ZhihaoLI/embodiedcodingdino,ZhihaoLI,0,0,region:us
+2026-12-23T08:26:39Z,Feleir/chamfer-code-patch-orpo,Feleir,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; cod…
+2026-12-23T08:27:43Z,vaibhav1218/yash-runner-3d,vaibhav1218,0,0,region:us
+2026-12-23T08:27:46Z,g1n0st/4fb1fb45e9a49852dec8e8a9e46ac02562ce27eb,g1n0st,0,0,region:us
+2026-12-23T08:27:59Z,joon0822/omni-instruct,joon0822,0,0,license:cc-by-4.0; region:us
+2026-12-23T08:28:11Z,yuruny/hop2-off2_alf_v2f_nr09-data,yuruny,0,0,region:us
+2026-12-23T08:28:15Z,tmtdev/ViLegal-Multitask-Dataset-V5,tmtdev,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T08:28:44Z,Lallenger/ink-style-refs,Lallenger,0,0,region:us
+2026-12-23T08:29:19Z,johnnyd212/in-context-xlingual-mila,johnnyd212,0,0,size_categories:10M<n<100M; format:parquet; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-23T08:29:35Z,yuruny/hop2-orc2_alf_m2-data,yuruny,0,0,region:us
+2026-12-23T08:29:41Z,mhyyyyyyy/123,mhyyyyyyy,0,0,region:us
+2026-12-23T08:29:57Z,sanjibpatra5/pick_and_place_4_20261223_133745,sanjibpatra5,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-23T08:30:17Z,yuruny/hop2-orc2_alf_m4-data,yuruny,0,0,region:us
+2026-12-23T08:31:06Z,yuruny/hop2-pfpos_alf-data,yuruny,0,0,region:us
+2026-12-23T08:31:18Z,g1n0st/e8ba0e109cff95a2f19d0e8259c2acb0d228bd97,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-23T08:32:28Z,tirjac/anasua-sanslesh,tirjac,0,0,license:cc-by-sa-4.0; region:us
+2026-12-23T08:32:40Z,yuruny/hop2-pf2fpos_alf-data,yuruny,0,0,region:us
+2026-12-23T08:33:08Z,ccburgess/west-texas-hail-wind-roofing-cost-dataset-2026,ccburgess,0,0,task_categories:tabular-regression; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:pol…
+2026-12-23T08:33:11Z,ccburgess/certainteed-class4-shingle-performance-west-texas,ccburgess,0,0,task_categories:question-answering; task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library…
+2026-12-23T08:34:10Z,yuruny/hop2-scico_sci_rep_own-data,yuruny,0,0,region:us
+2026-12-23T08:34:27Z,dianeladuche/watch-franken,dianeladuche,0,0,region:us
+2026-12-23T08:34:50Z,yuruny/hop2-dumps-hyd7,yuruny,0,0,region:us
+2026-12-23T08:34:59Z,pgodlews/neve-uk-rain-radar,pgodlews,0,0,license:cc-by-sa-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; weather; radar; rainfall…
+2026-12-23T08:36:27Z,knowledge-education-research-datasets/Counterfactual-Reasoning-Training-Dataset-for-Causal-Chains-in-Language-Proficiency-Reading,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; counterfactual reasoning dataset; causal reasoning tra…
+2026-12-23T08:37:00Z,yuruny/hop2-off_alf_v2r_rg09-data,yuruny,0,0,region:us
+2026-12-23T08:37:20Z,ikukon/SPReAD,ikukon,0,0,task_categories:question-answering; language:en; language:ja; language:zh; license:cc-by-4.0; size_categories:1K<n<10K; region:us; evidence-grounding; question-answering; large-language-models; fine-…
+2026-12-23T08:37:24Z,Skipper/hooligan-animation-temp,Skipper,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-23T08:37:30Z,knowledge-education-research-datasets/German-Adjective-Declension-Rule-Chain-Reasoning-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; German adjective endings; German grammar dataset; adje…
+2026-12-23T08:37:32Z,yuruny/hop2-off_alf_r2v_rg09-data,yuruny,0,0,region:us
+2026-12-23T08:37:54Z,yuruny/hop2-off_web_v2r_tgrg9-data,yuruny,0,0,region:us
+2026-12-23T08:38:03Z,knowledge-education-research-datasets/GRE-Math-Word-Problem-Modeling-and-Constraint-Aware-Answer-Verification-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; GRE math word problems; mathematical modeling; answer…
+2026-12-23T08:38:16Z,DynamoDesign/ak-studio-posts,DynamoDesign,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-23T08:38:23Z,XYZPIT/261223_deux_bread_N_ricecake,XYZPIT,0,0,region:us
+2026-12-23T08:39:16Z,yuruny/hop2-off_web_r2v_tgrg9-data,yuruny,0,0,region:us
+2026-12-23T08:40:16Z,lyl472324464/2026-12-21-real-robot-unscrew-reviewed-1436-opening-ckpt18000-lerobot-without-rinse,lyl472324464,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; modality:timeseries; modality:video; library:datasets; library:pandas; libra…
+2026-12-23T08:40:21Z,knowledge-education-research-datasets/Question-Evidence-Retrieval-and-Reranking-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; evidence reranking dataset; question evidence retrieva…
+2026-12-23T08:40:35Z,CullenZhao/OPT-MCM-Datasets,CullenZhao,0,0,language:zh; language:en; license:mit; size_categories:100M<n<1B; region:us; Mathematical_Modeling; Rubric-based_Evaluation; Rubric; Optimization; Real-world_Task
+2026-12-23T08:40:38Z,yuruny/hop2-off_alf_v2r_nr09-data,yuruny,0,0,region:us
+2026-12-23T08:40:54Z,yuruny/hop2-off_alf_r2v_nr09-data,yuruny,0,0,region:us
+2026-12-23T08:41:01Z,knowledge-education-research-datasets/Course-Scope-Boundaries-and-Insufficient-Evidence-QA-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; course QA dataset; closed-domain QA; course material q…
+2026-12-23T08:41:16Z,yuruny/hop2-off_web_v2r_nr09-data,yuruny,0,0,region:us
+2026-12-23T08:41:26Z,lyl472324464/2026-12-22-real-robot-unscrew-reviewed-1129-opening-ckpt10000-lerobot-without-rinse,lyl472324464,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; modality:timeseries; modality:video; library:datasets; library:pandas; libra…
+2026-12-23T08:41:38Z,yuruny/hop2-off_web_r2v_nr09-data,yuruny,0,0,region:us
+2026-12-23T08:42:07Z,knowledge-education-research-datasets/German-Grammar-Questions-and-Evidence-Retrieval-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; German grammar dataset; German learning data; evidence…
+2026-12-23T08:42:30Z,yuruny/hop2-off_alf_r2v_nois09-data,yuruny,0,0,region:us
+2026-12-23T08:42:38Z,knowledge-education-research-datasets/GRE-Numeric-Entry-Calculation-and-Answer-Verification-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; GRE numeric entry questions; GRE math dataset; answer…
+2026-12-23T08:42:48Z,yuruny/hop2-off_alf_r2v_nocl09-data,yuruny,0,0,region:us
+2026-12-23T08:43:11Z,g1n0st/6b30c42dbac9271303fc8c589e32936c4bc75c2d,g1n0st,0,0,region:us
+2026-12-23T08:43:14Z,yuruny/hop2-off_sci_v2r_nocl09-data,yuruny,0,0,region:us
+2026-12-23T08:43:29Z,yuruny/hop2-off_sci_v2r_tok09-data,yuruny,0,0,region:us
+2026-12-23T08:43:45Z,yuruny/hop2-off2_alf_v2m2_nr09-data,yuruny,0,0,region:us
+2026-12-23T08:44:01Z,yuruny/hop2-off2_alf_r2f_nr09-data,yuruny,0,0,region:us
+2026-12-23T08:44:54Z,yuruny/hop2-off2_alf_v2m1_ss09-data,yuruny,0,0,region:us
+2026-12-23T08:45:23Z,Ahmednasr789/egypt-food-prices,Ahmednasr789,0,0,language:en; language:ar; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-23T08:45:45Z,yuruny/hop2-off2_web_r2f_rg09-data,yuruny,0,0,region:us
+2026-12-23T08:46:10Z,yuruny/hop2-off2_web_r2f_nr09-data,yuruny,0,0,region:us
+2026-12-23T08:46:29Z,apararti/ru-lab-reports-benchmark,apararti,0,0,task_categories:image-to-text; task_categories:document-question-answering; task_categories:image-classification; language:ru; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:docume…
+2026-12-23T08:46:37Z,yuruny/hop2-off2_web_v2m1_rg09-data,yuruny,0,0,region:us
+2026-12-23T08:47:04Z,yuruny/hop2-orc2_web_m3-data,yuruny,0,0,region:us
+2026-12-23T08:47:39Z,knowledge-education-research-datasets/German-Learner-Error-Evidence-Retrieval-Benchmark,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; German learning dataset; German error retrieval; evide…
+2026-12-23T08:47:41Z,yuruny/hop2-dumps-hyd2,yuruny,0,0,region:us
+2026-12-23T08:48:06Z,knowledge-education-research-datasets/GRE-Quantitative-Comparison-Reasoning-and-Answer-Verification-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; GRE quantitative comparison; GRE math dataset; GRE ans…
+2026-12-23T08:48:41Z,knowledge-education-research-datasets/Korean-Vocabulary-Definition-Webpage-Understanding-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; Korean vocabulary dataset; Korean word meaning; Korean…
+2026-12-23T08:49:16Z,knowledge-education-research-datasets/Question-Bank-Solution-Evidence-Retrieval-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; question bank evidence retrieval; educational QA datas…
+2026-12-23T08:49:43Z,knowledge-education-research-datasets/Spanish-Subjunctive-Selection-and-Trigger-Rule-Retrieval-QA-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; Spanish subjunctive; Spanish grammar dataset; subjunct…
+2026-12-23T08:50:18Z,knowledge-education-research-datasets/German-Main-and-Subordinate-Clause-Types-and-Finite-Verb-Position-Reasoning-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; German word order dataset; German grammar reasoning; f…
+2026-12-23T08:50:18Z,yuruny/hop2-src_alf_react-data,yuruny,0,0,region:us
+2026-12-23T08:50:22Z,wrldsuksgo2mars/agentic-quant-panel-v5,wrldsuksgo2mars,0,0,license:other; size_categories:1K<n<10K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; calibration; quantization; multilingual; code
+2026-12-23T08:50:27Z,ColinLeeo/austin-311-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; time-series; tsfile; format:tsfile; chronos-3; municipal-services; austin
+2026-12-23T08:50:40Z,ColinLeeo/chicago-crime-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; time-series; tsfile; format:tsfile; chronos-3; municipal-services; chicago
+2026-12-23T08:50:54Z,ColinLeeo/san-francisco-police-incidents-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; time-series; tsfile; format:tsfile; chronos-3; municipal-services; san-francisco
+2026-12-23T08:50:57Z,aitf-komdigi/KomdigiPNP-PJOclassification-Dataset,aitf-komdigi,0,0,task_categories:text-classification; language:id; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; content-mod…
+2026-12-23T08:51:07Z,ColinLeeo/seattle-fire-911-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; time-series; tsfile; format:tsfile; chronos-3; municipal-services; seattle
+2026-12-23T08:51:18Z,ColinLeeo/seattle-building-permits-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; time-series; tsfile; format:tsfile; chronos-3; municipal-services; seattle
+2026-12-23T08:52:37Z,sherry0213/ForestDDx-data,sherry0213,0,0,region:us
+2026-12-23T08:52:50Z,yuruny/hop2-off_sci_r2v_nois09-data,yuruny,0,0,region:us
+2026-12-23T08:52:59Z,WarpifyRobotics/kitchen-robot-refill-windows,WarpifyRobotics,0,0,language:en; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; synthetic; scheduling…
+2026-12-23T08:53:09Z,yuruny/hop2-off_sci_r2v_nocl09-data,yuruny,0,0,region:us
+2026-12-23T08:53:21Z,vastbackups/drive_upload_p,vastbackups,0,0,region:us
+2026-12-23T08:53:25Z,yuruny/hop2-off_sci_r2v_pos09-data,yuruny,0,0,region:us
+2026-12-23T08:53:40Z,yuruny/hop2-off_sci_r2v_tok09-data,yuruny,0,0,region:us
+2026-12-23T08:54:07Z,BUNSBUNSBUNSBUNS/bunsssss,BUNSBUNSBUNSBUNS,0,0,region:us
+2026-12-23T08:54:56Z,yuruny/hop2-off2_web_v2m2_rg09-data,yuruny,0,0,region:us
+2026-12-23T08:55:18Z,yuruny/hop2-off2_web_v2m1_nr09-data,yuruny,0,0,region:us
+2026-12-23T08:55:21Z,shjkv/omega-auto-015-irs990-payer-vendor-contagion-sample,shjkv,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T08:55:40Z,yuruny/hop2-off2_web_v2m1_ss09-data,yuruny,0,0,region:us
+2026-12-23T08:55:52Z,jjhsnail0822/ConlangBench-results,jjhsnail0822,0,0,region:us
+2026-12-23T08:56:42Z,shjkv/omega-auto-016-dol-2024-2025-yoy-deterioration-sample,shjkv,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T08:57:02Z,yuruny/hop2-off2_web_r2c_nr09-data,yuruny,0,0,region:us
+2026-12-23T08:57:04Z,knowledge-education-research-datasets/TOEFL-Listening-Transcript-Evidence-Retrieval-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; TOEFL listening dataset; TOEFL transcript data; listen…
+2026-12-23T08:57:10Z,topaiboss/synthetic-library-chatbot-benchmark,topaiboss,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T08:57:24Z,yuruny/hop2-off2_web_r2c_ss09-data,yuruny,0,0,region:us
+2026-12-23T08:57:42Z,knowledge-education-research-datasets/GRE-Text-Completion-Semantic-and-Logical-Answer-Verification-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; GRE text completion dataset; GRE answer verification;…
+2026-12-23T08:57:43Z,yuruny/hop2-orc2_alf_m1-data,yuruny,0,0,region:us
+2026-12-23T08:58:14Z,knowledge-education-research-datasets/German-Negation-Choice-and-Scope-Position-Reasoning-Dataset-for-nicht-and-kein,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; German negation dataset; nicht and kein; German gramma…
+2026-12-23T08:58:23Z,HeOCR/hebrew-handwriting-synthetic-lines-v1,HeOCR,0,0,task_categories:image-to-text; language:he; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:mlcro…
+2026-12-23T08:58:23Z,yuruny/hop2-orc2_web_m2-data,yuruny,0,0,region:us
+2026-12-23T08:58:35Z,Tsuikyu/design_skills_for_llm,Tsuikyu,0,0,language:en; language:ja; license:cc0-1.0; region:us; design; agent-skills; ui-design
+2026-12-23T08:58:45Z,ASNJGGDFSA/Annoy-PyEdu-Rs,ASNJGGDFSA,0,0,region:us
+2026-12-23T08:58:46Z,ASNJGGDFSA/Annoy-PyEdu-Rs-Raw,ASNJGGDFSA,0,0,region:us
+2026-12-23T08:58:50Z,liuyufan1234/Annoy-PyEdu-Rs,liuyufan1234,0,0,region:us
+2026-12-23T08:58:51Z,liuyufan1234/Annoy-PyEdu-Rs-Raw,liuyufan1234,0,0,region:us
+2026-12-23T08:58:54Z,yuruny/hop2-dumps-hyd6,yuruny,0,0,region:us
+2026-12-23T08:59:34Z,anchorworlds/earth-us-michigan-oakland,anchorworlds,0,0,language:en; license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; lidar; elevation; michigan; gis
+2026-12-23T09:00:11Z,beibeifeng/openguji-rare-gazetteers-ocr,beibeifeng,0,0,task_categories:image-to-text; task_categories:other; language:lzh; language:zh; license:cc0-1.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:dask;…
+2026-12-23T09:00:48Z,yuruny/hop2-browse25_ours_tgt-data,yuruny,0,0,region:us
+2026-12-23T09:02:03Z,g1n0st/b54921c1a32cc69b3717e256387494a55926f61c,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T09:03:12Z,SharpMeow/scrollsim4-touching-sheets,SharpMeow,0,0,license:cc-by-4.0; region:us; synthetic; vesuvius-challenge; scrollsim; segmentation
+2026-12-23T09:04:02Z,knowledge-education-research-datasets/German-Relative-Pronoun-Antecedent-Features-and-Clause-Case-Selection-Reasoning-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; German relative pronouns; German grammar dataset; rela…
+2026-12-23T09:04:52Z,TatumAuden/Annoy-PyEdu-Rs,TatumAuden,0,0,region:us
+2026-12-23T09:05:23Z,TatumAuden/Annoy-PyEdu-Rs-Raw,TatumAuden,0,0,region:us
+2026-12-23T09:05:46Z,zhangyubin/Qwen4-35B-A3B-Intel-Max1550-FirstRun,zhangyubin,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T09:05:56Z,ranuga-anthony/items_raw_lite,ranuga-anthony,0,1,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T09:06:16Z,knowledge-education-research-datasets/GMAT-Multi-Cause-and-Alternative-Causal-Path-Counterfactual-Reasoning-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; GMAT reasoning dataset; counterfactual reasoning data;…
+2026-12-23T09:06:46Z,knowledge-education-research-datasets/Graduate-Entrance-Exam-Mathematics-Theorem-and-Formula-Evidence-Retrieval-QA-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; graduate exam mathematics QA; mathematics theorem retr…
+2026-12-23T09:06:46Z,g1n0st/4b48dddef810025d0b93537672734f4d37e0cb16,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-23T09:06:58Z,g1n0st/f1498d8a4f8b4c205a8c6dc7b671a9a8d3de2ab4,g1n0st,0,0,region:us
+2026-12-23T09:07:20Z,knowledge-education-research-datasets/GRE-Table-and-Chart-Interpretation-Answer-Verification-Dataset,knowledge-education-research-datasets,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; GRE dataset; chart interpretation; table reasoning; an…
+2026-12-23T09:07:47Z,g1n0st/58de61b42e28821a87619202dc0f6c3b5faeec8b,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-23T09:07:50Z,g1n0st/f560c2cfdee8596cfc5ca42be5fdeaf234bdf2db,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-23T09:08:24Z,g1n0st/f706e040b15fffce8878f25a644cc393047a8a77,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-23T09:09:02Z,nplayer/ss,nplayer,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-23T09:10:14Z,yanxiaodong/Annoy-PyEdu-Rs,yanxiaodong,0,0,region:us
+2026-12-23T09:10:14Z,yanxiaodong/Annoy-PyEdu-Rs-Raw,yanxiaodong,0,0,region:us
+2026-12-23T09:10:23Z,xoenglish/xoenglish-screenwriting-metaphors-pragmatics,xoenglish,0,0,license:cc-by-4.0; region:us
+2026-12-23T09:11:34Z,liujun666/DRAMA-X,liujun666,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T09:11:39Z,YKSCarson/so101_epe_2x2_v4_20261221_163655,YKSCarson,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-23T09:12:15Z,clardale/nl-gemeenten-2026-2027,clardale,0,0,language:nl; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; n…
+2026-12-23T09:12:21Z,Miqyas-Lab/miqyas-quick-trials,Miqyas-Lab,0,0,task_categories:image-to-text; language:ar; language:en; license:other; size_categories:n<1K; format:parquet; modality:image; modality:tabular; modality:text; library:datasets; library:dask; library:…
+2026-12-23T09:13:31Z,chengze79/Annoy-PyEdu-Rs-Raw,chengze79,0,0,region:us
+2026-12-23T09:13:31Z,chengze79/Annoy-PyEdu-Rs,chengze79,0,0,region:us
+2026-12-23T09:13:33Z,anchorworlds/earth-us-michigan-oakland-state,anchorworlds,0,0,license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; michigan; roads; pavement
+2026-12-23T09:13:53Z,GalactusOwner/galactus-updates,GalactusOwner,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T09:16:08Z,Alexrzany/glos-lektor,Alexrzany,0,0,region:us
+2026-12-23T09:16:24Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-23T09:16:24Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-23T09:16:30Z,mgd22/vh-vault-41,mgd22,0,0,region:us
+2026-12-23T09:17:11Z,ashishshroti14/stale-query-ghosting-bench,ashishshroti14,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:apache-2.0; region:us; hybrid-ssm; mamba-2; state-space-models; mechanistic-interpretability; long-context; m…
+2026-12-23T09:17:19Z,scq21cs2dsadsa/Annoy-PyEdu-Rs,scq21cs2dsadsa,0,0,region:us
+2026-12-23T09:17:23Z,scq21cs2dsadsa/Annoy-PyEdu-Rs-Raw,scq21cs2dsadsa,0,0,region:us
+2026-12-23T09:17:39Z,Mage-Apprentice/USL-Ckpt,Mage-Apprentice,0,0,license:other; modality:3d; region:us; 3d-gaussian-splatting; novel-view-synthesis; rendering; benchmarking; 3d
+2026-12-23T09:17:58Z,AutoRLBench/armnet_ns-rlt-c01-day_train_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-23T09:18:15Z,FrankTang711/whsizer-specs-2026,FrankTang711,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; librar…
+2026-12-23T09:18:59Z,FrankTang711/standbykw-specs-2026,FrankTang711,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; engineering; hardware-specs; calculator; reference-dataset…
+2026-12-23T09:19:00Z,elruin/Annoy-PyEdu-Rs,elruin,0,0,region:us
+2026-12-23T09:19:02Z,g1n0st/29047ce8b906bb6616af1b225c4236ef9feeac5e,g1n0st,0,0,region:us
+2026-12-23T09:19:03Z,elruin/Annoy-PyEdu-Rs-Raw,elruin,0,0,region:us
+2026-12-23T09:19:38Z,FrankTang711/welltankcalc-specs-2026,FrankTang711,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; engineering; hardware-specs; calculator; reference-dataset…
+2026-12-23T09:20:31Z,LinhTu/memecat,LinhTu,0,0,license:apache-2.0; region:us
+2026-12-23T09:20:56Z,hf-intelligence-index/clean-dataset-rc9996d5c,hf-intelligence-index,0,0,region:us
+2026-12-23T09:20:57Z,aiseolabnotes/indexnow-bingbot-first-fetch,aiseolabnotes,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; indexnow; bingbot; googlebot; web-crawlers; seo; randomized-experiment
