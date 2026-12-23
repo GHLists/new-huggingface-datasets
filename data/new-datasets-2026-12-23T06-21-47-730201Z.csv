@@ -1,0 +1,206 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-23T05:20:18Z,hyu-nlp-eva-team-36/20261217_adaptive-gamma-p50_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-36,0,0,region:us
+2026-12-23T05:20:22Z,hyu-nlp-eva-team-41/20261217_adaptive-gamma-p50-pass-b_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:20:23Z,hyu-nlp-eva-team-41/20261217_adaptive-gamma-p50-pass-a_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:20:23Z,hyu-nlp-eva-team-41/20261217_adaptive-gamma-p50-pass-a_lr2e-6-warmup10_rar-med4314-nonneg_qwen3-4b_s42_0to400,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:20:36Z,hyu-nlp-eva-team-41/20261216_static-grpo_lr2e-6-warmup10_rar-med4314-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:20:38Z,hyu-nlp-eva-team-41/20261216_state-gamma-1.5_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:21:19Z,3khomewarehouse/du-toan-lot-san-go-cai-tao-2-dot,3khomewarehouse,0,0,region:us
+2026-12-23T05:21:29Z,hakbari/iit_inference_analysis,hakbari,0,0,region:us
+2026-12-23T05:21:41Z,openrsi-ai-research/tasks-ai-research,openrsi-ai-research,0,0,region:us
+2026-12-23T05:21:43Z,openrsi-ai-research/tasks-ai-research-runs,openrsi-ai-research,0,0,region:us
+2026-12-23T05:22:45Z,Alan123/ReactHuman-V2,Alan123,0,0,task_categories:robotics; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-23T05:24:38Z,xoenglish/xoenglish-hyperbole-pragmatics,xoenglish,0,0,task_categories:text-classification; task_categories:other; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:document; modality:tabular; modality:text; library:datasets; lib…
+2026-12-23T05:26:03Z,g1n0st/49ecd434b4b831e1dbec1a73f253537d42f1fe61,g1n0st,0,0,region:us
+2026-12-23T05:26:32Z,alea-institute/kl3m-data-reclamation-project-history,alea-institute,0,0,language:en; license:other; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2504.07854; region:us;…
+2026-12-23T05:27:05Z,taxiaeropuertoniza/guia-costa-azul-niza,taxiaeropuertoniza,0,0,license:cc-by-4.0; region:us
+2026-12-23T05:27:35Z,yangxiaoda/todelete-xincheng-bigmodel,yangxiaoda,0,0,region:us
+2026-12-23T05:28:04Z,debdev1/adaption-faq-pilot-multilingual-20-augmented,debdev1,0,0,multilinguality:multilingual; language:ar; language:en; language:zh; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-23T05:28:40Z,HyeonSang/exp058_sol_notes3,HyeonSang,0,0,size_categories:n<1K; format:parquet; modality:audio; modality:document; modality:image; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T05:29:13Z,alphat01/finonmi_reasoing_sft_20261217,alphat01,0,0,language:zh; language:en; size_categories:1M<n<10M; region:us; finance; multimodal; reasoning; sft
+2026-12-23T05:29:14Z,fulmar/cdaweb-apollo,fulmar,0,0,license:other; region:us; heliophysics; space-physics; solar-wind
+2026-12-23T05:30:01Z,pitfall-bench/pitfall,pitfall-bench,0,0,task_categories:tabular-classification; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datase…
+2026-12-23T05:30:05Z,AbuuNurdiin/AbuuNurdiin,AbuuNurdiin,0,0,region:us
+2026-12-23T05:30:10Z,Jeonth/vietnamese-daily,Jeonth,0,0,size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T05:30:14Z,tingchen123/vloc-bench-parity,tingchen123,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T05:30:52Z,g1n0st/79ae36fad86aafd1848076f881828ce6c2ca5e4f,g1n0st,0,0,region:us
+2026-12-23T05:31:18Z,hyu-nlp-eva-team-21/20261216_pow3r_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-21,0,0,region:us
+2026-12-23T05:31:19Z,hyu-nlp-eva-team-17/20261214_static-grpo_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-17,0,0,region:us
+2026-12-23T05:31:19Z,hyu-nlp-eva-team-21/20261216_full-credit-bonus-centered-0.5_lr2e-6-warmup10_rar-med4314-nonneg_qwen3-4b_s42_0to350,hyu-nlp-eva-team-21,0,0,region:us
+2026-12-23T05:33:10Z,HYU-NLP-EVAL/20261214_full-credit-bonus-positive-only-0.5_lr3e-6_healthbench4500-nonneg_qwen3-4b_s42_0to420,HYU-NLP-EVAL,0,0,region:us
+2026-12-23T05:33:51Z,KS325/thesis-close-top-emp-r1-train,KS325,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-23T05:33:57Z,hyu-nlp-eva-team-13/20261214_full-credit-bonus-centered-0.7_lr2e-6-warmup10_healthbench4500-nonneg_qwe-5c9e49909a38,hyu-nlp-eva-team-13,0,0,region:us
+2026-12-23T05:35:05Z,HorizonGazer/scVerity-assets,HorizonGazer,0,0,license:mit; region:us; biology; single-cell; scrna-seq; cell-ontology; bioinformatics
+2026-12-23T05:35:33Z,cratedrop/playable-discogs,cratedrop,0,0,region:us
+2026-12-23T05:36:24Z,mxwashington/cdc-nors-raw,mxwashington,0,0,license:cc0-1.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; cdc; nors; outbreaks; foodborne;…
+2026-12-23T05:36:28Z,hyu-nlp-eva-team-41/20261214_full-credit-bonus-positive-only-0.5_lr3e-6_healthbench4500-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:36:29Z,nicomanet/cdc-nors-raw,nicomanet,0,0,license:cc0-1.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; cdc; nors; outbreaks; foodborne;…
+2026-12-23T05:36:30Z,hyu-nlp-eva-team-41/20261223_pow3r-state-g1.5_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to400,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:36:31Z,hyu-nlp-eva-team-41/20261214_full-credit-bonus-centered-0.5_lr3e-6_healthbench4500-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:36:33Z,evaltest/ta80de295f195f-Annoy-PyEdu-Rs,evaltest,0,0,region:us
+2026-12-23T05:36:40Z,mxwashington/ecfr-regulations-raw,mxwashington,0,0,license:cc0-1.0; size_categories:10K<n<100K; region:us; ecfr; govinfo; regulations; title-21; title-9; title-7; title-40; raw; public-domain
+2026-12-23T05:36:50Z,hyu-nlp-eva-team-41/20261214_full-credit-bonus-centered-0.5_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b-2a9b052b,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:36:56Z,hyu-nlp-eva-team-41/20261213_full-credit-bonus-positive-difficulty-0.5_lr3e-6_healthbench4500-nonneg_qwen3-5cb66866,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:37:03Z,evaltest/ta80de295f195f-ta80de295f195f-Annoy-PyEdu-Rs-Raw,evaltest,0,0,region:us
+2026-12-23T05:37:46Z,nicomanet/ecfr-regulations-raw,nicomanet,0,0,license:cc0-1.0; size_categories:10K<n<100K; region:us; ecfr; govinfo; regulations; title-21; title-9; title-7; title-40; raw; public-domain
+2026-12-23T05:37:59Z,SaqibAlamAnsari/iiitb-campus-lidar-blocks,SaqibAlamAnsari,0,0,license:cc-by-4.0; region:us
+2026-12-23T05:38:01Z,mxwashington/openfda-cosmetic-raw,mxwashington,0,0,license:cc0-1.0; size_categories:10K<n<100K; region:us; openfda; fda; cosmetics; adverse-events; raw; public-domain
+2026-12-23T05:38:05Z,RKSPD/sonobe-skills-index,RKSPD,0,0,language:en; license:other; size_categories:10K<n<100K; region:us; agent-skills; skills; search; index
+2026-12-23T05:38:07Z,hyu-nlp-eva-team-41/20261213_full-credit-bonus-positive-difficulty-0.5_lr3e-6-warmup10_healthbench4500-nonn-234c995b,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:38:18Z,hyu-nlp-eva-team-41/20261213_full-credit-bonus-centered-0.5_lr3e-6-warmup10_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:38:29Z,latkes/data-efficient-lm1-twopass-bi-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-23T05:38:35Z,nicomanet/openfda-cosmetic-raw,nicomanet,0,0,license:cc0-1.0; size_categories:10K<n<100K; region:us; openfda; fda; cosmetics; adverse-events; raw; public-domain
+2026-12-23T05:38:45Z,mxwashington/openfda-device-raw,mxwashington,0,0,license:cc0-1.0; size_categories:100K<n<1M; region:us; openfda; fda; medical-devices; 510k; recalls; raw; public-domain
+2026-12-23T05:39:05Z,dougalldeepmind/2026-12-23-dh-peer-human-qwen36-0-da-tools-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_da_tools_15_a; mode:think; variant:peer-human
+2026-12-23T05:39:26Z,nicomanet/openfda-device-raw,nicomanet,0,0,license:cc0-1.0; size_categories:100K<n<1M; region:us; openfda; fda; medical-devices; 510k; recalls; raw; public-domain
+2026-12-23T05:39:41Z,Bakram0a/xl-check,Bakram0a,0,0,region:us
+2026-12-23T05:39:51Z,mishrahimanshuedu/lab-report-corpus,mishrahimanshuedu,0,0,task_categories:image-to-text; task_categories:object-detection; task_categories:document-question-answering; language:en; language:de; language:es; language:ro; language:fr; license:cc-by-4.0; size_…
+2026-12-23T05:40:25Z,mxwashington/openfda-drug-raw,mxwashington,0,0,license:cc0-1.0; size_categories:100K<n<1M; region:us; openfda; fda; drugs; ndc; orangebook; recalls; raw; public-domain
+2026-12-23T05:40:34Z,nicomanet/openfda-drug-raw,nicomanet,0,0,license:cc0-1.0; size_categories:100K<n<1M; region:us; openfda; fda; drugs; ndc; orangebook; recalls; raw; public-domain
+2026-12-23T05:40:45Z,mxwashington/openfda-food-raw,mxwashington,0,0,license:cc0-1.0; size_categories:100K<n<1M; region:us; openfda; fda; food-safety; recalls; caers; raw; public-domain
+2026-12-23T05:40:51Z,nicomanet/openfda-food-raw,nicomanet,0,0,license:cc0-1.0; size_categories:100K<n<1M; region:us; openfda; fda; food-safety; recalls; caers; raw; public-domain
+2026-12-23T05:41:02Z,mxwashington/openfda-other-raw,mxwashington,0,0,license:cc0-1.0; size_categories:1M<n<10M; region:us; openfda; fda; unii; substance; nsde; raw; public-domain
+2026-12-23T05:41:12Z,nicomanet/openfda-other-raw,nicomanet,0,0,license:cc0-1.0; size_categories:1M<n<10M; region:us; openfda; fda; unii; substance; nsde; raw; public-domain
+2026-12-23T05:41:19Z,alea-institute/kl3m-data-fhwa-pavement-research,alea-institute,0,0,language:en; license:other; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2504.07854; region:us; pavement-engineeri…
+2026-12-23T05:41:27Z,yasukei/genai-experiments,yasukei,0,0,region:us
+2026-12-23T05:41:41Z,mxwashington/openfda-research-raw,mxwashington,0,0,license:cc0-1.0; size_categories:1K<n<10K; region:us; openfda; fda; research; raw; public-domain
+2026-12-23T05:41:45Z,nicomanet/openfda-research-raw,nicomanet,0,0,license:cc0-1.0; size_categories:1K<n<10K; region:us; openfda; fda; research; raw; public-domain
+2026-12-23T05:41:53Z,mxwashington/openfda-tobacco-raw,mxwashington,0,0,license:cc0-1.0; size_categories:1K<n<10K; region:us; openfda; fda; tobacco; raw; public-domain
+2026-12-23T05:42:56Z,nicomanet/openfda-tobacco-raw,nicomanet,0,0,license:cc0-1.0; size_categories:1K<n<10K; region:us; openfda; fda; tobacco; raw; public-domain
+2026-12-23T05:44:07Z,fulmar/cdaweb-galileo,fulmar,0,0,license:other; region:us; heliophysics; space-physics; solar-wind
+2026-12-23T05:44:24Z,mxwashington/usda-fsis-raw,mxwashington,0,0,license:cc0-1.0; size_categories:1K<n<10K; region:us; usda; fsis; meat; poultry; recalls; mpi; raw; public-domain
+2026-12-23T05:44:24Z,mxwashington/openfda-transparency-raw,mxwashington,0,0,license:cc0-1.0; size_categories:n<1K; region:us; openfda; fda; transparency; crl; raw; public-domain
+2026-12-23T05:44:28Z,nicomanet/openfda-transparency-raw,nicomanet,0,0,license:cc0-1.0; size_categories:n<1K; region:us; openfda; fda; transparency; crl; raw; public-domain
+2026-12-23T05:44:30Z,ConcrescenceResearch/concrescence-public-records,ConcrescenceResearch,0,0,language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; public-records; ta…
+2026-12-23T05:45:17Z,jhzin3030/backup-datapc,jhzin3030,0,0,region:us
+2026-12-23T05:45:29Z,nicomanet/usda-fsis-raw,nicomanet,0,0,license:cc0-1.0; size_categories:1K<n<10K; region:us; usda; fsis; meat; poultry; recalls; mpi; raw; public-domain
+2026-12-23T05:46:22Z,dps799/EditBench-GUI-official400,dps799,0,0,language:en; region:us; gui; multimodal; evaluation
+2026-12-23T05:46:52Z,Asskicker911/juste-un-biscuit,Asskicker911,0,0,region:us
+2026-12-23T05:47:29Z,HYU-NLP-EVAL/20261213_dense-redistribution_lr3e-6_healthbench4500-nonneg_qwen3-4b_s42_0to420,HYU-NLP-EVAL,0,0,region:us
+2026-12-23T05:47:38Z,hyu-nlp-eva-team-19/20261211_static-grpo_lr3e-6_healthbench4500-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-19,0,0,region:us
+2026-12-23T05:47:53Z,Ehhuwuwh23/Hyuu,Ehhuwuwh23,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-23T05:48:09Z,hyu-nlp-eva-team-18/20261211_static-grpo_lr3e-6-warmup10_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-18,0,0,region:us
+2026-12-23T05:48:15Z,hyu-nlp-eva-team-20/20261211_full-credit-bonus-positive-easy-replay-0.5_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-20,0,0,region:us
+2026-12-23T05:48:16Z,tavino/1688-bait-price-audit,tavino,0,0,license:cc-by-4.0; region:us
+2026-12-23T05:49:01Z,HYU-NLP-EVAL/20261211_full-credit-bonus-positive-difficulty-0.5_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,HYU-NLP-EVAL,0,0,region:us
+2026-12-23T05:49:13Z,weathon/cc3m_distill_4000,weathon,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T05:49:34Z,Ujwal112233/tts-data-podcast-clean,Ujwal112233,0,0,size_categories:100K<n<1M; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T05:49:36Z,exaone-share/Annoy-PyEdu-Rs,exaone-share,0,0,region:us
+2026-12-23T05:49:47Z,HYU-NLP-EVAL/20261211_dense-redistribution_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,HYU-NLP-EVAL,0,0,region:us
+2026-12-23T05:50:07Z,exaone-share/Annoy-PyEdu-Rs-Raw,exaone-share,0,0,region:us
+2026-12-23T05:50:33Z,hyu-nlp-eva-team-20/20261210_static-grpo_lr5e-6-warmup10_healthbench4500_qwen3-4b_s42_0to560,hyu-nlp-eva-team-20,0,0,region:us
+2026-12-23T05:50:35Z,hyu-nlp-eva-team-19/20261210_static-grpo-no-EOS-filtering_lr5e-6_healthbench4500_qwen3-4b_s42_0to560,hyu-nlp-eva-team-19,0,0,region:us
+2026-12-23T05:51:20Z,hyu-nlp-eva-team-21/20261210_static-grpo-no-EOS-filtering_lr3e-6-warmup10_healthbench4500_qwen3-4b_s42_0to560,hyu-nlp-eva-team-21,0,0,region:us
+2026-12-23T05:51:24Z,alea-institute/kl3m-data-public-roads-historical,alea-institute,0,0,language:en; license:other; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2504.07854; region:…
+2026-12-23T05:52:10Z,g1n0st/b03f30ca7b227fd16498b2049e0a39f72c24809b,g1n0st,0,0,region:us
+2026-12-23T05:52:24Z,hyu-nlp-eva-team-41/20261213_dense-redistribution_lr3e-6_healthbench4500-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:52:41Z,hyu-nlp-eva-team-41/20261211_full-credit-bonus-positive-easy-replay-0.5_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:53:21Z,g1n0st/8b48d0272f9d3b47e298f6ce39a224191f702bfe,g1n0st,0,0,region:us
+2026-12-23T05:53:22Z,g1n0st/310f81de775d86259d67ccf1debb1e162e741cc4,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T05:53:35Z,fulmar/cdaweb-sounding_rockets,fulmar,0,0,license:other; region:us; heliophysics; space-physics; solar-wind
+2026-12-23T05:53:41Z,hyu-nlp-eva-team-40/20261211_full-credit-bonus-positive-difficulty-0.5_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-40,0,0,region:us
+2026-12-23T05:53:53Z,hyu-nlp-eva-team-41/20261211_dense-redistribution_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:54:03Z,g1n0st/71ded1fcf78eb171615fab6413e70ad09363d3a1,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T05:54:07Z,hyu-nlp-eva-team-40/20261210_static-grpo_lr5e-6-warmup10_healthbench4500_qwen3-4b_s42_0to560,hyu-nlp-eva-team-40,0,0,region:us
+2026-12-23T05:54:48Z,hyu-nlp-eva-team-41/20261210_full-credit-bonus-positive-only-0.5_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T05:56:32Z,elizabethadams5935/genai-public-corpus-study-assets,elizabethadams5935,0,0,license:cc-by-4.0; region:us; research-dataset
+2026-12-23T05:56:43Z,WarpifyRobotics/two-site-cleaning-robot-fleets,WarpifyRobotics,0,0,language:en; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2312.07234; arxiv:2303.06531; region…
+2026-12-23T05:57:13Z,alea-institute/kl3m-data-fhwa-technical-abstracts,alea-institute,0,0,language:en; license:other; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2504.07854; region:us; civil-engineer…
+2026-12-23T05:57:31Z,arisvia/polaris-pixelos-releases,arisvia,0,0,license:apache-2.0; region:us
+2026-12-23T05:57:40Z,DSAC1CAS/Annoy-PyEdu-Rs,DSAC1CAS,0,0,region:us
+2026-12-23T05:57:41Z,DSAC1CAS/Annoy-PyEdu-Rs-Raw,DSAC1CAS,0,0,region:us
+2026-12-23T05:59:43Z,sadad1szc12cxzq/Annoy-PyEdu-Rs-Raw,sadad1szc12cxzq,0,0,region:us
+2026-12-23T05:59:43Z,sadad1szc12cxzq/Annoy-PyEdu-Rs,sadad1szc12cxzq,0,0,region:us
+2026-12-23T06:00:02Z,GruAlex/outputs,GruAlex,0,0,region:us
+2026-12-23T06:00:34Z,KS325/thesis-close-top-emp-r1-val,KS325,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-23T06:00:38Z,safafaf311/Annoy-PyEdu-Rs,safafaf311,0,0,region:us
+2026-12-23T06:00:41Z,safafaf311/Annoy-PyEdu-Rs-Raw,safafaf311,0,0,region:us
+2026-12-23T06:01:57Z,Heziha/brazil-eudr-supplier-red-flags-ibama-mte,Heziha,0,0,task_categories:tabular-classification; task_categories:table-question-answering; language:en; language:pt; license:other; size_categories:n<1K; format:json; modality:text; modality:tabular; library:…
+2026-12-23T06:02:03Z,sadafhjkj/Annoy-PyEdu-Rs,sadafhjkj,0,0,region:us
+2026-12-23T06:02:15Z,sadafhjkj/Annoy-PyEdu-Rs-Raw,sadafhjkj,0,0,region:us
+2026-12-23T06:02:18Z,KS325/thesis-close-top-emp-r1-test,KS325,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-23T06:02:29Z,asfafa454/Annoy-PyEdu-Rs,asfafa454,0,0,region:us
+2026-12-23T06:02:30Z,asfafa454/Annoy-PyEdu-Rs-Raw,asfafa454,0,0,region:us
+2026-12-23T06:02:57Z,g1n0st/68edc551a416a8e94d43926f58265f177e6a3209,g1n0st,0,0,region:us
+2026-12-23T06:04:11Z,hyu-nlp-eva-team-17/20261209_partial-binary-grpo_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-17,0,0,region:us
+2026-12-23T06:04:12Z,60percents/50k-vietnamese-historic,60percents,0,0,task_categories:question-answering; task_categories:text-generation; language:vi; license:mit; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars…
+2026-12-23T06:04:22Z,bofang1227/bread-lerobot,bofang1227,0,0,size_categories:10K<n<100K; format:parquet; modality:image; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-23T06:05:10Z,pufanyi/DataEngine-X5-MakeKong-V2-Preview-8,pufanyi,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-23T06:05:37Z,hyu-nlp-eva-team-22/20261209_full-credit-bonus-eos-penalty-0.5_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-22,0,0,region:us
+2026-12-23T06:06:02Z,zXQWD12SAD/Annoy-PyEdu-Rs,zXQWD12SAD,0,0,region:us
+2026-12-23T06:06:05Z,zXQWD12SAD/Annoy-PyEdu-Rs-Raw,zXQWD12SAD,0,0,region:us
+2026-12-23T06:07:11Z,hyu-nlp-eva-team-13/20261208_pow3r_lr3e-6_healthbench4500-nonneg_qwen3-4b_s42_0to420,hyu-nlp-eva-team-13,0,0,region:us
+2026-12-23T06:07:56Z,hyu-nlp-eva-team-16/20261208_binary-grpo_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-16,0,0,region:us
+2026-12-23T06:08:00Z,latkes/data-efficient-lm1-twopass-bh-mll-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-23T06:08:03Z,g1n0st/7ca7a66aab8c45cd167f76dabc4ba5fa8335777f,g1n0st,0,0,region:us
+2026-12-23T06:08:17Z,Karmane/polymarket-crypto-updown-price-paths-2026,Karmane,0,0,task_categories:tabular-regression; task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datas…
+2026-12-23T06:08:43Z,Chiraag0306/Punjabi_news_sentiment_labelled_dataset,Chiraag0306,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T06:09:34Z,alea-institute/kl3m-data-highway-statistics-historical,alea-institute,0,0,language:en; license:other; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2504.07854; region:…
+2026-12-23T06:09:46Z,bofang1227/bread-rlds,bofang1227,0,0,region:us
+2026-12-23T06:10:05Z,hyu-nlp-eva-team-40/20261207_dense-redistribution_lr3e-6_healthbench4500_qwen3-4b_s42_140to280,hyu-nlp-eva-team-40,0,0,region:us
+2026-12-23T06:10:10Z,hyu-nlp-eva-team-37/20261207_completion-redistribution_lr3e-6_healthbench4500_qwen3-4b_s42_140to280,hyu-nlp-eva-team-37,0,0,region:us
+2026-12-23T06:10:16Z,haideloong-cyber/ko-maltu-db,haideloong-cyber,0,0,task_categories:text-generation; task_categories:text-classification; language:ko; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:p…
+2026-12-23T06:10:23Z,pormocode/OKX-anbefalingskode-BONUS2027-Optimering-af-transaktionsomkostninger-for,pormocode,0,0,region:us
+2026-12-23T06:10:28Z,fulmar/cdaweb-gps,fulmar,0,0,license:other; region:us; heliophysics; space-physics; solar-wind
+2026-12-23T06:10:29Z,pormocode/OKX-suosituskoodi-BONUS2027-Rekisterointilomake-ja-20000-EUR-spot-esimerkki-ilman-X,pormocode,0,0,region:us
+2026-12-23T06:10:31Z,pormocode/OKX-odporucaci-kod-BONUS2027-Analyza-uspor-na-poplatkoch-pre-obchodnikov,pormocode,0,0,region:us
+2026-12-23T06:10:34Z,pormocode/Kod-preporuke-OKX-BONUS2027-provjera-stopa-povrata-provizije-i-optimizacija-troskova,pormocode,0,0,region:us
+2026-12-23T06:10:37Z,pormocode/OKX-henvisningskode-BONUS2027-Spar-20-prosent-pa-handelsgebyrer,pormocode,0,0,region:us
+2026-12-23T06:10:49Z,hyu-nlp-eva-team-35/20261205_static-grpo_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-35,0,0,region:us
+2026-12-23T06:10:51Z,bofang1227/tennis-balls-lerobot,bofang1227,0,0,size_categories:10K<n<100K; format:parquet; modality:image; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-23T06:10:53Z,g1n0st/cc8929a4207c5ba485f53bca7d85a2f91f3793e0,g1n0st,0,0,region:us
+2026-12-23T06:10:57Z,hyu-nlp-eva-team-41/20261205_full-credit-bonus-centered-0.5_lr3e-6_healthbench4500_qwen3-4b_s42_0to420,hyu-nlp-eva-team-41,0,0,region:us
+2026-12-23T06:11:06Z,sssggghhh/MinnanSpeech-100h,sssggghhh,0,0,region:us; hokkien; minnan; speech; documentation
+2026-12-23T06:11:17Z,hyu-nlp-eva-team-40/20261204_static-grpo_lr5e-6_healthbench4500_qwen3-4b_s42_0to560,hyu-nlp-eva-team-40,0,0,region:us
+2026-12-23T06:11:40Z,pormocode/OKX-rekomendacijos-kodas-BONUS2027-tapatybes-patvirtinimas-ir-mokesciu-grazinimas,pormocode,0,0,region:us
+2026-12-23T06:11:42Z,pormocode/Koda-za-priporocilo-OKX-BONUS2027-optimizacija-stroskov-in-razlika-med-spot,pormocode,0,0,region:us
+2026-12-23T06:11:44Z,yyuanuw/PEAR-LIBERO-objrel-L48-Fall-epoch4-resume,yyuanuw,0,0,region:us; robotics; libero
+2026-12-23T06:11:45Z,fulmar/cdaweb-elfin,fulmar,0,0,license:other; region:us; heliophysics; space-physics; solar-wind
+2026-12-23T06:12:19Z,hyu-nlp-eva-team-37/20261204_full-credit-bonus-centered-0.5_lr5e-6_healthbench4500_qwen3-4b_s42_0to560,hyu-nlp-eva-team-37,0,0,region:us
+2026-12-23T06:12:45Z,pormocode/referalen-kod-OKX-BONUS2027-podgotovka-na-dokumenti-i-pravila-za-registratsiya,pormocode,0,0,region:us
+2026-12-23T06:12:48Z,pormocode/referalnyi-kod-OKX-BONUS2027-Referalniy-perekhid-profesiynikh-treyderiv-ta,pormocode,0,0,region:us
+2026-12-23T06:12:50Z,pormocode/Doorverwijzingscode-Bybit-EU-SAVEBONUS20-overzicht-van-netto-storting-en-spot,pormocode,0,0,region:us
+2026-12-23T06:13:23Z,pormocode/Codigo-de-referido-Bybit-EU-SAVEBONUS20-Guia-de-Rewards-Hub-y-retirada-de-recompensas,pormocode,0,0,region:us
+2026-12-23T06:13:55Z,pormocode/Codice-referral-Bybit-EU-SAVEBONUS20-premi-spot-fino-a-30-USDC-e-verifica,pormocode,0,0,region:us
+2026-12-23T06:13:58Z,pormocode/Bybit-EU-referral-code-SAVEBONUS20-exploring-spot-rewards-and-verification-rules,pormocode,0,0,region:us
+2026-12-23T06:14:01Z,pormocode/Kod-polecajacy-Bybit-EU-SAVEBONUS20-mechanika-zadan-spot-i-rozliczenie-obrotu,pormocode,0,0,region:us
+2026-12-23T06:14:34Z,pormocode/Bybit-EU-Empfehlungscode-SAVEBONUS20-Leitfaden-fur-E-Mail-Registrierung-und-Spot,pormocode,0,0,region:us
+2026-12-23T06:14:40Z,bofang1227/tennis-balls-rlds,bofang1227,0,0,region:us; rlds; tensorflow-datasets; robotics; franka
+2026-12-23T06:15:29Z,gtm08/khmer-ocr-results,gtm08,0,0,language:km; license:mit; size_categories:n<1K; region:us; ocr; khmer; leaderboard
+2026-12-23T06:15:36Z,pormocode/Code-de-parrainage-Bybit-EU-SAVEBONUS20-validation-et-taches-spot-jusqu-a-30-USDC,pormocode,0,0,region:us
+2026-12-23T06:15:39Z,pormocode/Codigo-de-referencia-Bybit-EU-SAVEBONUS20-guia-de-deposito-e-tarefas-spot-ate-30-USDC,pormocode,0,0,region:us
+2026-12-23T06:16:42Z,pormocode/Bybit-EU-ajanlokod-SAVEBONUS20-spot-jutalmak-es-reszletek,pormocode,0,0,region:us
+2026-12-23T06:16:44Z,pormocode/Bybit-global-referral-code-SAVEBONUS20-Analysis-of-trading-fees-and-sign-up-perks,pormocode,0,0,region:us
+2026-12-23T06:16:47Z,pormocode/Codigo-de-indicacao-Bybit-SAVEBONUS20-por-que-o-codigo-nao-pode-ser-alterado-apos-o,pormocode,0,0,region:us
+2026-12-23T06:17:01Z,pormocode/Ma-khuyen-mai-Bybit-SAVEBONUS20-Hoan-tat-KYC-va-nhan-thuong-lon-tren-san-giao-dich,pormocode,0,0,region:us
+2026-12-23T06:17:22Z,pormocode/Bybit-promosyon-kodu-SAVEBONUS20-Yeni-kuresel-hesaplar-icin-ilk-hafta-kontrol-listesi,pormocode,0,0,region:us
+2026-12-23T06:17:44Z,siyah1/llm-malayalam,siyah1,0,0,language:ml; license:other; size_categories:100M<n<1B; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-23T06:17:52Z,hossainzarif/wellformed-structured-outputs,hossainzarif,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T06:17:54Z,pormocode/referalnyy-kod-Bybit-SAVEBONUS20-slovar-terminov-i-nagrady-do-250-USDT,pormocode,0,0,region:us
+2026-12-23T06:18:02Z,pormocode/Bybit-referral-code-SAVEBONUS20-ar-guide-2,pormocode,0,0,region:us
+2026-12-23T06:18:17Z,ywwfff520/aerosol-hardware-sealed-cell-safety-benchmark-2026,ywwfff520,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; lithium-ion-safety; e-waste; counte…
+2026-12-23T06:18:20Z,bofang1227/insert-tube-lerobot,bofang1227,0,0,task_categories:robotics; size_categories:10K<n<100K; format:parquet; modality:image; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; library:lerobot; region…
+2026-12-23T06:18:33Z,ywwfff520/aerosol-flavour-alias-sensory-matrix-2026,ywwfff520,0,0,license:cc-by-4.0; region:us
+2026-12-23T06:18:35Z,pormocode/Bybit-referral-code-SAVEBONUS20-zh-guide-2,pormocode,0,0,region:us
+2026-12-23T06:18:37Z,rushi051/scamshield-dataset,rushi051,0,0,task_categories:text-classification; task_ids:multi-class-classification; task_ids:multi-label-classification; annotations_creators:machine-generated; annotations_creators:expert-annotated; language_…
+2026-12-23T06:18:46Z,pormocode/Bybit-referral-code-SAVEBONUS20-ko-guide-2,pormocode,0,0,region:us
+2026-12-23T06:18:48Z,pormocode/Codigo-de-referido-MEXC-mexc-bonus2027-tiempos-de-verificacion-KYC-y-ahorro-en,pormocode,0,0,region:us
+2026-12-23T06:18:52Z,pormocode/Codice-promozionale-MEXC-mexc-bonus2027-requisiti-e-vantaggi-di-trading,pormocode,0,0,region:us
+2026-12-23T06:19:01Z,pormocode/Code-de-parrainage-MEXC-mexc-bonus2027-Reduction-des-frais-et-guide,pormocode,0,0,region:us
+2026-12-23T06:19:04Z,pormocode/MEXC-Empfehlungscode-mexc-bonus2027-Gebuhrenvorteile-und-Aufgaben-im-Rewards-Hub,pormocode,0,0,region:us
+2026-12-23T06:19:19Z,ShaHJIE/clic3d,ShaHJIE,0,0,region:us
+2026-12-23T06:19:49Z,hyu-nlp-eva5/20261203_static-grpo_lr1e-6_healthbench-small637-nonneg_qwen3-4b_s42_0to100,hyu-nlp-eva5,0,0,region:us
+2026-12-23T06:19:51Z,sangamdas/secure-by-design-ai-semiconductor-architecture,sangamdas,0,0,license:cc-by-nc-4.0; region:us
+2026-12-23T06:20:07Z,pormocode/Ma-gioi-thieu-MEXC-mexc-bonus2027-huong-dan-dang-ky-va-toi-uu-hoa-phi-giao-dich,pormocode,0,0,region:us
+2026-12-23T06:20:11Z,WhitneyHelga/Annoy-PyEdu-Rs,WhitneyHelga,0,0,region:us
+2026-12-23T06:20:13Z,WhitneyHelga/Annoy-PyEdu-Rs-Raw,WhitneyHelga,0,0,region:us
+2026-12-23T06:20:35Z,toolathon123/Annoy-PyEdu-Rs,toolathon123,0,0,region:us
+2026-12-23T06:20:42Z,toolathon123/Annoy-PyEdu-Rs-Raw,toolathon123,0,0,region:us
+2026-12-23T06:20:43Z,hyu-nlp-eva-team-11/20261202_static-grpo_lr1e-6_prbench-finance509_qwen3-4b_s42_0to560,hyu-nlp-eva-team-11,0,0,region:us
+2026-12-23T06:20:50Z,alea-institute/kl3m-data-traffic-volume-trends,alea-institute,0,0,language:en; license:other; arxiv:2504.07854; region:us; transportation; statistics; time-series
+2026-12-23T06:21:09Z,pormocode/MEXC-referral-code-mexc-bonus2027-fee-discounts-and-account-rewards,pormocode,0,0,region:us
+2026-12-23T06:21:15Z,GVCL-Lab/iiitb-campus-lidar-blocks,GVCL-Lab,0,0,task_categories:other; license:cc-by-4.0; region:us; lidar; point-cloud; 3d-semantic-segmentation; ply; urban-campus
+2026-12-23T06:21:41Z,Kei64/gemma-3-1b-over-refusal-eval,Kei64,0,0,region:us
+2026-12-23T06:21:42Z,pormocode/Codigo-promocional-MEXC-mexc-bonus2027-erros-comuns-no-cadastro-e-como-economizar,pormocode,0,0,region:us
+2026-12-23T06:21:43Z,BodyLogos/airgapped-bf16-vlm-lora-and-doc-factory-track6,BodyLogos,0,0,license:apache-2.0; region:us
+2026-12-23T06:21:45Z,pormocode/referalnyy-kod-MEXC-mexc-bonus2027-chek-list-pered-registratsiey-i-raschet-ekonomii,pormocode,0,0,region:us
