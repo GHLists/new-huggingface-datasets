@@ -1,0 +1,197 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-23T11:24:52Z,heyanzhuo/march7-drama3-tts-clean,heyanzhuo,0,0,task_categories:text-to-speech; language:en; language:zh; license:cc0-1.0; size_categories:10K<n<100K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; l…
+2026-12-23T11:26:23Z,ducido/so101_stack_cups_twin,ducido,0,0,size_categories:n<1K; format:imagefolder; modality:3d; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-23T11:28:21Z,tianlezeng/LeadInfra,tianlezeng,0,0,arxiv:2611.30149; region:us; robotics; simulation; evaluation; carla; arxiv:2611.30149
+2026-12-23T11:29:10Z,bcv-commons/hebrew-nt-numbered-trees-model,bcv-commons,0,0,language:he; license:cc-by-sa-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; bible; hebrew; new-te…
+2026-12-23T11:29:26Z,audio-retrieval/spanish-subset-PI,audio-retrieval,0,0,size_categories:1K<n<10K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-23T11:35:32Z,Vovawee/gamese-48k-v1,Vovawee,0,0,task_categories:audio-to-audio; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; speech-enhanceme…
+2026-12-23T11:36:05Z,bhanuuugh/klustudyintership,bhanuuugh,0,1,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-23T11:36:36Z,huangtony2025/gemini-quota-reset-log,huangtony2025,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T11:38:26Z,Shrijanagain/CC-Hindi-Clean,Shrijanagain,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-23T11:38:42Z,XSI-61/DID-YOU-WANT-TO-DESTROY-THE-WORLD,XSI-61,0,0,region:us
+2026-12-23T11:39:41Z,romi12bs/studio-set-pictures,romi12bs,0,0,region:us
+2026-12-23T11:39:53Z,XSI-61/THE-SIGN-WAS-A-MEME,XSI-61,0,0,region:us
+2026-12-23T11:41:02Z,tysirai/literature,tysirai,0,0,license:apache-2.0; region:us; literature; leaderboard; age-estimation; vision-language-models
+2026-12-23T11:41:27Z,RyanYr/hop2-off_sci_r2v_rg09-data,RyanYr,0,0,region:us
+2026-12-23T11:42:26Z,eidonix/eidocal-ptq,eidonix,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars…
+2026-12-23T11:42:48Z,robro612/coir_codefeedback_st_lateon_code,robro612,0,0,size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; multi-vector; late-interaction; colbert; emb…
+2026-12-23T11:44:20Z,RyanYr/hop2-src2_alf_verl-data,RyanYr,0,0,region:us
+2026-12-23T11:44:58Z,fatimasantuario/fotos-do-site,fatimasantuario,0,0,region:us
+2026-12-23T11:46:57Z,AutoRLBench/armnet_ns-dit-c01-day_train_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-23T11:47:02Z,RyanYr/hop2-src2_alf_react-data,RyanYr,0,0,region:us
+2026-12-23T11:48:20Z,RBBB123/osvl-rl-images,RBBB123,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-23T11:49:27Z,daveokpare/healthbench-meta-eval-by-response,daveokpare,0,0,license:mit; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; medical; healthbench; llm-as-a-judge
+2026-12-23T11:49:41Z,RyanYr/hop2-sw3_orc-data,RyanYr,0,0,region:us
+2026-12-23T11:49:54Z,robro612/vidore3_industrial_colqwen2.5,robro612,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:image; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; multi-vector; late-interac…
+2026-12-23T11:49:55Z,daveokpare/healthbench-meta-eval-opus-medgemma-traces,daveokpare,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T11:50:28Z,Alexey01051984/video-uroki,Alexey01051984,0,0,modality:video; region:us
+2026-12-23T11:51:23Z,Vanchiki/3D-ADAM_anomalib,Vanchiki,0,0,language:en; license:cc-by-nc-sa-4.0; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; arxiv:2507.07838; region:us; computer-vision; anomaly-detect…
+2026-12-23T11:51:59Z,AutoSurg-Challenge/Task1-Safe_needle_picking,AutoSurg-Challenge,0,0,region:us
+2026-12-23T11:52:33Z,RyanYr/hop2-sw3_unf_full-data,RyanYr,0,0,region:us
+2026-12-23T11:53:20Z,AutoSurg-Challenge/Task2-Knot_tying,AutoSurg-Challenge,0,0,region:us
+2026-12-23T11:54:12Z,AutoSurg-Challenge/Task3-Vessel_clipping,AutoSurg-Challenge,0,0,region:us
+2026-12-23T11:54:27Z,joserass/aci-bench-translated,joserass,0,0,task_categories:summarization; task_categories:translation; annotations_creators:machine-generated; source_datasets:extended; language:es; language:ar; license:cc-by-4.0; size_categories:n<1K; format…
+2026-12-23T11:54:31Z,tishelman/game-map-shots,tishelman,0,0,region:us
+2026-12-23T11:55:48Z,Jin4c/yuna-temp,Jin4c,0,0,region:us
+2026-12-23T11:55:55Z,RyanYr/hop2-pfgeo_alf_rep-data,RyanYr,0,0,region:us
+2026-12-23T11:56:30Z,piroman441/climbmix-400b-shuffle,piroman441,0,0,license:mit; size_categories:100M<n<1B; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-23T11:56:41Z,Phillo26/ocr,Phillo26,0,0,region:us
+2026-12-23T11:56:52Z,alea-institute/kl3m-data-public-domain-reading-editions,alea-institute,0,0,license:other; arxiv:2504.07854; region:us; literature; books; provenance
+2026-12-23T11:57:53Z,HaoZeke/optbench-results,HaoZeke,0,0,license:mit; region:us
+2026-12-23T11:58:14Z,xd00x/Neurolenin-v3,xd00x,0,0,language:ru; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T11:58:24Z,Tluepakay/Broadjam,Tluepakay,0,0,license:apache-2.0; region:us
+2026-12-23T11:58:26Z,abalajikamalesh/items_prompts_full,abalajikamalesh,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T11:58:43Z,g1n0st/10019d4addba00c8840484eadc7d5c040841ba38,g1n0st,0,0,region:us
+2026-12-23T11:59:26Z,ExecuteAI-ApS/ExecuteAI-1-PRO-LUMI-Benchmarks,ExecuteAI-ApS,0,0,license:cc-by-4.0; region:us; benchmark; evaluation; sovereign-ai; eurohpc; lumi; eu-ai-act; cybersecurity
+2026-12-23T12:01:21Z,alea-institute/alea-dpo-bill-xml-sections,alea-institute,0,0,language:en; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:01:21Z,alea-institute/alea-dpo-bill-versions,alea-institute,0,0,language:en; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:01:21Z,alea-institute/alea-dpo-bill-xml-longer,alea-institute,0,0,language:en; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:01:25Z,mrr-leaderboard-research/public-startup-revenue-claims-index-2026,mrr-leaderboard-research,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets…
+2026-12-23T12:01:31Z,alea-institute/alea-dpo-cbo-steering,alea-institute,0,0,language:en; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:01:33Z,alea-institute/alea-dpo-cfr-editions,alea-institute,0,0,language:en; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:01:39Z,alea-institute/alea-dpo-dotgov-correction,alea-institute,0,0,language:en; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:01:43Z,alea-institute/alea-dpo-ebook-context-pairs,alea-institute,0,0,language:en; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:01:54Z,alea-institute/alea-dpo-ebook-longer-context,alea-institute,0,0,language:en; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:02:15Z,alea-institute/alea-dpo-ecfr-longer-sections,alea-institute,0,0,language:en; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:02:18Z,iofold-labs/bioworld-open9,iofold-labs,0,0,task_categories:reinforcement-learning; task_categories:tabular-regression; task_categories:image-classification; language:en; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabul…
+2026-12-23T12:02:34Z,alea-institute/alea-dpo-edu-catalog-selection,alea-institute,0,0,language:en; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:02:34Z,alea-institute/alea-dpo-ecfr-steering,alea-institute,0,0,language:en; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:02:58Z,XSI-61/THE-BANKRUPT-ISLAND-FORTRESS,XSI-61,0,0,region:us
+2026-12-23T12:03:12Z,alea-institute/alea-dpo-filing-evidence-arrival,alea-institute,0,0,language:en; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:03:15Z,alea-institute/alea-dpo-fr-summary-pairs,alea-institute,0,0,language:en; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:03:19Z,alea-institute/alea-dpo-fr-versioned-window-format,alea-institute,0,0,language:en; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:03:37Z,alea-institute/alea-dpo-fr-xml-overflow,alea-institute,0,0,language:en; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:03:53Z,alea-institute/alea-dpo-fr-xml-sections,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:04:02Z,alea-institute/alea-dpo-fr-xml-summary-detail,alea-institute,0,0,language:en; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:04:04Z,g1n0st/56ed2e3df764fff28e83fee86829753575979b48,g1n0st,0,0,region:us
+2026-12-23T12:04:06Z,g1n0st/54cb67cecb5f027aa0b69d871fc0d33bf880c6c3,g1n0st,0,0,region:us
+2026-12-23T12:04:16Z,g1n0st/123fe5e0838255dcc9c3fad5e8f37884aecf9c49,g1n0st,0,0,region:us
+2026-12-23T12:04:17Z,g1n0st/44977f0ac28fcebe780a21da200c0ee210113409,g1n0st,0,0,region:us
+2026-12-23T12:04:20Z,g1n0st/87627f45852e722860dd59da0daf64338aeaf786,g1n0st,0,0,region:us
+2026-12-23T12:04:21Z,g1n0st/f376a0691f675ac84968a05d7b5d6e288023e7dc,g1n0st,0,0,region:us
+2026-12-23T12:04:22Z,g1n0st/9cb22877c6859b15922c8f9ed3591a4f7db18d85,g1n0st,0,0,region:us
+2026-12-23T12:04:22Z,alea-institute/alea-dpo-frus-dates,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:04:22Z,g1n0st/3834f013ecb14b76da753054ec271033e56f4726,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T12:04:24Z,g1n0st/73c31246df834dd541cf579b89739a24983f5dc3,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T12:04:24Z,g1n0st/71debc85b007d53f8228c93aa31ca27f5837d82f,g1n0st,0,0,region:us
+2026-12-23T12:04:25Z,g1n0st/eba26f236acabfd5403601823fc5ccb9d6c69e02,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-23T12:04:28Z,g1n0st/d5af310001a82d0bba135dfe0dd7879e9e07a969,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T12:04:28Z,g1n0st/f654b374d6e0e0124c02f07b23f97200f34c1eb5,g1n0st,0,0,region:us
+2026-12-23T12:04:29Z,g1n0st/9447562a8db015112494d37923ab553d2e7037f1,g1n0st,0,0,region:us
+2026-12-23T12:04:31Z,g1n0st/966370a3335471a44b2c288fca436194846a19a4,g1n0st,0,0,region:us
+2026-12-23T12:04:32Z,g1n0st/80490adc97052c29720ae9170496145b46b0e111,g1n0st,0,0,region:us
+2026-12-23T12:04:33Z,g1n0st/f0a4f6886f6453833c84268f146ef593064f0938,g1n0st,0,0,region:us
+2026-12-23T12:04:33Z,g1n0st/324b1b1ab839bf93a78765d7967c7655f99d32e4,g1n0st,0,0,region:us
+2026-12-23T12:04:34Z,alea-institute/alea-dpo-frus-evidence-availability,alea-institute,0,0,language:en; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dpo; preference
+2026-12-23T12:04:35Z,g1n0st/f2eda1b960e399d721aedaa03bbefcae6978b5b5,g1n0st,0,0,region:us
+2026-12-23T12:04:35Z,g1n0st/a1bdca1efc25c900c358f572a0f70a35faafea3a,g1n0st,0,0,region:us
+2026-12-23T12:04:36Z,g1n0st/b56fa86c09816468bb6a2232ee5f3bbadc386dcc,g1n0st,0,0,region:us
+2026-12-23T12:04:37Z,g1n0st/4f2b13ec828b80d0da30b30f74fe55889d43146b,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T12:04:39Z,g1n0st/8ad0db0e4d18cf3ee90fcd29cb8f3698d31eceba,g1n0st,0,0,region:us
+2026-12-23T12:04:40Z,g1n0st/03c8304f5c4507f4779dfc2e5e2ad0fd1e15c74a,g1n0st,0,0,region:us
+2026-12-23T12:04:41Z,g1n0st/056c305e953684d64fd68f16496d97b04049a34f,g1n0st,0,0,region:us
+2026-12-23T12:04:41Z,g1n0st/038e17c3b021b2fd5915738ef91be4f3423e3bf1,g1n0st,0,0,region:us
+2026-12-23T12:04:41Z,g1n0st/b236f4d7985e0bab97209d6faf8894621957f6cf,g1n0st,0,0,region:us
+2026-12-23T12:04:43Z,g1n0st/f3200175494b644251203a0b8048bd4cee6ca170,g1n0st,0,0,region:us
+2026-12-23T12:04:51Z,iglimp/snaptonepro,iglimp,0,0,region:us
+2026-12-23T12:05:00Z,g1n0st/3dbdcc37f089495953e239c339a74a645d429253,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-23T12:05:01Z,g1n0st/8dbeef6a0f7b54afb0ec1175ae08f0604f393a9d,g1n0st,0,0,region:us
+2026-12-23T12:05:03Z,g1n0st/bc896a3ec5ec8cf5b3b649d4f0f51e8f7e04600d,g1n0st,0,0,region:us
+2026-12-23T12:05:09Z,alea-institute/alea-dpo-frus-extended-records,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:05:13Z,g1n0st/e4352ef2415f01edab695973de1693af35c0a35b,g1n0st,0,0,region:us
+2026-12-23T12:05:19Z,g1n0st/b6a75d19e3faac7f09f17ba726f9c2996680d1b0,g1n0st,0,0,region:us
+2026-12-23T12:05:19Z,Robotechmids/rtm_pick_place_test_v3_20261223_173123,Robotechmids,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-23T12:05:23Z,g1n0st/0aa7894ac6a5b68886fb049ca95e0287e5fc76bb,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T12:05:24Z,g1n0st/07dcc974554f21aada03352a56e0b19dd3a623f0,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T12:05:25Z,g1n0st/93ed75fa33b1e6e73ddfaa6db0efffccddae6075,g1n0st,0,0,region:us
+2026-12-23T12:05:31Z,alea-institute/alea-dpo-frus-longer-records,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:05:34Z,g1n0st/50a605fa170bb39217af5d015fa8e770338acc5f,g1n0st,0,0,region:us
+2026-12-23T12:05:38Z,g1n0st/32c9d0159a58e04d9f5e759f24ff97f01b52ab53,g1n0st,0,0,region:us
+2026-12-23T12:05:42Z,g1n0st/645fc684d16627f2f3225b04bc75737fbcdab616,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-23T12:05:46Z,g1n0st/0bf684e8de690e790243de7c519dcfe91f70ed17,g1n0st,0,0,region:us
+2026-12-23T12:05:48Z,g1n0st/972e1c193b4372be9e8f93b416d4a0844da703ca,g1n0st,0,0,region:us
+2026-12-23T12:05:50Z,g1n0st/9ee8e2c219a5b2e39fde684d29a4c10a5f6df0f3,g1n0st,0,0,region:us
+2026-12-23T12:05:57Z,g1n0st/90058ccf01d5c8213845df0dc2d444b8bd88e79d,g1n0st,0,0,region:us
+2026-12-23T12:06:00Z,g1n0st/fcd4927e98ee62dcebd26ea007fb4b20dc85cbb3,g1n0st,0,0,region:us
+2026-12-23T12:06:01Z,g1n0st/39dde3e8f852f54297883e8903cd63a3a9d18fbd,g1n0st,0,0,region:us
+2026-12-23T12:06:04Z,g1n0st/ceb9f27f54dc885eeab6fc564d22357f9218b85f,g1n0st,0,0,region:us
+2026-12-23T12:06:04Z,g1n0st/e553a7fafd4638604917eace382b1e5d0388d08f,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T12:06:07Z,g1n0st/c26f84d4b7bf4bd882ffd9566fd6c5a8624b8e8b,g1n0st,0,0,region:us
+2026-12-23T12:06:07Z,g1n0st/269feaed88f91811c0107a477008fd6d31df2ccf,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-23T12:06:10Z,g1n0st/9ee1b8cc0e31ed37a747c35cf913a9eeef067217,g1n0st,0,0,region:us
+2026-12-23T12:06:10Z,g1n0st/87434ab2a219e40e7a7c8d5a602b49c0fdd2b656,g1n0st,0,0,region:us
+2026-12-23T12:06:13Z,g1n0st/08fea2c66770162e1e9be1c7d722247bdad833fd,g1n0st,0,0,region:us
+2026-12-23T12:06:16Z,g1n0st/ead67d1ebb86a2cc362b5b2e1cf90da27ffffc3a,g1n0st,0,0,region:us
+2026-12-23T12:06:19Z,g1n0st/b050a9c73b1531aab3d089c654539d09edf7c96a,g1n0st,0,0,region:us
+2026-12-23T12:06:20Z,g1n0st/441ddee910640ae4ec094b984af002102ef7685d,g1n0st,0,0,region:us
+2026-12-23T12:06:20Z,g1n0st/76c0836de848c0c9b4e8c40988b98a4583cb24c3,g1n0st,0,0,region:us
+2026-12-23T12:06:23Z,g1n0st/2812e67db95779fe5c0393393cfc4b80a4f3c437,g1n0st,0,0,region:us
+2026-12-23T12:06:24Z,g1n0st/76c868470676db5961f4964ef7199c4ac11e6754,g1n0st,0,0,region:us
+2026-12-23T12:06:25Z,g1n0st/52aec1ba0e6eea3cdbad16f0d04bd8fc7c25f8b6,g1n0st,0,0,region:us
+2026-12-23T12:06:26Z,g1n0st/85ff1d6c9dc12760d9c20d4410fbb044a6a1727a,g1n0st,0,0,region:us
+2026-12-23T12:06:27Z,g1n0st/6233cde5955cf18c3fda8f3e748c7b5801eb980e,g1n0st,0,0,region:us
+2026-12-23T12:06:28Z,g1n0st/74e0b98523e05f87d9d1770ae83827b4c18674e8,g1n0st,0,0,region:us
+2026-12-23T12:07:16Z,alea-institute/alea-dpo-glossary-ambiguity,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:07:16Z,alea-institute/alea-dpo-gao-context-pairs,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:07:16Z,alea-institute/alea-dpo-frus-transcription-format,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:07:42Z,g1n0st/7c1023997725b51de534fba5e7d7665fd8c40a1b,g1n0st,0,0,region:us
+2026-12-23T12:07:52Z,alea-institute/alea-dpo-glossary-uncertainty,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:08:05Z,RyanYr/hop2-pfgeo_alf_bare-data,RyanYr,0,0,region:us
+2026-12-23T12:08:16Z,alea-institute/alea-dpo-gov-document-repair,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:08:20Z,alea-institute/alea-dpo-hearing-challenges,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:08:22Z,alea-institute/alea-dpo-json-style-steering,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:08:31Z,alea-institute/alea-dpo-local-repair-scope,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:08:34Z,alea-institute/alea-dpo-opengloss-additional-registers,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:08:39Z,alea-institute/alea-dpo-opengloss-article-reading-steps,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:08:44Z,vomebook/history-supplement-temp,vomebook,0,0,modality:document; region:us
+2026-12-23T12:08:55Z,alea-institute/alea-dpo-opengloss-article-wider-reading,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:09:01Z,tusharimmverse/BDRC-Tibetan-Transcriptions,tusharimmverse,0,0,region:us
+2026-12-23T12:09:19Z,zhujiaying-mcpbench/Annoy-PyEdu-Rs,zhujiaying-mcpbench,0,0,region:us
+2026-12-23T12:09:21Z,zhujiaying-mcpbench/Annoy-PyEdu-Rs-Raw,zhujiaying-mcpbench,0,0,region:us
+2026-12-23T12:09:36Z,Joaab/elbow-room-transfer,Joaab,0,0,region:us
+2026-12-23T12:10:15Z,g1n0st/8fae7a49f204eb21e294025429789f159357edc2,g1n0st,0,0,region:us
+2026-12-23T12:10:15Z,GribStream/germany-solar-forecasts,GribStream,0,0,language:en; license:cc-by-sa-4.0; size_categories:1K<n<10K; modality:tabular; region:us; weather; solar-energy; forecasting; tabular; regression; time-series; ecmwf; germany
+2026-12-23T12:10:48Z,RyanYr/hop2-pf2f_alf_rep-data,RyanYr,0,0,region:us
+2026-12-23T12:10:55Z,mitsungt/ur7e_test,mitsungt,0,0,region:us
+2026-12-23T12:11:32Z,alea-institute/alea-dpo-opengloss-articles,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:12:06Z,eArabic/arabic-tutoring-dialogue-preview,eArabic,0,0,task_categories:automatic-speech-recognition; task_categories:audio-to-audio; language:ar; language:en; license:other; region:us; arabic; tutoring; code-switching; disfluencies; pedagogical-dialogue;…
+2026-12-23T12:12:20Z,XSI-61/IT-WAS-A-BIG-HOAX,XSI-61,0,0,region:us
+2026-12-23T12:12:30Z,alea-institute/alea-dpo-opengloss-audience-catalog,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:13:15Z,alea-institute/alea-dpo-opengloss-explanations,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:13:15Z,alea-institute/alea-dpo-opengloss-plain-reading-steps,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:13:43Z,RyanYr/hop2-pf2f_alf_bare-data,RyanYr,0,0,region:us
+2026-12-23T12:14:05Z,alea-institute/alea-dpo-opengloss-specialized-registers,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:14:26Z,OwenJago/Annoy-PyEdu-Rs,OwenJago,0,0,region:us
+2026-12-23T12:14:34Z,FreeToolZones/freetoolzones-catalog,FreeToolZones,0,0,size_categories:n<1K; region:us
+2026-12-23T12:14:57Z,OwenJago/Annoy-PyEdu-Rs-Raw,OwenJago,0,0,region:us
+2026-12-23T12:15:09Z,alea-institute/alea-dpo-opengloss-style-grid,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:15:09Z,alea-institute/alea-dpo-opengloss-steering,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:16:25Z,AlmostNobody/FineWeb-Edu-Cosmopedia-v2-1.5B-Tokens-Tokenized-16k-BPE-for-LLM-Pretraining,AlmostNobody,0,0,region:us
+2026-12-23T12:16:29Z,alea-institute/alea-dpo-pattern-index-steering,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:16:58Z,alea-institute/alea-dpo-report-context-pairs,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:16:59Z,LOPATA-AI-Hub/minimax-h3-screenwriting-study,LOPATA-AI-Hub,0,0,language:ru; language:en; size_categories:1K<n<10K; region:us; minimax-h3; qwen4; screenwriting; video-generation; benchmarking; reference-conditioning; lopata
+2026-12-23T12:17:32Z,alea-institute/alea-dpo-sense-retrieval,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:17:51Z,alea-institute/alea-dpo-shelf-form-selection,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:17:52Z,alea-institute/alea-dpo-shelf-register-selection,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:17:55Z,alea-institute/alea-dpo-style-carryover,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:18:00Z,alea-institute/alea-dpo-table-format-steering,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:18:07Z,alea-institute/alea-dpo-table-numeric-sort,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:18:09Z,RyanYr/hop2-tw4_rep-data,RyanYr,0,0,region:us
+2026-12-23T12:18:28Z,alea-institute/alea-dpo-table-scope-steering,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:18:32Z,alea-institute/alea-dpo-usgs-section-pairs,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:18:52Z,Bhavyagcc3x/idk,Bhavyagcc3x,0,0,region:us
+2026-12-23T12:18:55Z,alea-institute/alea-dpo-wikidata-evidence-availability,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:18:59Z,alea-institute/alea-dpo-wikidata-multivalue,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:19:11Z,g1n0st/7f0c7ff05b478f17c13c5c70f1ea0c106eb12b84,g1n0st,0,0,region:us
+2026-12-23T12:19:16Z,alea-institute/alea-dpo-combined,alea-institute,0,0,language:en; region:us; dpo; preference
+2026-12-23T12:19:29Z,tusharimmverse/bengali_htrdata_f,tusharimmverse,0,0,region:us
+2026-12-23T12:19:57Z,shanmukhkandukuri/ap-high-court-judgments,shanmukhkandukuri,0,0,language:en; license:cc-by-4.0; size_categories:100K<n<1M; region:us; legal; india; judgments; andhra-pradesh
+2026-12-23T12:20:29Z,crawlerbros/uk-chain-map,crawlerbros,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; food-hygiene-rating-scheme; london; united-kingdom; coffee-chains; fast-food; retail; geography; open-government-licence
+2026-12-23T12:20:33Z,atiferen/bilge-model-comparison,atiferen,0,0,task_categories:text-retrieval; language:tr; license:other; size_categories:n<1K; region:us; legal; turkish; retrieval; embeddings; benchmark; synthetic
+2026-12-23T12:20:46Z,crawlerbros/city-rankings,crawlerbros,0,0,language:en; license:other; size_categories:n<1K; region:us; cities; urban; coffee-shops; restaurants; bars; gyms; business-density; openstreetmap
+2026-12-23T12:20:57Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-23T12:20:59Z,zhaoyi11/omnireset-peg-simdist-100k-per-episode-v2,zhaoyi11,0,0,region:us
+2026-12-23T12:20:59Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-23T12:21:27Z,acroitoru/ixi-3d-gligan-anomalies,acroitoru,0,0,region:us
+2026-12-23T12:22:21Z,VanDottie/Annoy-PyEdu-Rs,VanDottie,0,0,region:us
+2026-12-23T12:22:36Z,hzjanuary/vi-edge-bench-synthetic,hzjanuary,0,0,license:mit; region:us
