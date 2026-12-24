@@ -1,0 +1,49 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-24T21:24:08Z,AlexKarachun/so101-60,AlexKarachun,0,0,region:us
+2026-12-24T21:25:01Z,g1n0st/d0942b746f74920573d017523d73ce3b0b4db8c1,g1n0st,0,0,region:us
+2026-12-24T21:27:23Z,g1n0st/437a23e58e50189d21908501374bba4826fd0f38,g1n0st,0,0,region:us
+2026-12-24T21:27:25Z,VoiceOfML/RenminRibao,VoiceOfML,0,0,license:gpl-3.0; size_categories:1K<n<10K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-24T21:28:25Z,VoiceOfML/CankaoXiaoxi,VoiceOfML,0,0,license:gpl-3.0; size_categories:1K<n<10K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-24T21:28:29Z,alertadata/spain-boe-property-auctions-sample,alertadata,0,0,language:es; license:other; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; spain; real-estate; a…
+2026-12-24T21:28:29Z,VoiceOfML/WenhuiBao,VoiceOfML,0,0,license:gpl-3.0; region:us
+2026-12-24T21:28:30Z,alertadata/eu-trademarks-euipo-sample,alertadata,0,0,license:other; size_categories:n<1K; format:json; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; european-union; trademarks; intell…
+2026-12-24T21:28:33Z,VoiceOfML/ZhongyangRibao,VoiceOfML,0,0,license:gpl-3.0; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-24T21:29:06Z,VoiceOfML/XinminWanbao,VoiceOfML,0,0,license:gpl-3.0; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-24T21:29:10Z,VoiceOfML/DagongBao,VoiceOfML,0,0,license:gpl-3.0; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-24T21:29:19Z,latkes/growing-network-e13-scored-v1,latkes,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; growing-network; model-growth; simplestories
+2026-12-24T21:29:22Z,Ezdub69/comfyui-custom-nodes,Ezdub69,0,0,region:us
+2026-12-24T21:29:44Z,VoiceOfML/GongshangRibao,VoiceOfML,0,0,license:gpl-3.0; region:us
+2026-12-24T21:29:49Z,VoiceOfML/GongshangWanbao,VoiceOfML,0,0,license:gpl-3.0; region:us
+2026-12-24T21:29:53Z,VoiceOfML/HuaqiaoRibao,VoiceOfML,0,0,license:gpl-3.0; region:us
+2026-12-24T21:30:32Z,g1n0st/fafb8fcdb75507225952a755747409b81441f229,g1n0st,0,0,region:us
+2026-12-24T21:31:35Z,g1n0st/005e299af4c0082323e43f1ca329af7a148df642,g1n0st,0,0,region:us
+2026-12-24T21:31:40Z,g1n0st/a2521b4c3e83f725e713d19575b0b0730885ee12,g1n0st,0,0,region:us
+2026-12-24T21:33:20Z,sauravroy34/smiles-interleaved-Pubmed,sauravroy34,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-24T21:35:35Z,continentzero/virginia-land-development-data,continentzero,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; housing; real-esta…
+2026-12-24T21:39:00Z,vincenttseng26/cubesort_d2,vincenttseng26,0,0,task_categories:robotics; license:mit; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:mlcr…
+2026-12-24T21:44:08Z,Maurarich04/temp-hair-preview,Maurarich04,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-24T21:44:55Z,g1n0st/8bd7b621d267549e36550c2023c0420e3a710767,g1n0st,0,0,region:us
+2026-12-24T21:46:02Z,SAWM-Basira/basira-agent-memory-benchmarks,SAWM-Basira,0,0,language:en; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; evaluation; agent-memory; long-…
+2026-12-24T21:46:32Z,rakebackindex/crypto-casino-rakeback-withdrawal-benchmarks-2026,rakebackindex,0,0,language:en; language:pl; language:de; language:es; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-24T21:47:05Z,rakebackindex/stake-rollbit-bcgame-vip-rakeback-2026,rakebackindex,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; stake; rollbit; b…
+2026-12-24T21:47:09Z,rakebackindex/pl-kasyno-krypto-bez-blik-usdt-2026,rakebackindex,0,0,language:pl; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; polska; blik; usd…
+2026-12-24T21:47:12Z,rakebackindex/de-krypto-casino-ohne-lugas-oasis-2026,rakebackindex,0,0,language:de; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; deutschland; luga…
+2026-12-24T21:47:16Z,rakebackindex/es-casino-cripto-peru-mexico-1win-2026,rakebackindex,0,0,language:es; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; peru; mexico; lat…
+2026-12-24T21:47:44Z,ZyrusX/lingoji-emoji-phrases,ZyrusX,0,0,language:en; license:cc0-1.0; size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; emoji; slang; emotion; synthetic
+2026-12-24T21:48:06Z,TiyuZ/real-robot-success-judge,TiyuZ,0,0,license:mit; region:us; robotics; real-robot; success-detection
+2026-12-24T21:50:10Z,4nemxcijsxbcsibvcis/4nem-games,4nemxcijsxbcsibvcis,0,0,region:us
+2026-12-24T21:50:50Z,Davinmk/brepground-dfm-audit,Davinmk,0,0,task_categories:other; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; modality:3d; library:datasets; library:pandas; library:polars; library:mlcroissa…
+2026-12-24T21:54:48Z,JanSchachtschabel/synthetic-german-educational-materials-early-childhood-5k,JanSchachtschabel,0,0,task_categories:summarization; task_categories:text-generation; task_categories:question-answering; task_categories:text-retrieval; task_categories:token-classification; language:de; license:cc-by-4.…
+2026-12-24T22:01:42Z,Adel-Moumen/d27_1b_toks_30k_v1_turbo_qwen_calibrated,Adel-Moumen,0,0,size_categories:10K<n<100K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-24T22:02:26Z,Nemo0412/EgoLab_NYU_UIC,Nemo0412,0,0,license:mit; region:us
+2026-12-24T22:03:57Z,g1n0st/2f1062f49fa4eb4569e9ad939bb082bf71b55476,g1n0st,0,0,region:us
+2026-12-24T22:04:20Z,hongcoding/cadence-gaps,hongcoding,0,0,license:mit; region:us; software; csv; time-series
+2026-12-24T22:04:29Z,Surn/WordLists,Surn,0,0,region:us
+2026-12-24T22:10:19Z,benedictsoto/sparkling-water-flavour-notes,benedictsoto,0,0,region:us
+2026-12-24T22:15:05Z,edslayer91b/tile-book-test,edslayer91b,0,0,region:us
+2026-12-24T22:16:27Z,ccburgess/west-texas-civic-institutions-2026,ccburgess,0,0,license:cc-by-4.0; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us; west-texas; civic-archives; historic-preservation; texas-panhandle; south-plains; permian…
+2026-12-24T22:16:32Z,ccburgess/high-plains-architecture-building-guides-2026,ccburgess,0,0,license:cc-by-4.0; size_categories:n<1K; format:csv; modality:document; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; west-texas; architecture; buil…
+2026-12-24T22:17:28Z,vincenttseng26/cubesort_d3,vincenttseng26,0,0,region:us
+2026-12-24T22:18:36Z,phoebe777777/piper-drink-phases-mix-aug-v1,phoebe777777,0,0,size_categories:1K<n<10K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-24T22:21:37Z,just-dna-seq/gtex_eqtl,just-dna-seq,0,0,region:us
+2026-12-24T22:22:18Z,g1n0st/a68d43e0acd2f2a5924339d9224118c10b9b1b21,g1n0st,0,0,region:us
