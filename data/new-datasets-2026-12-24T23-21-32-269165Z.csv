@@ -1,0 +1,46 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-24T22:23:50Z,rawanai966/vctk-0.92-staging,rawanai966,0,0,region:us
+2026-12-24T22:28:01Z,ibraman/arabic-ai-2027-laptop-specs-and-zero-dollar-tools,ibraman,0,0,task_categories:tabular-classification; task_categories:question-answering; language:ar; language:en; license:mit; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; l…
+2026-12-24T22:28:34Z,g1n0st/f6f73134f2454a46f0fa0575bb0d69ee7d4c35bb,g1n0st,0,0,region:us
+2026-12-24T22:29:30Z,g1n0st/b8f18fa91367cfd0661472280047df22bbd8af06,g1n0st,0,0,region:us
+2026-12-24T22:30:07Z,Lumazini-Code/Delta-Supercon-distilled,Lumazini-Code,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T22:30:36Z,nagur-shareef-shaik/deep-learning-foundations-lectures,nagur-shareef-shaik,0,0,language:en; license:other; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us; deep-learning; lecture; video; machine-learning
+2026-12-24T22:30:45Z,lilianaltayyar/thawq-reviews,lilianaltayyar,0,0,task_categories:text-classification; language:ar; license:unknown; size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region…
+2026-12-24T22:35:19Z,VoiceOfML/_tmp_noverify_news,VoiceOfML,0,0,license:gpl-3.0; region:us
+2026-12-24T22:36:15Z,gkotte/wysera-distribution-index,gkotte,0,1,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; seo; aeo; geo;…
+2026-12-24T22:38:03Z,OneLegend/av-drives-2026-12-19-part4,OneLegend,0,0,region:us; robotics; ros2; rosbag; mcap; autonomous-driving; lidar; camera; imu
+2026-12-24T22:39:04Z,wckwan/Alfworld-Olmo3-7B-GRPO-s0-mb1024-ch028-eval-t1r8192aw140,wckwan,0,0,region:us
+2026-12-24T22:40:12Z,Sourish31/pill_plate_20261224_143703,Sourish31,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-24T22:42:51Z,dev72372672/Muse-Glimmer-1.5-30B-GGUF-quant-comparison-KLD-benchmark-12GB,dev72372672,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gguf; llama.cpp; q…
+2026-12-24T22:42:58Z,SDCZX123WESWX/Annoy-PyEdu-Rs,SDCZX123WESWX,0,0,region:us
+2026-12-24T22:42:58Z,SDCZX123WESWX/Annoy-PyEdu-Rs-Raw,SDCZX123WESWX,0,0,region:us
+2026-12-24T22:43:50Z,afsdfga/Annoy-PyEdu-Rs,afsdfga,0,0,region:us
+2026-12-24T22:43:51Z,afsdfga/Annoy-PyEdu-Rs-Raw,afsdfga,0,0,region:us
+2026-12-24T22:45:14Z,david-thrower/HelixLM-eval-slice,david-thrower,0,0,region:us; ml-intern; helixlm; evaluation
+2026-12-24T22:47:16Z,agentlans/wikidata-entity-names,agentlans,0,0,task_categories:text-retrieval; task_categories:translation; annotations_creators:crowdsourced; annotations_creators:machine-generated; language_creators:crowdsourced; language_creators:machine-gener…
+2026-12-24T22:48:54Z,Nason/dol-pwd-database,Nason,0,0,task_categories:tabular-classification; task_categories:tabular-regression; license:other; size_categories:1M<n<10M; region:us; dol; oflc; prevailing-wage; eta-9141; pwd; worksites; lca; eta-9035; h-…
+2026-12-24T22:49:12Z,Infatoshi/openfrontier-mix-iter1,Infatoshi,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; region:us
+2026-12-24T22:50:54Z,g1n0st/160a962a1af15210f5c59635580c07c91e2ccb67,g1n0st,0,0,region:us
+2026-12-24T22:50:59Z,yrahmouni/tmp-retouche,yrahmouni,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-24T22:51:27Z,g1n0st/971c749af830843168e3ddcda66719b7102909f3,g1n0st,0,0,region:us
+2026-12-24T22:51:40Z,toolathlon-eval-02/Annoy-PyEdu-Rs,toolathlon-eval-02,0,0,region:us
+2026-12-24T22:51:41Z,toolathlon-eval-02/Annoy-PyEdu-Rs-Raw,toolathlon-eval-02,0,0,region:us
+2026-12-24T22:55:36Z,SportsReflector/sportsreflector-open-biomechanics,SportsReflector,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; librar…
+2026-12-24T22:56:32Z,Zyroxx66/somali-sft-9k-clean,Zyroxx66,0,0,size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T22:58:02Z,sauravroy34/SmolStem_100M_tokens,sauravroy34,0,0,size_categories:100K<n<1M; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T23:00:16Z,minagayid/atlas-medical-data,minagayid,0,0,license:other; region:us; medical; radiology; chest-x-ray; laboratory; open-data
+2026-12-24T23:00:52Z,Mik123000/dignity-interrupted,Mik123000,0,0,task_categories:text-to-speech; license:mit; size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us; audio; comedy; sketch; text-to-speech
+2026-12-24T23:05:17Z,Sourish31/pill_plate_20261224_144035,Sourish31,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-24T23:05:35Z,g1n0st/8ced88ea384052a41d35d267395cefb9952e9f34,g1n0st,0,0,region:us
+2026-12-24T23:06:10Z,Tawwfik/anim-frames,Tawwfik,0,0,region:us
+2026-12-24T23:06:11Z,temporis-ai/tutorial-patch-texts,temporis-ai,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T23:07:05Z,g1n0st/e0131477d8f225001b0f62fa3c4e691894a4ac97,g1n0st,0,0,region:us
+2026-12-24T23:07:09Z,BreBryBro/oklahoma-prison-probation-sentences,BreBryBro,0,0,language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; criminal-j…
+2026-12-24T23:08:30Z,nikkiklj/physics-commons-bh,nikkiklj,0,0,license:cc-by-4.0; region:us; physics; general-relativity; black-holes; ai-generated
+2026-12-24T23:09:58Z,temporis-ai/tutorial-token-ids,temporis-ai,0,0,size_categories:n<1K; format:parquet; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T23:12:07Z,whisperle/transfer-1,whisperle,0,0,region:us
+2026-12-24T23:12:51Z,g1n0st/97a0248c37341043c458ff229eec9b9bd5caf7a5,g1n0st,0,0,region:us
+2026-12-24T23:16:54Z,g1n0st/0db153d7ddb0cf87fbc143792aa6c8c9636349e4,g1n0st,0,0,region:us
+2026-12-24T23:18:51Z,wietze/what-to-id-atlas-ca,wietze,0,0,region:us
+2026-12-24T23:21:14Z,dlthub/droppable_data_202612241121127591,dlthub,0,0,region:us
+2026-12-24T23:21:29Z,dlthub/read_test_202612241121275424,dlthub,0,0,region:us
