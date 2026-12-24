@@ -1,0 +1,35 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-23T23:23:55Z,bh252/mythos,bh252,0,0,license:mit; region:us
+2026-12-23T23:27:08Z,g1n0st/7cf0178ada608a283a5d5b386c199187fee31aec,g1n0st,0,0,region:us
+2026-12-23T23:31:02Z,deironk/9router-dataset,deironk,0,0,region:us
+2026-12-23T23:31:35Z,minmaxxxer/pinnacle-closing-odds-2024-25,minmaxxxer,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sports; odds; betting; pi…
+2026-12-23T23:32:40Z,Htb5400/mic-titans-logo,Htb5400,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-23T23:34:36Z,g1n0st/59c25c384b45ed07b8825c6436c9130f6852f323,g1n0st,0,0,region:us
+2026-12-23T23:35:24Z,masterofaudio2077/rottie-image-moderation-synthetic,masterofaudio2077,0,0,task_categories:image-classification; license:other; size_categories:1K<n<10K; region:us; synthetic; content-moderation; not-for-all-audiences
+2026-12-23T23:37:20Z,adrianwedd/Fable-4-No-dataset,adrianwedd,0,0,task_categories:text-generation; language:en; language:ar; language:de; language:es; language:fr; language:hi; language:id; language:it; language:ja; language:ko; language:nl; language:pl; language:p…
+2026-12-23T23:39:39Z,g1n0st/8758ca81a6d1e9a8a14262a22c7bde946514d425,g1n0st,0,0,region:us
+2026-12-23T23:40:41Z,trytrycc/spriteai-cc0-2d-game-kits,trytrycc,0,0,language:en; license:cc0-1.0; size_categories:n<1K; format:parquet; modality:audio; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; pi…
+2026-12-23T23:42:58Z,mzurs/env_sections,mzurs,0,0,license:mit; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T23:43:08Z,g1n0st/817848f0d1d21e4bacd9446ae42eaab16d99c1b8,g1n0st,0,0,region:us
+2026-12-23T23:43:50Z,fclbriat/blog-images,fclbriat,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-23T23:44:34Z,ashishshroti14/silent-merge-cal-bench,ashishshroti14,0,0,task_categories:question-answering; task_categories:text-classification; language:en; license:apache-2.0; size_categories:n<1K; region:us; model-merging; calibration; llm-evaluation; uncertainty; mml…
+2026-12-23T23:45:03Z,jwebb11370/yue-bridge-tools,jwebb11370,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-23T23:45:21Z,mzurs/soc_sections,mzurs,0,0,license:mit; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T23:50:08Z,hinsonan/omni-lvis-v1-ovd-benchmark,hinsonan,0,0,size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-23T23:51:53Z,g1n0st/6757abe6726615724185f271f4a0ca308ec242ed,g1n0st,0,0,region:us
+2026-12-23T23:52:28Z,SOLARTODO/solartodo-product-specs-97,SOLARTODO,0,0,task_categories:tabular-classification; multilinguality:multilingual; language:en; language:es; language:fr; language:ar; language:pt; language:ru; language:ko; language:ja; license:cc-by-4.0; size_c…
+2026-12-23T23:53:35Z,g1n0st/de76465d8ff93b890e5acd6ed18d8898f622fd22,g1n0st,0,0,region:us
+2026-12-23T23:56:27Z,maskjp/the-great-outdoors-dataset,maskjp,0,0,task_categories:image-segmentation; task_categories:image-to-text; task_ids:semantic-segmentation; task_ids:image-captioning; language:en; license:cc-by-nc-sa-3.0; size_categories:n<1K; format:parque…
+2026-12-24T00:02:39Z,federicorudolf/llmtwin,federicorudolf,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T00:03:32Z,harsh22742275/Landsat_data,harsh22742275,0,0,license:cc0-1.0; size_categories:n<1K; format:audiofolder; modality:audio; modality:geospatial; library:datasets; library:mlcroissant; region:us; remote-sensing; landsat; multispectral; compression
+2026-12-24T00:03:40Z,Limaocaetano/temporary-fox-reference,Limaocaetano,0,0,region:us
+2026-12-24T00:03:48Z,maxmiller2005sdfdsf/single-hardcoded-json-datasets,maxmiller2005sdfdsf,0,0,license:mit; region:us
+2026-12-24T00:05:02Z,sofia-llm/mathv1-gen-pt-pt-raw,sofia-llm,0,0,region:us
+2026-12-24T00:08:27Z,dhillonv10/aging,dhillonv10,0,0,region:us
+2026-12-24T00:09:04Z,kyphong21/bin-thu-wan,kyphong21,0,0,modality:image; region:us
+2026-12-24T00:12:33Z,reactive-labs/protein-structure-engineering,reactive-labs,0,0,task_categories:reinforcement-learning; task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; r…
+2026-12-24T00:12:42Z,g1n0st/082613ae58ec49dc4db2a6cb76e35934af1fb8dc,g1n0st,0,0,region:us
+2026-12-24T00:13:07Z,latkes/growing-network-e8-scored-v1,latkes,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; growing-network; model-growth; simplestori…
+2026-12-24T00:14:15Z,E-Labs-AI/ai-video-image-prompts,E-Labs-AI,0,0,language:en; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; prompts; image-to-video; text-to-ima…
+2026-12-24T00:14:36Z,g1n0st/387f64b69b531ecdc2354041a8baff476d9a1f21,g1n0st,0,0,region:us
+2026-12-24T00:17:52Z,g1n0st/681ed3a92ff8e75b699835393e0ea31081b377b3,g1n0st,0,0,region:us
