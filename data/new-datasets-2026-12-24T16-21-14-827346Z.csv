@@ -1,0 +1,106 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-24T15:21:25Z,Karmane/solana-memecoin-model-decision-log-2026,Karmane,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:dataset…
+2026-12-24T15:21:55Z,aptologia/us-studies-cars-per-household-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:21:58Z,Qdonnars/ohmywind-buoys,Qdonnars,0,0,language:en; language:fr; license:other; size_categories:100K<n<1M; format:parquet; format:optimized-parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; librar…
+2026-12-24T15:22:28Z,SRPLB2/realcam,SRPLB2,0,0,region:us
+2026-12-24T15:23:24Z,aptologia/us-studies-commute-time-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:24:02Z,jimboHsueh/for_clearance,jimboHsueh,0,0,region:us
+2026-12-24T15:24:27Z,hf-index-slots/clean-dataset-r42b50904,hf-index-slots,0,0,size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:24:52Z,aptologia/us-studies-computers-and-smartphones-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:26:11Z,nttl050611/tmp,nttl050611,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-24T15:26:30Z,aptologia/us-studies-educational-attainment-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:26:35Z,Atlas3D/global-public-domain-lens-vault,Atlas3D,0,0,task_categories:image-feature-extraction; task_categories:audio-classification; task_categories:other; license:cc0-1.0; size_categories:n<1K; region:us; public-domain; cc0; color-science; cubemap; yc…
+2026-12-24T15:27:20Z,aslanq95/cvland-paylasim,aslanq95,0,0,region:us
+2026-12-24T15:27:40Z,dmanningcoe/qwen3-8b-ecevals-2026-12-24,dmanningcoe,0,0,size_categories:n<1K; modality:tabular; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-24T15:27:51Z,dmanningcoe/ecevals,dmanningcoe,0,0,region:us
+2026-12-24T15:27:56Z,aptologia/us-studies-employment-status-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:28:19Z,SRPLB2/vidgen,SRPLB2,0,0,region:us
+2026-12-24T15:29:22Z,aptologia/us-studies-home-heating-fuel-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:29:38Z,Pr0c3ss0r/icmr-aadhar-parts,Pr0c3ss0r,0,0,region:us
+2026-12-24T15:29:49Z,AquaLaboratoryCorp/ornith-agentic-thinking-58k,AquaLaboratoryCorp,0,0,size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:31:13Z,aptologia/us-studies-home-value-distribution-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:32:16Z,Vigomba/experimentsAI-E000006,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; hyperbolic neural networks; Poincare ball; hyperbolic multinomial logistic regression; negative results; reproducibility; experimentsAI
+2026-12-24T15:32:21Z,Vigomba/experimentsAI-E000008,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Dynamic Tanh; ReZero; scaled residual; LayerNorm replacement; negative results; reproducibility; experimentsAI
+2026-12-24T15:32:25Z,Vigomba/experimentsAI-E000012,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Wav-KAN; Kolmogorov-Arnold networks; parameter-matched comparison; negative results; reproducibility; experimentsAI
+2026-12-24T15:32:33Z,Vigomba/experimentsAI-E000013,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Walsh-Hadamard transform; ternary weights; straight-through estimator; structured layers; negative results; reproducibility; experimen…
+2026-12-24T15:32:37Z,Vigomba/experimentsAI-E000014,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; tropical (max-plus) layers; parallel branch; hybrid linear-morphological network; negative results; reproducibility; experimentsAI
+2026-12-24T15:32:42Z,Vigomba/experimentsAI-E000020,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; orthogonal initialization; Hadamard initialization; He initialization; negative results; reproducibility; experimentsAI
+2026-12-24T15:32:47Z,Vigomba/experimentsAI-E000027,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Wav-KAN; log-domain layer; product units; formula structure; negative results; reproducibility; experimentsAI
+2026-12-24T15:32:53Z,anatolicvs/r2s-photos-to-pick-scenes,anatolicvs,0,0,license:cc-by-nc-4.0; size_categories:1K<n<10K; format:imagefolder; modality:3d; modality:image; library:datasets; library:mlcroissant; region:us; robotics; real2sim; mujoco; gaussian-splatting; stru…
+2026-12-24T15:32:57Z,Deverick77/samp-data,Deverick77,0,0,region:us
+2026-12-24T15:33:09Z,aptologia/us-studies-homeowner-cost-burden-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:33:23Z,Dimios45/sim_cube_stacking_spd,Dimios45,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; robotics; lerobot; yam; teleop; simulation; mujoco
+2026-12-24T15:34:34Z,sssggghhh/SubSpeechBench,sssggghhh,0,0,region:us
+2026-12-24T15:34:53Z,alfasamd/qliovo-colab-lamdry,alfasamd,0,0,region:us
+2026-12-24T15:35:04Z,aptologia/us-studies-household-income-distribution-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:36:15Z,Joanne0110/cup_stacking_v5_extra,Joanne0110,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-24T15:36:55Z,SRPLB2/l2d,SRPLB2,0,0,region:us
+2026-12-24T15:36:59Z,aptologia/us-studies-household-size-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:38:17Z,Joanne0110/cup_stacking_v5,Joanne0110,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-24T15:38:25Z,aptologia/us-studies-houses-and-apartment-buildings-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:39:56Z,aptologia/us-studies-how-people-get-to-work-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:40:18Z,MapleSugarMochi/bhl-books-clean,MapleSugarMochi,0,0,task_categories:text-generation; source_datasets:common-pile/biodiversity_heritage_library; language:en; license:cc0-1.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; l…
+2026-12-24T15:40:56Z,ch-min/keyframe-sampling-vla-data-public,ch-min,0,0,region:us
+2026-12-24T15:41:09Z,ethanCSL/robotwin_stack_bowls_two_recorded_50,ethanCSL,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-24T15:41:24Z,SRPLB2/multicam,SRPLB2,0,0,region:us
+2026-12-24T15:41:27Z,ethanCSL/robotwin_stack_bowls_two_recorded_1,ethanCSL,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcr…
+2026-12-24T15:41:34Z,ethanCSL/robotwin_lift_pot_recorded_50,ethanCSL,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:…
+2026-12-24T15:41:44Z,ethanCSL/robotwin_lift_pot_recorded_1,ethanCSL,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcr…
+2026-12-24T15:41:47Z,aptologia/us-studies-industries-people-work-in-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:43:13Z,aptologia/us-studies-internet-access-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:43:13Z,hardik316/vision_finetune,hardik316,0,0,region:us
+2026-12-24T15:44:41Z,LittleYang0531/NVC-train-129,LittleYang0531,0,0,size_categories:10K<n<100K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-24T15:44:42Z,aptologia/us-studies-languages-spoken-at-home-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:45:00Z,IO-AIR/maxcollect,IO-AIR,0,0,region:us
+2026-12-24T15:46:38Z,aptologia/us-studies-median-age-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:47:32Z,hf-index-slots/clean-dataset-rfb1ce6cc,hf-index-slots,0,0,region:us
+2026-12-24T15:48:05Z,aptologia/us-studies-median-home-value-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:48:06Z,PureOne/Vaeliri-VI-Weighted-Stealthiness-Fourier-Spectral-Gaps-and-Stationary-Point-Configurations,PureOne,0,0,language:en; size_categories:n<1K; format:json; modality:document; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2609.03121; arxiv:2612.28816; region:us;…
+2026-12-24T15:49:09Z,hf-index-slots/clean-dataset-r2782468b,hf-index-slots,0,0,size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:49:39Z,aptologia/us-studies-median-household-income-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:50:40Z,Gggghy888uhgg/Ieieie,Gggghy888uhgg,0,0,region:us
+2026-12-24T15:50:44Z,Gggghy888uhgg/Jsiw8e,Gggghy888uhgg,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-24T15:51:05Z,aptologia/us-studies-median-rent-by-bedrooms-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:52:05Z,tagoreagent/verl_deepscaler,tagoreagent,0,0,task_categories:text-generation; language:en; license:mit; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-24T15:52:31Z,aptologia/us-studies-mortgage-free-homes-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:53:57Z,aptologia/us-studies-occupations-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:54:26Z,SRPLB2/droid,SRPLB2,0,0,region:us
+2026-12-24T15:54:57Z,Ragnarokhaa/Yulin_code,Ragnarokhaa,0,0,license:mit; region:us
+2026-12-24T15:55:09Z,tennislayer/2025-pro-tennis-matches-and-grand-slam-pbp,tennislayer,0,0,task_categories:tabular-classification; task_categories:tabular-regression; license:cc-by-4.0; size_categories:100K<n<1M; format:csv; modality:tabular; modality:text; library:datasets; library:pandas…
+2026-12-24T15:55:10Z,pelotheta/pelotheta-basket,pelotheta,0,0,region:us
+2026-12-24T15:55:24Z,aptologia/us-studies-owner-renter-income-gap-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:56:07Z,esox1984/ogrod-rendery,esox1984,0,0,region:us
+2026-12-24T15:56:29Z,fastgpu/published-gpu-hours,fastgpu,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gpu; compute; gpu-…
+2026-12-24T15:57:18Z,aptologia/us-studies-people-without-health-insurance-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T15:57:38Z,hf-index-slots/clean-dataset-rfa0026b6,hf-index-slots,0,0,region:us
+2026-12-24T15:58:44Z,aptologia/us-studies-rent-burden-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:00:18Z,aptologia/us-studies-rent-price-distribution-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:01:55Z,aptologia/us-studies-renters-and-homeowners-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:02:46Z,ssdunit/so101_sim_cube,ssdunit,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-24T16:03:31Z,zengr39/capvlm,zengr39,0,0,size_categories:100K<n<1M; format:json; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:04:11Z,aptologia/us-studies-rooms-per-home-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:05:41Z,aptologia/us-studies-veterans-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:05:51Z,FoolDev/Legion-35B-A3B-MONK-paired,FoolDev,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcrois…
+2026-12-24T16:06:02Z,FoolDev/Legion-35B-A3B-MONK-vision,FoolDev,0,0,task_categories:visual-question-answering; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:image; modality:text; library:datasets; library:pandas; library:polars; library…
+2026-12-24T16:06:49Z,ImJaveediqbal/khowardataset,ImJaveediqbal,0,1,region:us
+2026-12-24T16:06:59Z,vighneshnamaig/text2sql-sqlite-hard-200,vighneshnamaig,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; t…
+2026-12-24T16:07:24Z,aptologia/us-studies-when-people-leave-for-work-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:07:52Z,hf-index-slots/clean-rag-dataset-rdf4e6c72,hf-index-slots,0,0,region:us
+2026-12-24T16:09:47Z,aptologia/us-studies-when-residents-moved-in-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:09:54Z,aroushan/sdss-catalog-audit,aroushan,0,0,license:cc-by-4.0; region:us
+2026-12-24T16:09:56Z,liujiting/EmpirAct_data,liujiting,0,0,region:us
+2026-12-24T16:10:19Z,nnumbers/reflex-d0,nnumbers,0,0,task_categories:text-classification; language:en; language:es; language:pt; license:cc-by-4.0; region:us; reflex; agents; tool-use; decision-making; synthetic; d0
+2026-12-24T16:10:57Z,Iceky/InstructVC-bench-en-v4,Iceky,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-24T16:11:47Z,nnumbers/reflex-dt3,nnumbers,0,0,task_categories:text-classification; language:en; language:es; language:pt; license:cc-by-4.0; size_categories:10M<n<100M; region:us; reflex; agents; decision-table; policy; rule-based; synthetic; dt3
+2026-12-24T16:12:07Z,hf-index-slots/clean-dataset-r4023e615,hf-index-slots,0,0,region:us
+2026-12-24T16:12:16Z,aptologia/us-studies-where-new-residents-come-from-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:13:25Z,nnumbers/reflex-eval-suites,nnumbers,0,0,task_categories:text-classification; language:en; language:es; language:pt; license:cc-by-4.0; region:us; reflex; agents; tool-use; decision-making; evaluation; synthetic
+2026-12-24T16:13:44Z,nnumbers/reflex-foundation-v3,nnumbers,0,0,task_categories:text-classification; language:en; language:es; language:pt; license:cc-by-4.0; size_categories:1M<n<10M; region:us; reflex; agents; tool-use; decision-making; synthetic; foundation-v3
+2026-12-24T16:14:15Z,aptologia/us-studies-why-homes-sit-empty-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:14:18Z,nnumbers/reflex-g1,nnumbers,0,0,task_categories:text-classification; language:en; language:es; language:pt; license:cc-by-4.0; region:us; reflex; agents; tool-use; decision-making; synthetic; g1; b3-clean
+2026-12-24T16:14:33Z,hf-index-slots/dna-element-classifier-r75675992,hf-index-slots,0,0,size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:14:36Z,nnumbers/reflex-nre-v2,nnumbers,0,0,task_categories:text-classification; language:en; language:es; language:pt; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars…
+2026-12-24T16:14:58Z,Adel-Moumen/d27_fm_40k_diverse_turbo_qwen_calibrated,Adel-Moumen,0,0,region:us
+2026-12-24T16:15:30Z,AlazarW/noise-resources,AlazarW,0,0,region:us
+2026-12-24T16:16:14Z,aptologia/us-studies-year-homes-were-built-local-2026,aptologia,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T16:17:58Z,hf-index-slots/dna-module-classifier-r4295cea9,hf-index-slots,0,0,size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
