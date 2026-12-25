@@ -1,0 +1,125 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-25T20:21:28Z,hongcoding/tally-bounds,hongcoding,0,0,license:mit; region:us
+2026-12-25T20:21:36Z,pxfield/NorvinskBound-Exilium-DEMO,pxfield,0,0,license:cc-by-nc-nd-4.0; region:us
+2026-12-25T20:21:46Z,bugraymn/game-player-anomaly-detection,bugraymn,0,0,task_categories:tabular-classification; license:mit; size_categories:10K<n<100K; format:parquet; modality:tabular; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; anom…
+2026-12-25T20:22:51Z,bugraymn/tokenizer-efficiency-system-logs,bugraymn,0,0,task_categories:text-classification; task_categories:token-classification; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask…
+2026-12-25T20:24:58Z,Dover21/ddy-direct-pub-506,Dover21,0,0,region:us
+2026-12-25T20:24:59Z,Dest120/ddy-direct-pub-506,Dest120,0,0,region:us
+2026-12-25T20:25:50Z,ale-wetlab/ale-tasks-wetlab,ale-wetlab,0,0,region:us
+2026-12-25T20:25:53Z,ale-wetlab/ale-tasks-wetlab-runs,ale-wetlab,0,0,region:us
+2026-12-25T20:26:13Z,tmtanu/Data,tmtanu,0,1,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-25T20:26:19Z,Dover21/ddy-direct-pub-236,Dover21,0,0,modality:text; region:us
+2026-12-25T20:26:19Z,Dover21/ddy-direct-pub-237,Dover21,0,0,region:us
+2026-12-25T20:26:19Z,Dover21/ddy-direct-pub-235,Dover21,0,0,region:us
+2026-12-25T20:26:19Z,Dover21/ddy-direct-pub-234,Dover21,0,0,region:us
+2026-12-25T20:26:19Z,Dover21/ddy-direct-pub-230,Dover21,0,0,region:us
+2026-12-25T20:26:19Z,Dover21/ddy-direct-pub-231,Dover21,0,0,region:us
+2026-12-25T20:26:19Z,Dover21/ddy-direct-pub-232,Dover21,0,0,region:us
+2026-12-25T20:26:20Z,Dover21/ddy-direct-pub-233,Dover21,0,0,region:us
+2026-12-25T20:26:20Z,Dest120/ddy-direct-pub-233,Dest120,0,0,region:us
+2026-12-25T20:26:20Z,Dover21/ddy-direct-pub-238,Dover21,0,0,region:us
+2026-12-25T20:26:46Z,Dest120/ddy-direct-pub-236,Dest120,0,0,modality:text; region:us
+2026-12-25T20:26:46Z,Dest120/ddy-direct-pub-237,Dest120,0,0,region:us
+2026-12-25T20:26:46Z,Dest120/ddy-direct-pub-234,Dest120,0,0,region:us
+2026-12-25T20:26:46Z,Dest120/ddy-direct-pub-235,Dest120,0,0,region:us
+2026-12-25T20:26:46Z,Dest120/ddy-direct-pub-230,Dest120,0,0,region:us
+2026-12-25T20:26:47Z,Dest120/ddy-direct-pub-232,Dest120,0,0,region:us
+2026-12-25T20:26:47Z,Dest120/ddy-direct-pub-231,Dest120,0,0,region:us
+2026-12-25T20:26:48Z,Dest120/ddy-direct-pub-238,Dest120,0,0,region:us
+2026-12-25T20:27:25Z,nootxlm/quiet-rooms-godot,nootxlm,0,0,language:en; license:mit; size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us; audio; music; game-development; godot; lofi; ambient
+2026-12-25T20:30:57Z,jaeikkim/robotwin2-repaired-augmentation-20261225,jaeikkim,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-25T20:31:20Z,alinalinalina/sticker-reference,alinalinalina,0,0,region:us
+2026-12-25T20:33:34Z,malududafran/peracarida-multimodal,malududafran,0,0,license:cc-by-4.0; region:us
+2026-12-25T20:33:49Z,vlad-grig/europe-tech-hiring-weekly,vlad-grig,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; jobs; labor-ma…
+2026-12-25T20:33:59Z,minmaxxxer/champions-league-europa-league-odds,minmaxxxer,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sports; odds; betting; socc…
+2026-12-25T20:34:27Z,minmaxxxer/atp-challenger-tennis-odds,minmaxxxer,0,0,license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sports; odds; betting; tennis;…
+2026-12-25T20:34:50Z,g1n0st/fe4e352db17c706a7434969152cb26ec7c0437d3,g1n0st,0,0,region:us
+2026-12-25T20:34:55Z,minmaxxxer/bookmaker-closing-odds-accuracy,minmaxxxer,0,0,license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; sports; odds; betting; closing-…
+2026-12-25T20:34:56Z,Dover21/ddy-direct-pub-507,Dover21,0,0,region:us
+2026-12-25T20:35:34Z,Dest120/ddy-direct-pub-507,Dest120,0,0,region:us
+2026-12-25T20:37:50Z,bowmark-ai/nail-salon-prices-by-salon,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-25T20:38:44Z,bowmark-ai/day-spa-prices-by-spa,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcr…
+2026-12-25T20:38:46Z,bowmark-ai/soulcycle-prices-by-region,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissan…
+2026-12-25T20:39:05Z,igoreduardoai/dengue-brazil-2018-2024,igoreduardoai,0,0,task_categories:time-series-forecasting; task_categories:tabular-regression; language:en; language:pt; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; librar…
+2026-12-25T20:39:06Z,husseinalnaffakh/reel-frames-tmp,husseinalnaffakh,0,0,region:us
+2026-12-25T20:41:21Z,carrat/backuploras1,carrat,0,0,region:us
+2026-12-25T20:43:24Z,Jxy0911/task2_stack_movedcam_v2,Jxy0911,0,0,region:us
+2026-12-25T20:43:40Z,KMinato/llmGhostWriter-dpo,KMinato,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region…
+2026-12-25T20:43:46Z,WarpifyRobotics/inspection-robot-thermal-alignment,WarpifyRobotics,0,0,size_categories:1K<n<10K; format:csv; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; synthetic; tabular; computer-vision; thermography;…
+2026-12-25T20:43:59Z,celestialnebula/NEBULA-DATA-OPEN,celestialnebula,0,0,license:mit; region:us
+2026-12-25T20:44:57Z,aaire/GlotCrawl-60,aaire,0,0,region:us
+2026-12-25T20:44:57Z,Dover21/ddy-direct-pub-508,Dover21,0,0,region:us
+2026-12-25T20:45:03Z,estishara/estishara-demo,estishara,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-25T20:45:29Z,Dest120/ddy-direct-pub-508,Dest120,0,0,region:us
+2026-12-25T20:47:02Z,Gggghy888uhgg/Jrieie,Gggghy888uhgg,0,0,region:us
+2026-12-25T20:48:03Z,yanxiaodong/Annoy-PyEdu-Rs,yanxiaodong,0,0,region:us
+2026-12-25T20:48:03Z,yanxiaodong/Annoy-PyEdu-Rs-Raw,yanxiaodong,0,0,region:us
+2026-12-25T20:48:38Z,GrimSqueaker/magi-variant-readings,GrimSqueaker,0,0,language:en; license:cc-by-4.0; size_categories:100K<n<1M; modality:tabular; modality:text; region:us; genomics; variant-effect-prediction; clinvar; splicing; clinical-genetics
+2026-12-25T20:49:18Z,LLDDSS/situated_spatial_VQA,LLDDSS,0,0,task_categories:visual-question-answering; language:en; license:cc-by-sa-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:pol…
+2026-12-25T20:49:54Z,g1n0st/691c483fcfb0c7bc86475dceb23800b785204e7b,g1n0st,0,0,region:us
+2026-12-25T20:50:50Z,chataiapp/messy-orders,chataiapp,0,0,language:en; size_categories:n<1K; format:json; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; spreadsheets; tabular; llm-evaluatio…
+2026-12-25T20:54:33Z,g1n0st/ba8ab3433253030239e4c592a97fb353470df180,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-25T20:54:44Z,ailayoffs/earnings-vendor-risk-layoffs-2026-2027,ailayoffs,0,0,task_categories:tabular-classification; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; finance; layoffs; warn-act; sp500; alternative-data; vend…
+2026-12-25T20:54:56Z,Dover21/ddy-direct-pub-509,Dover21,0,0,region:us
+2026-12-25T20:54:57Z,Dest120/ddy-direct-pub-509,Dest120,0,0,region:us
+2026-12-25T20:55:23Z,Moni73/polymarket-whale-uma-perps-snapshot,Moni73,0,0,task_categories:tabular-regression; task_categories:time-series-forecasting; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library…
+2026-12-25T20:57:09Z,haseebc/stagehand-model-scorecard,haseebc,0,0,language:en; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agents; coding-agents;…
+2026-12-25T20:57:15Z,BougieZoe/3dp-agent-benchmark,BougieZoe,0,0,license:cc-by-4.0; size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-25T20:58:18Z,simondjanssen/ai-impact-map,simondjanssen,0,1,language:en; language:nl; language:de; language:fr; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library…
+2026-12-25T20:58:24Z,g1n0st/a23106ce4503ee2ea73d52444641d19865d6e7cf,g1n0st,0,0,region:us
+2026-12-25T20:59:06Z,chataiapp/workplace-ai-reliability,chataiapp,0,0,language:en; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; llm-evaluation; tabular; document-un…
+2026-12-25T21:01:19Z,dlandayan/aule-shards-parquet,dlandayan,0,0,region:us
+2026-12-25T21:01:36Z,mouadtarif/RRD-MoE,mouadtarif,0,0,language:en; license:other; region:us; mixture-of-experts; moe; expert-collapse; load-balancing; routing; self-healing; rotation; doctor; fair-router; rrd; deep-learning; pytorch; research
+2026-12-25T21:02:16Z,benedictsoto/vanilla-extract-substitute-guide-5,benedictsoto,0,0,language:en; license:mit; region:us; cooking; baking; vanilla; flavor
+2026-12-25T21:02:17Z,raaccoon/time-lens,raaccoon,0,0,license:cc-by-4.0; region:us; mechanistic-interpretability; rope; attention; kv-cache; spin-echo; lfm2; spectroscopy
+2026-12-25T21:03:06Z,mertdurukan/halftoken-runs,mertdurukan,0,0,language:en; license:mit; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; agents; coding-agen…
+2026-12-25T21:03:15Z,FalaSapiens/uga-novelinha,FalaSapiens,0,0,region:us
+2026-12-25T21:03:24Z,jumellet/record-test_20261225_220130,jumellet,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-25T21:03:37Z,benedictsoto/gatorade-flavors-guide-5,benedictsoto,0,0,region:us
+2026-12-25T21:04:44Z,bowmark-ai/puregym-prices-by-gym,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-25T21:04:45Z,bowmark-ai/solidcore-and-corepower-yoga-prices-by-studio,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-25T21:04:57Z,Dover21/ddy-direct-pub-510,Dover21,0,0,region:us
+2026-12-25T21:05:12Z,bowmark-ai/restaurant-chain-menu-prices-by-location,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-25T21:05:14Z,bowmark-ai/massage-and-facial-prices-by-location,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-25T21:05:16Z,bowmark-ai/waxing-prices-by-location,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-25T21:05:17Z,bowmark-ai/haircut-prices-by-salon,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-25T21:05:19Z,bowmark-ai/med-spa-prices-by-location,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-25T21:05:26Z,Dest120/ddy-direct-pub-510,Dest120,0,0,region:us
+2026-12-25T21:05:43Z,Dover21/ddy-direct-pub-240,Dover21,0,0,region:us
+2026-12-25T21:05:43Z,Dover21/ddy-direct-pub-246,Dover21,0,0,region:us
+2026-12-25T21:05:43Z,Dover21/ddy-direct-pub-248,Dover21,0,0,region:us
+2026-12-25T21:05:43Z,Dover21/ddy-direct-pub-242,Dover21,0,0,region:us
+2026-12-25T21:05:43Z,Dover21/ddy-direct-pub-244,Dover21,0,0,region:us
+2026-12-25T21:05:44Z,Dest120/ddy-direct-pub-243,Dest120,0,0,region:us
+2026-12-25T21:05:44Z,Dover21/ddy-direct-pub-247,Dover21,0,0,region:us
+2026-12-25T21:05:44Z,Dest120/ddy-direct-pub-241,Dest120,0,0,region:us
+2026-12-25T21:05:44Z,Dover21/ddy-direct-pub-243,Dover21,0,0,region:us
+2026-12-25T21:05:44Z,Dest120/ddy-direct-pub-242,Dest120,0,0,region:us
+2026-12-25T21:05:44Z,Dover21/ddy-direct-pub-241,Dover21,0,0,region:us
+2026-12-25T21:05:44Z,Dest120/ddy-direct-pub-240,Dest120,0,0,region:us
+2026-12-25T21:05:44Z,Dest120/ddy-direct-pub-246,Dest120,0,0,region:us
+2026-12-25T21:05:44Z,Dover21/ddy-direct-pub-245,Dover21,0,0,region:us
+2026-12-25T21:05:46Z,benedictsoto/bubly-sparkling-water-flavors-guide-5,benedictsoto,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; sparkling-water; bubly; beverages; flavor-guide; consumer-guide
+2026-12-25T21:06:08Z,Dest120/ddy-direct-pub-245,Dest120,0,0,modality:text; region:us
+2026-12-25T21:06:08Z,Dest120/ddy-direct-pub-247,Dest120,0,0,region:us
+2026-12-25T21:06:11Z,Dest120/ddy-direct-pub-244,Dest120,0,0,modality:text; region:us
+2026-12-25T21:06:15Z,Shrijanagain/SKT-HIN-Clean-Merged,Shrijanagain,0,0,region:us
+2026-12-25T21:06:17Z,Dest120/ddy-direct-pub-248,Dest120,0,0,region:us
+2026-12-25T21:07:41Z,MoMarzouk/FaseehLM-600M-Tokens-V0.2,MoMarzouk,0,0,region:us
+2026-12-25T21:08:02Z,benedictsoto/kingbull-ebike-review-guide-5,benedictsoto,0,0,region:us
+2026-12-25T21:08:06Z,SRPLB2/molmospaces-walkthroughs,SRPLB2,0,0,license:cc-by-4.0; region:us
+2026-12-25T21:09:26Z,g1n0st/ae0ae9181ba667345a039725ccd8d0ae718b0e20,g1n0st,0,0,region:us
+2026-12-25T21:09:34Z,benedictsoto/windows-games-on-mac-guide-5,benedictsoto,0,0,region:us
+2026-12-25T21:10:41Z,ondrxx/slavic_lora,ondrxx,0,0,region:us
+2026-12-25T21:11:08Z,benedictsoto/farmhouse-table-with-bench-guide-5,benedictsoto,0,0,language:en; region:us; farmhouse-table; dining-table; bench-seating; home-guide
+2026-12-25T21:11:19Z,attacker323/hf_t9_audio_7k4q2,attacker323,0,0,license:apache-2.0; size_categories:n<1K; modality:audio; region:us
+2026-12-25T21:12:51Z,benedictsoto/ube-vs-taro-guide-5,benedictsoto,0,0,region:us
+2026-12-25T21:14:34Z,benedictsoto/shapeoko-cnc-router-guide-5,benedictsoto,0,0,region:us
+2026-12-25T21:14:56Z,Dover21/ddy-direct-pub-511,Dover21,0,0,region:us
+2026-12-25T21:14:57Z,Dest120/ddy-direct-pub-511,Dest120,0,0,modality:text; region:us
+2026-12-25T21:16:23Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-25T21:16:43Z,msteele3/smash-counterplay-data,msteele3,0,0,language:en; license:mit; size_categories:10M<n<100M; modality:tabular; region:us; gameplay; offline-learning; tabular; numpy; imitation-learning
+2026-12-25T21:16:47Z,benedictsoto/drill-press-rpm-chart-guide-5,benedictsoto,0,0,language:en; license:mit; region:us; drill-press; rpm-chart; workshop; machining; reference-guide
+2026-12-25T21:16:50Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-25T21:18:53Z,benedictsoto/household-stain-care-guide-5,benedictsoto,0,0,language:en; license:mit; size_categories:n<1K; region:us; household; stain-removal; laundry; home-care
+2026-12-25T21:20:28Z,g1n0st/a8b75c5e1dd904e5d80d55c41fc01764550ee947,g1n0st,0,0,region:us
