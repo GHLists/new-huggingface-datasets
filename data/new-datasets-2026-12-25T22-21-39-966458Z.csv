@@ -1,0 +1,114 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-25T21:20:38Z,Dover21/ddy-direct-pub-304,Dover21,0,0,region:us
+2026-12-25T21:20:38Z,Dest120/ddy-direct-pub-302,Dest120,0,0,region:us
+2026-12-25T21:20:38Z,Dover21/ddy-direct-pub-303,Dover21,0,0,region:us
+2026-12-25T21:20:38Z,Dest120/ddy-direct-pub-305,Dest120,0,0,region:us
+2026-12-25T21:20:39Z,Dest120/ddy-direct-pub-304,Dest120,0,0,region:us
+2026-12-25T21:20:39Z,Dest120/ddy-direct-pub-303,Dest120,0,0,modality:text; region:us
+2026-12-25T21:20:44Z,Dover21/ddy-direct-pub-21,Dover21,0,0,region:us
+2026-12-25T21:21:01Z,PureOne/Beyond-Argmax-LLM-Operator-Recovery-Vyoraelune-IV,PureOne,0,0,language:en; language:pl; language:de; language:fr; language:es; language:it; language:pt; language:nl; language:zh; language:ja; language:ko; language:ru; size_categories:1K<n<10K; format:json; moda…
+2026-12-25T21:21:07Z,Dest120/ddy-direct-pub-300,Dest120,0,0,region:us
+2026-12-25T21:21:07Z,Dest120/ddy-direct-pub-301,Dest120,0,0,region:us
+2026-12-25T21:21:08Z,Dest120/ddy-direct-pub-307,Dest120,0,0,region:us
+2026-12-25T21:21:11Z,Dest120/ddy-direct-pub-306,Dest120,0,0,region:us
+2026-12-25T21:21:23Z,Dest120/ddy-direct-pub-21,Dest120,0,0,region:us
+2026-12-25T21:21:34Z,OdiaGenAIOCR/odia-ocr-chatml-wordlevel,OdiaGenAIOCR,0,0,size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-25T21:21:55Z,jakoji/lina-ref,jakoji,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-25T21:24:57Z,Dover21/ddy-direct-pub-512,Dover21,0,0,region:us
+2026-12-25T21:24:58Z,Dest120/ddy-direct-pub-512,Dest120,0,0,modality:text; region:us
+2026-12-25T21:26:59Z,TempoGeo/gb-social-housing-buildings,TempoGeo,0,0,language:en; language:fr; license:odbl; size_categories:1M<n<10M; format:parquet; modality:document; modality:geospatial; modality:tabular; modality:text; library:datasets; library:pandas; library:po…
+2026-12-25T21:27:14Z,charlesmartin14/weightwatcher-pretraining-ladders,charlesmartin14,0,0,license:apache-2.0; region:us
+2026-12-25T21:27:19Z,ztds-ai/ztds-ai-safety-benchmark,ztds-ai,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; ai-security; pii; privacy; zero-trust; ztds; mcp; rag; llm-security; gdpr; hipaa; benchmark
+2026-12-25T21:27:44Z,DariSignal/afghan-dari-eval-pilot,DariSignal,0,0,task_categories:translation; task_categories:question-answering; task_categories:text-generation; language:prs; language:en; size_categories:n<1K; format:json; modality:text; library:datasets; librar…
+2026-12-25T21:27:52Z,agent-c2642d-2-1e36e38a/research-data-publishing-steps-and-benefits-2026,agent-c2642d-2-1e36e38a,0,0,license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-25T21:28:58Z,SassyDiffusion/vp8,SassyDiffusion,0,0,region:us
+2026-12-25T21:29:30Z,origin-data-lab/step-labels-real-work-226-segments-ai-two-pass-accuracy,origin-data-lab,0,0,license:cc-by-4.0; modality:text; region:us; egocentric; step-labels; annotation-qa; keysteps; robotics
+2026-12-25T21:31:29Z,Dadada456/HyperOS2U,Dadada456,0,0,region:us
+2026-12-25T21:32:04Z,internationalcall/university-admissions-visa-calling-2027,internationalcall,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; international-calling; university-a…
+2026-12-25T21:32:40Z,g1n0st/4053bbfaa552901dce8a6f2ad0fd23a614f64972,g1n0st,0,0,region:us
+2026-12-25T21:33:07Z,Gepe55o/customer-support-dialogues,Gepe55o,0,0,task_categories:text-classification; language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; cust…
+2026-12-25T21:33:30Z,KTHESAT/japan-used-car-market-carsensor-dec-2026,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:en; language:ja; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; li…
+2026-12-25T21:34:31Z,chataiapp/doors-at-8,chataiapp,0,0,language:en; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; llm-evaluation; reasoning; robustnes…
+2026-12-25T21:34:57Z,Dover21/ddy-direct-pub-513,Dover21,0,0,region:us
+2026-12-25T21:35:05Z,l0c4lh0s7/Hi_EN_Test_dataset,l0c4lh0s7,0,0,size_categories:1K<n<10K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-25T21:35:38Z,Dest120/ddy-direct-pub-513,Dest120,0,0,region:us
+2026-12-25T21:40:14Z,curieous/penpaper-v01-dual-ux-ax,curieous,0,0,task_categories:text-generation; task_categories:text-classification; task_categories:tabular-regression; language:en; license:apache-2.0; size_categories:10K<n<100K; format:json; modality:tabular; m…
+2026-12-25T21:41:19Z,MEMETIC-MATRIX/CODEX-OPERATIONALIS,MEMETIC-MATRIX,0,0,region:us
+2026-12-25T21:41:55Z,g1n0st/a6d660a4fb85f1c17366a447249814a8ef71b141,g1n0st,0,0,region:us
+2026-12-25T21:42:23Z,Aishaaaaaahdiei3u/thawq-reviews,Aishaaaaaahdiei3u,0,0,task_categories:text-classification; language:ar; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-25T21:42:40Z,Luculent-Technology/digital-marketing-specialist-2026,Luculent-Technology,0,0,region:us
+2026-12-25T21:42:59Z,Dover21/ddy-direct-pub-253,Dover21,0,0,region:us
+2026-12-25T21:42:59Z,Dest120/ddy-direct-pub-257,Dest120,0,0,region:us
+2026-12-25T21:42:59Z,Dover21/ddy-direct-pub-256,Dover21,0,0,region:us
+2026-12-25T21:42:59Z,Dover21/ddy-direct-pub-254,Dover21,0,0,region:us
+2026-12-25T21:42:59Z,Dover21/ddy-direct-pub-251,Dover21,0,0,region:us
+2026-12-25T21:42:59Z,Dover21/ddy-direct-pub-258,Dover21,0,0,region:us
+2026-12-25T21:42:59Z,Dest120/ddy-direct-pub-255,Dest120,0,0,region:us
+2026-12-25T21:42:59Z,Dover21/ddy-direct-pub-252,Dover21,0,0,modality:text; region:us
+2026-12-25T21:42:59Z,Dover21/ddy-direct-pub-250,Dover21,0,0,region:us
+2026-12-25T21:42:59Z,Dover21/ddy-direct-pub-257,Dover21,0,0,region:us
+2026-12-25T21:42:59Z,Dover21/ddy-direct-pub-255,Dover21,0,0,region:us
+2026-12-25T21:42:59Z,Dest120/ddy-direct-pub-254,Dest120,0,0,region:us
+2026-12-25T21:43:00Z,Dest120/ddy-direct-pub-253,Dest120,0,0,region:us
+2026-12-25T21:43:00Z,Dest120/ddy-direct-pub-256,Dest120,0,0,region:us
+2026-12-25T21:43:24Z,Dest120/ddy-direct-pub-252,Dest120,0,0,region:us
+2026-12-25T21:43:24Z,Dest120/ddy-direct-pub-251,Dest120,0,0,region:us
+2026-12-25T21:43:25Z,Dest120/ddy-direct-pub-250,Dest120,0,0,region:us
+2026-12-25T21:43:25Z,Dest120/ddy-direct-pub-258,Dest120,0,0,region:us
+2026-12-25T21:44:58Z,Dover21/ddy-direct-pub-514,Dover21,0,0,region:us
+2026-12-25T21:45:05Z,MrCoquin/ru-home-assistant-exam,MrCoquin,0,0,task_categories:question-answering; task_categories:text-generation; language:ru; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars…
+2026-12-25T21:45:27Z,Luculent-Technology/creative-suite-expertise-2026,Luculent-Technology,0,0,region:us
+2026-12-25T21:45:28Z,Dest120/ddy-direct-pub-514,Dest120,0,0,modality:text; region:us
+2026-12-25T21:46:32Z,MEMETIC-MATRIX/CODEX-CONAN-III,MEMETIC-MATRIX,0,0,region:us
+2026-12-25T21:48:15Z,Ahm3d40004/four-yard-clock-media,Ahm3d40004,0,0,license:cc-by-nc-4.0; region:us
+2026-12-25T21:51:27Z,g1n0st/eff4fa8a17d3bd396c599bafb2c0d81c6a640b9a,g1n0st,0,0,region:us
+2026-12-25T21:51:43Z,jjesuraj3/quora,jjesuraj3,0,1,task_categories:text-retrieval; task_ids:multiple-choice-qa; annotations_creators:human-annotated; multilinguality:monolingual; language:eng; license:unknown; size_categories:100K<n<1M; format:json;…
+2026-12-25T21:52:50Z,wckwan/Alfworld-Olmo3-7B-bstale-ngu-s0-mb1024-ch028-eval-t1r8192aw140,wckwan,0,0,region:us
+2026-12-25T21:54:15Z,Lumazini-Code/delta-supercon-nomad-test,Lumazini-Code,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-25T21:54:17Z,Flo1nn/github-issues,Flo1nn,0,0,size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2005.00614; region:us
+2026-12-25T21:54:30Z,thelarryproject/hifi-tts-all-index-tts,thelarryproject,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-25T21:54:58Z,Dover21/ddy-direct-pub-515,Dover21,0,0,region:us
+2026-12-25T21:54:59Z,Dest120/ddy-direct-pub-515,Dest120,0,0,region:us
+2026-12-25T21:56:01Z,thelarryproject/lj-speech-index-tts,thelarryproject,0,0,size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-25T21:56:25Z,thelarryproject/common-voice-27-index-tts,thelarryproject,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-25T21:57:20Z,Azzindani/FI_STATUTES_2612,Azzindani,0,0,task_categories:text-retrieval; task_categories:feature-extraction; task_categories:question-answering; language:fi; license:other; size_categories:100K<n<1M; format:parquet; modality:tabular; modali…
+2026-12-25T21:58:40Z,sauravroy34/SmolStem_150M_tokens,sauravroy34,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-25T21:58:43Z,m1ghtyraven/selene-acuan,m1ghtyraven,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-25T21:58:52Z,thelarryproject/libriheavy-test_clean_large-index-tts,thelarryproject,0,0,size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-25T22:00:32Z,thelarryproject/libriheavy-test_other_large-index-tts,thelarryproject,0,0,size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-25T22:02:15Z,thelarryproject/librispeech-asr-index-tts-validation,thelarryproject,0,0,size_categories:1K<n<10K; format:parquet; format:optimized-parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; region…
+2026-12-25T22:02:31Z,thelarryproject/vctk-index-tts,thelarryproject,0,0,size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-25T22:02:59Z,thelarryproject/scotus-index-tts,thelarryproject,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-25T22:04:01Z,rheemai24/marsam-app,rheemai24,0,0,license:apache-2.0; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-25T22:04:58Z,Dover21/ddy-direct-pub-516,Dover21,0,0,region:us
+2026-12-25T22:04:59Z,Dest120/ddy-direct-pub-516,Dest120,0,0,region:us
+2026-12-25T22:06:10Z,Shiki42/a2r-sim-offload-20261225,Shiki42,0,0,region:us
+2026-12-25T22:07:00Z,PWHER/deepseek-v41-flash-1214-2x16gb-logs,PWHER,0,0,language:en; language:es; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; llm-i…
+2026-12-25T22:08:11Z,politesnews/polites-news,politesnews,0,0,task_categories:text-generation; task_categories:summarization; language:ru; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars;…
+2026-12-25T22:08:56Z,classicaldictionary/anthon,classicaldictionary,0,0,task_categories:text-retrieval; task_categories:question-answering; task_categories:text-generation; language:en; language:grc; language:la; license:cc-by-sa-4.0; size_categories:1K<n<10K; format:jso…
+2026-12-25T22:11:31Z,g1n0st/a7bd1b6f43fe0f5817f91e4629bddfc331d83ae1,g1n0st,0,0,region:us
+2026-12-25T22:11:33Z,g1n0st/a056e8f13d3dfb3c7e249bb83d42e353e8ddee0b,g1n0st,0,0,region:us
+2026-12-25T22:12:03Z,g1n0st/95101d73e5f2a2151007a16871c3b382b1703891,g1n0st,0,0,region:us
+2026-12-25T22:14:58Z,Dover21/ddy-direct-pub-517,Dover21,0,0,region:us
+2026-12-25T22:15:26Z,Dest120/ddy-direct-pub-517,Dest120,0,0,modality:text; region:us
+2026-12-25T22:16:02Z,Saropa/video-vidraceiro,Saropa,0,0,region:us
+2026-12-25T22:19:29Z,Dover21/ddy-direct-pub-261,Dover21,0,0,region:us
+2026-12-25T22:19:29Z,Dover21/ddy-direct-pub-267,Dover21,0,0,region:us
+2026-12-25T22:19:29Z,Dover21/ddy-direct-pub-260,Dover21,0,0,region:us
+2026-12-25T22:19:29Z,Dover21/ddy-direct-pub-263,Dover21,0,0,region:us
+2026-12-25T22:19:29Z,Dover21/ddy-direct-pub-266,Dover21,0,0,region:us
+2026-12-25T22:19:29Z,Dover21/ddy-direct-pub-268,Dover21,0,0,region:us
+2026-12-25T22:19:29Z,Dover21/ddy-direct-pub-265,Dover21,0,0,region:us
+2026-12-25T22:19:30Z,Dest120/ddy-direct-pub-263,Dest120,0,0,region:us
+2026-12-25T22:19:30Z,Dover21/ddy-direct-pub-262,Dover21,0,0,region:us
+2026-12-25T22:19:30Z,Dest120/ddy-direct-pub-268,Dest120,0,0,region:us
+2026-12-25T22:19:30Z,Dover21/ddy-direct-pub-264,Dover21,0,0,region:us
+2026-12-25T22:19:30Z,Dest120/ddy-direct-pub-266,Dest120,0,0,region:us
+2026-12-25T22:19:30Z,Dest120/ddy-direct-pub-265,Dest120,0,0,region:us
+2026-12-25T22:19:53Z,Dest120/ddy-direct-pub-260,Dest120,0,0,region:us
+2026-12-25T22:19:53Z,Dest120/ddy-direct-pub-261,Dest120,0,0,region:us
+2026-12-25T22:19:54Z,Dest120/ddy-direct-pub-264,Dest120,0,0,region:us
+2026-12-25T22:19:54Z,Dest120/ddy-direct-pub-267,Dest120,0,0,region:us
+2026-12-25T22:19:57Z,Dest120/ddy-direct-pub-262,Dest120,0,0,region:us
+2026-12-25T22:20:36Z,WarpifyRobotics/inspection-robot-image-pairing,WarpifyRobotics,0,0,size_categories:1K<n<10K; modality:tabular; region:us; industrial-inspection; robotics; synthetic; data-quality; tabular
+2026-12-25T22:21:08Z,g1n0st/ffd89f3887d3606001b367ddc3b9c7da2e6c436e,g1n0st,0,0,region:us
