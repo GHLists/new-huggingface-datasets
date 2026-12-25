@@ -1,0 +1,74 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-25T18:21:17Z,Blackrat1001/santa-pedota-frames,Blackrat1001,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-25T18:22:41Z,jpllm/rewrite-mercury3,jpllm,0,0,task_categories:summarization; task_categories:text-generation; language:en; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-25T18:24:01Z,eadxm/Kestrel-Arch-Online,eadxm,0,0,region:us
+2026-12-25T18:25:15Z,Abhayn01/ARKA-V19-Clean-200K-Data,Abhayn01,0,0,size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-25T18:25:54Z,eadxm/Kestrel-Arch-Offline,eadxm,0,0,region:us
+2026-12-25T18:27:00Z,CareJobsNow/jan-2027-us-prn-weekend-healthcare-shifts,CareJobsNow,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; healthcare; nursin…
+2026-12-25T18:27:27Z,DENLIAI/Z1-dataset,DENLIAI,0,0,license:mit; region:us
+2026-12-25T18:27:30Z,Chaenn/so101_onecube_sim_drphysv2_high_450,Chaenn,0,0,task_categories:robotics; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libra…
+2026-12-25T18:28:44Z,MustaphaL/arab-government-pay-scales,MustaphaL,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; salary; civil-serv…
+2026-12-25T18:30:15Z,eVoost/international-housing-cost-overburden,eVoost,0,0,language:en; language:es; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; housing;…
+2026-12-25T18:30:16Z,eVoost/international-overcrowding,eVoost,0,0,language:en; language:es; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; housing;…
+2026-12-25T18:30:26Z,eVoost/es-balearic-protected-housing-stock,eVoost,0,0,language:en; language:es; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; housing;…
+2026-12-25T18:33:07Z,Gggghy888uhgg/Sjssujsuw,Gggghy888uhgg,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-25T18:34:03Z,deluluscientist/myanmar-sports-semantic-5k,deluluscientist,0,0,task_categories:sentence-similarity; task_categories:feature-extraction; task_categories:text-retrieval; multilinguality:multilingual; language:my; language:en; license:cc-by-sa-4.0; size_categories:…
+2026-12-25T18:35:15Z,rawanai966/arabic-additions-32k,rawanai966,0,0,task_categories:text-generation; language:ar; license:other; size_categories:10M<n<100M; region:us; arabic; egyptian-arabic; dialectal-arabic; pretraining; continued-pretraining
+2026-12-25T18:37:30Z,pheton/polish-company-benchmarks,pheton,0,0,language:en; language:pl; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; f…
+2026-12-25T18:40:23Z,Andy-Feng97/sunter-us-packs,Andy-Feng97,0,0,region:us
+2026-12-25T18:41:15Z,imicot/gecici-240862d3,imicot,0,0,region:us
+2026-12-25T18:43:17Z,MustaphaL/dubai-apartment-prices-2026,MustaphaL,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; real-estate; housi…
+2026-12-25T18:45:44Z,Luckleing/spelbestanden,Luckleing,0,0,region:us
+2026-12-25T18:47:28Z,jpllm/simple-dataset,jpllm,0,0,task_categories:summarization; task_categories:text-generation; language:en; size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-25T18:50:13Z,sauravroy34/SmolStem_100M_tokens,sauravroy34,0,0,size_categories:100K<n<1M; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-25T18:53:50Z,caramellanet80/ostaz-code,caramellanet80,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-25T18:55:42Z,catziatrix/solenne-couples,catziatrix,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-25T18:57:26Z,benedictsoto/best-flavored-seltzer-water-guide,benedictsoto,0,0,language:en; license:cc-by-4.0; region:us; beverages; seltzer-water; flavor-guide; sparkling-water; consumer-guide
+2026-12-25T18:57:30Z,SolGenomics/APEX-V1,SolGenomics,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-25T18:58:56Z,binamjad/quran-data,binamjad,0,0,region:us
+2026-12-25T18:59:13Z,BatumiBuyRent/batumi-real-estate-open-data,BatumiBuyRent,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; real-estate; housi…
+2026-12-25T18:59:35Z,Dover21/ddy-direct-pub-217,Dover21,0,0,region:us
+2026-12-25T18:59:35Z,Dover21/ddy-direct-pub-213,Dover21,0,0,region:us
+2026-12-25T18:59:35Z,Dover21/ddy-direct-pub-212,Dover21,0,0,region:us
+2026-12-25T18:59:35Z,Dover21/ddy-direct-pub-215,Dover21,0,0,modality:text; region:us
+2026-12-25T18:59:35Z,Dover21/ddy-direct-pub-214,Dover21,0,0,region:us
+2026-12-25T18:59:35Z,Dover21/ddy-direct-pub-216,Dover21,0,0,region:us
+2026-12-25T18:59:35Z,Dover21/ddy-direct-pub-218,Dover21,0,0,region:us
+2026-12-25T18:59:35Z,Dover21/ddy-direct-pub-210,Dover21,0,0,region:us
+2026-12-25T18:59:36Z,Dest120/ddy-direct-pub-217,Dest120,0,0,region:us
+2026-12-25T18:59:36Z,Dest120/ddy-direct-pub-213,Dest120,0,0,region:us
+2026-12-25T18:59:36Z,Dest120/ddy-direct-pub-214,Dest120,0,0,region:us
+2026-12-25T18:59:36Z,Dover21/ddy-direct-pub-211,Dover21,0,0,region:us
+2026-12-25T18:59:36Z,Dest120/ddy-direct-pub-215,Dest120,0,0,region:us
+2026-12-25T18:59:55Z,benedictsoto/electrolyte-tablets-guide,benedictsoto,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; electrolytes; hydration; sports-nutrition; wellness
+2026-12-25T19:00:06Z,Dest120/ddy-direct-pub-211,Dest120,0,0,region:us
+2026-12-25T19:00:08Z,Dest120/ddy-direct-pub-216,Dest120,0,0,region:us
+2026-12-25T19:00:09Z,Dest120/ddy-direct-pub-210,Dest120,0,0,region:us
+2026-12-25T19:00:09Z,Dest120/ddy-direct-pub-212,Dest120,0,0,region:us
+2026-12-25T19:00:09Z,Dest120/ddy-direct-pub-218,Dest120,0,0,region:us
+2026-12-25T19:00:26Z,Oranjuice/luau-game-systems,Oranjuice,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; region:us; luau; roblox; game-development; code; sft; verified; synthetic
+2026-12-25T19:00:38Z,CallTeamResearch/cold-email-and-phone-follow-up-2026,CallTeamResearch,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; b2b; outbound-sale…
+2026-12-25T19:01:44Z,mouadtarif/pptd-distillation,mouadtarif,0,0,region:us
+2026-12-25T19:01:56Z,victim772/hfidor-b-gatedds-113,victim772,0,0,region:us
+2026-12-25T19:02:05Z,benedictsoto/polar-seltzer-flavors-guide,benedictsoto,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; polar-seltzer; seltzer; sparkling-water; flavored-sparkling-water; beverage-guide; flavor-guide
+2026-12-25T19:03:26Z,wadifainfo/morocco-teacher-exam-2026-oral-admissions,wadifainfo,0,0,language:ar; language:fr; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; moroc…
+2026-12-25T19:03:29Z,rawanai966/arabic-speech-emotion-starter,rawanai966,0,0,task_categories:audio-classification; language:ar; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-25T19:03:54Z,Dover21/ddy-direct-pub-20,Dover21,0,0,region:us
+2026-12-25T19:03:58Z,benedictsoto/fat-tire-ebike-buying-checklist,benedictsoto,0,0,language:en; license:mit; region:us; fat-tire-ebike; electric-bike; buying-guide; checklist; consumer-guide
+2026-12-25T19:04:33Z,Dest120/ddy-direct-pub-20,Dest120,0,0,region:us
+2026-12-25T19:05:55Z,benedictsoto/windows-games-on-mac-guide,benedictsoto,0,0,region:us
+2026-12-25T19:07:27Z,zakalzaim/synthetic-construction-capital-sensitivity,zakalzaim,0,0,size_categories:n<1K; format:csv; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; construction; capital-planning; scenario-analysis; inf…
+2026-12-25T19:09:05Z,fastgpu/llm-finetune-gpu-benchmarks,fastgpu,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; fine-tuning; lora;…
+2026-12-25T19:09:05Z,benedictsoto/farmhouse-table-with-bench-guide,benedictsoto,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; farmhouse-table; dining-table; bench-seating; furniture-guide; home-dining
+2026-12-25T19:09:23Z,DeadHand545/photo-edits,DeadHand545,0,0,region:us
+2026-12-25T19:09:35Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-25T19:09:36Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-25T19:10:51Z,benedictsoto/ube-extract-guide,benedictsoto,0,0,language:en; license:cc-by-4.0; region:us; ube; ube-extract; filipino-food; baking; food-guide
+2026-12-25T19:11:59Z,2708h/assistant-behavior-incident-audit-2026-12-26,2708h,0,0,language:vi; language:en; region:us; conversational-ai; assistant-behavior; audit
+2026-12-25T19:12:36Z,benedictsoto/shapeoko-cnc-router-guide,benedictsoto,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; cnc; shapeoko; cnc-router; woodworking; cad-cam
+2026-12-25T19:13:22Z,KiranReddy5/site-bench-recordings-v2,KiranReddy5,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-25T19:13:35Z,ASDQWE200/render-edit-temp,ASDQWE200,0,0,region:us
+2026-12-25T19:14:15Z,benedictsoto/drill-press-speed-chart-reference,benedictsoto,0,0,region:us
+2026-12-25T19:15:12Z,Moyufang/cbmds,Moyufang,0,0,region:us
+2026-12-25T19:16:31Z,benedictsoto/chocolate-stain-removal-guide-3,benedictsoto,0,0,region:us
+2026-12-25T19:17:21Z,rasinmuhammed/saas-usage-based-billing,rasinmuhammed,0,0,task_categories:tabular-regression; language:en; license:cc0-1.0; size_categories:10K<n<100K; region:us; synthetic; saas; billing; usage-based-billing; metered-billing; invoices; contracts; revenue-l…
