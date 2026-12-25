@@ -1,0 +1,55 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-24T23:23:14Z,OneLegend/av-runs-2026-12-15,OneLegend,0,0,region:us; robotics; ros2; rosbag; mcap; autonomous-driving; lidar; camera; imu
+2026-12-24T23:23:37Z,latkes/growing-network-e14-scored-v1,latkes,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; growing-network; model-growth; simplestori…
+2026-12-24T23:24:40Z,SRPLB2/videoufo,SRPLB2,0,0,license:cc-by-4.0; region:us
+2026-12-24T23:24:58Z,shyamsn97/vidyagym-ror2-teacher-traces,shyamsn97,0,0,size_categories:10K<n<100K; format:parquet; modality:image; modality:tabular; modality:text; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant…
+2026-12-24T23:26:13Z,dlthub/test_pipeline_upfront_tables_two_loads_202612241126119814,dlthub,0,0,region:us
+2026-12-24T23:29:10Z,OneLegend/av-runs-2026-12-17,OneLegend,0,0,region:us; robotics; ros2; rosbag; mcap; autonomous-driving; lidar; camera; imu
+2026-12-24T23:29:52Z,g1n0st/29394c57013c67d21697d2595a8ddd124b69bd48,g1n0st,0,0,region:us
+2026-12-24T23:30:17Z,thecrmcomparewebsite/crm-compare-reports,thecrmcomparewebsite,0,0,language:en; license:mit; size_categories:n<1K; region:us; real-estate; crm; software-reviews; product-comparison; real-estate-agents; proptech
+2026-12-24T23:34:02Z,xyz-harbor/agentic-ai-citations,xyz-harbor,0,0,task_categories:text-retrieval; task_categories:question-answering; task_categories:summarization; language:en; license:cc0-1.0; size_categories:n<1K; format:json; modality:text; library:datasets; li…
+2026-12-24T23:36:07Z,temporis-ai/tutorial-event-conditioning-patch-texts,temporis-ai,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T23:36:14Z,Joanne0110/cup_stacking_v6_extra,Joanne0110,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-24T23:37:03Z,tensorust/faa-remote-id-serials,tensorust,0,0,license:cc-by-4.0; region:us; drones; uas; remote-id; faa; aviation
+2026-12-24T23:37:10Z,Joanne0110/cup_stacking_v6,Joanne0110,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-24T23:37:45Z,Evan-Lin/multilingual-instructs2s-d2-compact-v1,Evan-Lin,0,0,region:us
+2026-12-24T23:37:49Z,Dasta-GmbH/rasterquell-de-xl,Dasta-GmbH,0,0,language:de; license:cc-by-4.0; modality:document; doi:10.57967/hf/12791; region:us; synthetic; pdf; information-retrieval; rag; document-understanding; ocr
+2026-12-24T23:37:51Z,shjkv/omega-auto-037-island-2-non-us-sovere-r1-sample,shjkv,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T23:38:13Z,temporis-ai/tutorial-event-conditioning-token-ids,temporis-ai,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T23:38:21Z,g1n0st/1ceead53b30769b3b508265f4aaa005d3842ed79,g1n0st,0,0,region:us
+2026-12-24T23:38:36Z,OneLegend/av-runs-2026-12-18,OneLegend,0,0,region:us; robotics; ros2; rosbag; mcap; autonomous-driving; lidar; camera; imu
+2026-12-24T23:38:51Z,shjkv/dd-tro-counsel-02,shjkv,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T23:39:20Z,just-dna-seq/plink2-test-fileset,just-dna-seq,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-24T23:42:06Z,shjkv/island4-tro-serial-plaintiff-brands-uspto-class-sample,shjkv,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T23:43:07Z,dlthub/nonea619a520d2814586a9b1de97e2581ea3,dlthub,0,0,region:us
+2026-12-24T23:43:52Z,LednaAI/hausa-gold-morphemes,LednaAI,0,0,license:cc0-1.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-24T23:44:00Z,dlthub/ds_foreign_70a522b75a4eeda92e68dfb74839b2ad_202612241144000897,dlthub,0,0,region:us
+2026-12-24T23:44:41Z,dlthub/postgres_b18a267d5e2ff7c9c30905dd44e8fa93_data_202612241144399784,dlthub,0,0,region:us
+2026-12-24T23:46:56Z,dlthub/hf_test_dataset_card_1081f03747186fd93713e456b73bddb8_dataset,dlthub,0,0,region:us
+2026-12-24T23:48:25Z,mteb/OmniWikiVT2IRetrieval,mteb,0,0,task_categories:other; annotations_creators:LM-generated; multilinguality:monolingual; source_datasets:whybe-choi/OmniWikiVT2IRetrieval; language:eng; license:cc-by-sa-4.0; size_categories:10K<n<100K…
+2026-12-24T23:49:38Z,stanisaur/synthetic-people-faces,stanisaur,0,0,task_categories:keypoint-detection; task_categories:depth-estimation; task_categories:image-segmentation; language:en; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:image; m…
+2026-12-24T23:51:27Z,AntaunBobby/semblo-clips,AntaunBobby,0,0,license:other; region:us
+2026-12-24T23:51:37Z,suprsonic/youtube-datasets-still-online,suprsonic,0,0,task_categories:audio-classification; task_categories:video-classification; task_categories:video-text-to-text; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:csv; modality:text; m…
+2026-12-24T23:51:41Z,physicalai26-123/cup_r2_wide_batch3,physicalai26-123,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-24T23:52:03Z,enver/rootformer-native-ablation-benchmarks,enver,0,0,task_categories:text-generation; task_categories:text-classification; language:ar; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas;…
+2026-12-24T23:54:02Z,amiableengine/plain-text-sample-01,amiableengine,0,0,region:us
+2026-12-24T23:57:13Z,david-thrower/HelixLM-ablations-handoff,david-thrower,0,0,region:us
+2026-12-24T23:57:24Z,Infatoshi/openfrontier-mix-iter2,Infatoshi,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; region:us
+2026-12-24T23:58:31Z,OneLegend/av-hmi-2026-12-05-part2,OneLegend,0,0,region:us; robotics; ros2; rosbag; mcap; autonomous-driving; lidar; camera; imu
+2026-12-25T00:00:38Z,anikalabsby/anika-ai-small-rp-v2-13k,anikalabsby,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-25T00:04:07Z,amiableengine/plain-box-02,amiableengine,0,0,region:us
+2026-12-25T00:05:18Z,OneLegend/av-short-runs-2026-12,OneLegend,0,0,region:us; robotics; ros2; rosbag; mcap; autonomous-driving; lidar; camera; imu
+2026-12-25T00:05:25Z,Abdi1960/bkb-batch-1,Abdi1960,0,0,size_categories:n<1K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-25T00:05:33Z,amiableengine/plain-box-04,amiableengine,0,0,region:us
+2026-12-25T00:06:56Z,jyjh001-001/available-to-promise-inventory,jyjh001-001,0,0,language:en; language:zh; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; inventory; available-to…
+2026-12-25T00:08:10Z,amiableengine/plain-box-05,amiableengine,0,0,region:us
+2026-12-25T00:08:11Z,adityapanda2608112/ulluuushhhuu,adityapanda2608112,0,0,region:us
+2026-12-25T00:10:14Z,lisonallen/medgemma-2-build-sizes,lisonallen,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; medgemma; medgemma…
+2026-12-25T00:12:02Z,yuo2007/plug-in-battery-specs,yuo2007,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; energy; energy-sto…
+2026-12-25T00:12:34Z,Userk21/OFFFELLIA_Kernel-x86_64.AppImage,Userk21,0,0,language:pt; language:en; region:us; local-llm; llama-cpp; llama-server; gguf; appimage; linux; privacy; ram-only; offline-ai; self-hosted; fastapi; pyqt6; qtwebengine; zero-telemetry; zero-cookies;…
+2026-12-25T00:14:23Z,g1n0st/c628ff5dd35365215d5d534d3336f90de8de9ef7,g1n0st,0,0,region:us
+2026-12-25T00:15:51Z,Azzindani/JP_PARLIAMENT_2612,Azzindani,0,0,region:us
+2026-12-25T00:16:05Z,everxcloud/h100-h200-rental-prices-december-2026,everxcloud,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-25T00:16:10Z,3dcodeverse/massive-raw-filtered,3dcodeverse,0,0,region:us
+2026-12-25T00:17:44Z,Shradha2227/adverse-media-screening-benchmark,Shradha2227,0,1,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-25T00:20:17Z,CIBERMARKIA/dama-animacion-temporal,CIBERMARKIA,0,0,region:us
