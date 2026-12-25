@@ -1,0 +1,119 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-25T22:22:20Z,oliveirabruno01/ptbr-creative-cpt-dec2026,oliveirabruno01,0,0,language:pt; license:other; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-25T22:22:38Z,latkes/data-efficient-lm1-twopass-by-torch-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-25T22:22:46Z,pgodlews/neve-roads-england,pgodlews,0,0,language:en; license:odbl; size_categories:10M<n<100M; modality:geospatial; region:us; geospatial; openstreetmap; routing; lidar; elevation; electric-vehicles; osrm
+2026-12-25T22:22:59Z,InkCommons/synthetic-documents,InkCommons,0,0,task_categories:image-to-text; language:fr; language:en; license:cc-by-4.0; size_categories:10K<n<100K; modality:text; region:us; handwriting; online-handwriting; inkml; synthetic; document-layout; m…
+2026-12-25T22:23:14Z,cosmichackerx/spacetimeforge-4d-scenes,cosmichackerx,0,0,task_categories:video-classification; task_categories:depth-estimation; license:mit; region:us; 4d-geometry; spacetime; tesseract; point-tracking; cotracker3; video-depth-anything; 4dvs; computer-vis…
+2026-12-25T22:23:31Z,Dover21/ddy-direct-pub-701,Dover21,0,0,region:us
+2026-12-25T22:23:56Z,Dest120/ddy-direct-pub-701,Dest120,0,0,region:us
+2026-12-25T22:24:57Z,Dover21/ddy-direct-pub-518,Dover21,0,0,region:us
+2026-12-25T22:24:58Z,Dest120/ddy-direct-pub-518,Dest120,0,0,region:us
+2026-12-25T22:26:11Z,leobitz/AM-EN-dataset,leobitz,0,0,size_categories:100K<n<1M; format:arrow; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-25T22:27:03Z,husseinemara/ViyonAi-database-open2,husseinemara,0,0,task_categories:text-generation; language:ar; language:en; license:other; size_categories:1M<n<10M; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; re…
+2026-12-25T22:27:12Z,g1n0st/8deb3137987e691faa68df0c9e7af05467258425,g1n0st,0,0,region:us
+2026-12-25T22:27:27Z,Dover21/ddy-direct-pub-721,Dover21,0,0,region:us
+2026-12-25T22:27:28Z,Dest120/ddy-direct-pub-721,Dest120,0,0,region:us
+2026-12-25T22:27:36Z,Dover21/ddy-direct-pub-22,Dover21,0,0,modality:text; region:us
+2026-12-25T22:28:00Z,SelimEmirCan/image2garment-paper-simulations,SelimEmirCan,0,0,region:us
+2026-12-25T22:28:06Z,Dest120/ddy-direct-pub-22,Dest120,0,0,region:us
+2026-12-25T22:28:14Z,MATLOWAI/read-once-ask-often,MATLOWAI,0,0,language:en; arxiv:2405.16444; region:us; kv-cache; lmcache; cacheblend; long-context; benchmark; qwen4
+2026-12-25T22:28:20Z,loup8393/ne-le-dis-pas-voix,loup8393,0,0,region:us
+2026-12-25T22:30:09Z,Yassein777/jjk,Yassein777,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-25T22:31:45Z,Dover21/ddy-direct-pub-722,Dover21,0,0,region:us
+2026-12-25T22:32:16Z,Dest120/ddy-direct-pub-722,Dest120,0,0,region:us
+2026-12-25T22:33:18Z,slotfakta/slot-rtp-malaysia,slotfakta,0,0,language:en; language:ms; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; tabul…
+2026-12-25T22:36:01Z,Dover21/ddy-direct-pub-723,Dover21,0,0,region:us
+2026-12-25T22:36:02Z,Dest120/ddy-direct-pub-723,Dest120,0,0,region:us
+2026-12-25T22:36:33Z,Dest120/ddy-direct-pub-519,Dest120,0,0,region:us
+2026-12-25T22:36:33Z,Dover21/ddy-direct-pub-519,Dover21,0,0,region:us
+2026-12-25T22:36:38Z,Knorrr/toll-free-business-numbers,Knorrr,0,0,language:en; license:other; region:us; phone-numbers; toll-free; businesses
+2026-12-25T22:37:02Z,dlthub/join_relational_202612251037014236,dlthub,0,0,region:us
+2026-12-25T22:38:43Z,i-am-me-gaming/site-bench-recordings,i-am-me-gaming,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-25T22:39:52Z,Dover21/ddy-direct-pub-724,Dover21,0,0,region:us
+2026-12-25T22:40:27Z,Dest120/ddy-direct-pub-724,Dest120,0,0,region:us
+2026-12-25T22:40:27Z,g1n0st/dd46a262258d016c42a9d2bd52f56422278b355a,g1n0st,0,0,region:us
+2026-12-25T22:40:42Z,victim772/hfidor-b-imgasset-232,victim772,0,0,region:us
+2026-12-25T22:41:03Z,wckwan/Alfworld-Olmo3-7B-PPO-s0-mb1024-ch028-eval-t1r8192aw140,wckwan,0,0,region:us
+2026-12-25T22:41:28Z,xalbert07/nebila-videos-maths,xalbert07,0,0,license:cc-by-nc-4.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-25T22:41:35Z,nebila-prepa-audio/nebila-videos-maths,nebila-prepa-audio,0,0,license:cc-by-nc-4.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-25T22:43:23Z,soy12345/happywan-ai-video-motion-con-u1ob,soy12345,0,0,region:us
+2026-12-25T22:43:57Z,g1n0st/a21bf182b785e108a0c4690af8bd6c79037454f0,g1n0st,0,0,region:us
+2026-12-25T22:44:13Z,dlthub/overlap_test_202612251044133013,dlthub,0,0,region:us
+2026-12-25T22:44:58Z,Dest120/ddy-direct-pub-725,Dest120,0,0,modality:text; region:us
+2026-12-25T22:44:58Z,Dover21/ddy-direct-pub-725,Dover21,0,0,region:us
+2026-12-25T22:46:54Z,RaRasen/open-gym-3d-assets,RaRasen,0,0,license:other; modality:3d; region:us; 3d; meshes; textures; hdri; pbr; synthetic-data
+2026-12-25T22:47:26Z,Dover21/ddy-direct-pub-520,Dover21,0,0,modality:text; region:us
+2026-12-25T22:47:27Z,Dest120/ddy-direct-pub-520,Dest120,0,0,region:us
+2026-12-25T22:48:13Z,rpcvitals/benchmarks,rpcvitals,0,0,license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; crypto; blockchain; rpc; be…
+2026-12-25T22:48:33Z,Amr-185/gated-official-dataset-catalog,Amr-185,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; metadata; catalog; gated-datasets
+2026-12-25T22:49:11Z,Dover21/ddy-direct-pub-726,Dover21,0,0,region:us
+2026-12-25T22:49:12Z,Dest120/ddy-direct-pub-726,Dest120,0,0,modality:text; region:us
+2026-12-25T22:51:04Z,66jg/test,66jg,0,0,license:apache-2.0; region:us
+2026-12-25T22:51:49Z,fastgpu/comfyui-video-lora-gpu-benchmarks,fastgpu,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; comfyui; video-generation; image-ge…
+2026-12-25T22:53:37Z,Dover21/ddy-direct-pub-727,Dover21,0,0,region:us
+2026-12-25T22:54:06Z,Dest120/ddy-direct-pub-727,Dest120,0,0,modality:text; region:us
+2026-12-25T22:54:12Z,latkes/data-efficient-lm1-twopass-bz-torch-v1,latkes,0,0,license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; data-efficient-lm1; simplestories…
+2026-12-25T22:56:47Z,Dover21/ddy-direct-pub-272,Dover21,0,0,region:us
+2026-12-25T22:56:48Z,Dest120/ddy-direct-pub-270,Dest120,0,0,region:us
+2026-12-25T22:56:48Z,Dover21/ddy-direct-pub-270,Dover21,0,0,region:us
+2026-12-25T22:56:49Z,Dover21/ddy-direct-pub-276,Dover21,0,0,region:us
+2026-12-25T22:56:52Z,Dover21/ddy-direct-pub-277,Dover21,0,0,region:us
+2026-12-25T22:56:52Z,Dover21/ddy-direct-pub-278,Dover21,0,0,region:us
+2026-12-25T22:56:54Z,Dover21/ddy-direct-pub-273,Dover21,0,0,region:us
+2026-12-25T22:56:55Z,slteval/indic-speech-to-speech-evaluation-metrics-task,slteval,0,0,task_categories:audio-classification; language:hi; language:te; language:en; license:other; size_categories:10K<n<100K; format:json; modality:audio; modality:text; library:datasets; library:dask; lib…
+2026-12-25T22:56:56Z,Dover21/ddy-direct-pub-274,Dover21,0,0,region:us
+2026-12-25T22:56:58Z,Dover21/ddy-direct-pub-275,Dover21,0,0,region:us
+2026-12-25T22:57:01Z,Dover21/ddy-direct-pub-271,Dover21,0,0,modality:text; region:us
+2026-12-25T22:57:10Z,YecoAI/YecoDante,YecoAI,0,1,task_categories:multiple-choice; language:it; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; be…
+2026-12-25T22:57:12Z,Dest120/ddy-direct-pub-276,Dest120,0,0,region:us
+2026-12-25T22:57:13Z,Dest120/ddy-direct-pub-272,Dest120,0,0,region:us
+2026-12-25T22:57:20Z,Dest120/ddy-direct-pub-273,Dest120,0,0,region:us
+2026-12-25T22:57:23Z,Dest120/ddy-direct-pub-278,Dest120,0,0,region:us
+2026-12-25T22:57:23Z,Dest120/ddy-direct-pub-277,Dest120,0,0,region:us
+2026-12-25T22:57:26Z,Dest120/ddy-direct-pub-274,Dest120,0,0,region:us
+2026-12-25T22:57:28Z,Dest120/ddy-direct-pub-271,Dest120,0,0,region:us
+2026-12-25T22:57:32Z,Dest120/ddy-direct-pub-275,Dest120,0,0,region:us
+2026-12-25T22:57:57Z,Dover21/ddy-direct-pub-521,Dover21,0,0,modality:text; region:us
+2026-12-25T22:57:58Z,Dest120/ddy-direct-pub-521,Dest120,0,0,modality:text; region:us
+2026-12-25T22:58:12Z,YecoAI/YecoPoliticaIT,YecoAI,0,0,task_categories:text-classification; language:it; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-25T22:58:38Z,Dover21/ddy-direct-pub-728,Dover21,0,0,region:us
+2026-12-25T22:58:43Z,YecoAI/YecoBiasIT,YecoAI,0,0,task_categories:multiple-choice; language:it; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; be…
+2026-12-25T22:59:05Z,Dest120/ddy-direct-pub-728,Dest120,0,0,region:us
+2026-12-25T23:00:29Z,Berbaswag/bernardo-ref,Berbaswag,0,0,region:us
+2026-12-25T23:01:42Z,xalbert07/nebila-videos-francais,xalbert07,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-25T23:01:44Z,llcformation/us-llc-tax-return-costs-2027,llcformation,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; us-llc; tax-return; form-1065; form-1120s; schedule-c; for…
+2026-12-25T23:01:45Z,llcformation/non-us-founder-us-llc-country-matrix-2027,llcformation,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; us-llc; non-us-founders; wyoming-llc; delaware-llc; stripe…
+2026-12-25T23:02:01Z,g1n0st/71f5e5fe6a60d540be8232a9f2123524b67ce6cd,g1n0st,0,0,region:us
+2026-12-25T23:03:48Z,Dover21/ddy-direct-pub-729,Dover21,0,0,region:us
+2026-12-25T23:03:49Z,Dest120/ddy-direct-pub-729,Dest120,0,0,region:us
+2026-12-25T23:04:27Z,tvt-video-agent/my-kids-world,tvt-video-agent,0,0,region:us
+2026-12-25T23:05:09Z,nebila-prepa-audio/nebila-videos-francais,nebila-prepa-audio,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-25T23:05:12Z,nebila-prepa-audio/nebila-videos-physique,nebila-prepa-audio,0,0,region:us
+2026-12-25T23:06:10Z,xalbert07/nebila-videos-physique,xalbert07,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-25T23:06:29Z,SZLHOLDINGS/szl-govsign,SZLHOLDINGS,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-25T23:06:33Z,SZLHOLDINGS/szl-formulas,SZLHOLDINGS,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-25T23:06:34Z,g1n0st/5007d7784ba61e2ed15c13a71f421624871efb19,g1n0st,0,0,region:us
+2026-12-25T23:07:06Z,SZLHOLDINGS/szl-energy-mcp,SZLHOLDINGS,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-25T23:07:29Z,Dover21/ddy-direct-pub-730,Dover21,0,0,region:us
+2026-12-25T23:07:30Z,Dest120/ddy-direct-pub-730,Dest120,0,0,region:us
+2026-12-25T23:07:50Z,Dover21/ddy-direct-pub-522,Dover21,0,0,modality:text; region:us
+2026-12-25T23:07:51Z,Dest120/ddy-direct-pub-522,Dest120,0,0,region:us
+2026-12-25T23:09:24Z,mogged-by-2-bits/eval-traces,mogged-by-2-bits,0,0,region:us
+2026-12-25T23:09:57Z,gamny/american-mahjong-rules-charleston-2026,gamny,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; games; mahjong; strategy; nmjl; car…
+2026-12-25T23:10:30Z,JonathanHallstrom/potential-relabelled,JonathanHallstrom,0,0,region:us
+2026-12-25T23:11:41Z,Dover21/ddy-direct-pub-731,Dover21,0,0,region:us
+2026-12-25T23:12:06Z,Dest120/ddy-direct-pub-731,Dest120,0,0,region:us
+2026-12-25T23:13:37Z,xalbert07/nebila-videos-svt,xalbert07,0,0,license:cc-by-nc-4.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-25T23:14:04Z,g1n0st/e0454cded49a5f37aa92112e06f3d53ce6ed5e7d,g1n0st,0,0,region:us
+2026-12-25T23:14:23Z,WarpifyRobotics/inspection-robot-pump-meter-windows,WarpifyRobotics,0,0,size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; industrial-inspection; robotics; water-utili…
+2026-12-25T23:15:20Z,heorhii-lavrynenko/idioma-webs-negocios-comunitat-valenciana-2026,heorhii-lavrynenko,0,0,language:es; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; spain…
+2026-12-25T23:15:58Z,Karmane/kalshi-nfl-markets-2025-2026,Karmane,0,0,task_categories:tabular-classification; task_categories:tabular-regression; task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modalit…
+2026-12-25T23:16:00Z,Dover21/ddy-direct-pub-732,Dover21,0,0,region:us
+2026-12-25T23:16:05Z,GJMGIM/sevila-nextqa-results,GJMGIM,0,0,region:us
+2026-12-25T23:16:21Z,nebila-prepa-audio/nebila-videos-svt,nebila-prepa-audio,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-25T23:16:30Z,Dest120/ddy-direct-pub-732,Dest120,0,0,region:us
+2026-12-25T23:16:49Z,g1n0st/5419ecd0e97ca940748f241333db2b41d91c527a,g1n0st,0,0,region:us
+2026-12-25T23:17:50Z,Dover21/ddy-direct-pub-523,Dover21,0,0,region:us
+2026-12-25T23:18:15Z,JohnCarlAI/Mad-Boy-Luiz-Feature-JCAI-Powerful-Qwen-VL-Instruct,JohnCarlAI,0,0,license:apache-2.0; region:us
+2026-12-25T23:18:21Z,Dest120/ddy-direct-pub-523,Dest120,0,0,region:us
+2026-12-25T23:18:30Z,nahuel990/python-dev-requests-486,nahuel990,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; region:us; code; python; agents; synthetic
