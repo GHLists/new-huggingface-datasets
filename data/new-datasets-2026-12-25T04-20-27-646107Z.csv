@@ -1,0 +1,49 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-25T03:26:58Z,Owen777/PranaLab-KernelOpt-v2-H100-MultiGPU-tsk4-4HY4-512K-ATIF-20261225,Owen777,0,0,region:us
+2026-12-25T03:27:43Z,LeON-Nie/vela3-fast-factcheck-inputs,LeON-Nie,0,0,license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-25T03:28:01Z,honghong3/CLIP_CACH_NSFW_PUBLIC,honghong3,0,0,language:en; license:other; size_categories:1M<n<10M; region:us; not-for-all-audiences
+2026-12-25T03:28:38Z,Mrosevn1988/tmp-jacket-patch-20261225,Mrosevn1988,0,0,region:us
+2026-12-25T03:28:40Z,justinblaufeld/south-data,justinblaufeld,0,0,size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-25T03:31:50Z,bnq-ii/tv-archive-mt5,bnq-ii,0,0,size_categories:1M<n<10M; format:parquet; modality:tabular; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-25T03:31:51Z,bnq-ii/tv-archive-fyers,bnq-ii,0,0,region:us
+2026-12-25T03:32:01Z,KeisukeMiyamoto/shotoku-taishi-audio,KeisukeMiyamoto,0,0,region:us
+2026-12-25T03:32:30Z,zt-ai/ollama,zt-ai,0,0,region:us
+2026-12-25T03:36:38Z,ssfdafag567/Annoy-PyEdu-Rs,ssfdafag567,0,0,region:us
+2026-12-25T03:37:08Z,ssfdafag567/Annoy-PyEdu-Rs-Raw,ssfdafag567,0,0,region:us
+2026-12-25T03:37:13Z,robertmtolan/FinAudit-Benchmark,robertmtolan,0,0,task_categories:question-answering; language:en; license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-25T03:39:03Z,justicedao/ipfs_us_constitution,justicedao,0,0,license:other; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; legal; us-constitution; justicedao; public-domain…
+2026-12-25T03:39:19Z,Yukijudaii1352/ForensicCPN,Yukijudaii1352,0,0,license:mit; region:us
+2026-12-25T03:40:02Z,KaiyangLi/m2-xfer-cal,KaiyangLi,0,0,region:us
+2026-12-25T03:40:32Z,BreBryBro/north-carolina-sentences,BreBryBro,0,0,language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; criminal-j…
+2026-12-25T03:42:19Z,Ishaan-codes11/so101_glass_cup_eval_results,Ishaan-codes11,0,0,license:apache-2.0; region:us
+2026-12-25T03:42:56Z,youngtriangle/test,youngtriangle,0,0,license:mit; size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-25T03:46:01Z,eramth/nocturne-dataset,eramth,0,0,task_categories:audio-to-audio; task_categories:text-generation; license:cc-by-nc-sa-4.0; region:us; music; midi; piano; symbolic-music; nocturne
+2026-12-25T03:47:17Z,silverwoodai/chinese-preference-sample,silverwoodai,0,0,language:zh; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; preference; human-evaluation; chine…
+2026-12-25T03:48:28Z,alex135632/luggage-old,alex135632,0,0,region:us
+2026-12-25T03:52:10Z,g1n0st/e90887b609782b92496b974746df5b1c59be149d,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-25T03:52:30Z,Sercadi/podcastsindex,Sercadi,0,0,size_categories:10M<n<100M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-25T03:52:41Z,tianmingze/ze,tianmingze,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; constitution; india; legal; text; raw-text
+2026-12-25T03:53:13Z,thethanksforthegod/ming-uk-driver-licences-data,thethanksforthegod,0,0,region:us
+2026-12-25T03:53:52Z,haroarthur/edital-aberto,haroarthur,0,0,region:us
+2026-12-25T03:56:20Z,xililai-group/machining-rfq-fields,xililai-group,0,0,region:us
+2026-12-25T03:56:59Z,connaaa/PHerc1667-88keV-surfaces,connaaa,0,0,license:cc-by-nc-4.0; modality:3d; region:us; vesuvius-challenge; herculaneum; papyrus; 3d
+2026-12-25T03:56:59Z,connaaa/PHerc0139-windings-40-49-layerslip,connaaa,0,0,license:cc-by-nc-4.0; modality:3d; region:us; vesuvius-challenge; herculaneum; papyrus; 3d
+2026-12-25T03:57:28Z,g1n0st/231fb381d3b3626a1fc90dc3b0ca040c8f1e6fec,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-25T03:57:33Z,BrunoHays/tse-real-ami,BrunoHays,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:audio; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; target-speaker-e…
+2026-12-25T03:57:45Z,BrunoHays/tse-sim-mls,BrunoHays,0,0,language:fr; language:es; language:de; language:it; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; library:pandas; library:polars; libra…
+2026-12-25T03:57:58Z,BrunoHays/tse-sim-librispeech,BrunoHays,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; target-speak…
+2026-12-25T04:00:37Z,litmiq/mcp-security-index,litmiq,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; security; mcp; model-context-protocol; ai-agents; static-analysis; supply-chain
+2026-12-25T04:04:15Z,kuyacarlo/ched-cmo-corpus,kuyacarlo,0,0,task_categories:text-retrieval; task_categories:question-answering; language:en; license:cc0-1.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pand…
+2026-12-25T04:06:55Z,At1uri/path-signature-lead-lag-benchmarks,At1uri,0,0,task_categories:tabular-regression; license:mit; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-25T04:10:08Z,PeterCPohl/recon-updates,PeterCPohl,0,0,region:us
+2026-12-25T04:10:23Z,david123TJP/Annoy-PyEdu-Rs,david123TJP,0,0,region:us
+2026-12-25T04:10:30Z,david123TJP/Annoy-PyEdu-Rs-Raw,david123TJP,0,0,region:us
+2026-12-25T04:10:55Z,licenciementnet/france-indemnites-rupture-2026-2027,licenciementnet,0,0,task_categories:tabular-classification; task_categories:other; language:fr; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; france; labor-law; tax-law; open-data; rupture-conventionn…
+2026-12-25T04:12:43Z,eatfreshapple/chinese-solar-terms-lunar-new-year-1900-2100,eatfreshapple,0,0,language:en; language:zh; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; a…
+2026-12-25T04:12:51Z,Heavy-Dervish1205/whopays-audit,Heavy-Dervish1205,0,0,language:en; language:de; language:fr; language:es; language:ru; language:zh; language:ja; language:th; language:bn; language:sw; language:te; license:cc-by-sa-4.0; size_categories:100K<n<1M; format:…
+2026-12-25T04:13:37Z,asd21ecxxz12/Annoy-PyEdu-Rs,asd21ecxxz12,0,0,region:us
+2026-12-25T04:13:38Z,ASDCX1DXSXA/Annoy-PyEdu-Rs,ASDCX1DXSXA,0,0,region:us
+2026-12-25T04:13:38Z,asd21ecxxz12/Annoy-PyEdu-Rs-Raw,asd21ecxxz12,0,0,region:us
+2026-12-25T04:13:40Z,ASDCX1DXSXA/Annoy-PyEdu-Rs-Raw,ASDCX1DXSXA,0,0,region:us
+2026-12-25T04:14:14Z,g1n0st/8b773b938b429501c678b2257cc4b7ebdec606a8,g1n0st,0,0,region:us
+2026-12-25T04:17:31Z,komokomo7/record_act_tactile_sciurus17_test_2026_1225_131126_1ep,komokomo7,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
