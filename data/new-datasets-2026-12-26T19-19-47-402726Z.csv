@@ -1,0 +1,84 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-26T18:20:17Z,takashi-doyle/binance-delistings-and-monitoring-tags,takashi-doyle,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; crypto; binance; f…
+2026-12-26T18:20:28Z,tanmaytezz/TANMAYTEZZ,tanmaytezz,0,0,region:us
+2026-12-26T18:21:36Z,BukhariLab/SynTrustBench,BukhariLab,0,0,region:us; benchmark; synthetic-data; healthcare; evaluation; trustworthiness
+2026-12-26T18:22:04Z,Sentovara/bpf-I21-en-500-worlds-v3-original,Sentovara,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T18:22:43Z,BukhariLab/FHIRTrustBench,BukhariLab,0,0,region:us; benchmark; healthcare; fhir; interoperability; evaluation; trustworthiness
+2026-12-26T18:22:45Z,binterizwan678/weather-data-south-pakistan,binterizwan678,0,0,task_categories:time-series-forecasting; license:cc-by-4.0; modality:text; region:us; weather; meteorology; pakistan; karachi; sonmiani; pmd; weatherwalay; satellite; wrf-jax; corrdiff
+2026-12-26T18:23:32Z,ue2627-ir-gir/medir-rag-m3-results,ue2627-ir-gir,0,0,language:en; region:us; information-retrieval; bioasq; pubmed; rag; ragas; qlora; biomedical
+2026-12-26T18:24:00Z,ravi88927615/regional-price-index,ravi88927615,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; economics; pricing; purchasing-power-parity; open-data; subscriptions; steam; app-store
+2026-12-26T18:24:05Z,juancopi81/tinta-y-aire,juancopi81,0,0,language:es; language:en; license:other; size_categories:n<1K; format:parquet; modality:3d; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-26T18:28:07Z,BukhariLab/PulmoBench,BukhariLab,0,0,region:us; benchmark; knowledge-graphs; drug-repurposing; biomedical; evaluation; explainability
+2026-12-26T18:28:46Z,sangamdas/AI-Semiconductor-Cybersecurity-Execution-Finality-Industry-Research,sangamdas,0,0,language:en; license:cc-by-nc-4.0; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; doi:10.57967/hf/12826; region:us; ai-security; ai-safety; cybersecurity; semiconduct…
+2026-12-26T18:29:04Z,Dario-Shit101/dataset-671b1ee2cff9a53fb8e91dc83dad43da,Dario-Shit101,0,0,region:us
+2026-12-26T18:30:41Z,acik-teknik/otomation01minipack,acik-teknik,0,0,task_categories:tabular-classification; task_categories:other; language:tr; language:en; license:mit; size_categories:n<1K; region:us; excel; google-sheets; spreadsheet; interoperability; qa-benchmar…
+2026-12-26T18:31:39Z,Ahmadsameh8/llm-arena-human-450mb,Ahmadsameh8,0,0,language:ar; language:en; region:us; pretraining; code; arabic; english; recipe; pre-llm; human-authored
+2026-12-26T18:31:56Z,E-Labs-AI/comfyui-filename-prefix,E-Labs-AI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; comfyui; filename; save-image; date…
+2026-12-26T18:34:44Z,Evareal/ricetta-italiana,Evareal,0,0,region:us
+2026-12-26T18:38:35Z,Gggghy888uhgg/Zn8ns8n8s,Gggghy888uhgg,0,0,region:us
+2026-12-26T18:38:43Z,ailayoffs/sec-8k-layoffs-item-2-05,ailayoffs,0,0,task_categories:tabular-classification; task_categories:time-series-forecasting; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:dataset…
+2026-12-26T18:38:49Z,E-Labs-AI/qwen-flux-camera-angle-prompts,E-Labs-AI,0,0,task_categories:image-to-image; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissa…
+2026-12-26T18:39:00Z,GojoSatoru-69/python-patcher-gym,GojoSatoru-69,0,0,task_categories:text-generation; task_categories:reinforcement-learning; language:en; license:other; size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:pol…
+2026-12-26T18:39:20Z,Tariq-Hattab/dsplib-test-data,Tariq-Hattab,0,0,license:other; region:us
+2026-12-26T18:39:31Z,Whitehole01/Harrypotter_mod,Whitehole01,0,0,license:mit; region:us
+2026-12-26T18:39:59Z,Tariq-Hattab/neuroimaging-test-data,Tariq-Hattab,0,0,license:other; region:us
+2026-12-26T18:41:05Z,WarpifyRobotics/rov-hull-rating-review,WarpifyRobotics,0,0,size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2008.09289; region:us; robotics; maritime; synthe…
+2026-12-26T18:41:09Z,nathbg/jarvis-images,nathbg,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-26T18:42:20Z,Sentovara/bpf-I21-en-500-worlds-v3-expanded,Sentovara,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T18:42:24Z,Whitehole01/Harrypotermod,Whitehole01,0,0,license:mit; region:us
+2026-12-26T18:42:36Z,Dario-Shit101/dataset-4413ee6cd9eefe6880e46101ed205302,Dario-Shit101,0,0,region:us
+2026-12-26T18:42:45Z,thomasdewitte/finepdfs-dutch,thomasdewitte,0,0,region:us
+2026-12-26T18:44:38Z,g1n0st/8a9fe833a4be337784dbcaa99c167c7e9c82a602,g1n0st,0,0,region:us
+2026-12-26T18:44:54Z,phuocsang/bsr05-vi-asr-processed,phuocsang,0,0,task_categories:automatic-speech-recognition; language:vi; license:other; size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant…
+2026-12-26T18:45:32Z,algerian-nlp/DZ-MMLU,algerian-nlp,0,0,task_categories:multiple-choice; task_categories:question-answering; task_ids:multiple-choice-qa; multilinguality:code-switched; language:arq; license:cc-by-4.0; size_categories:1K<n<10K; format:json…
+2026-12-26T18:46:37Z,Jxy0911/task2_stack_movedcam_v1_trimmed,Jxy0911,0,0,region:us
+2026-12-26T18:49:54Z,MEMETIC-MATRIX/THE-666-DESCENDENTS-OF-JEBEDIAH-JO-LEE,MEMETIC-MATRIX,0,0,region:us
+2026-12-26T18:50:33Z,Vigomba/experimentsAI-E000050,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; label noise; Wav-KAN; log-domain layer; regularisation control; experimentsAI; negative results
+2026-12-26T18:50:45Z,Vigomba/experimentsAI-E000084,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; weight decay; ternary; latent weights; Muon; experimentsAI; negative results
+2026-12-26T18:50:50Z,Vigomba/experimentsAI-E000090,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; reservoir computing; GRU; learning curve; training set size; experimentsAI; negative results
+2026-12-26T18:51:03Z,ke7777777/remodelgauge-2027-us-cost-benchmarks,ke7777777,0,0,region:us
+2026-12-26T18:51:03Z,Vigomba/experimentsAI-E000092,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Walsh-Hadamard; attention; output projection; equivalence test; experimentsAI; negative results
+2026-12-26T18:51:07Z,Vigomba/experimentsAI-E000093,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Walsh-Hadamard; ternary; head width; CIFAR-100; experimentsAI; negative results
+2026-12-26T18:51:11Z,Vigomba/experimentsAI-E000094,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; minGRU; parallel scan; GRU; non-inferiority; experimentsAI; negative results
+2026-12-26T18:51:16Z,Vigomba/experimentsAI-E000095,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Hadamard rotation; ternary; quantization-aware training; experimentsAI; negative results
+2026-12-26T18:51:21Z,Vigomba/experimentsAI-E000096,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; learning rate; width; ternary; Muon; experimentsAI; negative results
+2026-12-26T18:51:28Z,Vigomba/experimentsAI-E000097,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; ternary; training-set size; CIFAR-10; data scaling; experimentsAI; negative results
+2026-12-26T18:51:35Z,Vigomba/experimentsAI-E000098,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Wav-KAN; mother wavelet; regression; closed-form formulas; experimentsAI; negative results
+2026-12-26T18:51:42Z,Vigomba/experimentsAI-E000100,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; ternary; embedding; attention; MLP; ablation; experimentsAI; negative results
+2026-12-26T18:52:28Z,MEMETIC-MATRIX/THE-FINAL-ACCUSATION,MEMETIC-MATRIX,0,0,region:us
+2026-12-26T18:52:33Z,grantwilliams-ai/glm-5-4-at-home-study,grantwilliams-ai,0,0,license:cc-by-4.0; region:us; evaluation; local-models; study-plan
+2026-12-26T18:52:46Z,RKB109/knowledge-graph-risk-engine-20261226-dataset,RKB109,0,0,task_categories:feature-extraction; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-26T18:53:25Z,abdullah226052/arabic-dialect-asr-clean,abdullah226052,0,0,size_categories:10K<n<100K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-26T18:53:30Z,MEMETIC-MATRIX/THE-MAN-WITH-NO-FACE,MEMETIC-MATRIX,0,0,region:us
+2026-12-26T18:54:55Z,julihocc/ma2001b-datamexico-datasets,julihocc,0,0,region:us
+2026-12-26T18:55:18Z,zaibihsn/Quranic-Recitation-Data-Part2,zaibihsn,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-26T18:57:48Z,NextCheckersMove/world-draughts-tactical-benchmark,NextCheckersMove,0,0,task_categories:reinforcement-learning; task_categories:text-generation; task_categories:other; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:document; modality:tabular;…
+2026-12-26T18:58:57Z,MasterGF64y5e6y/olmo-gradient-scaling,MasterGF64y5e6y,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2502.05795; arxiv:2501.…
+2026-12-26T18:59:52Z,mukarram360/medtech-ai-crawler-robots-2026,mukarram360,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robots-txt; ai-cra…
+2026-12-26T18:59:54Z,eaststar89/bpf-a33-ko,eaststar89,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T19:00:19Z,A-n-b-u/clinreg-in-dataset-v2,A-n-b-u,0,0,task_categories:text-generation; task_categories:summarization; task_categories:text-classification; language:en; license:cc0-1.0; region:us; clinical-trials; india; cdsco; ctri; ndct-2019; grounded-…
+2026-12-26T19:00:34Z,eaststar89/bpf-i58-ko,eaststar89,0,0,task_categories:text-generation; language:ko; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; social…
+2026-12-26T19:00:46Z,farhanabbasi2115/items_lite,farhanabbasi2115,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T19:01:33Z,farhanabbasi2115/items_full,farhanabbasi2115,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T19:01:36Z,when665/Uni-Radar,when665,0,0,license:mit; region:us
+2026-12-26T19:02:19Z,LongoCris/yellow-usb_test_v5_20261226_200033,LongoCris,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-26T19:02:21Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-26T19:02:23Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-26T19:04:36Z,shinegishuud/z-ueiinhen,shinegishuud,0,0,region:us
+2026-12-26T19:04:39Z,shinegishuud/aang-iin-domog-avatar,shinegishuud,0,0,region:us
+2026-12-26T19:04:43Z,shinegishuud/hajuu-haalganii-frantseska,shinegishuud,0,0,region:us
+2026-12-26T19:05:05Z,shinegishuud/karma,shinegishuud,0,0,region:us
+2026-12-26T19:10:39Z,DSGOBGNAS/MYCODE,DSGOBGNAS,0,0,region:us
+2026-12-26T19:10:48Z,waheeb711/Smart-Accounting-Dataset,waheeb711,0,0,task_categories:text-classification; language:ar; license:mit; size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T19:10:58Z,mnaei/sudo-guard-v1-dataset,mnaei,0,0,task_categories:text-classification; task_ids:multi-class-classification; language:en; license:apache-2.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:dask; libr…
+2026-12-26T19:15:07Z,hf-index-slots/protein-family-search-set-b-re29f3e0f,hf-index-slots,0,0,size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T19:16:02Z,shashwatai/win11-gui-grounding-qwen35-bench,shashwatai,0,0,task_categories:image-text-to-text; license:mit; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; gui-grounding; windows-11; qwen3.5; benchm…
+2026-12-26T19:16:25Z,Chargezen/FinePrintTrapBench-2027,Chargezen,0,0,task_categories:text-classification; task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; librar…
+2026-12-26T19:16:33Z,Chargezen/PlainShapeBench-2027,Chargezen,0,0,task_categories:text-classification; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library…
+2026-12-26T19:16:53Z,E-Labs-AI/comfyui-batch-prompts,E-Labs-AI,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; comfyui; workflow; prompts; batch;…
+2026-12-26T19:17:03Z,kargo414/ankaoutdoor-turkish-camping-outdoor-care,kargo414,0,0,language:tr; license:cc-by-4.0; size_categories:n<1K; region:us; camping; outdoor; education; synthetic; terminology; open-data
+2026-12-26T19:17:34Z,Chargezen/InvoiceScamBench-2027,Chargezen,0,0,task_categories:text-classification; task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; region:us; phishing-detection; business-email-compromise; invoice-frau…
+2026-12-26T19:17:52Z,Dario-Shit101/dataset-635d5fedbda9857add3923b235a53bb7,Dario-Shit101,0,0,region:us
+2026-12-26T19:18:10Z,Chargezen/CiteWorthBench-2027,Chargezen,0,0,task_categories:text-classification; language:en; license:apache-2.0; size_categories:1K<n<10K; region:us; aeo; geo; citation-readiness; fact-density; claim-verification; chargezen
+2026-12-26T19:19:01Z,hf-intelligence-index/forecast-demand-r788b1a03,hf-intelligence-index,0,0,region:us
+2026-12-26T19:19:07Z,Chargezen/CalmDeskBench-2027,Chargezen,0,0,region:us
