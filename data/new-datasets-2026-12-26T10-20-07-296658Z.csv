@@ -1,0 +1,68 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-26T09:20:39Z,settlebasis/us-divorce-tax-settlement-data,settlebasis,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; finance; tax; divorce; us-states; open-data
+2026-12-26T09:22:19Z,Antonio-Nerv/network-observatory,Antonio-Nerv,0,0,language:en; language:zh; license:mit; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; netwo…
+2026-12-26T09:22:56Z,zcheng256/Rehearse-4B-Data,zcheng256,0,0,language:en; region:us; robotics; libero; robot-use-agent; multimodal; imitation-learning; curriculum-learning; supervised-fine-tuning
+2026-12-26T09:23:17Z,ThuraAung1601/reform-dafny-vericoding,ThuraAung1601,0,0,task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:m…
+2026-12-26T09:23:35Z,minghaochen-commit/GMVMOT,minghaochen-commit,0,0,size_categories:100K<n<1M; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-26T09:23:54Z,ThuraAung1601/reform-dafny-vericoding-aug,ThuraAung1601,0,0,task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library…
+2026-12-26T09:24:24Z,evgeniiGAns/LOPATAMAP-BOOKS,evgeniiGAns,0,0,license:other; size_categories:n<1K; format:json; modality:document; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T09:24:28Z,kyramelendres/cutlery_test,kyramelendres,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-26T09:24:41Z,ThuraAung1601/reform-dafny-vericoding-aug-combine,ThuraAung1601,0,0,task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library…
+2026-12-26T09:25:29Z,rigstudio/updates,rigstudio,0,0,license:other; region:us
+2026-12-26T09:25:34Z,punyajain/artex-cc-disclosure,punyajain,0,0,region:us
+2026-12-26T09:28:07Z,mahshidRoushan/Jet-ASR,mahshidRoushan,0,0,region:us
+2026-12-26T09:29:36Z,spikeavitaxr/SpikeAvitaXr,spikeavitaxr,0,0,region:us
+2026-12-26T09:29:52Z,directdataset/realtor-com-us-agents-free-dataset,directdataset,0,0,language:en; license:other; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; united-states; rea…
+2026-12-26T09:31:18Z,spikeavitaxr/SpikeAvitaXrReview,spikeavitaxr,0,0,region:us
+2026-12-26T09:31:40Z,best-junyu/Tongyuan-RUA-LADDER-Lite-v2,best-junyu,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:image; modality:video; library:datasets; library:mlcroissant; region:us; ladder; ladder-lite; robotics; manipulation; embo…
+2026-12-26T09:31:42Z,spikeavitaxr/SpikeAvitaXrPlatform,spikeavitaxr,0,0,region:us
+2026-12-26T09:32:52Z,spikeavitaxr/SpikeAvitaXrPlatformReview,spikeavitaxr,0,0,region:us
+2026-12-26T09:33:30Z,Axlote/ShadowPlay,Axlote,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-26T09:34:00Z,spikeavitaxr/SpikeAvitaXrScam,spikeavitaxr,0,0,region:us
+2026-12-26T09:37:25Z,MohsinElis/edualign,MohsinElis,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; education; c…
+2026-12-26T09:37:32Z,llcformation/us-llc-2027-registered-agents-and-jan1-closures,llcformation,0,0,license:cc-by-4.0; region:us; us-llc; registered-agent; small-business; startup-legal; non-us-founders; 2027-fees; open-data
+2026-12-26T09:40:14Z,tonemoon/open-video-localization-benchmark,tonemoon,0,0,task_categories:translation; task_categories:automatic-speech-recognition; language:en; language:es; language:pt; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:…
+2026-12-26T09:42:44Z,agentlans/wikidata-entity-names-triplets,agentlans,0,0,size_categories:10M<n<100M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T09:44:52Z,Axlote/log-archive-202509-202603,Axlote,0,0,region:us
+2026-12-26T09:45:03Z,Shubham161197/exercise-dataset,Shubham161197,0,0,task_categories:image-classification; task_categories:text-retrieval; multilinguality:multilingual; source_datasets:original; language:en; language:de; language:es; license:other; size_categories:n<1…
+2026-12-26T09:46:34Z,reactive-labs/dexterous-robot-manipulation,reactive-labs,0,1,task_categories:robotics; task_categories:reinforcement-learning; language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; region:u…
+2026-12-26T09:47:23Z,nananashi/double-watcher-blueprint,nananashi,0,0,region:us
+2026-12-26T09:47:37Z,pavankumarpalla/FoodCraft-Meal-Planner,pavankumarpalla,0,0,task_categories:image-classification; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; food; indi…
+2026-12-26T09:48:03Z,zghhui/edit_data,zghhui,0,0,region:us
+2026-12-26T09:48:24Z,Egemendev/bilim-videolari,Egemendev,0,0,region:us
+2026-12-26T09:50:56Z,Owen777/EDA-MiMo-v2.6-Pro-512K-NoCoT-Delivery-20261226,Owen777,0,0,region:us
+2026-12-26T09:52:47Z,Menace6699/bioconfound-30,Menace6699,0,0,task_categories:question-answering; task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; ai-for-science; scientific-integrity; confound-detection;…
+2026-12-26T09:53:20Z,pcplace/look-back-before-the-last-button,pcplace,0,0,task_categories:other; language:en; license:mit; size_categories:n<1K; format:parquet; modality:tabular; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-12-26T09:55:41Z,g1n0st/40d9210bcd4c8bd10db40dd28eb563a447c0389b,g1n0st,0,0,region:us
+2026-12-26T09:55:57Z,TruckRepairDirectory/commercial-truck-breakdown-guide,TruckRepairDirectory,0,0,task_categories:question-answering; task_categories:table-question-answering; task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:t…
+2026-12-26T09:56:02Z,pufanyi/atomic-skills-v2-review,pufanyi,0,0,region:us
+2026-12-26T09:56:40Z,g1n0st/bd190aadfdc3d8f4e99545d952a6080c9916b7d0,g1n0st,0,0,region:us
+2026-12-26T09:56:43Z,g1n0st/61c7a1e8b2e6f8ece063f015c2d3856ea38cb6b6,g1n0st,0,0,region:us
+2026-12-26T09:59:38Z,g1n0st/de9f235208b5da6f6934be2754d4d639fcdfe885,g1n0st,0,0,region:us
+2026-12-26T10:00:12Z,g1n0st/a747fa8ff7dfb73b6724baf2e37f664502bb1815,g1n0st,0,0,region:us
+2026-12-26T10:00:13Z,g1n0st/ed31f92d90254007071f10dbf5afd2f3f08078aa,g1n0st,0,0,region:us
+2026-12-26T10:00:47Z,Wezo23/IRTSolarDATASET.7z,Wezo23,0,0,region:us
+2026-12-26T10:01:11Z,g1n0st/9478118e698ae45a25c0ce564b6b0f402031264e,g1n0st,0,0,region:us
+2026-12-26T10:03:30Z,Dario-Shit101/dataset-7811e8c92f10aadc6c44034647707fc0,Dario-Shit101,0,0,region:us
+2026-12-26T10:04:05Z,DerTraurigeHund/qwen-curated-top30k,DerTraurigeHund,0,0,region:us
+2026-12-26T10:04:47Z,Luculent-Technology/web-design-references-500-industries,Luculent-Technology,0,0,region:us
+2026-12-26T10:05:42Z,g1n0st/33dead0711504e4433431b85601a174428ea010b,g1n0st,0,0,region:us
+2026-12-26T10:05:44Z,g1n0st/9d9f1726e548c0ef84f293d748e3c7da54aeaba6,g1n0st,0,0,region:us
+2026-12-26T10:06:14Z,markeljan/domain-sale-commissions,markeljan,0,0,language:en; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; tabular; domains; doma…
+2026-12-26T10:08:41Z,g1n0st/b3dbb6ac06fa26368735711b114c314c5599e656,g1n0st,0,0,region:us
+2026-12-26T10:12:55Z,kyounginbaik/yam-sim-pick-booth032,kyounginbaik,0,0,region:us
+2026-12-26T10:13:31Z,evgeniiGAns/LOPATAMAP-HERITAGE,evgeniiGAns,0,0,license:other; region:us
+2026-12-26T10:13:50Z,g1n0st/fa86e9766aeebd2d0959188aade8d345cfa085de,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-26T10:14:08Z,g1n0st/7082da69a8593e1bbad01823978543914b1d814a,g1n0st,0,0,region:us
+2026-12-26T10:14:17Z,Orgpedia/india-gazette,Orgpedia,0,0,license:mit; region:us
+2026-12-26T10:14:25Z,HeOCR/hebrew-review-answers,HeOCR,0,0,language:he; license:cc0-1.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ocr; hebrew; handwriting; huma…
+2026-12-26T10:15:05Z,g1n0st/a4695fba84e4b4f3bbd70604f2318193069a065a,g1n0st,0,0,region:us
+2026-12-26T10:15:35Z,g1n0st/ff707c6b456e431777ffdf0f48682ed487ff8964,g1n0st,0,0,region:us
+2026-12-26T10:15:37Z,g1n0st/1b89d0ed907f3e9d7490073b6a8f5850f104bd21,g1n0st,0,0,region:us
+2026-12-26T10:16:10Z,Beifengdo/Enterprise-Internship,Beifengdo,0,0,region:us
+2026-12-26T10:16:13Z,Dario-Shit101/dataset-9ef81a86285ce7de3da2efc05f2cc1e9,Dario-Shit101,0,0,region:us
+2026-12-26T10:16:28Z,YilliaJing/ntu,YilliaJing,0,0,region:us
+2026-12-26T10:16:44Z,ryanhoangt/robomme_preprocessed_data,ryanhoangt,0,0,region:us
+2026-12-26T10:18:18Z,elren/phoneact-strict,elren,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; on-device; tool-use; function-calling; mobile-agent; benchmar…
+2026-12-26T10:19:03Z,g1n0st/cf51a7f309d3858d5c292a4ac1eee834abf174c2,g1n0st,0,0,region:us
+2026-12-26T10:20:04Z,g1n0st/2b0abd8a1e5934fc8d6e4c064e6fb058c1cbd457,g1n0st,0,0,region:us
