@@ -1,0 +1,92 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-26T20:20:54Z,drrabbitai/dec2026-rnaseq-volcano-consensus-bench,drrabbitai,0,0,task_categories:text-classification; task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; libra…
+2026-12-26T20:22:24Z,rigobertobenitez/bpf-i34-en,rigobertobenitez,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T20:22:25Z,iconbaypark2900/step-tracking-puzzles,iconbaypark2900,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pand…
+2026-12-26T20:22:25Z,rigobertobenitez/bpf-i38-en,rigobertobenitez,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T20:22:27Z,iconbaypark2900/compaction-dropped-tool-results,iconbaypark2900,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pand…
+2026-12-26T20:22:39Z,scdimmobilier/trinity-donnees,scdimmobilier,0,0,license:other; region:us
+2026-12-26T20:22:56Z,rigobertobenitez/bpf-a24-en,rigobertobenitez,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T20:23:23Z,Dario-Shit101/dataset-b5b28ebf4ee130ce61ed7cc90afa416d,Dario-Shit101,0,0,region:us
+2026-12-26T20:23:27Z,rigobertobenitez/bpf-i35-en,rigobertobenitez,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T20:23:27Z,rigobertobenitez/bpf-a25-en,rigobertobenitez,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T20:23:41Z,g1n0st/400cd0b875dd822a98e5c75a617ef24d75e6e973,g1n0st,0,0,region:us
+2026-12-26T20:23:43Z,fergusfettes/wold-gb,fergusfettes,0,0,license:cc-by-4.0; size_categories:n<1K; format:imagefolder; modality:image; modality:geospatial; library:datasets; library:mlcroissant; region:us; geospatial
+2026-12-26T20:23:59Z,rigobertobenitez/bpf-i39-en,rigobertobenitez,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T20:24:02Z,g1n0st/ff4a8901865a4b0e2668db92297b22daa5f41484,g1n0st,0,0,region:us
+2026-12-26T20:24:21Z,mashrur62/CARRADA-RAD,mashrur62,0,0,license:cc-by-nc-sa-4.0; arxiv:2005.01456; region:us; radar; automotive; range-angle-doppler
+2026-12-26T20:24:27Z,CompressedGemma/Wid-Arch,CompressedGemma,0,0,language:en; license:apache-2.0; size_categories:n<1K; format:text; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; quantum-computing; quantum-simulation; openqasm; w…
+2026-12-26T20:25:50Z,justdtp/amir-test,justdtp,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-26T20:27:16Z,yanxiaodong/Annoy-PyEdu-Rs,yanxiaodong,0,0,region:us
+2026-12-26T20:27:16Z,yanxiaodong/Annoy-PyEdu-Rs-Raw,yanxiaodong,0,0,region:us
+2026-12-26T20:27:51Z,toolathlon-eval-15/Annoy-PyEdu-Rs,toolathlon-eval-15,0,0,region:us
+2026-12-26T20:27:51Z,toolathlon-eval-15/Annoy-PyEdu-Rs-Raw,toolathlon-eval-15,0,0,region:us
+2026-12-26T20:29:35Z,hongcoding/key-scope-check,hongcoding,0,0,license:mit; region:us; software; command-line; accessibility
+2026-12-26T20:31:27Z,radaschumi/karakter,radaschumi,0,0,region:us
+2026-12-26T20:31:58Z,AIOVisibilityHub/your-clean-bins-ai-schemas,AIOVisibilityHub,0,0,task_categories:question-answering; language:en; license:cc0-1.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; qu…
+2026-12-26T20:33:00Z,backtofrontshow/podcast-guest-research-workflows,backtofrontshow,0,0,region:us
+2026-12-26T20:33:46Z,MidnightShadow08/3-D_Lung_Cancer_CT_Dataset_for_CADX,MidnightShadow08,0,0,region:us
+2026-12-26T20:33:52Z,ApplePiesFromScratch/propagation-logic-derivation-explorer,ApplePiesFromScratch,0,0,language:en; license:mit; size_categories:n<1K; region:us; reification; propagation-logic; rate-calculus; formal-methods; derivation-trees
+2026-12-26T20:34:29Z,Sentovara/bpf-I21-ko-500-worlds-v6,Sentovara,0,0,language:ko; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T20:34:45Z,raniaurooj01/endo-ckpt,raniaurooj01,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T20:34:46Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-26T20:34:47Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-26T20:34:54Z,ApplePiesFromScratch/rigor-gate-checker,ApplePiesFromScratch,0,0,language:en; license:mit; size_categories:n<1K; region:us; rigor; reification; propagation-logic; formal-methods; claim-cards
+2026-12-26T20:35:05Z,g1n0st/c69c1b103617b931acfec2460c1bb22921d0240f,g1n0st,0,0,region:us
+2026-12-26T20:35:10Z,g1n0st/6f2b28d291d37c3c833367dfb7096f533eb7ac74,g1n0st,0,0,region:us
+2026-12-26T20:35:40Z,pratikgx/m5-max-vs-m5-pro-local-ai-showdown,pratikgx,0,0,license:cc-by-4.0; region:us; benchmark; apple-silicon; m5-max; m5-pro; macbook-pro; mac-mini; mlx; mlx-lm; muse-glimmer; qwen4; local-inference
+2026-12-26T20:38:03Z,Spaceman4u42/i5_1135G7_NoTurbo_Thermal_Bench_CSV,Spaceman4u42,0,0,region:us
+2026-12-26T20:40:14Z,veyaradiamonds/lab-grown-diamond-price-index,veyaradiamonds,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; diamonds; lab-grow…
+2026-12-26T20:40:17Z,kevin36524/robot-skills-starter-sample-20ep,kevin36524,0,0,task_categories:robotics; license:apache-2.0; region:us; lerobot; lerobot-v3; mujoco; so101; manipulation; pick-and-place; se3
+2026-12-26T20:41:28Z,MEMETIC-MATRIX/50.mega.anime.cyberpunk,MEMETIC-MATRIX,0,0,region:us
+2026-12-26T20:42:03Z,g1n0st/3ed24d3efc6b47732a981caaa234c22fef436306,g1n0st,0,0,region:us
+2026-12-26T20:43:48Z,g1n0st/432a4e2820890f5b443210b95c6b35967715c9c3,g1n0st,0,0,region:us
+2026-12-26T20:43:52Z,ShahyanAhmed/SentinelMesh-Prompt-Injection-Multilingual-500k,ShahyanAhmed,0,0,task_categories:text-classification; language:en; language:multilingual; size_categories:100K<n<1M; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; r…
+2026-12-26T20:44:07Z,g1n0st/7cf31a496cafbc9d20f9e6e71fd2b6b413f291ed,g1n0st,0,0,region:us
+2026-12-26T20:44:39Z,g1n0st/b2189eeac062ddfd18deaadb2487e4c8a110d90f,g1n0st,0,0,region:us
+2026-12-26T20:44:46Z,ThisIsPedio/pedio-audit-trajectories,ThisIsPedio,0,0,task_categories:other; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; libr…
+2026-12-26T20:44:55Z,toolathlon-eval-09/Annoy-PyEdu-Rs,toolathlon-eval-09,0,0,region:us
+2026-12-26T20:44:56Z,toolathlon-eval-09/Annoy-PyEdu-Rs-Raw,toolathlon-eval-09,0,0,region:us
+2026-12-26T20:45:41Z,g1n0st/f2f2afafa72f2c2fe255600f06dda21af67ff06e,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; modality:video; region:us
+2026-12-26T20:45:48Z,themohal/saraiki-songs-unlabelled-dataset,themohal,0,0,language:skr; region:us
+2026-12-26T20:46:15Z,Hol47/timing-gates-video,Hol47,0,0,region:us
+2026-12-26T20:49:34Z,wajason/tabletop-cutlery-img,wajason,0,0,license:mit; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; LeRobot; robotics; isaac-sim; franka
+2026-12-26T20:49:35Z,bcckfdn/MathTR_v1,bcckfdn,0,0,language:tr; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T20:49:46Z,amarharolikar/vt-test-8c682d57,amarharolikar,0,0,region:us
+2026-12-26T20:50:04Z,bcckfdn/CodeTR_v1,bcckfdn,0,0,language:tr; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T20:50:20Z,MEMETIC-MATRIX/YOU-WILL-GO-TO-JAIL,MEMETIC-MATRIX,0,0,region:us
+2026-12-26T20:50:43Z,Vishvesh2005/tripadvisor-review-rating,Vishvesh2005,0,0,task_categories:text-classification; language:en; license:apache-2.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; lib…
+2026-12-26T20:50:51Z,wajason/tabletop-sequence-img,wajason,0,0,license:mit; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; LeRobot; robotics; isaac-sim; franka; language-conditioned
+2026-12-26T20:52:15Z,WarpifyRobotics/inspection-robot-pump-temperature-runs,WarpifyRobotics,0,0,size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; industrial-inspection; synthetic;…
+2026-12-26T20:52:40Z,g1n0st/7fb523843d77ff1686f4ae3ab92a3bef33171649,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; modality:video; region:us
+2026-12-26T20:55:00Z,ereinhardt/How-to,ereinhardt,0,0,license:mit; region:us
+2026-12-26T20:58:02Z,PureOne/Autonomous-Mathematical-Discovery-Vyeonuri-II,PureOne,0,0,language:en; size_categories:n<1K; format:json; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mathematics; info…
+2026-12-26T20:58:13Z,g1n0st/f36c7a99a4a9a5f22ad163cf1b721544f5a75d84,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; modality:video; region:us
+2026-12-26T20:59:36Z,g1n0st/8ffe963ea74118fdb306c3e640b4b0d9eb8c87c9,g1n0st,0,0,region:us
+2026-12-26T20:59:36Z,g1n0st/64216b4f65e5be79d96c00c8ea283bb3ba3bb435,g1n0st,0,0,region:us
+2026-12-26T20:59:41Z,g1n0st/51f4ef104f157b39907a90ecbdfaafaa10e00f33,g1n0st,0,0,region:us
+2026-12-26T21:00:49Z,Modem67sixseven/g32-transfer,Modem67sixseven,0,0,region:us
+2026-12-26T21:01:00Z,cosmichackerx/roman-urdu-instruct-5k,cosmichackerx,0,0,task_categories:text-generation; task_categories:translation; language:ur; language:hi; language:en; license:apache-2.0; size_categories:1K<n<10K; region:us; roman-urdu; urdu; hinglish; conversationa…
+2026-12-26T21:01:52Z,ibrahim-101/fineweb-edu,ibrahim-101,0,0,task_categories:text-generation; language:en; license:odc-by; size_categories:1B<n<10B; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroi…
+2026-12-26T21:02:07Z,wietze/what-to-id-site-data,wietze,0,0,region:us
+2026-12-26T21:02:30Z,issoufzousko07/Universal_IA_svg_v2_data,issoufzousko07,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T21:02:39Z,Jomanne3/Annoy-PyEdu-Rs-Raw,Jomanne3,0,0,region:us
+2026-12-26T21:02:39Z,Jomanne3/Annoy-PyEdu-Rs,Jomanne3,0,0,region:us
+2026-12-26T21:03:17Z,evaltest/ta3a5fbe7bf4f4-Annoy-PyEdu-Rs,evaltest,0,0,region:us
+2026-12-26T21:03:17Z,evaltest/ta3a5fbe7bf4f4-Annoy-PyEdu-Rs-Raw,evaltest,0,0,region:us
+2026-12-26T21:03:45Z,elhou10/tuti-q,elhou10,0,0,region:us
+2026-12-26T21:03:54Z,g1n0st/30b81b869462333c486a7276605963c51576a518,g1n0st,0,0,region:us
+2026-12-26T21:04:34Z,Jaggu101/Health-Buddy-processor,Jaggu101,0,0,region:us
+2026-12-26T21:06:15Z,g1n0st/b191152638c166f3c01af1bd7804b17117abdd74,g1n0st,0,0,region:us
+2026-12-26T21:06:37Z,Ta-n-go/OpenFrontier-10K,Ta-n-go,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:mit; size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:tabular; modality:text; l…
+2026-12-26T21:07:37Z,g1n0st/50986506a8e9c62fa177898c1a90c3eaf4f97ece,g1n0st,0,0,region:us
+2026-12-26T21:07:44Z,g1n0st/9b6e2773528f50a35fe674f418f384a894e097f1,g1n0st,0,0,region:us
+2026-12-26T21:07:56Z,Spaceman4u42/PipeWire_Quantum_XRUN_Matrix_CSV,Spaceman4u42,0,0,region:us
+2026-12-26T21:10:15Z,lemohamadamin/buffered-kl-fineweb,lemohamadamin,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; language-modeling; optimization; checkpoints; fineweb
+2026-12-26T21:11:57Z,g1n0st/63743f454905eba0a3c07bb429adb4d0023b704c,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-26T21:12:21Z,motchii709/gemma-4-12b-gay-distill,motchii709,0,0,region:us
+2026-12-26T21:13:31Z,saad-diwan/arabic-english-theses-ccby,saad-diwan,0,0,task_categories:text-generation; language:ar; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroiss…
+2026-12-26T21:13:43Z,g1n0st/cf4cf1c716b1389ac622115288839dfdda16c20e,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; modality:video; region:us
+2026-12-26T21:13:49Z,g1n0st/a8220dd112438d1dadb175f3fb2dbedbf426ecfe,g1n0st,0,0,region:us
+2026-12-26T21:15:36Z,g1n0st/cf12e20cfb2181083bc3bd5fc8b72148432c617a,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-26T21:16:11Z,jirasinluo/thailand-visa-exemption-passports-2026,jirasinluo,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:mit; size_categories:n<1K; modality:tabular; region:us; thailand; visa; travel; immigration; passports…
+2026-12-26T21:16:18Z,Samanbe/temporal-calib-wheel-sample,Samanbe,0,0,language:uz; language:en; license:cc-by-nc-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; a…
