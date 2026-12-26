@@ -1,0 +1,81 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-26T03:25:38Z,VJ0519/medicinal-plants,VJ0519,0,0,task_categories:question-answering; task_categories:translation; task_categories:summarization; task_categories:feature-extraction; language:en; language:de; license:apache-2.0; size_categories:n<1K;…
+2026-12-26T03:25:55Z,pufanyi/simulator-pi05-results,pufanyi,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; simulation; evaluation
+2026-12-26T03:26:20Z,pufanyi/simulator-pi05-libero,pufanyi,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; lerobot; robotics; simulation; pi05
+2026-12-26T03:26:48Z,pufanyi/simulator-pi05-robodojo,pufanyi,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; lerobot; robotics; simulation; pi05
+2026-12-26T03:26:57Z,Dover21/ddy-direct-pub-788,Dover21,0,0,region:us
+2026-12-26T03:28:34Z,Abhayn01/ARKA-V20-Clean-20K-1024-Data,Abhayn01,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T03:31:41Z,bestblofin/blofin-codes,bestblofin,0,0,region:us
+2026-12-26T03:32:30Z,mccainp/dsv4-reap25-recovery,mccainp,0,0,region:us
+2026-12-26T03:33:22Z,Dover21/ddy-direct-pub-789,Dover21,0,0,region:us
+2026-12-26T03:34:06Z,bestblofin/new-blofin2027,bestblofin,0,0,region:us
+2026-12-26T03:34:36Z,Dover21/ddy-direct-pub-567,Dover21,0,0,modality:text; region:us
+2026-12-26T03:35:13Z,SimpleProductsStudio/rare-currency-falls,SimpleProductsStudio,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; finance; economics…
+2026-12-26T03:35:24Z,skuread/shopify-apparel-catalog-sample,skuread,0,0,annotations_creators:machine-generated; language:en; license:other; size_categories:n<1K; format:csv; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars…
+2026-12-26T03:36:36Z,bestblofin/top-blofin2027,bestblofin,0,0,region:us
+2026-12-26T03:37:44Z,izuna11/lunaris-ccatch,izuna11,0,0,region:us
+2026-12-26T03:38:15Z,Dover21/ddy-direct-pub-790,Dover21,0,0,region:us
+2026-12-26T03:40:45Z,BrontaraDan/harness2-dsh,BrontaraDan,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T03:41:01Z,izuna11/lunaris-ccache,izuna11,0,0,region:us
+2026-12-26T03:43:24Z,Dover21/ddy-direct-pub-791,Dover21,0,0,region:us
+2026-12-26T03:43:48Z,JasonKiscy/ThreeJS-3D-Scenes-v2,JasonKiscy,0,0,task_categories:text-generation; language:en; license:mit; size_categories:1K<n<10K; format:parquet; modality:image; modality:text; modality:3d; library:datasets; library:pandas; library:polars; libr…
+2026-12-26T03:46:35Z,Dover21/ddy-direct-pub-25,Dover21,0,0,region:us
+2026-12-26T03:46:52Z,bybit2027/bybit2027,bybit2027,0,0,region:us
+2026-12-26T03:47:31Z,Dover21/ddy-direct-pub-792,Dover21,0,0,region:us
+2026-12-26T03:47:39Z,hungden/so101-pick-place-color-v1_20261226_104320,hungden,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-26T03:49:08Z,bybit2027/newbybit,bybit2027,0,0,region:us
+2026-12-26T03:49:17Z,reactive-labs/systems-formal-verification,reactive-labs,0,0,task_categories:reinforcement-learning; task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; r…
+2026-12-26T03:49:22Z,loicl/settledinasia-indonesia-expat-cost-index,loicl,0,0,license:cc-by-4.0; region:us
+2026-12-26T03:50:02Z,locke8586/sts-a20-silent-150k-tables,locke8586,0,0,license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-26T03:50:04Z,Dover21/ddy-direct-pub-568,Dover21,0,0,modality:text; region:us
+2026-12-26T03:50:28Z,qmmughal/urdu-llm-leaderboard-results,qmmughal,0,0,language:ur; license:cc-by-sa-4.0; size_categories:n<1K; modality:tabular; modality:text; arxiv:2606.07167; arxiv:2601.21000; region:us; urdu; benchmark; leaderboard; evaluation; roman-urdu; translit…
+2026-12-26T03:51:47Z,Dover21/ddy-direct-pub-793,Dover21,0,0,region:us
+2026-12-26T03:51:59Z,wangbaohang/classroom-sim-datasets,wangbaohang,0,0,license:other; arxiv:2007.12061; arxiv:2108.05271; arxiv:2606.04987; region:us
+2026-12-26T03:52:10Z,bybit2027/bybitcodes,bybit2027,0,0,region:us
+2026-12-26T03:52:32Z,namkiett/ir-coco-val2017-clip,namkiett,0,0,region:us
+2026-12-26T03:53:34Z,shanmukhkandukuri/karnataka-high-court-judgments,shanmukhkandukuri,0,0,language:en; license:cc-by-4.0; size_categories:1M<n<10M; modality:text; region:us; legal; india; judgments; karnataka
+2026-12-26T03:54:30Z,internationalcall/domestic-toll-free-reachability-abroad-2026,internationalcall,0,0,task_categories:question-answering; task_categories:tabular-classification; language:en; language:de; language:es; language:fr; language:it; language:ja; language:ko; language:nl; language:pl; langua…
+2026-12-26T03:55:33Z,ChengyiX/qwen4-to-glimmer15-splash-m4max-eval,ChengyiX,0,0,language:en; license:mit; region:us; apple-silicon; gguf; mlx; muse-glimmer-1.5; qwen4; speculative-decoding; dflash2; splash; neural-engine; kv-cache; prefix-caching; agentic-coding
+2026-12-26T03:55:58Z,Dover21/ddy-direct-pub-794,Dover21,0,0,region:us
+2026-12-26T04:00:00Z,ToolathlonBot/Annoy-PyEdu-Rs,ToolathlonBot,0,0,region:us
+2026-12-26T04:00:04Z,ToolathlonBot/Annoy-PyEdu-Rs-Raw,ToolathlonBot,0,0,region:us
+2026-12-26T04:00:34Z,Dover21/ddy-direct-pub-795,Dover21,0,0,region:us
+2026-12-26T04:00:55Z,JunhoKang/bpf-i26-retail-en-small-v1,JunhoKang,0,0,language:en; license:other; region:us
+2026-12-26T04:01:09Z,TCMINDEX/tcm-index-syn1-0001-postpartum-disorders-spleen-involvemen-n1499-52b849,TCMINDEX,0,0,task_categories:text-classification; task_categories:text-generation; task_categories:question-answering; task_categories:feature-extraction; language:en; language:zh; language:ja; language:fr; langu…
+2026-12-26T04:01:49Z,TCMINDEX/tcm-index-syn1-0002-external-heat-disease-lung-n1487-479c0c,TCMINDEX,0,0,task_categories:text-classification; task_categories:text-generation; task_categories:question-answering; task_categories:feature-extraction; language:en; language:zh; language:ja; language:fr; langu…
+2026-12-26T04:02:06Z,TCMINDEX/tcm-index-herb1-0001-colon-tropism-cold-herbs-n1476-ef0531,TCMINDEX,0,0,task_categories:text-classification; task_categories:text-generation; task_categories:question-answering; task_categories:feature-extraction; language:en; language:zh; language:ja; language:fr; langu…
+2026-12-26T04:02:17Z,JunhoKang/bpf-l18-translation-ko-small-v1,JunhoKang,0,0,task_categories:text-generation; language:ko; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T04:02:55Z,mohamad-khalil/items_lite,mohamad-khalil,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T04:03:01Z,TCMINDEX/tcm-index-syn1-0003-meridian-syndromes-herb-pairing-n1474-71cb4f,TCMINDEX,0,0,task_categories:text-classification; task_categories:text-generation; task_categories:question-answering; task_categories:feature-extraction; language:en; language:zh; language:ja; language:fr; langu…
+2026-12-26T04:03:54Z,TCMINDEX/tcm-index-syn1-0004-deficiency-excess-mixed-syndrome-n1465-8784cc,TCMINDEX,0,0,task_categories:text-classification; task_categories:text-generation; task_categories:question-answering; task_categories:feature-extraction; language:en; language:zh; language:ja; language:fr; langu…
+2026-12-26T04:04:02Z,sappewali/studio-gambar,sappewali,0,0,region:us
+2026-12-26T04:04:19Z,Dover21/ddy-direct-pub-356,Dover21,0,0,region:us
+2026-12-26T04:04:19Z,Dover21/ddy-direct-pub-358,Dover21,0,0,region:us
+2026-12-26T04:04:19Z,Dover21/ddy-direct-pub-351,Dover21,0,0,modality:text; region:us
+2026-12-26T04:04:19Z,Dover21/ddy-direct-pub-354,Dover21,0,0,region:us
+2026-12-26T04:04:19Z,Dover21/ddy-direct-pub-357,Dover21,0,0,region:us
+2026-12-26T04:04:19Z,Dover21/ddy-direct-pub-352,Dover21,0,0,region:us
+2026-12-26T04:04:19Z,Dover21/ddy-direct-pub-353,Dover21,0,0,region:us
+2026-12-26T04:04:20Z,Dover21/ddy-direct-pub-350,Dover21,0,0,region:us
+2026-12-26T04:04:20Z,Dover21/ddy-direct-pub-355,Dover21,0,0,region:us
+2026-12-26T04:07:27Z,2ynthetic-sh/h3-workflow-clips,2ynthetic-sh,0,0,modality:video; region:us; not-for-all-audiences; video; minimax-h3
+2026-12-26T04:08:28Z,VisintSolarForecasting/GOES-SRRL,VisintSolarForecasting,0,0,license:cc-by-4.0; region:us
+2026-12-26T04:11:15Z,bowmark-ai/medigap-monthly-rates-by-state-and-insurer,bowmark-ai,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-26T04:11:48Z,bowmark-ai/ai-and-tech-startup-salary-ranges,bowmark-ai,0,0,task_categories:tabular-regression; task_categories:text-classification; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:p…
+2026-12-26T04:12:41Z,Spaceman4u42/Intel_11thGen_NoTurbo_Thermal_CSV,Spaceman4u42,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T04:13:14Z,Spaceman4u42/Local_LLM_Quant_Table_CSV,Spaceman4u42,0,0,size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T04:13:23Z,mariojordana/video-higao,mariojordana,0,0,region:us
+2026-12-26T04:14:02Z,Spaceman4u42/Open_AI_Tool_Matrix_CSV,Spaceman4u42,0,0,size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T04:15:47Z,Spaceman4u42/Flatpak_Portal_Permission_Matrix_CSV,Spaceman4u42,0,0,region:us
+2026-12-26T04:16:07Z,Grawnch/nemochonk-b3-slipknot-wip,Grawnch,0,0,region:us
+2026-12-26T04:16:19Z,Spaceman4u42/Memory_Upgrade_12GB_vs_20GB_Benchmarks_CSV,Spaceman4u42,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T04:16:55Z,Spaceman4u42/MultiOS_Container_RAM_Matrix_CSV,Spaceman4u42,0,0,region:us
+2026-12-26T04:17:01Z,Spaceman4u42/MultiOS_DNS_Stub_Latency_CSV,Spaceman4u42,0,0,region:us
+2026-12-26T04:17:41Z,Spaceman4u42/MultiOS_Filesystem_IOPS_CSV,Spaceman4u42,0,0,region:us
+2026-12-26T04:18:40Z,Spaceman4u42/MultiOS_VM_Capability_Matrix_CSV,Spaceman4u42,0,0,size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T04:19:39Z,Spaceman4u42/NVMe_SMART_Health_Matrix_CSV,Spaceman4u42,0,0,region:us
+2026-12-26T04:20:19Z,Spaceman4u42/QEMU_VirtIO_IOPS_Matrix_CSV,Spaceman4u42,0,0,region:us
+2026-12-26T04:21:06Z,Spaceman4u42/Rust_SQLite_WAL_Benchmarks_CSV,Spaceman4u42,0,0,region:us
+2026-12-26T04:22:02Z,Spaceman4u42/Ubuntu_Arch_Package_Matrix_CSV,Spaceman4u42,0,0,region:us
+2026-12-26T04:22:05Z,Spaceman4u42/ZRAM_Compression_Ratio_Benchmarks_CSV,Spaceman4u42,0,0,region:us
+2026-12-26T04:22:26Z,latkes/data-efficient-lm1-scoring-results-v1,latkes,0,0,region:us
