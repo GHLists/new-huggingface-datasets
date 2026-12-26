@@ -1,0 +1,107 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-26T01:19:12Z,Vigomba/experimentsAI-E000032,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; product units; ternary exponents; formula recovery; extrapolation; experimentsAI; negative results
+2026-12-26T01:19:23Z,Dover21/ddy-direct-pub-759,Dover21,0,0,region:us
+2026-12-26T01:20:03Z,Vigomba/experimentsAI-E000033,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; ternary weights; normalization-free; scaled residual; RMSNorm; negative results; experimentsAI
+2026-12-26T01:20:08Z,Vigomba/experimentsAI-E000035,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Lion; ternary weights; optimizers; negative results; experimentsAI
+2026-12-26T01:20:59Z,Vigomba/experimentsAI-E000037,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; structured heads; few data; Walsh-Hadamard; quaternion; experimentsAI; negative results
+2026-12-26T01:21:28Z,Vigomba/experimentsAI-E000038,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Walsh-Hadamard; low-rank; Monarch; structured heads; experimentsAI; negative results
+2026-12-26T01:22:15Z,fendouai/botstest-global-robots-2026,fendouai,0,0,license:cc-by-4.0; region:us; robotics; robots; humanoid-robots; companies; embodied-ai
+2026-12-26T01:22:23Z,Vigomba/experimentsAI-E000040,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; max-plus; reservoir computing; NARMA-10; Mackey-Glass; experimentsAI; negative results
+2026-12-26T01:22:47Z,Vigomba/experimentsAI-E000041,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Muon; GRU; NARMA-10; Lorenz; experimentsAI; negative results
+2026-12-26T01:23:15Z,Dover21/ddy-direct-pub-760,Dover21,0,0,region:us
+2026-12-26T01:23:34Z,Vigomba/experimentsAI-E000042,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; adversarial robustness; gradient masking; structured layers; ternary weights; negative results; experimentsAI
+2026-12-26T01:24:08Z,Vigomba/experimentsAI-E000043,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; label noise; Muon; ternary; memorization; experimentsAI; negative results
+2026-12-26T01:24:09Z,madhav-yrc/Chrono-TriClass-150k,madhav-yrc,0,0,task_categories:video-classification; language:en; license:other; size_categories:100K<n<1M; region:us
+2026-12-26T01:24:10Z,Vigomba/experimentsAI-E000051,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; reservoir computing; GRU; Rossler; Henon; MSO; experimentsAI; negative results
+2026-12-26T01:24:25Z,toolathlon-eval-11/Annoy-PyEdu-Rs,toolathlon-eval-11,0,0,region:us
+2026-12-26T01:24:55Z,toolathlon-eval-11/Annoy-PyEdu-Rs-Raw,toolathlon-eval-11,0,0,region:us
+2026-12-26T01:25:07Z,Vigomba/experimentsAI-E000052,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; variance decomposition; data resampling; paired bootstrap; negative results; reproducibility; experimentsAI
+2026-12-26T01:26:28Z,SYEDSHAAZ/synapse2-h200-verification,SYEDSHAAZ,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T01:26:45Z,abigailhaddad/usaspending-database,abigailhaddad,0,0,license:other; region:us
+2026-12-26T01:27:18Z,Dover21/ddy-direct-pub-761,Dover21,0,0,region:us
+2026-12-26T01:27:23Z,Dover21/ddy-direct-pub-313,Dover21,0,0,region:us
+2026-12-26T01:27:23Z,Dover21/ddy-direct-pub-316,Dover21,0,0,region:us
+2026-12-26T01:27:24Z,Dover21/ddy-direct-pub-318,Dover21,0,0,region:us
+2026-12-26T01:27:24Z,Dover21/ddy-direct-pub-311,Dover21,0,0,region:us
+2026-12-26T01:27:24Z,Dover21/ddy-direct-pub-310,Dover21,0,0,region:us
+2026-12-26T01:27:24Z,Dover21/ddy-direct-pub-315,Dover21,0,0,region:us
+2026-12-26T01:27:24Z,Dover21/ddy-direct-pub-314,Dover21,0,0,region:us
+2026-12-26T01:27:24Z,Dover21/ddy-direct-pub-317,Dover21,0,0,region:us
+2026-12-26T01:27:24Z,Dover21/ddy-direct-pub-312,Dover21,0,0,region:us
+2026-12-26T01:27:25Z,Vigomba/experimentsAI-E000057,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; hyperbolic neural networks; Muon; equivalence testing; negative results; reproducibility; experimentsAI
+2026-12-26T01:28:28Z,Vigomba/experimentsAI-E000061,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; ternary weights; Muon; scaling; width; depth; negative results; experimentsAI
+2026-12-26T01:28:48Z,Dover21/ddy-direct-pub-536,Dover21,0,0,region:us
+2026-12-26T01:29:17Z,hapyman27/1-rosetta-code-sft-qwen3.5-4b,hapyman27,0,0,task_categories:text-generation; language:en; license:gfdl; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-26T01:29:26Z,Vigomba/experimentsAI-E000088,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; replication; verdict stability; tuning protocol; experimentsAI; negative results
+2026-12-26T01:29:39Z,g1n0st/f9069d495331ee05a018313c6e384c032aba33c6,g1n0st,0,0,region:us
+2026-12-26T01:29:50Z,Vigomba/experimentsAI-E000089,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; tuning budget; random search; ranking stability; experimentsAI; negative results
+2026-12-26T01:30:08Z,hapyman27/2-rosetta-code-grpo-qwen3.5-4b,hapyman27,0,0,task_categories:text-generation; language:en; license:gfdl; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-26T01:30:12Z,Vigomba/experimentsAI-E000091,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; extrapolation; Wav-KAN; product unit; MLP; experimentsAI; negative results
+2026-12-26T01:30:55Z,Dover21/ddy-direct-pub-762,Dover21,0,0,region:us
+2026-12-26T01:31:19Z,lixg94/tdx-auction,lixg94,0,0,size_categories:1M<n<10M; format:csv; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-26T01:34:56Z,tarekelghoury2/khayr-altariq-audio,tarekelghoury2,0,0,size_categories:n<1K; format:text; modality:audio; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-26T01:35:04Z,Dover21/ddy-direct-pub-763,Dover21,0,0,region:us
+2026-12-26T01:36:24Z,Sidharth12/comfiskin-open-dupe-index-2026,Sidharth12,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-26T01:36:31Z,Pangolinfo/google-ai-overview-citations-landscape-2026,Pangolinfo,0,0,region:us
+2026-12-26T01:38:02Z,maioai/GEO-Bench,maioai,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T01:38:45Z,Dover21/ddy-direct-pub-537,Dover21,0,0,region:us
+2026-12-26T01:39:12Z,Dover21/ddy-direct-pub-764,Dover21,0,0,region:us
+2026-12-26T01:41:45Z,Gggghy888uhgg/Bibbh8g8,Gggghy888uhgg,0,0,region:us
+2026-12-26T01:43:34Z,Dover21/ddy-direct-pub-765,Dover21,0,0,region:us
+2026-12-26T01:45:59Z,Radarbg/shopify-payout-xero-quickbooks-samples,Radarbg,0,0,region:us
+2026-12-26T01:47:15Z,chutiankuo0121/trendml-futures-data,chutiankuo0121,0,0,language:zh; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; time-series; futures; data-quality
+2026-12-26T01:47:47Z,Dover21/ddy-direct-pub-766,Dover21,0,0,region:us
+2026-12-26T01:47:47Z,Iwas-6127/my_pick_block_with_hand_camera_20261226_104230,Iwas-6127,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-26T01:48:03Z,kudaliar/tiny-voca-id,kudaliar,0,0,task_categories:text-to-speech; language:id; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcr…
+2026-12-26T01:48:22Z,g1n0st/2c5b29887692db2b12f1d91de8c31052c01854ef,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-26T01:48:44Z,Dover21/ddy-direct-pub-538,Dover21,0,0,modality:text; region:us
+2026-12-26T01:51:53Z,zhuomingliu/DRIFT-media,zhuomingliu,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; arxiv:2606.05758; region:us; video; vision-language
+2026-12-26T01:52:06Z,g1n0st/b1dc6d88bc83c919ad3e81d61d183958d4757057,g1n0st,0,0,region:us
+2026-12-26T01:54:03Z,g1n0st/45f4274eed0525a3323b875ef18c821eadc44766,g1n0st,0,0,region:us
+2026-12-26T01:54:23Z,llcformation/us-llc-2027-filing-fees-annual-reports-non-us-ein-benchmark,llcformation,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library…
+2026-12-26T01:54:37Z,VladShash/ape-warm-start-no-thinking-data-1,VladShash,0,0,size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-26T01:55:04Z,Dover21/ddy-direct-pub-767,Dover21,0,0,region:us
+2026-12-26T01:55:11Z,294-288-pretrain-interaction/dolma3-mcg-280b,294-288-pretrain-interaction,0,0,region:us
+2026-12-26T01:55:26Z,baytizzel/glimmer-1.5-30b-q6-dflash-256k-m5-pro,baytizzel,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; benchmark; mlx; apple-silicon; speculative-decodin…
+2026-12-26T01:58:05Z,melebele/ko-jev-native,melebele,0,0,task_categories:text-classification; task_categories:question-answering; task_categories:multiple-choice; language:ko; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:json; modality:text; li…
+2026-12-26T01:58:45Z,Dover21/ddy-direct-pub-539,Dover21,0,0,region:us
+2026-12-26T01:58:47Z,niwniwniw/nas-demo-bank-libero,niwniwniw,0,0,task_categories:robotics; license:mit; region:us; LIBERO
+2026-12-26T01:59:01Z,kapanet-dev/kapa-exam-1st-difficulty,kapanet-dev,0,0,language:ko; license:agpl-3.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T01:59:45Z,Dover21/ddy-direct-pub-768,Dover21,0,0,region:us
+2026-12-26T02:01:19Z,VIDraft/bpf-challenge-board,VIDraft,0,0,license:cc-by-sa-4.0; region:us
+2026-12-26T02:02:10Z,g1n0st/b1ea1a4d4b1174db992e48b2f4f8340e541ea32a,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; modality:video; region:us
+2026-12-26T02:02:39Z,g1n0st/bda79b38e2adffcbec703243bc26a84f43173ed6,g1n0st,0,0,region:us
+2026-12-26T02:03:05Z,mkieffer/meg-neuroling-4in1,mkieffer,0,0,task_categories:text-classification; task_categories:token-classification; task_categories:text-retrieval; task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:n<1K; fo…
+2026-12-26T02:04:13Z,g1n0st/cd12cb4f3610f64abbf8bcb709b60617a6029098,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T02:04:24Z,Dover21/ddy-direct-pub-323,Dover21,0,0,region:us
+2026-12-26T02:04:28Z,Dover21/ddy-direct-pub-320,Dover21,0,0,region:us
+2026-12-26T02:04:28Z,Dover21/ddy-direct-pub-327,Dover21,0,0,modality:text; region:us
+2026-12-26T02:04:29Z,Dover21/ddy-direct-pub-324,Dover21,0,0,region:us
+2026-12-26T02:04:29Z,Dover21/ddy-direct-pub-326,Dover21,0,0,region:us
+2026-12-26T02:04:38Z,Dover21/ddy-direct-pub-328,Dover21,0,0,region:us
+2026-12-26T02:04:38Z,Dover21/ddy-direct-pub-769,Dover21,0,0,region:us
+2026-12-26T02:04:38Z,Dover21/ddy-direct-pub-322,Dover21,0,0,region:us
+2026-12-26T02:04:38Z,Dover21/ddy-direct-pub-321,Dover21,0,0,region:us
+2026-12-26T02:04:40Z,Dover21/ddy-direct-pub-325,Dover21,0,0,region:us
+2026-12-26T02:06:43Z,melebele/ko-jev-decisions,melebele,0,0,task_categories:text-classification; task_categories:question-answering; task_categories:multiple-choice; language:ko; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality…
+2026-12-26T02:08:51Z,Dover21/ddy-direct-pub-540,Dover21,0,0,region:us
+2026-12-26T02:08:56Z,Dover21/ddy-direct-pub-770,Dover21,0,0,region:us
+2026-12-26T02:10:24Z,ailayoffs/warn-ai-layoffs-sectors-2026-2027,ailayoffs,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; warn-act; layoffs;…
+2026-12-26T02:12:19Z,g1n0st/955851c2f29d22b2fbcbd30fcaa204471da6cc9d,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T02:12:41Z,g1n0st/521e5d99feff226c71d3535691a7a71548c4a901,g1n0st,0,0,size_categories:n<1K; modality:tabular; modality:text; modality:video; region:us
+2026-12-26T02:12:44Z,Dover21/ddy-direct-pub-771,Dover21,0,0,region:us
+2026-12-26T02:13:28Z,menocost/2027-us-menopause-hrt-price-index,menocost,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; menopause; hrt…
+2026-12-26T02:14:06Z,LOPATA-AI-Hub/minimax-h3-ultra-cycle-3,LOPATA-AI-Hub,0,0,language:ru; language:en; region:us; minimax-h3; video-generation; lopata; benchmarking
+2026-12-26T02:14:19Z,rawsalmon5/Astra,rawsalmon5,0,0,region:us
+2026-12-26T02:16:23Z,MichaelWolf123/v5-200m-longctx-pretrain-16p4b,MichaelWolf123,0,0,task_categories:text-generation; language:zh; language:en; license:mit; size_categories:10B<n<100B; region:us; pretraining; long-context; test-time-training; bilingual
+2026-12-26T02:16:33Z,dlandayan/aule-public,dlandayan,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-26T02:17:11Z,Dover21/ddy-direct-pub-772,Dover21,0,0,region:us
+2026-12-26T02:17:51Z,rafiki-ai-paneotech/african-language-id-tiers,rafiki-ai-paneotech,0,0,language:sw; language:ha; language:yo; language:ig; language:am; language:so; language:om; language:zu; language:xh; language:sn; language:ln; language:wo; language:rw; language:rn; language:lg; lang…
+2026-12-26T02:18:17Z,melebele/ko-jev-sentiment,melebele,0,0,task_categories:text-classification; task_categories:multiple-choice; language:ko; license:mit; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polar…
+2026-12-26T02:18:47Z,Dover21/ddy-direct-pub-541,Dover21,0,0,region:us
+2026-12-26T02:20:01Z,caifengfeng52/tg-aduio,caifengfeng52,0,0,region:us
+2026-12-26T02:20:05Z,rafiki-ai-paneotech/mobile-money-scam-bench,rafiki-ai-paneotech,0,0,task_categories:text-classification; language:en; language:sw; language:fr; license:mit; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; librar…
+2026-12-26T02:21:02Z,toolathlon-eval-03/Annoy-PyEdu-Rs,toolathlon-eval-03,0,0,region:us
+2026-12-26T02:21:21Z,victim772/hfidor-esc195ds,victim772,0,0,region:us
+2026-12-26T02:21:25Z,toolathlon-eval-03/Annoy-PyEdu-Rs-Raw,toolathlon-eval-03,0,0,region:us
+2026-12-26T02:21:48Z,g1n0st/71e0a65c444bdbf9bab7a3025582fc615446a7c8,g1n0st,0,0,region:us
