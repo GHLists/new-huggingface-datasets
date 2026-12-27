@@ -1,0 +1,83 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-27T18:19:51Z,mariatriantafyllou/esg_reports_dataset,mariatriantafyllou,0,0,task_categories:question-answering; task_categories:document-question-answering; language:el; language:en; license:other; size_categories:n<1K; modality:document; modality:tabular; modality:text; lib…
+2026-12-27T18:19:59Z,anirudhpfraunhofer/job_nominal-extra-eval-s1002,anirudhpfraunhofer,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T18:22:11Z,kristofferkjeldby/danla-wic,kristofferkjeldby,0,0,task_categories:text-classification; language:da; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; re…
+2026-12-27T18:22:28Z,ColinLeeo/eurostat-monthly-retail-trade-indices-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; economic-indicators
+2026-12-27T18:22:38Z,dailymindfuel/craft-frames,dailymindfuel,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T18:22:44Z,RedCatTeam/CatBench-General,RedCatTeam,0,0,task_categories:question-answering; task_categories:text-generation; language:ru; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:d…
+2026-12-27T18:23:33Z,g1n0st/99cfb027bbf5f461c4146c94fb3df74231f8d5c3,g1n0st,0,0,region:us
+2026-12-27T18:23:52Z,tucsonwaterheaterrepair/tucson-water-heater-maintenance-data,tucsonwaterheaterrepair,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; water-heater; home-maintenance; tucson; hard-water; tankless; homeowner-guide
+2026-12-27T18:25:23Z,Tushar14/synthetic-temporal-link-benchmark,Tushar14,0,0,task_categories:tabular-classification; region:us; synthetic; temporal-graphs; link-prediction
+2026-12-27T18:26:01Z,Vigomba/experimentsAI-E000044,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; SVHN; ternary weights; equivalence; replication; experimentsAI; negative results
+2026-12-27T18:26:04Z,Vigomba/experimentsAI-E000045,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; Fashion-MNIST; Muon; Wav-KAN; ternary weights; replication; experimentsAI; negative results
+2026-12-27T18:26:12Z,Vigomba/experimentsAI-E000048,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; training length; ternary weights; equivalence; replication; experimentsAI; negative results
+2026-12-27T18:26:45Z,Vigomba/experimentsAI-E000082,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; label smoothing; mixup; calibration; ternary weights; interaction; experimentsAI; negative results
+2026-12-27T18:26:49Z,Vigomba/experimentsAI-E000083,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; magnitude pruning; ternary weights; equal bits; index cost; experimentsAI; negative results
+2026-12-27T18:26:52Z,Ilniczak/wrist-camera-names,Ilniczak,0,1,task_categories:robotics; license:mit; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotic…
+2026-12-27T18:27:21Z,Vigomba/experimentsAI-E000086,Vigomba,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; data augmentation; ternary weights; capacity; interaction; experimentsAI; negative results
+2026-12-27T18:27:46Z,JohnCarlAI/Randell-Marty-Conversation-QwenVL-A22B-235B,JohnCarlAI,0,0,license:apache-2.0; region:us
+2026-12-27T18:28:01Z,3nesdeniz/benigntwin-multilingual,3nesdeniz,0,0,task_categories:text-classification; language:en; language:tr; language:ar; language:bn; language:zh; language:nl; language:fr; language:de; language:hi; language:id; language:it; language:ja; langua…
+2026-12-27T18:28:23Z,MathZC/ponte-abertura-imagens,MathZC,0,0,region:us
+2026-12-27T18:28:28Z,reck145/defjam-nx-hdpacks,reck145,0,0,size_categories:10K<n<100K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T18:28:34Z,ColinLeeo/eurostat-monthly-industrial-production-index-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; economic-indicators
+2026-12-27T18:28:42Z,ColinLeeo/cdc-places-census-tract-2022-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; public-health
+2026-12-27T18:28:54Z,shuangjiang-wen/mintbox-test,shuangjiang-wen,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T18:28:57Z,5r7/ps12vtt,5r7,0,0,region:us
+2026-12-27T18:30:21Z,IanLambo279/marketing-portfolio-export,IanLambo279,0,0,region:us
+2026-12-27T18:30:32Z,ColinLeeo/eurostat-monthly-construction-production-index-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; economic-indicators
+2026-12-27T18:31:25Z,david-thrower/helixlm-round2-results,david-thrower,0,0,region:us
+2026-12-27T18:31:25Z,david-thrower/helixlm-round2-fix,david-thrower,0,0,region:us
+2026-12-27T18:32:01Z,m15kh/KhashayarTalks-Persian-Speech,m15kh,0,1,task_categories:automatic-speech-recognition; task_categories:text-to-speech; language:fa; license:other; size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; li…
+2026-12-27T18:32:50Z,IanLambo279/marketing-portfolio-archive,IanLambo279,0,0,region:us
+2026-12-27T18:36:21Z,clinicalaireport/clinical-ai-report-2026,clinicalaireport,0,0,license:cc-by-4.0; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-27T18:36:40Z,anchorworlds/earth-us-michigan-wexford,anchorworlds,0,0,language:en; license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; lidar; elevation; michigan; gis
+2026-12-27T18:36:57Z,aleksz179/ai-power-index,aleksz179,0,0,task_categories:time-series-forecasting; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:image; modality:tabular; modality:text; li…
+2026-12-27T18:39:05Z,ColinLeeo/cdc-places-census-tract-2021-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; public-health
+2026-12-27T18:39:53Z,cucadamalo/dll,cucadamalo,0,0,region:us
+2026-12-27T18:41:35Z,Baxacoin/arena-3d-cards,Baxacoin,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T18:41:38Z,bl3ws/silly-russian-cat,bl3ws,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T18:42:07Z,gillosae/condescension-trap-h1c,gillosae,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us
+2026-12-27T18:43:51Z,neomundi-research/observatory-campaign-signals,neomundi-research,0,0,language:fr; license:cc-by-4.0; region:us; ai-observability; behavioural-measurement; reproducibility
+2026-12-27T18:44:28Z,Vail-Holos/waw-tace-liver,Vail-Holos,0,0,license:cc-by-4.0; region:us
+2026-12-27T18:44:32Z,cucadamalo/zips,cucadamalo,0,0,region:us
+2026-12-27T18:44:44Z,sauravroy34/instruction-mixture,sauravroy34,0,0,language:en; license:apache-2.0; size_categories:100K<n<1M; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-27T18:45:33Z,rongjiedu/viscomm-rlvr,rongjiedu,0,0,task_categories:text-generation; task_categories:image-to-text; language:en; license:cc-by-nc-4.0; size_categories:n<1K; format:json; modality:image; modality:text; library:datasets; library:pandas;…
+2026-12-27T18:47:32Z,PyPkgScore/pypi-quality-security-sample-5k,PyPkgScore,0,1,license:mit; region:us
+2026-12-27T18:48:12Z,anchorworlds/earth-us-michigan-wexford-state,anchorworlds,0,0,license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; michigan; roads; pavement
+2026-12-27T18:49:31Z,Dario-Shit101/dataset-f7050c3c0ac546991f520007cf883fb1,Dario-Shit101,0,0,region:us
+2026-12-27T18:49:39Z,topvccmarket/topvccmarket,topvccmarket,0,0,license:bigscience-openrail-m; region:us
+2026-12-27T18:49:58Z,Dario-Shit101/dataset-00cea57a343b4a09085e4adcaa0ee873,Dario-Shit101,0,0,region:us
+2026-12-27T18:50:05Z,FiorePrisma86/personaggio-3d-riferimento,FiorePrisma86,0,0,region:us
+2026-12-27T18:51:35Z,ColinLeeo/cdc-places-census-tract-2023-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; public-health
+2026-12-27T18:52:10Z,Gggghy888uhgg/Jhsjjs,Gggghy888uhgg,0,0,size_categories:n<1K; format:imagefolder; modality:image; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-27T18:53:07Z,RKB109/rag-evaluation-lab-20261227-dataset,RKB109,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-27T18:53:12Z,ColinLeeo/eurostat-monthly-industrial-producer-prices-domestic-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; economic-indicators
+2026-12-27T18:53:16Z,ColinLeeo/eurostat-monthly-industrial-producer-prices-total-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; economic-indicators
+2026-12-27T18:53:23Z,ColinLeeo/eurostat-monthly-industrial-producer-prices-non-domestic-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; economic-indicators
+2026-12-27T18:54:55Z,g1n0st/558b144c3a04e44e5bd586549e882c2250738b17,g1n0st,0,0,region:us
+2026-12-27T18:55:35Z,Ki-Asif/llm-python-mastery-maps,Ki-Asif,0,0,region:us
+2026-12-27T18:56:16Z,zaidjutt/professor-pehelwan-frames,zaidjutt,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T18:57:36Z,ColinLeeo/eurostat-monthly-industrial-turnover-domestic-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; economic-indicators
+2026-12-27T18:57:54Z,neomundi-research/neomundi-usage-evidence,neomundi-research,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ai-measurement; e…
+2026-12-27T18:58:04Z,ColinLeeo/eurostat-monthly-industrial-turnover-total-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; economic-indicators
+2026-12-27T18:58:24Z,Beeka83/character-sheet-refs,Beeka83,0,0,region:us
+2026-12-27T18:59:12Z,Daividdi/clinical-ai-guardrails-eval,Daividdi,0,0,task_categories:token-classification; task_categories:text-classification; language:en; language:pt; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; l…
+2026-12-27T18:59:55Z,ColinLeeo/eurostat-monthly-industrial-turnover-non-domestic-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; economic-indicators
+2026-12-27T19:00:27Z,DCtheTall/melee-v11-aux-npz-30gb,DCtheTall,0,0,region:us
+2026-12-27T19:00:53Z,neomundi-research/grounded-pubmedqa-labeled,neomundi-research,0,0,language:en; license:mit; region:us; grounded; reproducibility; ai-measurement; sante
+2026-12-27T19:01:18Z,neomundi-research/grounded-cuad,neomundi-research,0,0,language:en; license:cc-by-4.0; region:us; grounded; reproducibility; ai-measurement; juridique
+2026-12-27T19:01:32Z,neomundi-research/grounded-tatqa,neomundi-research,0,0,language:en; license:cc-by-4.0; region:us; grounded; reproducibility; ai-measurement; finance
+2026-12-27T19:01:55Z,vivienfanghua/hockey-r3-renderpack,vivienfanghua,0,0,region:us
+2026-12-27T19:02:06Z,neomundi-research/grounded-bizbench,neomundi-research,0,0,language:en; license:apache-2.0; region:us; grounded; reproducibility; ai-measurement; gestion
+2026-12-27T19:02:41Z,adamjb111/soa-size-test-27b-body-s1b27-20261227,adamjb111,0,0,region:us
+2026-12-27T19:02:55Z,neomundi-research/grounded-finqa,neomundi-research,0,0,language:en; license:mit; region:us; grounded; reproducibility; ai-measurement; finance
+2026-12-27T19:03:11Z,Dario-Shit101/dataset-abd1d6338be742d4e53115e38929500b,Dario-Shit101,0,0,region:us
+2026-12-27T19:05:15Z,yatuk/turkish-injection-lookalikes,yatuk,0,1,task_categories:text-classification; language:tr; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:…
+2026-12-27T19:06:24Z,Vail-Holos/eay131-tumour-annotations,Vail-Holos,0,0,license:cc-by-4.0; region:us
+2026-12-27T19:08:19Z,ColinLeeo/cdc-places-census-tract-2025-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; public-health
+2026-12-27T19:08:43Z,duoduoyeah/rtvlm-fullview,duoduoyeah,0,0,license:cc-by-2.0; license:cc-by-4.0; modality:image; library:webdataset; region:us; image; video-frames; self-supervised-learning; feature-distillation; webdataset
+2026-12-27T19:09:08Z,i-am-me-gaming/site-bench-recordings-v3,i-am-me-gaming,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T19:10:49Z,JuanDEVGroup/jvc-v,JuanDEVGroup,0,0,region:us
+2026-12-27T19:11:29Z,Vail-Holos/lidc-idri-lung-nodules,Vail-Holos,0,0,size_categories:1K<n<10K; library:datasets; library:mlcroissant; region:us
+2026-12-27T19:13:10Z,ColinLeeo/gdelt-1-event-normalization-tsfile,ColinLeeo,0,0,region:us
+2026-12-27T19:14:00Z,GodwillN/babanki-text-to-tex-dataseet,GodwillN,0,0,region:us
