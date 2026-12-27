@@ -1,0 +1,109 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-27T12:25:32Z,bqaid1/iphone-files,bqaid1,0,0,modality:text; region:us
+2026-12-27T12:25:42Z,MingyuLiu/GAE-data,MingyuLiu,0,0,language:en; license:cc-by-nc-sa-4.0; arxiv:2403.12945; arxiv:2509.12201; region:us; robotics; point-cloud; droid; imitation-learning
+2026-12-27T12:26:55Z,tokens/mcpshield-bench-data,tokens,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T12:27:13Z,Serialtechlab/dhivehi-ocr-handwriting-synthetic,Serialtechlab,0,0,task_categories:image-to-text; language:dv; license:cc-by-sa-4.0; size_categories:100K<n<1M; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:mlc…
+2026-12-27T12:27:25Z,Dexpion/dexpion-shared-tickers,Dexpion,0,0,task_categories:tabular-classification; annotations_creators:machine-generated; source_datasets:original; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:csv; modality:tabular; moda…
+2026-12-27T12:28:20Z,ColinLeeo/canada-grain-statistics-weekly-2017-2023-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; agriculture
+2026-12-27T12:28:29Z,Dexpion/dexpion-tweets-to-tokens,Dexpion,0,0,task_categories:tabular-classification; task_categories:tabular-regression; annotations_creators:machine-generated; source_datasets:original; language:en; license:cc-by-4.0; size_categories:10K<n<100…
+2026-12-27T12:29:03Z,BonnieWang/KernelBenchX,BonnieWang,0,1,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-27T12:29:21Z,jiaxie/go-mllm-bench,jiaxie,0,0,task_categories:visual-question-answering; task_categories:image-to-text; task_categories:reinforcement-learning; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:…
+2026-12-27T12:30:13Z,sauravroy34/my-chat-dataset,sauravroy34,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T12:30:25Z,Serialtechlab/dhivehi-ocr-numbers-synthetic,Serialtechlab,0,0,task_categories:image-to-text; language:dv; language:en; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polar…
+2026-12-27T12:31:50Z,anirudhpfraunhofer/job_nominal-extra-300,anirudhpfraunhofer,0,0,modality:video; region:us
+2026-12-27T12:32:09Z,nguyenthanhdo/trajectories-v3-m1,nguyenthanhdo,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-27T12:32:22Z,nguyenthanhdo/trajectories-v3-captain,nguyenthanhdo,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-27T12:32:39Z,Serialtechlab/dhivehi-ocr-strokes-synthetic,Serialtechlab,0,0,task_categories:image-to-text; language:dv; language:en; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polar…
+2026-12-27T12:32:40Z,nguyenthanhdo/trajectories-v3-gaia-ab,nguyenthanhdo,0,0,task_categories:text-generation; language:en; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:…
+2026-12-27T12:33:27Z,jalal-morsal/arabic-reviews,jalal-morsal,0,0,size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T12:34:27Z,ColinLeeo/cdc-places-county-2024-2025-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; public-health
+2026-12-27T12:34:33Z,Serialtechlab/dhivehi-ocr-printed-lines-synthetic,Serialtechlab,0,0,task_categories:image-to-text; language:dv; language:ar; language:en; license:cc-by-sa-4.0; size_categories:100K<n<1M; format:parquet; modality:image; modality:text; library:datasets; library:dask; l…
+2026-12-27T12:35:01Z,dlthub/droppable_data_202612271235006548,dlthub,0,0,region:us
+2026-12-27T12:35:06Z,taleb-motafawq/cinema-royal-files,taleb-motafawq,0,0,region:us
+2026-12-27T12:35:11Z,dlthub/test_read_interfaces_filesystem_202612271235109981,dlthub,0,0,region:us
+2026-12-27T12:35:16Z,Serialtechlab/dhivehi-ocr-page-lines-synthetic,Serialtechlab,0,0,task_categories:image-to-text; language:dv; language:ar; language:en; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:dask;…
+2026-12-27T12:35:26Z,dlthub/State_test_6abde761a8aeb9b5fcae656909656395,dlthub,0,0,region:us
+2026-12-27T12:35:49Z,Serialtechlab/dhivehi-document-layout-synthetic,Serialtechlab,0,0,task_categories:object-detection; language:dv; language:ar; language:en; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:das…
+2026-12-27T12:36:45Z,dlthub/droppable_data_202612271236449634,dlthub,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T12:36:46Z,chicham/msmarco-passage-bert-base-cobigr-nc10-cs4096,chicham,0,0,source_datasets:extended|ms_marco; language:en; size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2610.17467; arxiv…
+2026-12-27T12:37:35Z,Dario-Shit101/dataset-6477b403dfdd5ae95472e7c4a4fc3eba,Dario-Shit101,0,0,region:us
+2026-12-27T12:37:55Z,g1n0st/8f5ae057a9638375509e1311d61eb9f5ebc09a79,g1n0st,0,0,region:us
+2026-12-27T12:38:24Z,g1n0st/19646bf01621fc89695a108307b8e390c7f85c3c,g1n0st,0,0,region:us
+2026-12-27T12:38:27Z,g1n0st/e5f06bff27d730622986a04549a426d4b6d22543,g1n0st,0,0,region:us
+2026-12-27T12:39:01Z,anchorworlds/earth-us-michigan-kalkaska,anchorworlds,0,0,language:en; license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; lidar; elevation; michigan; gis
+2026-12-27T12:40:04Z,ascorbic/white-house-press-briefings,ascorbic,0,0,task_categories:text-generation; task_categories:question-answering; language:en; language:es; license:cc0-1.0; license:cc-by-3.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modalit…
+2026-12-27T12:40:20Z,Gur32129/reel-talking-photo,Gur32129,0,0,region:us
+2026-12-27T12:40:57Z,yuwy-thu/cosyvoice3-speaker-prompts,yuwy-thu,0,0,region:us
+2026-12-27T12:41:46Z,anchorworlds/earth-us-michigan-antrim,anchorworlds,0,0,language:en; license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; lidar; elevation; michigan; gis
+2026-12-27T12:43:05Z,zhixing02/video1,zhixing02,0,0,region:us
+2026-12-27T12:43:09Z,g1n0st/34d2e9cf25e962cfe3ef21b9c32c30f5c614c8a1,g1n0st,0,0,region:us
+2026-12-27T12:43:12Z,jejeso/suomi-instruct-eval-156,jejeso,0,0,task_categories:text-generation; language:fi; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; f…
+2026-12-27T12:45:45Z,ourchris/ht-reel-test,ourchris,0,0,region:us
+2026-12-27T12:46:10Z,tvhhai/so101_red_cube_real_trim,tvhhai,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-27T12:48:19Z,DayMuhammad/sft_tarikh,DayMuhammad,0,0,task_categories:question-answering; task_categories:text-generation; task_ids:closed-domain-qa; task_ids:document-question-answering; task_ids:explanation-generation; language:id; language:ar; licens…
+2026-12-27T12:48:41Z,FlowForgeLabAi/wanxing-voice-seed,FlowForgeLabAi,0,0,language:zh; license:mit; size_categories:n<1K; modality:audio; region:us; text-to-speech; voice-cloning; voice-design; zero-shot-tts; tts; comfyui; voxcpm; indextts; emotion-control; audio; metadata
+2026-12-27T12:48:55Z,ColinLeeo/canada-grain-statistics-weekly-2013-2017-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; agriculture
+2026-12-27T12:49:31Z,DatasetsEval/Riemann-8K-SFT-Refined,DatasetsEval,0,0,task_categories:text-generation; language:en; language:zh; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2612.3225…
+2026-12-27T12:49:42Z,ColinLeeo/us-treasury-average-interest-rates-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; public-finance
+2026-12-27T12:50:19Z,yaseralabbasi1/bilingual-semantic-similarity-dataset,yaseralabbasi1,0,1,task_categories:feature-extraction; task_categories:text-classification; language:ar; language:en; license:mit; region:us
+2026-12-27T12:50:25Z,ColinLeeo/us-treasury-reporting-exchange-rates-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; public-finance
+2026-12-27T12:52:29Z,MaxwellsAyakashi/SWE-Flip,MaxwellsAyakashi,0,0,license:mit; region:us
+2026-12-27T12:53:03Z,g1n0st/30de66e16d418ab2b1dab566e2c1413832b5592d,g1n0st,0,0,region:us
+2026-12-27T12:53:24Z,anchorworlds/earth-us-michigan-antrim-state,anchorworlds,0,0,license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; michigan; roads; pavement
+2026-12-27T12:53:27Z,anchorworlds/earth-us-michigan-kalkaska-state,anchorworlds,0,0,license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; michigan; roads; pavement
+2026-12-27T12:53:38Z,Vpn1000/Yokai4pp,Vpn1000,0,0,region:us
+2026-12-27T12:54:28Z,g1n0st/bbad8c73202de0392f9986cf050cdb1e0f5aef24,g1n0st,0,0,region:us
+2026-12-27T12:54:32Z,g1n0st/e295c687041e9dc0079af896ee936db99c7f7e10,g1n0st,0,0,region:us
+2026-12-27T12:54:37Z,g1n0st/34a919d797bf5aa714df19bedab81ab66571180f,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T12:54:45Z,24bca118/AI-and-Data-Science-Job-Market-Dataset,24bca118,0,0,license:apache-2.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T12:56:05Z,DragonMODS/SENIOR,DragonMODS,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T12:56:28Z,Eureka-COM/GlimmerMosaic-Eval,Eureka-COM,0,0,region:us
+2026-12-27T12:56:58Z,xXAdellaXx/FNaF_Sl_custom_night,xXAdellaXx,0,0,region:us
+2026-12-27T12:57:04Z,propopen/ladbs-prism-pdfs-02,propopen,0,0,size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-27T12:57:38Z,g1n0st/08cbacb5ddaf2e66ef56bb0d1aff2a9099588575,g1n0st,0,0,region:us
+2026-12-27T12:59:13Z,ColinLeeo/cdc-places-county-2021-2023-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; public-health
+2026-12-27T12:59:27Z,oviana/EU-Court-of-Justice-Case-Law,oviana,0,0,multilinguality:multilingual; language:pt; language:fr; language:en; language:bg; language:cs; language:da; language:de; language:el; language:et; language:fi; language:hr; language:hu; language:it;…
+2026-12-27T12:59:38Z,FengXi520/Educg-CAPTCHA-CNN-R2,FengXi520,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T13:00:50Z,ColinLeeo/france-fuel-price-updates-2022-tsfile,ColinLeeo,0,0,language:fr; license:other; region:us; tsfile; time-series; chronos-3; energy
+2026-12-27T13:01:16Z,nguyenthanhdo/trajectories-v3-clean,nguyenthanhdo,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; librar…
+2026-12-27T13:03:02Z,anchorworlds/earth-us-michigan-otsego,anchorworlds,0,0,language:en; license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; lidar; elevation; michigan; gis
+2026-12-27T13:03:05Z,benchforge/SpatialHome-Nav,benchforge,0,0,task_categories:visual-question-answering; language:zh; size_categories:1K<n<10K; region:us
+2026-12-27T13:03:06Z,benchforge/SpatialArm,benchforge,0,0,task_categories:visual-question-answering; language:zh; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T13:03:06Z,benchforge/SpatialHome-Task,benchforge,0,0,task_categories:visual-question-answering; language:zh; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T13:03:37Z,benchforge/SpatialUAV,benchforge,0,0,task_categories:visual-question-answering; language:zh; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T13:03:38Z,benchforge/SpatialQuadruped,benchforge,0,0,task_categories:visual-question-answering; language:zh; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T13:03:44Z,benchforge/SpatialDrive,benchforge,0,0,task_categories:visual-question-answering; language:zh; size_categories:1K<n<10K; region:us
+2026-12-27T13:03:48Z,g1n0st/c939d489a62647ef7a304bed72a0b2efd3c44540,g1n0st,0,0,region:us
+2026-12-27T13:04:18Z,benchforge/SpatialGen,benchforge,0,0,task_categories:visual-question-answering; language:zh; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T13:04:28Z,nootxlm/lerobot-desk-fixtures,nootxlm,0,0,region:us
+2026-12-27T13:04:53Z,amrinderminhas/CWRU-Bearing-Dataset,amrinderminhas,0,0,region:us
+2026-12-27T13:05:47Z,thousandwave/mochi-house,thousandwave,0,0,region:us
+2026-12-27T13:06:59Z,MouseWurX/Hy4.1-Flash-Rounded-Tensors,MouseWurX,0,0,license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; quantization; gguf; gptq
+2026-12-27T13:07:23Z,jun2911/bpf-a07-business-ko-small,jun2911,0,0,language:ko; license:other; size_categories:n<1K; region:us; backpropagation-free; vidraft; korean; business-administration; dataset-competition
+2026-12-27T13:07:37Z,ColinLeeo/france-fuel-price-updates-2021-tsfile,ColinLeeo,0,0,language:fr; license:other; region:us; tsfile; time-series; chronos-3; energy
+2026-12-27T13:09:20Z,neuralblockco/mainnet-snapshot,neuralblockco,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T13:09:29Z,anchorworlds/earth-us-michigan-otsego-state,anchorworlds,0,0,license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; michigan; roads; pavement
+2026-12-27T13:10:17Z,nguyenthanhdo/trajectories-v3-rollouts,nguyenthanhdo,0,0,task_categories:text-generation; language:en; region:us; agent-trajectories; magentic-one; captain-agent; raw-rollouts; failure-attribution
+2026-12-27T13:10:32Z,jun2911/bpf-a16-statistics-ko-small,jun2911,0,0,language:ko; license:other; size_categories:n<1K; region:us; backpropagation-free; vidraft; korean; statistics; dataset-competition
+2026-12-27T13:10:38Z,Damien-G/vigilance-db,Damien-G,0,0,region:us
+2026-12-27T13:11:00Z,jejeso/suomi-synth-instruct-250k,jejeso,0,0,task_categories:text-generation; task_categories:question-answering; language:fi; license:apache-2.0; size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:…
+2026-12-27T13:11:34Z,ColinLeeo/france-fuel-price-updates-2020-tsfile,ColinLeeo,0,0,language:fr; license:other; region:us; tsfile; time-series; chronos-3; energy
+2026-12-27T13:11:34Z,ColinLeeo/us-treasury-historical-debt-outstanding-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; public-finance
+2026-12-27T13:11:45Z,ColinLeeo/us-treasury-interest-expense-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; public-finance
+2026-12-27T13:12:44Z,DropletAI/ask-gate,DropletAI,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; agents; human-in-the-loop; prompt-injection; approval; text-classification
+2026-12-27T13:12:45Z,jun2911/bpf-a43-sci-tech-policy-ko-small,jun2911,0,0,language:ko; license:other; size_categories:n<1K; region:us; backpropagation-free; vidraft; korean; science-technology-policy; dataset-competition
+2026-12-27T13:13:30Z,earino/factory-sf-food-inspection-outcome,earino,0,0,task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-27T13:13:35Z,LihanChen2004/HA1_v33_dataset,LihanChen2004,0,0,license:cc-by-nc-4.0; region:us
+2026-12-27T13:13:55Z,takashi-doyle/binance-futures-daily-every-coin,takashi-doyle,0,0,language:en; license:cc-by-4.0; size_categories:100K<n<1M; modality:tabular; modality:text; region:us; crypto; binance; futures; perpetual; ohlcv; funding-rate; survivorship-bias; backtesting; tradin…
+2026-12-27T13:15:22Z,jmnmnm/earworm-edit-temp,jmnmnm,0,0,region:us
+2026-12-27T13:16:50Z,SurgicalVLA-KAIST/SurgicalVLA_data,SurgicalVLA-KAIST,0,0,region:us
+2026-12-27T13:17:25Z,akash018/asof-guard-pep719,akash018,0,0,language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; rag; evaluation; citations; temporal-reas…
+2026-12-27T13:18:24Z,RedCatTeam/LogicTrap-V1,RedCatTeam,0,0,task_categories:question-answering; task_categories:text-generation; language:en; language:ru; license:cc-by-4.0; size_categories:10K<n<100K; modality:tabular; modality:text; region:us; logic; reason…
+2026-12-27T13:18:46Z,masato-ka/omx-red-blocks-in-the-cup,masato-ka,0,0,task_categories:robotics; license:apache-2.0; modality:video; region:us; LeRobot
+2026-12-27T13:19:09Z,Rui111112/tbs-cpc-input,Rui111112,0,0,size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T13:20:31Z,MarcinGUmeR/monet-112px,MarcinGUmeR,0,0,task_categories:zero-shot-image-classification; task_categories:image-feature-extraction; task_categories:image-to-text; language:en; license:apache-2.0; size_categories:10M<n<100M; arxiv:2605.21272;…
+2026-12-27T13:20:32Z,MarcinGUmeR/monet-224px,MarcinGUmeR,0,0,task_categories:zero-shot-image-classification; task_categories:image-feature-extraction; task_categories:image-to-text; language:en; license:apache-2.0; size_categories:10M<n<100M; arxiv:2605.21272;…
+2026-12-27T13:21:07Z,revercue/slot2-budget-tip-ds,revercue,0,0,size_categories:n<1K; modality:image; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-27T13:21:55Z,aptologia/pp-us-en-us-housing-studies-2026,aptologia,0,0,task_categories:tabular-regression; task_categories:text-classification; language:en; license:cc-by-4.0; region:us; real-estate; housing; economics; open-data; us; aptologia
+2026-12-27T13:22:46Z,aptologia/pp-us-es-us-estudios-de-vivienda-2026,aptologia,0,0,task_categories:tabular-regression; task_categories:text-classification; language:es; license:cc-by-4.0; region:us; real-estate; housing; economics; open-data; us; aptologia
+2026-12-27T13:22:57Z,ColinLeeo/france-fuel-price-updates-2019-tsfile,ColinLeeo,0,0,region:us
