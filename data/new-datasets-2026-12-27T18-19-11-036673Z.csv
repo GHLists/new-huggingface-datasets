@@ -1,0 +1,113 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-27T17:19:20Z,ColinLeeo/eurostat-life-expectancy-birth-and-65-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; life-expectancy; demography
+2026-12-27T17:19:30Z,bop179/gto-postflop-solves,bop179,0,0,size_categories:10K<n<100K; region:us; poker; game-theory
+2026-12-27T17:20:17Z,ColinLeeo/eurostat-monthly-net-electricity-generation-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; energy
+2026-12-27T17:20:50Z,eidonix/eidocal-ptq-traces-muse-glimmer-1.5-30b,eidonix,0,0,task_categories:text-generation; language:en; license:apache-2.0; modality:text; region:us; ptq; quantization; calibration; kld-evaluation; eidocal-ptq; muse-glimmer-1.5-30b; on-policy; tool-use; rea…
+2026-12-27T17:22:17Z,g1n0st/cc3ac409abd8d856f9a281d0f5c1c761e129ef86,g1n0st,0,0,region:us
+2026-12-27T17:22:48Z,toolathlon-eval-05/Annoy-PyEdu-Rs,toolathlon-eval-05,0,0,region:us
+2026-12-27T17:22:48Z,toolathlon-eval-05/Annoy-PyEdu-Rs-Raw,toolathlon-eval-05,0,0,region:us
+2026-12-27T17:23:09Z,ColinLeeo/eurostat-population-age-structure-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; population; demography
+2026-12-27T17:23:10Z,unauna/shared-pattern-fewshot-selection,unauna,0,0,language:ja; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissan…
+2026-12-27T17:23:13Z,UnifiedFieldSystems/PERFECT-MATH-Rev13-PIOLCJC,UnifiedFieldSystems,0,0,task_categories:text-generation; task_categories:question-answering; task_categories:summarization; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:n<1K; modality:imag…
+2026-12-27T17:23:33Z,anchorworlds/earth-us-michigan-roscommon-state,anchorworlds,0,0,license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; michigan; roads; pavement
+2026-12-27T17:24:21Z,cgraiff/argschemes-training-corrected,cgraiff,0,0,size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T17:25:37Z,safesightanalytics/safesight-fresh-bugfix-tasks-sample,safesightanalytics,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcro…
+2026-12-27T17:25:52Z,cctvblo/adi-communications-uk-security-video-guides,cctvblo,0,0,language:en; region:us; uk-security; cctv; starlink; ajax-alarm; home-networking; data-cabling
+2026-12-27T17:26:16Z,Medevi/medevi-commons,Medevi,0,1,task_categories:text-classification; task_categories:table-question-answering; task_categories:document-question-answering; language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; m…
+2026-12-27T17:26:34Z,anirudhpfraunhofer/job_nominal-extra-eval-s1001,anirudhpfraunhofer,0,0,region:us
+2026-12-27T17:26:58Z,Dario-Shit101/dataset-c6354c87dbe7a5d6ba972c722b1cf7ca,Dario-Shit101,0,0,region:us
+2026-12-27T17:26:59Z,Dario-Shit101/dataset-b7c92baf2df4b9929efb29780687cd87,Dario-Shit101,0,0,region:us
+2026-12-27T17:27:09Z,JohnDouJr/yt1,JohnDouJr,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-27T17:27:33Z,ZuhalSicim/blackwell-sciml-precision-bench,ZuhalSicim,0,0,license:apache-2.0; region:us; scientific-computing; numerical-analysis; floating-point; nvidia-blackwell; physics-simulation; quantum-error-correction; federated-learning; causal-discovery
+2026-12-27T17:27:34Z,Shavvy990q/say-idc-media-vault,Shavvy990q,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T17:27:55Z,Pablogd0/alpaca-spanish,Pablogd0,0,0,task_categories:text-generation; language:es; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-27T17:28:32Z,Vail-Holos/hcc-tace-seg,Vail-Holos,0,0,license:cc-by-4.0; region:us
+2026-12-27T17:28:57Z,g1n0st/80a46539cc8f02ed295043abffcd560f4f37114d,g1n0st,0,0,region:us
+2026-12-27T17:29:09Z,referencesource/samsung-phone-update-end-dates,referencesource,0,0,task_categories:table-question-answering; language:en; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-27T17:29:10Z,ColinLeeo/eurostat-monthly-natural-gas-balance-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; energy
+2026-12-27T17:31:46Z,Dario-Shit101/dataset-cfa97bd4edcfbc7b76044f46df290a66,Dario-Shit101,0,0,region:us
+2026-12-27T17:31:58Z,VICTORADHIKARY/ga8-formal-fg80b851a7aa,VICTORADHIKARY,0,0,region:us
+2026-12-27T17:32:31Z,konpat/je-deficit-imagenet-latents,konpat,0,0,license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; diffusion; imagenet; vae-latents; sit
+2026-12-27T17:32:32Z,ColinLeeo/eurostat-monthly-electricity-balance-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; energy
+2026-12-27T17:33:53Z,g1n0st/7fdc1584e22068bc9de74e67db2e2061ab23ac69,g1n0st,0,0,region:us
+2026-12-27T17:34:52Z,ajithxclusive/necklace-reference,ajithxclusive,0,0,region:us
+2026-12-27T17:35:32Z,huaXiaKyrie/cli-ai-v41-trajectories-20261227,huaXiaKyrie,0,0,region:us
+2026-12-27T17:35:37Z,yutiangu/AGPedTrack-Sim,yutiangu,0,0,region:us
+2026-12-27T17:37:02Z,Vail-Holos/tcia-ct-lymph-nodes,Vail-Holos,0,0,license:cc-by-3.0; region:us
+2026-12-27T17:38:11Z,ColinLeeo/eurostat-monthly-tourist-nights-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; tourism
+2026-12-27T17:38:16Z,ColinLeeo/eurostat-monthly-tourist-arrivals-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; tourism
+2026-12-27T17:38:54Z,amrinderminhas/JNU-Bearing-Dataset,amrinderminhas,0,0,region:us
+2026-12-27T17:39:19Z,ColinLeeo/eurostat-live-births-by-month-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; population; demography
+2026-12-27T17:39:23Z,ColinLeeo/eurostat-deaths-by-month-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; population; demography
+2026-12-27T17:40:08Z,g1n0st/d8beb870edc0dd664b552a79f4060cf9106e51c3,g1n0st,0,0,region:us
+2026-12-27T17:40:09Z,g1n0st/c08c4a3513a8384a38fc3dbf54d7ab163aa957b2,g1n0st,0,0,region:us
+2026-12-27T17:41:50Z,ColinLeeo/eurostat-monthly-hotel-occupancy-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; tourism
+2026-12-27T17:41:53Z,muse26/sregym-mitigation-bounds,muse26,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2605.07161; region:us; site-reliability-en…
+2026-12-27T17:43:45Z,ColinLeeo/eurostat-annual-heating-cooling-degree-days-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; energy; climate
+2026-12-27T17:43:48Z,kelguerra26/kdm-2173-prueba,kelguerra26,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T17:44:26Z,ZP326/tacoma-cruise-cars,ZP326,0,0,size_categories:n<1K; modality:3d; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T17:45:05Z,01ahsan/AMCD,01ahsan,0,0,task_categories:image-classification; license:cc-by-4.0; size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; agriculture; cr…
+2026-12-27T17:45:05Z,Vail-Holos/lndb-lung-nodules,Vail-Holos,0,0,license:cc-by-4.0; region:us
+2026-12-27T17:45:38Z,Dario-Shit101/dataset-55a03ffaca277471d94c43335d67020a,Dario-Shit101,0,0,region:us
+2026-12-27T17:47:50Z,MangaTranslate/manga-ocr-bench,MangaTranslate,0,0,task_categories:image-to-text; language:ja; language:ko; license:mit; size_categories:n<1K; region:us; ocr; manga; comic; manhwa; benchmark; vertical-text; screentone; sfx; reading-order
+2026-12-27T17:48:10Z,foliokestrel/haarlem-1674-newspaper-ocr,foliokestrel,0,0,language:nl; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ocr; his…
+2026-12-27T17:50:42Z,g1n0st/5562480fd7b093f2ceb1e9df5417b18634ab67b1,g1n0st,0,0,region:us
+2026-12-27T17:51:15Z,ssenan/alphagenome-fold0-zarr,ssenan,0,0,license:other; region:us; genomics; zarr; human; mouse; alphagenome
+2026-12-27T17:51:26Z,Voldemurik/linuxcnc-ru-110,Voldemurik,0,0,task_categories:question-answering; task_categories:text-retrieval; language:ru; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; lib…
+2026-12-27T17:51:32Z,ColinLeeo/eurostat-annual-government-deficit-and-debt-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; public-finance
+2026-12-27T17:51:50Z,PureOne/Interleaved-Quotient-Inversion-III-Quantum-Recovery-and-Fourier-Rigidity,PureOne,0,0,language:en; size_categories:1K<n<10K; format:json; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mathematics;…
+2026-12-27T17:51:55Z,hieuwork/mro-unscheduled-removals,hieuwork,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; l…
+2026-12-27T17:51:57Z,anchorworlds/earth-us-michigan-oscoda,anchorworlds,0,0,language:en; license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; lidar; elevation; michigan; gis
+2026-12-27T17:52:18Z,Dario-Shit101/dataset-b757908b55c018f600decff62399de12,Dario-Shit101,0,0,region:us
+2026-12-27T17:52:31Z,g1n0st/6760b7816f351341098a1cf77d04928b539fe1d9,g1n0st,0,0,region:us
+2026-12-27T17:52:32Z,ColinLeeo/eurostat-quarterly-population-employment-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; employment
+2026-12-27T17:52:35Z,g1n0st/723b976ae8bc230da9c99345a65c542f5600ccc9,g1n0st,0,0,region:us
+2026-12-27T17:53:08Z,formospeech/ilrdf_glossing,formospeech,0,0,size_categories:n<1K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-27T17:53:23Z,ColinLeeo/eurostat-quarterly-rail-passenger-transport-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; rail-transport
+2026-12-27T17:53:27Z,ColinLeeo/eurostat-quarterly-rail-freight-transport-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; rail-transport
+2026-12-27T17:53:41Z,SoftMottionn/GigiLens,SoftMottionn,0,0,region:us
+2026-12-27T17:53:55Z,chengze79/Annoy-PyEdu-Rs-Raw,chengze79,0,0,region:us
+2026-12-27T17:53:55Z,chengze79/Annoy-PyEdu-Rs,chengze79,0,0,region:us
+2026-12-27T17:54:54Z,g1n0st/ec2ec3fec418d6eb9b354ff88063a002f73b9969,g1n0st,0,0,region:us
+2026-12-27T17:55:38Z,Ruposhi/megh-bengali-corpus,Ruposhi,0,0,task_categories:text-generation; language:bn; license:odc-by; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us…
+2026-12-27T17:56:15Z,eadxm/Kestrel-Arch-Online,eadxm,0,0,region:us
+2026-12-27T17:56:31Z,thatgun/ertheia,thatgun,0,0,region:us
+2026-12-27T17:57:33Z,brandracker/movemax-ecommerce-engineering-benchmarks,brandracker,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ecommerce; shopify; packaging-desig…
+2026-12-27T17:58:08Z,Q4CS/OUSeg,Q4CS,0,0,license:cc-by-nc-4.0; region:us
+2026-12-27T17:58:10Z,Vail-Holos/c4kc-kits-kidney,Vail-Holos,0,0,license:cc-by-3.0; region:us
+2026-12-27T17:58:21Z,SihanCh/deftrouter-vertical-ad-crop-audit,SihanCh,0,0,language:en; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; video; computer-v…
+2026-12-27T17:58:47Z,TripleU613/3yiddish_data,TripleU613,0,0,task_categories:automatic-speech-recognition; language:yi; language:he; language:en; size_categories:100K<n<1M; region:us; yiddish; asr; pseudo-labels; torahanytime; 3yiddish
+2026-12-27T17:58:58Z,Dario-Shit101/dataset-7cd2eba86827738df60161181b0659d6,Dario-Shit101,0,0,region:us
+2026-12-27T17:58:59Z,MatchaCuratio/NHR-Edit-Part-1,MatchaCuratio,0,0,region:us
+2026-12-27T17:59:20Z,lewm2/batch-04,lewm2,0,0,region:us
+2026-12-27T17:59:47Z,ColinLeeo/eurostat-quarterly-gdp-components-current-euros-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; national-accounts
+2026-12-27T17:59:54Z,manavshrivastava/enterprise-ticket-triage,manavshrivastava,0,0,task_categories:text-classification; language:en; license:apache-2.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-27T18:00:25Z,eadxm/Kestrel-Arch-Offline,eadxm,0,0,region:us
+2026-12-27T18:00:52Z,RhodoYT/ddb-assets,RhodoYT,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T18:00:55Z,ethanCSL/robotwin_stack_bowls_two_recorded_49_3cam,ethanCSL,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-27T18:01:10Z,anchorworlds/earth-us-michigan-oscoda-state,anchorworlds,0,0,license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; michigan; roads; pavement
+2026-12-27T18:02:54Z,Vader66/wan21-lora-training-pub,Vader66,0,0,region:us
+2026-12-27T18:03:03Z,achraf14/harmonymenordz,achraf14,0,0,region:us
+2026-12-27T18:03:58Z,SihanCh/deftrouter-video-budget-frontier,SihanCh,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; video-generation; pricing; cost-estim…
+2026-12-27T18:04:11Z,bbbopenclaw/remus-cutout,bbbopenclaw,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T18:04:12Z,Dario-Shit101/dataset-00e5893e428bf437e2eb1fe9ded9fe83,Dario-Shit101,0,0,region:us
+2026-12-27T18:04:13Z,ColinLeeo/eurostat-quarterly-job-vacancies-nace-b-s-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; labour-market
+2026-12-27T18:06:56Z,enes2s/nur-sultan-audio,enes2s,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-27T18:07:07Z,gisturiz/countersign-tickets,gisturiz,0,0,license:cc-by-4.0; region:us
+2026-12-27T18:08:11Z,ColinLeeo/eurostat-monthly-air-passengers-and-flights-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; air-transport
+2026-12-27T18:08:42Z,applied-data-lab/logistic-last-mile-tanbinh,applied-data-lab,0,0,task_categories:tabular-classification; task_categories:tabular-regression; task_categories:time-series-forecasting; language:vi; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:csv…
+2026-12-27T18:09:08Z,NilHRH/good-dataset,NilHRH,0,0,region:us
+2026-12-27T18:09:09Z,ColinLeeo/eurostat-quarterly-labour-costs-nace-b-s-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; labour-costs
+2026-12-27T18:10:03Z,adhithyan15/medical-byte-reader-evidence,adhithyan15,0,0,task_categories:token-classification; language:en; license:other; doi:10.57967/hf/12839; region:us
+2026-12-27T18:11:00Z,ColinLeeo/eurostat-monthly-air-freight-mail-and-flights-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; air-transport
+2026-12-27T18:12:02Z,ColinLeeo/eurostat-quarterly-government-debt-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; public-finance
+2026-12-27T18:12:59Z,ColinLeeo/eurostat-quarterly-government-revenue-expenditure-balance-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; public-finance
+2026-12-27T18:12:59Z,ColinLeeo/eurostat-annual-energy-import-dependency-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; energy
+2026-12-27T18:14:01Z,ColinLeeo/eurostat-annual-renewable-energy-shares-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; energy
+2026-12-27T18:14:24Z,ColinLeeo/eurostat-annual-municipal-waste-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; waste-management
+2026-12-27T18:14:52Z,toolathlon-eval-08/Annoy-PyEdu-Rs-Raw,toolathlon-eval-08,0,0,region:us
+2026-12-27T18:14:52Z,toolathlon-eval-08/Annoy-PyEdu-Rs,toolathlon-eval-08,0,0,region:us
+2026-12-27T18:15:54Z,Dario-Shit101/dataset-619cef6a41941e2108cb7cfd4b58f08b,Dario-Shit101,0,0,region:us
+2026-12-27T18:16:27Z,Yazan2013-Hugging/ostudent-books-1448,Yazan2013-Hugging,0,0,license:apache-2.0; region:us
+2026-12-27T18:16:54Z,ColinLeeo/cdc-places-census-tract-2020-tsfile,ColinLeeo,0,0,region:us
+2026-12-27T18:17:47Z,ColinLeeo/eurostat-quarterly-house-price-index-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; economics; housing
