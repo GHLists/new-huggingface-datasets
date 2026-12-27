@@ -1,0 +1,65 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-27T20:22:34Z,fenderbluecat/statistics-fieldbook-a16-en,fenderbluecat,0,0,language:en; size_categories:1K<n<10K; region:us; statistics; probability; synthetic; education
+2026-12-27T20:22:39Z,zombiecc/tensilebench-v0.1,zombiecc,0,0,task_categories:text-generation; language:en; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; r…
+2026-12-27T20:22:46Z,xalbert07/nebila-videos-culture,xalbert07,0,0,license:cc-by-nc-4.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-27T20:23:08Z,WhirlwindAI/Arithmetic-Generalization-1,WhirlwindAI,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:p…
+2026-12-27T20:24:03Z,AbkDiallo/hf-datasets-github-issues-embeddings,AbkDiallo,0,0,task_categories:text-retrieval; task_categories:feature-extraction; task_categories:question-answering; source_datasets:AbkDiallo/hf-datasets-github-issues-cleaned; language:en; license:apache-2.0; s…
+2026-12-27T20:24:38Z,chronosia/a-que-horas-o-lead-chama-whatsapp,chronosia,0,0,language:pt; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; whats…
+2026-12-27T20:27:49Z,nebila-prepa-audio/nebila-videos-culture,nebila-prepa-audio,0,0,license:cc-by-nc-4.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-27T20:27:57Z,Dario-Shit101/dataset-ecff379f82ad3b73486c322d8e61d030,Dario-Shit101,0,0,region:us
+2026-12-27T20:29:26Z,jaanbukhari/empty-hands-pictures,jaanbukhari,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T20:30:54Z,anchorworlds/earth-us-michigan-osceola,anchorworlds,0,0,language:en; license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; lidar; elevation; michigan; gis
+2026-12-27T20:31:25Z,Dario-Shit101/dataset-1a351c97ceec96d962c0a6e7ab714ab7,Dario-Shit101,0,0,region:us
+2026-12-27T20:31:43Z,oreldm/backgammon-open-data,oreldm,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; backgammon; board-games; probability; game-theory; elo-rating; match-equity;…
+2026-12-27T20:33:54Z,alquranalkareem/mishary-alafasy,alquranalkareem,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-27T20:34:05Z,ColinLeeo/gdelt-1-events-1987-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T20:34:58Z,qiusizhan/AgentBD-Bench-runtime-traces,qiusizhan,0,0,license:other; region:us
+2026-12-27T20:35:43Z,talentlesssghoul/kazakh-direction,talentlesssghoul,0,0,language:kk; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; information-retrieval; kazakh; contrastive-evaluat…
+2026-12-27T20:37:00Z,fastapps/dicom-slice-order-phantom,fastapps,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dicom; medical-ima…
+2026-12-27T20:38:31Z,ColinLeeo/gdelt-1-events-1988-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T20:38:47Z,sampras2000/site-bench-recordings,sampras2000,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T20:38:54Z,wealthwiseconseil/mutuelle-prevoyance-france,wealthwiseconseil,0,0,task_categories:question-answering; language:fr; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-27T20:39:15Z,g1n0st/71fbf94ef926f1fbebe0e0984f695068fb6689ee,g1n0st,0,0,region:us
+2026-12-27T20:39:55Z,g1n0st/1276d5e149f88addb357ba683a9c64b2d916201d,g1n0st,0,0,region:us
+2026-12-27T20:40:11Z,thiagollipe/tvbox-wallpaper,thiagollipe,0,0,region:us
+2026-12-27T20:40:40Z,Spaceman4u42/ZRAM_Zstd_Compression_Ratio_CSV,Spaceman4u42,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T20:41:20Z,Spaceman4u42/Wayland_Compositor_Frame_Jitter_CSV,Spaceman4u42,0,0,size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T20:44:36Z,g1n0st/b1c73fad3e9a5efa6d8f7cd804293be53e82c199,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T20:44:43Z,g1n0st/28af5c3f2cf23232e8ead048216b2611d4314ab2,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T20:45:47Z,Dario-Shit101/dataset-3f3aefd102200820c4e33ed076097683,Dario-Shit101,0,0,region:us
+2026-12-27T20:48:18Z,husseinelsaadi/loto-libanais-lebanese-lottery-draws,husseinelsaadi,0,1,task_categories:tabular-classification; task_categories:time-series-forecasting; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; l…
+2026-12-27T20:48:35Z,akinloluwa/lag-atlas,akinloluwa,0,0,task_categories:tabular-regression; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets;…
+2026-12-27T20:49:05Z,DUNZPRIME/flutter-agent-20k,DUNZPRIME,0,0,size_categories:10K<n<100K; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T20:54:51Z,coolaai/items_raw_full,coolaai,0,0,size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-27T20:56:02Z,coolaai/items_raw_lite,coolaai,0,0,size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T20:56:06Z,Alhudaib/mead-widget-art,Alhudaib,0,0,region:us
+2026-12-27T20:58:12Z,anchorworlds/previews,anchorworlds,0,0,language:en; license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; previews
+2026-12-27T20:58:13Z,RedOrangeLab/AOV_APK,RedOrangeLab,0,0,region:us
+2026-12-27T20:58:49Z,Dario-Shit101/dataset-d451de3c3aebeb535b03f1121a28b009,Dario-Shit101,0,0,region:us
+2026-12-27T20:58:54Z,ColinLeeo/gdelt-1-events-1990-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T20:59:26Z,ColinLeeo/gdelt-1-events-1989-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T20:59:29Z,g1n0st/466522eac4c0606924be892c8e19473979e36615,g1n0st,0,0,region:us
+2026-12-27T21:00:20Z,SDollar-Sequine-326-4128/murdoku-lab,SDollar-Sequine-326-4128,0,0,language:en; license:cc-by-sa-4.0; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; murdoku; agentic-rl; tool-use; multimodal
+2026-12-27T21:01:01Z,eophen-ciel/leaked-seed-phrases-2026,eophen-ciel,0,0,region:us; bip39; seed-phrase; leaked; crypto-wallet; ethereum; mnemonic
+2026-12-27T21:03:00Z,KangMars/jordan-jackson-instagram-clips,KangMars,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-27T21:03:38Z,hatulistiwa2221/bpf-I31-en,hatulistiwa2221,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-27T21:04:07Z,TimGasch/foveabench-real-v2,TimGasch,0,0,task_categories:image-to-text; license:apache-2.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-27T21:05:40Z,mmbinnc/hurricane-shutter-cost-index,mmbinnc,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; housing; construct…
+2026-12-27T21:05:44Z,utmRobotics/so101_color_sort_v8,utmRobotics,0,0,size_categories:10K<n<100K; format:parquet; modality:image; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-27T21:06:19Z,ColinLeeo/gdelt-1-events-1991-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T21:07:17Z,g1n0st/56a715eefa0d849b9f40eb48cce627525670cbb2,g1n0st,0,0,region:us
+2026-12-27T21:09:29Z,deetersa1234/gated-src-1228,deetersa1234,0,0,size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T21:09:54Z,ColinLeeo/gdelt-1-events-1992-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T21:10:19Z,ColinLeeo/gdelt-1-events-1993-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T21:10:26Z,changedusername12312312/dup-recv,changedusername12312312,0,0,region:us
+2026-12-27T21:15:13Z,OneLegend/av-drives-2026-12-15,OneLegend,0,0,region:us
+2026-12-27T21:16:06Z,g1n0st/7aa5d8d00d12e10d7fed7a67828c9aa8159b0c82,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T21:16:28Z,Ailriala/ese-test-video,Ailriala,0,0,region:us
+2026-12-27T21:16:32Z,g1n0st/c28b83772a16de4dfe19ea3638065848e7b6b7ae,g1n0st,0,0,region:us
+2026-12-27T21:16:35Z,NicoscAIdev/sepa-precios-historico,NicoscAIdev,0,0,region:us
+2026-12-27T21:16:53Z,Dario-Shit101/dataset-73f17504d553e024484ca66ca629c3e8,Dario-Shit101,0,0,region:us
+2026-12-27T21:17:12Z,Rayu/bpf-L18-en-v8_natural,Rayu,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge;…
+2026-12-27T21:18:26Z,g1n0st/058c61ba76c48981a7f2f203d84c8fef49487016,g1n0st,0,0,modality:text; region:us
+2026-12-27T21:18:37Z,nexthit/ai-release-index,nexthit,0,0,region:us
+2026-12-27T21:19:11Z,kolektif/notabench,kolektif,0,0,task_categories:object-detection; task_categories:image-to-text; language:id; license:cc-by-4.0; size_categories:n<1K; region:us; receipts; nota; ocr; benchmark; indonesia; accounting
+2026-12-27T21:19:46Z,kolektif/kolektif-tax-eval,kolektif,0,0,task_categories:question-answering; task_categories:text-generation; language:id; license:cc-by-4.0; region:us; indonesia; tax; umkm; grounded-qa; refusal
