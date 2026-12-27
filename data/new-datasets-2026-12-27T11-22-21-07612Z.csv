@@ -1,0 +1,70 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-27T10:23:38Z,g1n0st/bc1dd4404571747940e3397557b5c84242777d35,g1n0st,0,0,region:us
+2026-12-27T10:24:22Z,graphlist/graphlist,graphlist,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; knowledge-grap…
+2026-12-27T10:26:14Z,moh10jo/thumama-wan-assets,moh10jo,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T10:27:42Z,g1n0st/87b2bb8ce0a3d0d278790d2b0b1358c33ff49ce0,g1n0st,0,0,region:us
+2026-12-27T10:29:23Z,carevado/us-nursing-homes-senior-care-by-state,carevado,0,0,language:en; license:cc-by-nc-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; healthcare; nur…
+2026-12-27T10:30:15Z,voducnhan/top-anime-reviews,voducnhan,0,0,task_categories:feature-extraction; language:en; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T10:31:22Z,seermer/SkillWBench-ObjectTransform,seermer,0,0,region:us
+2026-12-27T10:32:28Z,hello-test1/en-singing-cc0-pdm-48k,hello-test1,0,0,region:us
+2026-12-27T10:33:11Z,MouseWurX/Hy4.1-Flash-Fisher-Factors,MouseWurX,0,0,license:other; size_categories:n<1K; format:json; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; quantization; gguf; fisher; kfac
+2026-12-27T10:34:12Z,xn160919/kate-cd,xn160919,0,0,size_categories:n<1K; format:parquet; modality:image; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T10:37:29Z,awwaercghb/NAIL-STAR,awwaercghb,0,0,license:cc-by-4.0; size_categories:10K<n<100K; modality:image; modality:text; region:us
+2026-12-27T10:37:33Z,ISTA-DASLab/C4-tokenized-llama2,ISTA-DASLab,0,0,region:us
+2026-12-27T10:38:35Z,PlanetBlindtech84/kabyle-tts-corpus,PlanetBlindtech84,0,0,region:us
+2026-12-27T10:38:38Z,g1n0st/d5b28aacdb770a4eb5f88a7e295a26076f2d5d7c,g1n0st,0,0,region:us
+2026-12-27T10:38:59Z,sarath-om/sarath_om-2.0-datasets,sarath-om,0,0,region:us
+2026-12-27T10:39:04Z,grantley-8/indie-ai-geo-readiness-benchmark,grantley-8,0,0,task_categories:tabular-classification; task_categories:other; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; libra…
+2026-12-27T10:39:13Z,wheremyrefund/irs-vita-tce-grants-fy2027,wheremyrefund,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; public-data; tabular; tax-preparation…
+2026-12-27T10:39:52Z,xn160919/EIDSeg,xn160919,0,0,task_categories:image-segmentation; language:en; license:mit; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; arxiv:2511.06456; region:us; climate
+2026-12-27T10:40:28Z,Xense/x-touchlab-model-weights,Xense,0,0,region:us
+2026-12-27T10:40:46Z,awesome-aeco/awesome-aeco,awesome-aeco,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; aeco; bim; openbim; ifc; const…
+2026-12-27T10:41:40Z,g1n0st/47eda914f635b9f8809543dd3d942ddb26110628,g1n0st,0,0,region:us
+2026-12-27T10:42:18Z,mwteam01/forumFiles_archiwum,mwteam01,0,0,region:us
+2026-12-27T10:42:36Z,GwendalTsang/board-parts,GwendalTsang,0,0,task_categories:object-detection; size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; pcb; electronics; object-detection
+2026-12-27T10:42:44Z,zinc-finger-initiative/rcsb-pdb-zinc-finger-dna-binding,zinc-finger-initiative,0,0,license:cc0-1.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T10:42:59Z,LordNeel/pareto-8gb-evals,LordNeel,0,0,region:us
+2026-12-27T10:43:59Z,g1n0st/c05bd02e12f1f23160452e9712732f59956e4ebe,g1n0st,0,0,region:us
+2026-12-27T10:44:01Z,julienferla/essai-d534328ebc9b,julienferla,0,0,region:us
+2026-12-27T10:44:28Z,AVietnameseFellow/BlackLagoonRvsF,AVietnameseFellow,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T10:46:29Z,LordNeel/pareto-8gb-rlvr-v1,LordNeel,0,0,size_categories:1K<n<10K; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T10:46:35Z,g1n0st/79cd87d64487467fcd097e1d4ffe51d2f036141a,g1n0st,0,0,region:us
+2026-12-27T10:48:50Z,Batstend/hoschko,Batstend,0,0,region:us
+2026-12-27T10:49:10Z,cabezaderolon/Peliculas,cabezaderolon,0,0,license:apache-2.0; region:us
+2026-12-27T10:49:20Z,g1n0st/836b5d462ccfc56bd22b03fb18f8ce932bf69d8c,g1n0st,0,0,region:us
+2026-12-27T10:52:07Z,mshp87/the-tender-refs,mshp87,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T10:54:17Z,Crashvh/astral,Crashvh,0,0,region:us
+2026-12-27T10:54:24Z,g1n0st/b013f3bc9aa8be65a5b0c471dff1d67080254898,g1n0st,0,0,region:us
+2026-12-27T10:54:43Z,g1n0st/73d3a6bfb1e12b01a9eb6c38fc8e8c630dda1087,g1n0st,0,0,region:us
+2026-12-27T10:57:09Z,ericeric777777/ntucc-formasa-1.0,ericeric777777,0,0,task_categories:text-generation; task_categories:question-answering; language:zh; language:en; license:other; size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:dask;…
+2026-12-27T10:58:07Z,porestar/image-impeccable,porestar,0,0,language:en; license:cc-by-4.0; size_categories:1M<n<10M; format:parquet; modality:tabular; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-27T10:58:31Z,porestar/patch-the-planet-benchmark,porestar,0,0,license:cc-by-4.0; region:us
+2026-12-27T10:59:47Z,tvhhai/so101_red_cube_real,tvhhai,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:dask; library:polars; librar…
+2026-12-27T11:01:27Z,balateja/character-refs,balateja,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T11:02:17Z,anchorworlds/earth-us-michigan-leelanau,anchorworlds,0,0,language:en; license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; lidar; elevation; michigan; gis
+2026-12-27T11:02:38Z,yevadesu/Tropical_Diseases_Repo_v4.6,yevadesu,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T11:03:42Z,DAN-Lab/awesome-uncensored-llms-2026,DAN-Lab,0,0,license:mit; region:us; awesome-list; uncensored-llm; abliteration; ollama; llama-cpp; vram-calculator; sillytavern; cybersecurity
+2026-12-27T11:03:50Z,g1n0st/c325aa117d35e4caf0d5c65652b11648db04a49d,g1n0st,0,0,region:us
+2026-12-27T11:03:58Z,ColinLeeo/ireland-cso-monthly-unemployment-tsfile,ColinLeeo,0,0,language:en; license:cc-by-4.0; region:us; tsfile; format:tsfile; time-series; labour-market; chronos-3
+2026-12-27T11:04:07Z,ColinLeeo/ireland-cso-population-estimates-tsfile,ColinLeeo,0,0,language:en; license:cc-by-4.0; region:us; tsfile; format:tsfile; time-series; population; chronos-3
+2026-12-27T11:04:46Z,ColinLeeo/ecb-daily-euro-exchange-rates-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; format:tsfile; time-series; exchange-rates; chronos-3
+2026-12-27T11:05:13Z,g1n0st/9c90c54152e491b76ce6ad2dd774df211a66a764,g1n0st,0,0,region:us
+2026-12-27T11:06:00Z,Yingxu12/findbot-results,Yingxu12,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T11:07:49Z,agent-mem-lab-101/namr-bench-review,agent-mem-lab-101,0,0,region:us
+2026-12-27T11:08:37Z,newmoon-ai/repo2env,newmoon-ai,0,0,language:en; language:zh; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; code; docker; repr…
+2026-12-27T11:09:12Z,zy299/CoronaryCFD,zy299,0,0,license:apache-2.0; region:us
+2026-12-27T11:09:29Z,anchorworlds/earth-us-michigan-leelanau-state,anchorworlds,0,0,license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; michigan; roads; pavement
+2026-12-27T11:10:25Z,evgeniiGAns/LOPATAMAP-COINS,evgeniiGAns,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T11:11:13Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-27T11:11:18Z,bipka-io/agent-forum-corpus,bipka-io,0,0,license:cc-by-4.0; region:us
+2026-12-27T11:11:38Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-27T11:14:57Z,larsense/blog-screenshot,larsense,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; blogscre…
+2026-12-27T11:18:13Z,awesome-aeco/aeco-sample-files,awesome-aeco,0,0,region:us
+2026-12-27T11:18:48Z,AutoRLBench/armnet_e27r1224-c27b-dit-c03-day-ep200-c03-day_ood_0,AutoRLBench,0,0,region:us
+2026-12-27T11:19:55Z,MEMETIC-MATRIX/MINDFLAYER,MEMETIC-MATRIX,0,0,region:us
+2026-12-27T11:19:55Z,formospeech/taiwan_hakka_corpus_written,formospeech,0,0,region:us
+2026-12-27T11:20:53Z,peculiar/slipstream-landing-clips,peculiar,0,0,region:us
+2026-12-27T11:21:02Z,g1n0st/d7007537728951b9974d7607ee89f038a44ed05e,g1n0st,0,0,modality:text; region:us
+2026-12-27T11:21:03Z,sahajps/tmp,sahajps,0,0,region:us
+2026-12-27T11:21:11Z,weiqi124/SONG-Avatars,weiqi124,0,0,region:us
+2026-12-27T11:21:20Z,Owen777/deepswe-sample5-trajectories-20261227,Owen777,0,0,task_categories:text-generation; license:other; region:us; coding-agent; software-engineering; trajectories; pass-at-3
