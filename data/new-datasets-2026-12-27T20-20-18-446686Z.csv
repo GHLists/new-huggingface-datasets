@@ -1,0 +1,62 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-27T19:19:03Z,CCMiles32/dota2-midway-of-madness,CCMiles32,0,0,task_categories:tabular-classification; task_categories:tabular-regression; license:mit; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; l…
+2026-12-27T19:19:23Z,magic-music/musicas,magic-music,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-27T19:19:46Z,phonsobon/uui-ocr-captcha,phonsobon,0,0,task_categories:image-to-text; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; ocr; synthetic
+2026-12-27T19:21:49Z,ColinLeeo/gdelt-1-events-1979-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T19:23:39Z,jdoueie/fineweb-edu-synthetic,jdoueie,0,0,language:en; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; text-generation
+2026-12-27T19:27:13Z,Dario-Shit101/dataset-26ba99af5dcf2a6782d1bbddb689b852,Dario-Shit101,0,0,region:us
+2026-12-27T19:27:46Z,Dario-Shit101/dataset-89fe7080e8ca43226e808969f38a99b6,Dario-Shit101,0,0,region:us
+2026-12-27T19:28:20Z,ColinLeeo/cdc-places-census-tract-2024-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; chronos-3; public-health
+2026-12-27T19:28:52Z,Savadogo13/alos-cote-ivoire-12m,Savadogo13,0,0,license:cc-by-4.0; region:us
+2026-12-27T19:28:54Z,WUrbane01/relay-11d9372e4cc6feec,WUrbane01,0,0,region:us
+2026-12-27T19:29:17Z,Dario-Shit101/dataset-21bce1ab50bb08b1662f9de17b843bd9,Dario-Shit101,0,0,region:us
+2026-12-27T19:29:25Z,ColinLeeo/gdelt-1-events-1980-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T19:32:45Z,ColinLeeo/gdelt-1-events-1981-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T19:33:29Z,ColinLeeo/kepler-q0-short-cadence-light-curves-tsfile,ColinLeeo,0,0,language:en; license:cc0-1.0; region:us; tsfile; time-series; astronomy; kepler; chronos-3
+2026-12-27T19:34:15Z,lzc0525/full_nemotron-qwen35-20k-10b,lzc0525,0,0,task_categories:text-generation; language:en; license:other; size_categories:1M<n<10M; region:us; nemotron; sft; reasoning; tool-use; qwen3.5; tokenized
+2026-12-27T19:35:13Z,overchat-ai/uncensored-llm-leaderboard,overchat-ai,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissa…
+2026-12-27T19:35:35Z,HyeonSang/exp061_a62_rest88,HyeonSang,0,0,size_categories:n<1K; format:parquet; modality:audio; modality:document; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T19:35:59Z,anchorworlds/earth-us-michigan-lake,anchorworlds,0,0,language:en; license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; lidar; elevation; michigan; gis
+2026-12-27T19:37:16Z,ColinLeeo/gdelt-1-events-1982-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T19:37:22Z,MUNIT-jewelry/place-in-time-shards,MUNIT-jewelry,0,0,region:us
+2026-12-27T19:37:51Z,Kuvon-labs/kute-sft-multilingual,Kuvon-labs,0,0,size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:dask; library:mlcroissant; region:us
+2026-12-27T19:39:39Z,PureOne/Yeorivane-Three-Way-Context-Recovery,PureOne,0,0,language:en; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; mathematics; computer-vision; ho…
+2026-12-27T19:40:39Z,ColinLeeo/gdelt-1-events-1983-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T19:40:52Z,Dario-Shit101/dataset-bafde52ce4c3958ba0abc22f91312377,Dario-Shit101,0,0,region:us
+2026-12-27T19:41:34Z,g1n0st/9bc0c073d7401ac92b33e8daabdfd85e961bbbc4,g1n0st,0,0,region:us
+2026-12-27T19:42:54Z,ClosRise/ruhardcodemath,ClosRise,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T19:43:03Z,sameerkharel/SimReady-Humans-OpenUSD,sameerkharel,0,1,task_categories:other; license:apache-2.0; size_categories:n<1K; modality:3d; modality:tabular; modality:text; region:us; openusd; usdz; simready; isaac-sim; isaac-lab; usdskel; usdphysics; physical-…
+2026-12-27T19:44:57Z,BH-Language-AI/sspro-gama-meta-v10-heldout,BH-Language-AI,0,0,task_categories:other; language:en; license:cc-by-nc-sa-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroiss…
+2026-12-27T19:45:37Z,ColinLeeo/gdelt-1-events-1984-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T19:45:52Z,anchorworlds/earth-us-michigan-lake-state,anchorworlds,0,0,license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; michigan; roads; pavement
+2026-12-27T19:45:55Z,BuzerBZR/amber-referencje,BuzerBZR,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T19:47:01Z,pratikgx/nemochonk-nano-95b-m5-max-bench,pratikgx,0,0,license:cc-by-4.0; region:us; benchmark; apple-silicon; m5-max; macbook-pro; mlx; omlx; mistral; nemochonk; moe; local-inference
+2026-12-27T19:48:20Z,byassinee/cortex-audit,byassinee,0,0,region:us
+2026-12-27T19:48:29Z,RedCatTeam/CatBench-Hard,RedCatTeam,0,0,task_categories:question-answering; task_categories:text-generation; language:ru; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:d…
+2026-12-27T19:50:01Z,ColinLeeo/gdelt-1-events-1985-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T19:50:48Z,boingshaw/reconviagen-live-v10-resume-20261227,boingshaw,0,0,region:us
+2026-12-27T19:50:56Z,Gggghy888uhgg/Jsjeiw8,Gggghy888uhgg,0,0,region:us
+2026-12-27T19:50:57Z,toolathlon-eval-03/Annoy-PyEdu-Rs-Raw,toolathlon-eval-03,0,0,region:us
+2026-12-27T19:50:57Z,toolathlon-eval-03/Annoy-PyEdu-Rs,toolathlon-eval-03,0,0,region:us
+2026-12-27T19:51:00Z,CaiYuanhao/PhyGDPO-Bench,CaiYuanhao,0,0,language:en; size_categories:n<1K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; arxiv:2512.24551; region:us; image-to-video; video-generation; benchmark;…
+2026-12-27T19:51:01Z,Gggghy888uhgg/Xuxidu,Gggghy888uhgg,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-27T19:51:06Z,amadoudiallo440/socle-session-v5-54-tmp,amadoudiallo440,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T19:54:22Z,Thomasbrut/brut-rendus,Thomasbrut,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T19:55:47Z,ColinLeeo/gdelt-1-events-1986-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-27T19:55:57Z,Reza-Nadimi/polymorph,Reza-Nadimi,0,0,region:us; finite-element-analysis; composite-materials
+2026-12-27T20:00:15Z,albus-xiao-03/DistriBench,albus-xiao-03,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; distributed-systems; coding-agents; security; text
+2026-12-27T20:04:13Z,Akira2049/shout-clips,Akira2049,0,0,license:other; modality:text; region:us
+2026-12-27T20:04:21Z,lightln2/state-1.4e25-chaos,lightln2,0,0,size_categories:n<1K; modality:tabular; modality:text; region:us
+2026-12-27T20:05:42Z,HarleyCooper/dakota1890-omnicorpus-full,HarleyCooper,0,0,size_categories:100K<n<1M; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-27T20:05:50Z,ernanisgfilho/ferramentas-de-ia-em-portugues,ernanisgfilho,0,0,language:pt; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; artificial-intelli…
+2026-12-27T20:05:52Z,Dario-Shit101/dataset-86057e07e48597b3c5926a6d0699d2d4,Dario-Shit101,0,0,region:us
+2026-12-27T20:09:08Z,AbkDiallo/hf-datasets-github-issues-cleaned,AbkDiallo,0,0,task_categories:text-retrieval; task_categories:question-answering; task_categories:text-classification; source_datasets:AbkDiallo/hf-datasets-github-issues; language:en; license:apache-2.0; size_cat…
+2026-12-27T20:10:11Z,hongcoding/setup-headroom,hongcoding,0,0,license:mit; region:us; software; cli; project-planning
+2026-12-27T20:10:17Z,akinloluwa/accesslagatlas.org,akinloluwa,0,0,region:us
+2026-12-27T20:10:52Z,xmrghostvip/ghostsnet-videos,xmrghostvip,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-27T20:14:49Z,Gggghy888uhgg/Znjsusi,Gggghy888uhgg,0,0,region:us
+2026-12-27T20:15:23Z,jopic29/isbndb-full-database,jopic29,0,0,size_categories:10M<n<100M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-27T20:17:36Z,Mpare156/skybridge-cast,Mpare156,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-27T20:17:45Z,Gggghy888uhgg/Bxjziz,Gggghy888uhgg,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2026-12-27T20:18:26Z,kevin36524/warehouse-bimanual-kitting,kevin36524,0,0,region:us
+2026-12-27T20:19:28Z,JuloEco/opsiom-fr-corpus-700m,JuloEco,0,0,region:us
