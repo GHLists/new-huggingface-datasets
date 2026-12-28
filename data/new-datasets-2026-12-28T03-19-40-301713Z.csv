@@ -1,0 +1,82 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-28T02:23:15Z,ColinLeeo/gdelt-1-events-2005-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-28T02:23:27Z,augmentdata/skilled-work-stereo-lerobot,augmentdata,0,0,task_categories:robotics; language:en; license:other; region:us; LeRobot; egocentric; stereo; imu; manipulation; tool-use
+2026-12-28T02:24:03Z,peteowen1/openpitch-epl-10match,peteowen1,0,0,task_categories:video-classification; task_categories:object-detection; task_categories:tabular-classification; license:cc-by-nc-4.0; size_categories:10M<n<100M; format:parquet; modality:tabular; mod…
+2026-12-28T02:25:36Z,g1n0st/d3f5a32e3f17ada2569f134c791aabe2ca6991fc,g1n0st,0,0,region:us
+2026-12-28T02:25:43Z,wanwork/product,wanwork,0,0,license:apache-2.0; region:us
+2026-12-28T02:25:45Z,hitzzy/zzy-4v100-selected-backup-20261228,hitzzy,0,0,region:us
+2026-12-28T02:26:01Z,supercalculator/pediatric-nexus-ii-head-calc,supercalculator,0,0,task_categories:tabular-regression; language:en; language:zh; language:ja; language:fr; language:es; license:mit; size_categories:n<1K; modality:tabular; modality:text; region:us; license:mit; langua…
+2026-12-28T02:26:03Z,supercalculator/timi-score-for-ua-calc,supercalculator,0,0,task_categories:tabular-regression; language:en; language:zh; language:ja; language:fr; language:es; license:mit; size_categories:n<1K; modality:tabular; modality:text; region:us; license:mit; langua…
+2026-12-28T02:26:05Z,supercalculator/harmless-acute-pancreatitis-score-calc,supercalculator,0,0,task_categories:tabular-regression; language:en; language:zh; language:ja; language:fr; language:es; license:mit; size_categories:n<1K; modality:tabular; modality:text; region:us; license:mit; langua…
+2026-12-28T02:27:07Z,supercalculator/los-angeles-motor-scale-calc,supercalculator,0,0,task_categories:tabular-regression; language:en; language:zh; language:ja; language:fr; language:es; license:mit; size_categories:n<1K; modality:tabular; modality:text; region:us; license:mit; langua…
+2026-12-28T02:27:09Z,g1n0st/da4937fc01fbbd17214e4792c9af1ab5ed73d6bd,g1n0st,0,0,region:us
+2026-12-28T02:27:25Z,supercalculator/float-sink-test-washability-calc,supercalculator,0,0,task_categories:tabular-regression; language:en; language:zh; language:ja; language:fr; language:es; license:mit; size_categories:n<1K; modality:tabular; modality:text; region:us; license:mit; langua…
+2026-12-28T02:28:37Z,jwcagents/bpf-I46-en,jwcagents,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T02:29:05Z,xilunlun/a2r-close-validate,xilunlun,0,0,region:us
+2026-12-28T02:29:12Z,Dario-Shit101/dataset-a52c19ebb09342d23f7f19ad90664b92,Dario-Shit101,0,0,region:us
+2026-12-28T02:29:37Z,anchorworlds/earth-us-michigan-genesee-state,anchorworlds,0,0,license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; michigan; roads; pavement
+2026-12-28T02:31:17Z,g1n0st/4a0731ec757fb724499112d22b1e9317e2297907,g1n0st,0,0,region:us
+2026-12-28T02:32:49Z,g1n0st/0859a9692fc673615a599603e873a24f072ebb9d,g1n0st,0,0,region:us
+2026-12-28T02:33:08Z,eaststar89/bpf-i02-ko,eaststar89,0,0,task_categories:text-generation; language:ko; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T02:33:17Z,g1n0st/e0ba0c1d0da8d6ec58b521e2667820ace454e717,g1n0st,0,0,region:us
+2026-12-28T02:33:36Z,g1n0st/f2c27fbdf5aaecb520e4dd2d93c2db3f45d880fb,g1n0st,0,0,region:us
+2026-12-28T02:34:23Z,eaststar89/bpf-l02-ko,eaststar89,0,0,task_categories:text-generation; language:ko; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T02:35:01Z,g1n0st/3e059794ebb2810f538cc91a6843b7ae72769384,g1n0st,0,0,region:us
+2026-12-28T02:35:28Z,sunnyblack1984/cadbuilder_train_v0,sunnyblack1984,0,0,language:en; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; cad; robotics; multimodal; asse…
+2026-12-28T02:36:00Z,jwcagents/bpf-I46-en-standard,jwcagents,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T02:37:02Z,gurcanpirincci/dn150-butterfly-valve-openusd,gurcanpirincci,0,0,license:apache-2.0; size_categories:n<1K; format:imagefolder; modality:3d; modality:image; modality:text; modality:video; library:datasets; library:mlcroissant; region:us; openusd; mujoco; robotics;…
+2026-12-28T02:37:54Z,g1n0st/db5792685d9aedd30ad7db06a4399d471b5bd08a,g1n0st,0,0,region:us
+2026-12-28T02:38:41Z,herbqaz/TravelStab,herbqaz,0,0,size_categories:n<1K; modality:image; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-28T02:38:53Z,MJules/depto-renders,MJules,0,0,region:us
+2026-12-28T02:40:27Z,g1n0st/710ce5d21ec6d2804f70e9ee6e8536db7401e984,g1n0st,0,0,region:us
+2026-12-28T02:41:00Z,rye311/agibotworld-beta-lerobot-v3-5pct,rye311,0,0,region:us
+2026-12-28T02:41:21Z,g1n0st/1b6f1f320bd2012f668f81dbe951f8c9524a271e,g1n0st,0,0,region:us
+2026-12-28T02:42:03Z,unicupcompany/korea-shop-entrance-ramp-drawings,unicupcompany,0,0,task_categories:image-to-text; task_categories:visual-question-answering; language:ko; language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:3d; modality:image; modality:text…
+2026-12-28T02:43:56Z,winklyresearch/wan-3-0-prompt-ablation-benchmark,winklyresearch,0,1,task_categories:text-to-video; task_categories:image-to-video; language:en; license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:…
+2026-12-28T02:44:26Z,g1n0st/6a99f3ea7284aa506435ea7ce0021f398e2ccb43,g1n0st,0,0,region:us
+2026-12-28T02:45:20Z,unicupcompany/korea-public-ai-tenders-2026,unicupcompany,0,0,language:ko; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissan…
+2026-12-28T02:46:47Z,ExclusiveMoviesOfficial/arabic-cc-by-partition-v1,ExclusiveMoviesOfficial,0,0,task_categories:text-generation; language:ar; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ar…
+2026-12-28T02:47:27Z,jwcagents/bpf-L15-en,jwcagents,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T02:48:06Z,g1n0st/31572368f9baa62948f527bfd31f84b13aedc925,g1n0st,0,0,region:us
+2026-12-28T02:50:00Z,g1n0st/77e0120c785d13a97f01defb324a5c153be77480,g1n0st,0,0,region:us
+2026-12-28T02:52:35Z,g1n0st/8d02d0049042347bb20b63690d7e121780f582c2,g1n0st,0,0,region:us
+2026-12-28T02:52:39Z,g1n0st/1a2fa657ca01ddb6228cdbd6d48c384a4cfbce80,g1n0st,0,0,region:us
+2026-12-28T02:53:15Z,anchorworlds/earth-us-michigan-lapeer,anchorworlds,0,0,language:en; license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; lidar; elevation; michigan; gis
+2026-12-28T02:53:28Z,ColinLeeo/gdelt-1-events-2004-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-28T02:54:31Z,FTF-DataBase/Ref-Dataset,FTF-DataBase,0,0,region:us
+2026-12-28T02:54:55Z,ColinLeeo/gdelt-1-events-2003-tsfile,ColinLeeo,0,0,language:en; license:other; region:us; tsfile; time-series; gdelt; chronos-3
+2026-12-28T02:57:00Z,g1n0st/1552669b1a0c0a88b10e75503372921519059d37,g1n0st,0,0,region:us
+2026-12-28T02:57:09Z,play7284/ascent-snake-notebook,play7284,0,0,region:us
+2026-12-28T02:57:24Z,Yuechen4/TRACE-Reconstructions,Yuechen4,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; eeg; image-reconstruction; neuroscience; things-eeg2
+2026-12-28T02:58:52Z,Zabihollah/SchizVR,Zabihollah,0,0,language:en; license:mit; size_categories:n<1K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; virtual-reality; unreal-engine; intelligent-virtua…
+2026-12-28T02:58:57Z,xordanx/software-delivery-reading-en,xordanx,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; software-engineering; technical…
+2026-12-28T02:59:12Z,Zabihollah/SchizVR-build,Zabihollah,0,0,language:en; license:other; region:us; virtual-reality; unreal-engine; windows; meta-quest; nursing-education; schizophrenia; simulation
+2026-12-28T02:59:14Z,TuanAnhHoangBui/modeloptVAI,TuanAnhHoangBui,0,0,region:us
+2026-12-28T03:01:04Z,g1n0st/b07fe30d1b9432f67d2c65670a7fdce113c5e39b,g1n0st,0,0,region:us
+2026-12-28T03:01:38Z,drkvcsstvn/smearshare_cumulative_distribution_lims_fast,drkvcsstvn,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T03:01:45Z,g1n0st/e2d097298b1697903bd8321ae411638dfc899513,g1n0st,0,0,region:us
+2026-12-28T03:02:09Z,drkvcsstvn/smearshare_monthly_cumulative_lims_fast,drkvcsstvn,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T03:03:04Z,veripazari/guardrail-tr,veripazari,0,0,task_categories:text-classification; language:tr; license:apache-2.0; size_categories:100K<n<1M; format:parquet; format:optimized-parquet; modality:text; library:datasets; library:pandas; library:pol…
+2026-12-28T03:03:08Z,SleepyLH/XIAOGEWOXIHUANNI,SleepyLH,0,0,region:us
+2026-12-28T03:03:21Z,anchorworlds/earth-us-michigan-lapeer-state,anchorworlds,0,0,license:cc-by-nc-4.0; modality:geospatial; region:us; geospatial; michigan; roads; pavement
+2026-12-28T03:04:18Z,ngoan/mteb-distill-texts-300k,ngoan,0,0,task_categories:feature-extraction; task_categories:sentence-similarity; language:en; license:odc-by; size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:…
+2026-12-28T03:05:12Z,eaststar89/bpf-l16-ko,eaststar89,0,0,task_categories:text-generation; language:ko; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T03:05:51Z,FundingPips/FundingPips_code,FundingPips,0,0,region:us
+2026-12-28T03:06:18Z,nhattien123/bpf-i49-research-development-en,nhattien123,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T03:06:27Z,wrldsuksgo2mars/Ling-3.3-flash-sensitivity-FITQ-2.0.1-auto,wrldsuksgo2mars,0,0,license:apache-2.0; region:us; fitq; fitq-2.0; fitq-stats; quantization; sensitivity; ling-3.3-flash
+2026-12-28T03:06:37Z,eaststar89/bpf-a03-ko,eaststar89,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T03:06:59Z,FundingPips/New-fundingpips,FundingPips,0,0,region:us
+2026-12-28T03:08:32Z,g1n0st/167517d116ec25a5285bdf677f55c57c09b1fd60,g1n0st,0,0,region:us
+2026-12-28T03:09:11Z,FundingPips/bestfundingpips,FundingPips,0,0,region:us
+2026-12-28T03:10:17Z,Pandadad0214/panda-federation-public-tools,Pandadad0214,0,0,license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; catalog; public-data; mcp; apify
+2026-12-28T03:11:03Z,HosseinJadidi/Mixamo-Enhanced,HosseinJadidi,0,0,language:en; license:other; size_categories:n<1K; format:json; modality:text; modality:3d; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; animation; 3d; motion; god…
+2026-12-28T03:12:37Z,ratrektlabs/robot-rsi-trials,ratrektlabs,0,0,language:en; license:mit; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; self-im…
+2026-12-28T03:12:52Z,agentduel-arena/road-bot-vialens-android,agentduel-arena,0,0,region:us
+2026-12-28T03:13:02Z,zuiranchen/africa-worldbank-logistics-performance-index,zuiranchen,0,0,task_categories:tabular-classification; task_categories:tabular-regression; multilinguality:monolingual; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; mo…
+2026-12-28T03:13:59Z,JackieMM/mani-simulation-features,JackieMM,0,0,region:us
+2026-12-28T03:14:34Z,berkimren/soybean-field-small-insects-yolo,berkimren,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:n<1K; region:us; yolo; computer-vision; agriculture; insects; soybean; small-objects
+2026-12-28T03:15:18Z,g1n0st/b0e826f73da9d4d422221986646cf27ee34c6652,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-28T03:16:45Z,zzxzzc/AsyncDNF-50,zzxzzc,0,0,region:us
+2026-12-28T03:17:22Z,g1n0st/ce218913f0de6109d9c5e453fa841e6b18a42305,g1n0st,0,0,region:us
+2026-12-28T03:18:31Z,Jekoor/jekoor-corpus,Jekoor,0,0,region:us
+2026-12-28T03:18:33Z,Jekoor/jekoor-tokens,Jekoor,0,0,region:us
