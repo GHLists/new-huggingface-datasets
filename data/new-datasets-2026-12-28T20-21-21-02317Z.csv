@@ -1,0 +1,125 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-28T19:21:58Z,rumostudios/rio-frio-lightroom-preset,rumostudios,0,0,region:us
+2026-12-28T19:22:01Z,yoramhalberstamhfv/pr-demo-d3fa3f,yoramhalberstamhfv,0,0,size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T19:22:07Z,authentiqlab/krea2-styles-bohay,authentiqlab,0,0,region:us
+2026-12-28T19:23:20Z,guan-wang/EBFL-Pretrain-DCLM,guan-wang,0,0,region:us
+2026-12-28T19:24:03Z,laion/humaneness-jukebox-showcase-media,laion,0,0,license:other; size_categories:n<1K; format:imagefolder; modality:image; modality:video; modality:audio; library:datasets; library:mlcroissant; region:us; audio; music; music-generation; humaneness
+2026-12-28T19:24:19Z,changedusername12312312/zpubnewd308e-h1228,changedusername12312312,0,0,region:us
+2026-12-28T19:24:27Z,Ethosoft/MercanPretrainingSet,Ethosoft,0,0,license:other; region:us
+2026-12-28T19:25:45Z,yoramhalberstamhfv/pr-demo-92d2b0,yoramhalberstamhfv,0,0,region:us
+2026-12-28T19:29:20Z,Amr-185/dent-figshare-23930368,Amr-185,0,0,license:cc0-1.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:29:26Z,AvaSiG/ARGOS-Hawking-RU-Theory-QA,AvaSiG,0,0,task_categories:question-answering; language:ru; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-28T19:30:03Z,clearlovefanboi-hfa/l366ref-7a9759,clearlovefanboi-hfa,0,0,region:us
+2026-12-28T19:32:45Z,Amr-185/dent-brar,Amr-185,0,0,license:other; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:32:50Z,Amr-185/dent-figshare-32219928,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:33:01Z,Amr-185/dent-zenodo-4457648,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:33:02Z,Amr-185/dent-teeth3ds,Amr-185,0,0,license:other; size_categories:1K<n<10K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:33:16Z,ionu/bpf-A36-en,ionu,0,1,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-28T19:33:40Z,Amr-185/dent-zenodo-17786082,Amr-185,0,0,license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dental; medical-ai; verbatim-a…
+2026-12-28T19:33:47Z,ionu/bpf-I54-en,ionu,0,1,language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge; d…
+2026-12-28T19:34:09Z,Impossible-Research/pbr-materials,Impossible-Research,0,0,language:en; license:other; size_categories:1K<n<10K; format:parquet; modality:image; modality:text; modality:3d; library:datasets; library:pandas; library:polars; library:mlcroissant; region:eu; pbr…
+2026-12-28T19:34:14Z,Amr-185/dent-zenodo-10538750,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:34:27Z,Amr-185/dent-dentunity,Amr-185,0,0,license:cc-by-nc-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:34:39Z,Amr-185/dent-doi-10-34808-vjnh-9c35,Amr-185,0,0,license:cc-by-nc-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:34:55Z,Amr-185/dent-mendeley-c4hhrkxytw,Amr-185,0,0,license:cc-by-nc-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:35:55Z,xordanx/travel-reading-en,xordanx,0,0,language:en; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; travel; reading; hospitality; synthetic
+2026-12-28T19:37:35Z,Amr-185/dent-dentex,Amr-185,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:37:48Z,Amr185/med-head-and-neck-l2r-oasis,Amr185,0,0,license:cc-by-4.0; size_categories:n<1K; library:datasets; library:mlcroissant; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:38:28Z,Amr-185/dent-code-oral-mucosa,Amr-185,0,0,license:cc-by-nc-4.0; size_categories:10K<n<100K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:38:40Z,yuval852/Origin,yuval852,0,0,region:us
+2026-12-28T19:39:56Z,Amr-185/dent-doi-10-5281-zenodo-22813487,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:40:01Z,Amr-185/dent-mendeley-kx52tk2ddj,Amr-185,0,0,license:cc-by-nc-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:40:16Z,Amr185/med-skin-skincancer,Amr185,0,0,license:cc-by-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:40:28Z,trshen925/RoboTwin-ARX-LIBERO-Correction-2K-2,trshen925,0,0,language:en; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; robotics; imitation-learning; f…
+2026-12-28T19:40:51Z,nomikos-project/armenian-manuscript-lines,nomikos-project,0,0,task_categories:image-to-text; language:xcl; license:other; size_categories:1K<n<10K; format:text; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; htr; handwritten-te…
+2026-12-28T19:40:53Z,Amr-185/dent-mendeley-73n3kz2k4k,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:40:56Z,Amr-185/dent-mendeley-t8k59p35p6,Amr-185,0,0,license:cc-by-nc-nd-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:40:59Z,Amr-185/dent-mendeley-hxt48yk462,Amr-185,0,0,license:cc-by-nc-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:41:01Z,frohrweck/fuggerzeitungen-htr,frohrweck,0,0,task_categories:text-retrieval; task_categories:other; language:de; language:it; language:fr; language:es; language:la; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:image;…
+2026-12-28T19:41:02Z,Amr185/med-evaluation-bench-a-eval,Amr185,0,0,license:apache-2.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:41:03Z,Amr185/med-image-text-datas-eav,Amr185,0,0,license:other; size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:41:08Z,Amr185/med-text-dataset-cmedqa,Amr185,0,0,license:other; size_categories:1M<n<10M; format:text; modality:text; library:datasets; library:mlcroissant; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:41:08Z,Amr185/med-text-dataset-cmexam,Amr185,0,0,license:apache-2.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:41:17Z,Amr-185/dent-oscc-oral-cancer-histo,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:41:18Z,Amr-185/dent-mendeley-6zsnhrds9t,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:41:20Z,Amr185/med-image-text-datas-medicat,Amr185,0,0,license:apache-2.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:41:21Z,Amr185/med-data-derived-fro-learning-low-dimensional-representations-of-medical-concept,Amr185,0,0,license:mit; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:41:25Z,Amr185/med-biomedical-liter-evidence-inference,Amr185,0,0,license:mit; size_categories:1K<n<10K; format:text; modality:text; library:datasets; library:mlcroissant; arxiv:1904.01606; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:41:40Z,Amr185/med-text-dataset-medqa,Amr185,0,0,license:mit; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:41:46Z,Amr185/med-text-dataset-pathtext,Amr185,0,0,license:mit; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:41:54Z,Amr185/med-evaluation-bench-touchstone,Amr185,0,0,license:cc-by-nc-nd-4.0; modality:document; modality:image; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:41:58Z,Amr185/med-text-dataset-webmedqa,Amr185,0,0,license:apache-2.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:42:02Z,Amr-185/dent-zenodo-14827784,Amr-185,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:42:07Z,Amr-185/dent-doi-10-17632-27kp5jg4c3-3,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:42:21Z,Amr-185/dent-aariz,Amr-185,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:42:30Z,g1n0st/042ed7df95824e52539e43bb0b1a35edc4e613a4,g1n0st,0,0,region:us
+2026-12-28T19:42:31Z,Amr-185/dent-metadent-bench,Amr-185,0,0,license:apache-2.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:42:32Z,Amr-185/dent-mendeley-4fbdxs7s7w,Amr-185,0,0,license:other; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:43:03Z,luistiagoss/roms,luistiagoss,0,0,region:us
+2026-12-28T19:43:12Z,Amr185/med-microscopic-imag-mendeley-tt3yj2pf38,Amr185,0,0,license:cc-by-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:43:42Z,Amr185/med-chest-mendeley-jctsfj2sfn,Amr185,0,0,license:cc-by-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:43:56Z,Amr185/med-microscopic-imag-mendeley-9xxm58dvs3,Amr185,0,0,license:cc-by-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:44:08Z,Amr185/med-bones-mendeley-56rmx5bjcr,Amr185,0,0,license:cc-by-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:44:57Z,xordanx/design-reading-en,xordanx,0,0,language:en; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; design; reading
+2026-12-28T19:44:59Z,Amr185/med-retina-mendeley-pc4mb3h8hz,Amr185,0,0,license:cc-by-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:45:01Z,Amr-185/dent-doi-10-5281-zenodo-21098897,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:45:09Z,Amr185/med-skin-mendeley-zr7vgbcyr2,Amr185,0,0,license:cc-by-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:45:26Z,Amr-185/dent-doi-10-17632-g8yhdvgjy2-3,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:45:30Z,xordanx/architecture-in-use-en,xordanx,0,0,language:en; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; architecture; reading
+2026-12-28T19:45:57Z,xordanx/hobby-notebooks-en,xordanx,0,0,language:en; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; hobbies; reading
+2026-12-28T19:46:20Z,Amr-185/dent-mendeley-3253gj88rr,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T19:46:24Z,Amr185/med-retina-beh-bangladesh-eye-hospital,Amr185,0,0,license:cc-by-nc-4.0; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:47:09Z,Amr185/med-retina-cataract-1k,Amr185,0,0,license:mit; size_categories:10K<n<100K; format:csv; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:47:13Z,StructureCloud/uMOF,StructureCloud,0,0,region:us
+2026-12-28T19:47:46Z,Amr185/med-microscopic-imag-complete-blood-count,Amr185,0,0,license:mit; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:48:41Z,Amr185/med-endoscopy-endoslam,Amr185,0,0,license:mit; size_categories:10K<n<100K; format:text; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:48:57Z,Amr185/med-endoscopy-limuc,Amr185,0,0,license:mit; size_categories:n<1K; modality:text; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:49:04Z,Amr185/med-chest-cmmd,Amr185,0,0,license:cc-by-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:49:13Z,Amr185/med-whole-body-medfmc,Amr185,0,0,license:apache-2.0; size_categories:10K<n<100K; format:text; modality:text; library:datasets; library:mlcroissant; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:49:22Z,MohsinElis/ParaTrap,MohsinElis,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; machine-generated-text-detection; ai-generated-text; paraphrasing; data-augmentation; short…
+2026-12-28T19:49:26Z,Amr185/med-bones-mendeley-t9ndx37v5h,Amr185,0,0,license:cc-by-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:49:40Z,yoramhalberstam/a16-card,yoramhalberstam,0,0,size_categories:n<1K; modality:text; region:us
+2026-12-28T19:49:44Z,Amr185/med-microscopic-imag-midog,Amr185,0,0,license:mit; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:50:08Z,Amr185/med-head-and-neck-tg3k,Amr185,0,0,license:mit; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:50:21Z,Amr185/med-head-and-neck-tn3k,Amr185,0,0,license:mit; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T19:50:32Z,ehabbasuoni/waterdir-open-data,ehabbasuoni,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; water; water-utili…
+2026-12-28T19:52:25Z,ionu/bpf-A08-en,ionu,0,1,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T19:52:50Z,zuhri025/ur-libra-tagmix-raw,zuhri025,0,0,task_categories:text-to-speech; language:ur; size_categories:n<1K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; tts;…
+2026-12-28T19:53:36Z,libertyacres/rezoning-approval-tracker,libertyacres,0,0,license:cc-by-4.0; modality:text; region:us
+2026-12-28T19:54:49Z,ShaunAtInclusive/DiceSorting_Foundations_V1_20261228_115156,ShaunAtInclusive,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-28T19:54:51Z,Divyang-neeved/vfhq,Divyang-neeved,0,0,region:us
+2026-12-28T19:56:39Z,xordanx/workplace-notes-en,xordanx,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; communication; reading
+2026-12-28T19:56:41Z,xordanx/neighborhood-calendar-en,xordanx,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; community; reading
+2026-12-28T19:56:47Z,xordanx/classroom-reading-en,xordanx,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; education; reading
+2026-12-28T19:57:47Z,JIOPDPAKOH/agent-workflow-sessions,JIOPDPAKOH,0,0,task_categories:text-generation; language:ru; license:apache-2.0; region:us; a2a; multi-agent; protocol; dialogue
+2026-12-28T19:58:12Z,Amr185/med-image-text-datas-zenodo-8333645,Amr185,0,0,license:cc-by-nc-4.0; modality:image; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T20:00:27Z,footballafricahub/afcon-2027-qualified-teams,footballafricahub,0,0,license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; football; afcon; africa; sports
+2026-12-28T20:01:06Z,Blossend/ai-built-websites-2026,Blossend,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; seo; web; website-builders; ai-genera…
+2026-12-28T20:01:41Z,zuhri025/en-libra-tagmix-raw,zuhri025,0,0,task_categories:text-to-speech; language:en; region:us; tts; tiny-voca; synthetic
+2026-12-28T20:03:34Z,minmaxxxer/historical-sports-betting-odds-nba-nfl-mlb-nhl-soccer-tennis,minmaxxxer,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets;…
+2026-12-28T20:03:52Z,minmaxxxer/football-soccer-betting-odds-historical,minmaxxxer,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets;…
+2026-12-28T20:04:08Z,ashrafulwork/ASDL-robot-dataset,ashrafulwork,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-28T20:04:33Z,minmaxxxer/nba-nfl-odds-archive,minmaxxxer,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; li…
+2026-12-28T20:04:45Z,digital-cyber/aaf4fb3478a8bada,digital-cyber,0,0,region:us
+2026-12-28T20:04:56Z,Amr-185/dent-figshare-30156622,Amr-185,0,0,license:cc-by-4.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-28T20:06:35Z,Persistor/persistor-orgna,Persistor,0,0,region:us
+2026-12-28T20:06:46Z,Tijnas/main,Tijnas,0,0,region:us
+2026-12-28T20:07:51Z,Juunge/gammeldansk-annotations,Juunge,0,0,language:da; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T20:08:16Z,yoramhalberstam/clinic-notes-gated,yoramhalberstam,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-28T20:10:41Z,scaleneuron/wolof-clean-30h,scaleneuron,0,0,task_categories:automatic-speech-recognition; task_categories:translation; language:wo; language:en; language:fr; license:cc-by-4.0; size_categories:1K<n<10K; region:us; wolof; senegal; speech; speec…
+2026-12-28T20:11:04Z,libertyacres/rezoning-fee-index,libertyacres,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; rezoning; zoning; rezoning-fees; land-use; planning; tennessee; alabama; local-government; tabular
+2026-12-28T20:11:14Z,chinarailgrid/china-crcc-railway-certification-registry,chinarailgrid,0,0,task_categories:tabular-classification; task_categories:text-retrieval; task_categories:question-answering; language:en; language:zh; license:cc-by-4.0; size_categories:1K<n<10K; region:us; railway;…
+2026-12-28T20:11:54Z,Synapseia/Bpf-a06-en,Synapseia,0,0,region:us
+2026-12-28T20:12:27Z,nitya021/smarthire-job-data,nitya021,0,1,region:us
+2026-12-28T20:12:31Z,xiao411526/bpf-a20-en-earth-atmosphere-ocean-standard,xiao411526,0,0,license:cc-by-4.0; region:us
+2026-12-28T20:13:49Z,toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20261228T201344Z_59,toolcreation,0,0,language:en; license:cc0-1.0; modality:tabular; region:us; tabular; synthetic; windows-v1-duration-ms; windows-v2-duration-s
+2026-12-28T20:14:02Z,jidoren/br-pt-sentiment-analysis-datasets-processed,jidoren,0,0,region:us
+2026-12-28T20:14:19Z,toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20261228T201344Z_59,toolcreation,0,0,language:en; license:cc0-1.0; modality:tabular; region:us; tabular; synthetic; heartbeats-v1-duration-s
+2026-12-28T20:14:50Z,Amr185/med-head-and-neck-wmh,Amr185,0,0,license:cc-by-nc-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-28T20:15:19Z,dardan-robotics/gasvid-source-audit,dardan-robotics,0,0,license:cc-by-4.0; region:us; robotics; optical-gas-imaging; video-classification; temporal-evaluation
+2026-12-28T20:15:53Z,hongcoding/catalog-slot-audit,hongcoding,0,0,license:mit; region:us; localization; software
+2026-12-28T20:16:20Z,habibalahdal64/arabic-sentiment-dataset,habibalahdal64,0,0,task_categories:text-classification; language:ar; region:us; arabic; sentiment-analysis; reviews
+2026-12-28T20:17:01Z,ShaunAtInclusive/DiceSorting_Foundations_V2_20261228_121421,ShaunAtInclusive,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; robotics; lerobot; LeLab
+2026-12-28T20:18:34Z,c4tdr0ut/df,c4tdr0ut,0,0,region:us
+2026-12-28T20:20:28Z,xordanx/homes-and-households-en,xordanx,0,0,region:us
+2026-12-28T20:20:39Z,xordanx/managing-operations-en,xordanx,0,0,region:us
