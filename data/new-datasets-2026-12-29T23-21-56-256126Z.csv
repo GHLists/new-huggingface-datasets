@@ -1,0 +1,112 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-29T22:20:33Z,robot-midtraining1/deco50,robot-midtraining1,0,0,region:us
+2026-12-29T22:21:01Z,finofin/office-booth-speech-disclosure,finofin,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; acoustics; speech-privacy; workplace; documentation
+2026-12-29T22:21:11Z,ailayoffs/us-layoffs-with-employer-401k-form-5500,ailayoffs,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; warn-notices; layo…
+2026-12-29T22:21:12Z,ailayoffs/us-layoffs-less-than-60-days-warn-notice,ailayoffs,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; warn-notices; warn…
+2026-12-29T22:21:13Z,ailayoffs/companies-cutting-jobs-by-website-sales-trigger,ailayoffs,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; layoffs; sales; sa…
+2026-12-29T22:21:18Z,AutoRLBench/armnet_gt-rlt-c01-s1111_train_70,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; l…
+2026-12-29T22:21:40Z,karthiksing05/art-of-war-persona,karthiksing05,0,0,language:en; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; text-generation; sun-tzu; conversational
+2026-12-29T22:21:49Z,g1n0st/f5c2d53aef46b517bae31247d9a8760617d3ec81,g1n0st,0,0,region:us
+2026-12-29T22:22:52Z,Dario-Shit101/dataset-da2fdd25154efc572c9225ee7c131024,Dario-Shit101,0,0,region:us
+2026-12-29T22:24:36Z,robot-midtraining1/droid,robot-midtraining1,0,0,region:us
+2026-12-29T22:25:47Z,eddiekero/layered-inputs,eddiekero,0,0,region:us
+2026-12-29T22:26:38Z,banbento01/backprop-i07-textiles-apparel-en,banbento01,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T22:26:58Z,kdpbook/book-production-and-print-checks,kdpbook,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; tabular; publi…
+2026-12-29T22:27:49Z,pluto2060/bpf-open-a35-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T22:28:16Z,dronefreak/RealSynCol,dronefreak,0,0,region:us
+2026-12-29T22:29:11Z,junweili233/site-bench-recordings3,junweili233,0,0,license:mit; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-29T22:29:45Z,labari-voice/wolof-asr-bench,labari-voice,0,0,task_categories:automatic-speech-recognition; language:wo; license:cc-by-4.0; license:cc-by-sa-4.0; license:mit; size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datas…
+2026-12-29T22:31:03Z,AutoRLBench/armnet_gt-rlt-c03-s1111_train_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; l…
+2026-12-29T22:33:38Z,dronefreak/ExoDisc-Spine-Surgery,dronefreak,0,0,task_categories:image-segmentation; task_categories:object-detection; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; medical; surgery; spine; neurosurgery; exoscope; surgical-in…
+2026-12-29T22:34:55Z,mevlanayalcin/bpf-i27-en-standard-hybrid,mevlanayalcin,0,0,task_categories:text-generation; language:en; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T22:35:55Z,trungbvbt/clinical-baothangai-chroma,trungbvbt,0,0,region:us
+2026-12-29T22:36:30Z,aiamond/open-labels,aiamond,0,0,task_categories:text-classification; language:de; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; finance; news; sentiment; llm-labels; open-data
+2026-12-29T22:37:49Z,coralfinch47/bpf-A02-en-standard-v2,coralfinch47,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T22:39:07Z,dipankarsarkar/waremax-experiment-logs,dipankarsarkar,0,0,language:en; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; physical-ai; robotics; wareho…
+2026-12-29T22:39:18Z,dipankarsarkar/zig-evm-contention-traces,dipankarsarkar,0,0,language:en; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; blockchain; ethereum; evm;…
+2026-12-29T22:40:33Z,sensordatasets/homemesh-hm101-v2,sensordatasets,0,0,task_categories:time-series-forecasting; task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:…
+2026-12-29T22:40:37Z,jingwei-xu-00/36248ccbd35d6a4b7bee5d31,jingwei-xu-00,0,0,region:us
+2026-12-29T22:40:43Z,Dario-Shit101/dataset-8bb82b7dd8fb0fdb6af9745c5f4e1496,Dario-Shit101,0,0,region:us
+2026-12-29T22:41:04Z,sensordatasets/otshield-ot201-v2,sensordatasets,0,0,task_categories:time-series-forecasting; task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:…
+2026-12-29T22:41:08Z,sensordatasets/fusioneq-fs301-v2,sensordatasets,0,0,task_categories:time-series-forecasting; task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:…
+2026-12-29T22:41:13Z,Dario-Shit101/dataset-8248226aaf3f6f899eb764d419699a81,Dario-Shit101,0,0,region:us
+2026-12-29T22:41:56Z,sensordatasets/embodix-rb401-v2,sensordatasets,0,0,task_categories:time-series-forecasting; task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:…
+2026-12-29T22:42:09Z,balllvin/dory-2-dl-eval-results,balllvin,0,0,license:other; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; dory2; dynamic-looping; evaluat…
+2026-12-29T22:42:16Z,beibeifeng/opencn-annual-report-tables,beibeifeng,0,0,language:zh; license:other; size_categories:n<1K; region:us; financial-statements; document-understanding; table-extraction; visual-question-answering
+2026-12-29T22:42:41Z,beibeifeng/openguji-gazetteer-structured-knowledge,beibeifeng,0,0,language:lzh; language:zh; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us…
+2026-12-29T22:42:55Z,sensordatasets/autonav-av501-v2,sensordatasets,0,0,task_categories:time-series-forecasting; task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:…
+2026-12-29T22:42:59Z,sensordatasets/liquicore-lc601-v2,sensordatasets,0,0,task_categories:time-series-forecasting; task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:…
+2026-12-29T22:43:01Z,beibeifeng/openchina-ancient-tech-illustrations-vqa,beibeifeng,0,0,task_categories:visual-question-answering; task_categories:image-to-text; language:zh; language:en; license:other; size_categories:n<1K; region:us; history-of-technology; woodblock-print; chinese-cla…
+2026-12-29T22:43:58Z,mohamedfathy1313/witr-quranpedia,mohamedfathy1313,0,0,region:us
+2026-12-29T22:44:28Z,sensordatasets/voltcore-es301-v2,sensordatasets,0,0,task_categories:time-series-forecasting; task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:…
+2026-12-29T22:44:57Z,coralfinch47/bpf-A01-en-standard-v2,coralfinch47,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T22:45:24Z,sensordatasets/tinyedge-te101-v2,sensordatasets,0,0,task_categories:time-series-forecasting; task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:…
+2026-12-29T22:46:26Z,stefanlojka/groundtruth-ship-counts,stefanlojka,0,0,license:cc-by-4.0; size_categories:n<1K; modality:geospatial; region:us; satellite-imagery; remote-sensing; sentinel-2; ships
+2026-12-29T22:46:35Z,sensordatasets/rotordyn-rm201-v2,sensordatasets,0,0,task_categories:time-series-forecasting; task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:…
+2026-12-29T22:46:46Z,dronefreak/Mammo-MX,dronefreak,0,0,region:us
+2026-12-29T22:47:17Z,kpakuza/bloke-feed,kpakuza,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T22:47:43Z,coralfinch47/bpf-A14-en-standard-v2,coralfinch47,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T22:47:53Z,sensordatasets/avmro-am101-v2,sensordatasets,0,0,task_categories:time-series-forecasting; task_categories:tabular-classification; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:…
+2026-12-29T22:49:03Z,liqdmetal/Muse-Glimmer-1.5-30B-TCQ-RTX-5090-Benchmarks,liqdmetal,0,0,region:us
+2026-12-29T22:49:29Z,flintglass/PrismAsync-Hard-Corpus,flintglass,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-29T22:49:38Z,flopti-official/coding-agent-llm-pricing-dec-2026,flopti-official,0,0,license:cc0-1.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; llm; pricing; ai; deepseek; openai
+2026-12-29T22:50:26Z,dronefreak/ArthroPhase-ACL-Surgery,dronefreak,0,0,region:us
+2026-12-29T22:50:29Z,hussein-mimo-tv/tinydroid,hussein-mimo-tv,0,0,region:us
+2026-12-29T22:50:55Z,Dario-Shit101/dataset-43870aae34719b4bbb1b0be76e5f6190,Dario-Shit101,0,0,region:us
+2026-12-29T22:50:57Z,coralfinch47/bpf-A17-en-standard-v2,coralfinch47,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T22:52:10Z,dronefreak/Stereo-Endoscopic-Prostatectomy,dronefreak,0,0,region:us
+2026-12-29T22:54:02Z,coralfinch47/bpf-A15-en-standard-v2,coralfinch47,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T22:55:04Z,flopti-official/prepaid-multi-model-llm-budgeting-dec-2026,flopti-official,0,0,license:cc0-1.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; llm; pricing; ai; deepseek
+2026-12-29T22:56:01Z,mevlanayalcin/bpf-a15-en-small-context,mevlanayalcin,0,0,task_categories:text-generation; language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; mathematics
+2026-12-29T22:56:08Z,flopti-official/ai-video-token-workflow-benchmarks-dec-2026,flopti-official,0,0,license:cc0-1.0; size_categories:n<1K; format:json; modality:text; modality:video; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; video; llm; pricing; ai
+2026-12-29T22:56:51Z,g1n0st/119179853aacaf9b4e3c3d1487abc14482a75f46,g1n0st,0,0,region:us
+2026-12-29T22:58:09Z,postgolabi/piper_ram,postgolabi,0,0,region:us
+2026-12-29T22:58:10Z,npzliekon/CyberGym-Pro-PHP-rebuilt-237,npzliekon,0,0,task_categories:text-generation; language:en; license:apache-2.0; region:us; cybersecurity; vulnerability; php; benchmark; cybergym
+2026-12-29T22:59:12Z,banbento01/backprop-a24-computer-science-en,banbento01,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T23:01:28Z,aalkhaddour/GAIA-Course-Agent-Replay,aalkhaddour,0,0,language:en; region:us; agent-traces; evaluation
+2026-12-29T23:02:00Z,mevlanayalcin/bpf-i34-en-small-dotnet,mevlanayalcin,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T23:02:00Z,mevlanayalcin/bpf-i54-en-small-administration,mevlanayalcin,0,0,task_categories:text-generation; language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T23:02:00Z,mevlanayalcin/bpf-i56-en-small-training,mevlanayalcin,0,0,task_categories:text-generation; language:en; region:us
+2026-12-29T23:02:36Z,zifeng-ai/tabular-fm,zifeng-ai,0,0,license:cc0-1.0; modality:tabular; region:us; synthetic; tabular; evaluation
+2026-12-29T23:02:44Z,mevlanayalcin/bpf-i07-en-small-fibers,mevlanayalcin,0,0,task_categories:text-generation; language:en; region:us
+2026-12-29T23:03:03Z,zsqzz/weight-space-program,zsqzz,0,0,region:us; reproducibility
+2026-12-29T23:04:03Z,mevlanayalcin/bpf-a01-en-small-narrative,mevlanayalcin,0,0,task_categories:text-generation; language:en; region:us
+2026-12-29T23:04:03Z,mevlanayalcin/bpf-a29-en-small-classical,mevlanayalcin,0,0,task_categories:text-generation; language:en; region:us
+2026-12-29T23:04:03Z,mevlanayalcin/bpf-l19-en-small-tales,mevlanayalcin,0,0,task_categories:text-generation; language:en; region:us
+2026-12-29T23:04:11Z,jingwei-xu-00/d88d5d3d9956145d9a03998c5d46,jingwei-xu-00,0,0,region:us
+2026-12-29T23:05:28Z,Renatoita/dosecerta-assets,Renatoita,0,0,region:us
+2026-12-29T23:05:52Z,Inooferno/test,Inooferno,0,0,region:us
+2026-12-29T23:07:37Z,IbuprofenAmoxicillin/8ecdcc77f3d11a2170c4,IbuprofenAmoxicillin,0,0,region:us
+2026-12-29T23:08:10Z,rootandroute/hair-transplant-price-index-turkey-2026,rootandroute,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; healthcare; prices; medical-tourism
+2026-12-29T23:08:14Z,toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20261229T230804Z_06,toolcreation,0,0,language:en; license:cc0-1.0; modality:tabular; region:us; tabular; synthetic; windows-v1-duration-ms; windows-v2-duration-s
+2026-12-29T23:08:16Z,Schlank/hokku-anim-tmp,Schlank,0,0,region:us
+2026-12-29T23:08:16Z,toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20261229T230804Z_06,toolcreation,0,0,language:en; license:cc0-1.0; modality:tabular; region:us; tabular; synthetic; heartbeats-v1-duration-s
+2026-12-29T23:09:02Z,rootandroute/hair-transplant-statistics-2026,rootandroute,0,0,language:en; license:other; size_categories:n<1K; region:us; healthcare; statistics; medical-tourism
+2026-12-29T23:09:12Z,ZuhalSicim/tunnel-taught-openenv,ZuhalSicim,0,0,task_categories:reinforcement-learning; language:en; license:apache-2.0; library:openenv; library:verifiers; arxiv:2612.35076; region:us; rl-environment; openenv; verifiers; trl; physics; ai-for-scie…
+2026-12-29T23:09:20Z,rishv987/candy-in-cup,rishv987,0,0,region:us
+2026-12-29T23:10:40Z,IbuprofenAmoxicillin/fc272d4e237132df85af,IbuprofenAmoxicillin,0,0,region:us
+2026-12-29T23:11:30Z,flopti-official/coding-agent-ide-token-routing-dec-2026,flopti-official,0,0,license:cc0-1.0; region:us; llm; coding-agents; pricing; deepseek; routing
+2026-12-29T23:12:09Z,winhtike/myanmar-phone-number-tts,winhtike,0,0,task_categories:automatic-speech-recognition; task_categories:text-to-speech; language:my; license:apache-2.0; size_categories:1K<n<10K; region:us; burmese; myanmar; phone-number; tts; synthetic; asr…
+2026-12-29T23:12:20Z,flopti-official/ai-video-studio-prepaid-token-ops-dec-2026,flopti-official,0,0,license:cc0-1.0; region:us; llm; video-generation; pricing; ai; budgeting
+2026-12-29T23:13:03Z,toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20261229T231256Z_19,toolcreation,0,0,language:en; license:cc0-1.0; modality:tabular; region:us; tabular; synthetic; windows-v1-duration-ms; windows-v2-duration-s
+2026-12-29T23:13:05Z,toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20261229T231256Z_19,toolcreation,0,0,language:en; license:cc0-1.0; modality:tabular; region:us; tabular; synthetic; heartbeats-v1-duration-s
+2026-12-29T23:13:47Z,zed6studio/animegpu,zed6studio,0,0,region:us
+2026-12-29T23:14:53Z,Divyanshllm/voice-sampl,Divyanshllm,0,0,region:us
+2026-12-29T23:15:04Z,ionu/bpf-L10-en-v2,ionu,0,1,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us
+2026-12-29T23:16:07Z,alex-s168/kral-purple-mini-v0,alex-s168,0,0,region:us
+2026-12-29T23:16:16Z,Gggghy888uhgg/Dujsue,Gggghy888uhgg,0,0,region:us
+2026-12-29T23:16:29Z,Gggghy888uhgg/Siissjs,Gggghy888uhgg,0,0,region:us
+2026-12-29T23:17:35Z,toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20261229T231729Z_73,toolcreation,0,0,language:en; license:cc0-1.0; modality:tabular; region:us; tabular; synthetic; windows-v1-duration-ms; windows-v2-duration-s
+2026-12-29T23:17:36Z,toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20261229T231729Z_73,toolcreation,0,0,language:en; license:cc0-1.0; modality:tabular; region:us; tabular; synthetic; heartbeats-v1-duration-s
+2026-12-29T23:17:55Z,xalbert07/nebila-videos-droit,xalbert07,0,0,region:us
+2026-12-29T23:18:26Z,nebila-prepa-audio/nebila-videos-droit,nebila-prepa-audio,0,0,region:us
+2026-12-29T23:18:28Z,Math-AI-Safety-Working-Group-KL/causal-audit,Math-AI-Safety-Working-Group-KL,0,0,license:cc-by-4.0; region:us
+2026-12-29T23:18:54Z,xalbert07/nebila-videos-actualite,xalbert07,0,0,region:us
+2026-12-29T23:19:25Z,nebila-prepa-audio/nebila-videos-actualite,nebila-prepa-audio,0,0,region:us
+2026-12-29T23:19:52Z,xalbert07/nebila-videos-informatique,xalbert07,0,0,region:us
+2026-12-29T23:19:53Z,nebila-prepa-audio/nebila-videos-informatique,nebila-prepa-audio,0,0,region:us
+2026-12-29T23:20:08Z,risinghq/clima-peru,risinghq,0,0,language:es; language:en; license:other; size_categories:1K<n<10K; region:us
+2026-12-29T23:20:53Z,flopti-official/multi-upstream-llm-failover-routing-dec-2026,flopti-official,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; llm; api-pricing; routing
+2026-12-29T23:21:16Z,zk0bot/3t-ooda-assets,zk0bot,0,0,region:us
+2026-12-29T23:21:20Z,flopti-official/ai-team-prepaid-subkey-budgets-dec-2026,flopti-official,0,0,region:us
+2026-12-29T23:21:45Z,Karmane/solana-memecoin-top-pools-daily-ohlcv-2026,Karmane,0,0,region:us
