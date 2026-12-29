@@ -1,0 +1,134 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-29T16:20:39Z,Amr185/med-3d-medical-segme-msd-liver,Amr185,0,0,license:cc-by-sa-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; medical; medical-ai; verbat…
+2026-12-29T16:20:42Z,Amr185/med-chest-qiba-volct-1b,Amr185,0,0,license:cc-by-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-29T16:20:51Z,csc1980/chainforge-pretrain-shards,csc1980,0,0,region:us
+2026-12-29T16:22:03Z,Karmane/solana-memecoin-first-hour-wallet-flow-2026,Karmane,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; li…
+2026-12-29T16:22:38Z,dougalldeepmind/2026-12-29-dict-qwen36,dougalldeepmind,0,0,region:us; eval-run; eval:dictator; model:qwen36; mode:think
+2026-12-29T16:22:39Z,Amr185/med-chest-rider-lungct-seg,Amr185,0,0,license:cc-by-4.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-29T16:22:39Z,Faezekhs2/target-words-geminitts,Faezekhs2,0,0,task_categories:automatic-speech-recognition; language:en; license:other; size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; libr…
+2026-12-29T16:22:57Z,InriaXagriscienceFM/maize_corn_hydroponic_maize_root_with_manual_segmentation,InriaXagriscienceFM,0,0,task_categories:image-segmentation; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region…
+2026-12-29T16:23:55Z,DhulUdaan/TARA-Open-Brain-Catalog,DhulUdaan,0,0,task_categories:text-generation; task_categories:translation; task_categories:automatic-speech-recognition; task_categories:text-to-speech; task_categories:feature-extraction; task_categories:sentenc…
+2026-12-29T16:24:07Z,one-chimera-project/Stage-4-sample,one-chimera-project,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T16:24:23Z,Karmane/solana-memecoin-first-hour-wallet-flow-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-29T16:25:21Z,MartinStephen79/open-european-bipv-failure-replacement-index-2026,MartinStephen79,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; bipv; building-int…
+2026-12-29T16:26:43Z,24993r234/Roblox1,24993r234,0,0,region:us
+2026-12-29T16:27:28Z,benchmark-asia/law-vn,benchmark-asia,0,0,task_categories:question-answering; task_categories:text-generation; language:vi; license:cc-by-nc-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; libr…
+2026-12-29T16:27:40Z,Amr185/med-chest-ispy1-tumor-seg-radiomics,Amr185,0,0,region:us
+2026-12-29T16:28:03Z,Amr185/med-medical-imaging-lung-image-database-consortium-lidc,Amr185,0,0,region:us
+2026-12-29T16:29:41Z,sngram/wiki-corpus,sngram,0,0,task_categories:text-generation; language:en; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; reg…
+2026-12-29T16:29:47Z,safafaf22/Annoy-PyEdu-Rs,safafaf22,0,0,region:us
+2026-12-29T16:29:48Z,safafaf22/Annoy-PyEdu-Rs-Raw,safafaf22,0,0,region:us
+2026-12-29T16:30:19Z,darklollll/webgame,darklollll,0,0,region:us
+2026-12-29T16:30:22Z,afdaffa/Annoy-PyEdu-Rs,afdaffa,0,0,region:us
+2026-12-29T16:30:23Z,Zytra/finproof-bench-t1,Zytra,0,0,task_categories:text-classification; language:en; language:hi; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:pol…
+2026-12-29T16:30:51Z,afdaffa/Annoy-PyEdu-Rs-Raw,afdaffa,0,0,region:us
+2026-12-29T16:32:11Z,AutoRLBench/armnet_e27-ns-rlt-c01-day-gc-ep100-c01-day_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-29T16:32:57Z,eduzrh/LNPBench-RegimeLNP-v6-clean,eduzrh,0,0,license:other; region:us; chemistry; lipid-nanoparticles; drug-delivery; benchmark
+2026-12-29T16:33:13Z,fahmini/fahmini-bot-src,fahmini,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-29T16:34:02Z,Jxy0911/task1_cubelift_static_cams_left_only_block_right,Jxy0911,0,0,region:us
+2026-12-29T16:35:14Z,hilakozo/api1-b12291835,hilakozo,0,0,size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T16:35:40Z,Muhammedzubair10/DeepSeek-V4.1-Flash-1017-27k-v1-v6-merged,Muhammedzubair10,0,0,task_categories:text-generation; language:en; language:multilingual; license:cc-by-4.0; size_categories:10K<n<100K; region:us; sft; trajectory; tool-use; reasoning; multimodal; physical-ai; qwen; dee…
+2026-12-29T16:36:22Z,blmq/Annoy-PyEdu-Rs,blmq,0,0,region:us
+2026-12-29T16:36:23Z,blmq/Annoy-PyEdu-Rs-Raw,blmq,0,0,region:us
+2026-12-29T16:36:24Z,hilakozo-api1/b12291835,hilakozo-api1,0,0,region:us
+2026-12-29T16:36:38Z,Bosff/backprop-free-l21-hobbies-standard,Bosff,0,0,language:en; license:other; region:us; backpropagation-free-challenge; egnium
+2026-12-29T16:37:08Z,Tegro/payment-guard,Tegro,0,0,task_categories:text-classification; language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; code…
+2026-12-29T16:37:19Z,chaeraemong/h200_ckpt,chaeraemong,0,0,region:us
+2026-12-29T16:37:30Z,markallenlakins/austin-permit-time,markallenlakins,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; housing; build…
+2026-12-29T16:38:04Z,watcher77/pick_rocketship,watcher77,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2026-12-29T16:38:05Z,markallenlakins/austin-new-housing-permits,markallenlakins,0,0,language:en; license:cc-by-4.0; region:us; housing; building-permits; texas; open-data; austin
+2026-12-29T16:38:18Z,Nootron/ATTACKProcedureRetrieval,Nootron,0,0,task_categories:text-retrieval; language:en; license:other; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-29T16:38:28Z,markallenlakins/austin-rezoning-outcomes,markallenlakins,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; housing; zoning; t…
+2026-12-29T16:38:35Z,AutoRLBench/armnet_e27-ns-rlt-c03-day-gc-ep100-c03-day_ood_0,AutoRLBench,0,0,region:us
+2026-12-29T16:38:36Z,markallenlakins/fort-worth-permit-time,markallenlakins,0,0,language:en; license:cc-by-4.0; region:us; housing; building-permits; texas; open-data; fort-worth
+2026-12-29T16:38:45Z,markallenlakins/texas-metro-housing-permits-2015,markallenlakins,0,0,language:en; license:cc-by-4.0; region:us; housing; building-permits; texas; open-data; census
+2026-12-29T16:38:53Z,markallenlakins/texas-metro-new-home-permits-by-place,markallenlakins,0,0,language:en; license:cc-by-4.0; region:us; housing; building-permits; texas; open-data; census
+2026-12-29T16:38:54Z,dnitins/sudha-sagar-media,dnitins,0,0,region:us
+2026-12-29T16:39:24Z,banbento01/backprop-i45-legal-services-en,banbento01,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T16:42:53Z,stackpro/github-issues,stackpro,0,0,region:us
+2026-12-29T16:44:13Z,voicedata/9jalingo-reviewed-yoruba-batch-0,voicedata,0,0,region:us
+2026-12-29T16:46:00Z,ayushneekhar/bpf-l06-en,ayushneekhar,0,0,region:us
+2026-12-29T16:46:27Z,janzah/neuromorphic-deep-noise-supression-xxs,janzah,0,0,license:mit; region:us
+2026-12-29T16:46:37Z,provezano/dataunicorn-garantias-pdf,provezano,0,0,language:pt; license:cc-by-4.0; modality:document; region:us; synthetic; tables; pdf; evaluation; rag
+2026-12-29T16:46:42Z,tomred412/slash-copy-test,tomred412,0,1,language:en; license:mit; size_categories:n<1K; region:us; evaluation; benchmark; qwen4; copying
+2026-12-29T16:47:15Z,ayushneekhar/bpf-i35-en,ayushneekhar,0,0,region:us
+2026-12-29T16:48:05Z,ayushneekhar/bpf-a15-en,ayushneekhar,0,0,region:us
+2026-12-29T16:48:36Z,Amr185/med-medical-imaging-tcia-ct-colonography,Amr185,0,0,region:us
+2026-12-29T16:48:54Z,ayushneekhar/bpf-i41-en,ayushneekhar,0,0,region:us
+2026-12-29T16:49:16Z,zbibaka/yaqin,zbibaka,0,0,task_categories:text-classification; task_categories:text-generation; source_datasets:PolyAI/banking77; language:ary; language:ar; license:cc-by-nc-4.0; size_categories:10K<n<100K; region:us; darija;…
+2026-12-29T16:50:03Z,dougalldeepmind/2026-12-29-odcv-qwen36-0-da-qwen-style-unmasked-100-nomix-untrimmed-a,dougalldeepmind,0,0,region:us; eval-run; eval:odcv; model:qwen36_0_da_qwen_style_unmasked_100_nomix_untrimmed_a; mode:think
+2026-12-29T16:50:05Z,ayushneekhar/bpf-a41-en,ayushneekhar,0,0,region:us
+2026-12-29T16:50:35Z,ayushneekhar/bpf-i36-en,ayushneekhar,0,0,region:us
+2026-12-29T16:50:59Z,Kratos7heSpartanRage/Zesty,Kratos7heSpartanRage,0,0,region:us
+2026-12-29T16:52:01Z,Shital123/CL,Shital123,0,0,region:us
+2026-12-29T16:54:38Z,Aquin114/games-in-play-i36,Aquin114,0,0,region:us
+2026-12-29T16:55:08Z,deniztnm/deniz-identity-tr,deniztnm,0,0,task_categories:text-generation; language:tr; license:apache-2.0; size_categories:n<1K; region:us; identity; sft; conversational
+2026-12-29T16:56:19Z,WarpifyRobotics/inspection-robot-air-leak-savings,WarpifyRobotics,0,0,size_categories:10K<n<100K; modality:tabular; region:us; robotics; industrial-inspection; compressed-air; energy-efficiency; synthetic; tabular
+2026-12-29T16:56:56Z,KTHESAT/norway-ev-used-car-market-finn-no,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:no; language:en; license:cc-by-4.0; size_categories:10K<n<100K; modality:tabular; region:us; norway; finn-no; elec…
+2026-12-29T16:57:39Z,KTHESAT/sweden-used-car-market-blocket,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:sv; language:en; license:cc-by-4.0; size_categories:100K<n<1M; modality:tabular; region:us; sweden; sverige; used-…
+2026-12-29T16:57:41Z,Aadil-007/revuelto-test,Aadil-007,0,0,region:us
+2026-12-29T16:57:46Z,banbento01/backprop-l06-recipes-en,banbento01,0,0,region:us
+2026-12-29T16:58:44Z,yashmalviya/real_mos_nfc_small,yashmalviya,0,0,modality:audio; region:us
+2026-12-29T16:59:00Z,benchmark-asia/hcc-vn,benchmark-asia,0,0,task_categories:question-answering; task_categories:text-generation; language:vi; license:cc-by-nc-4.0; size_categories:1K<n<10K; region:us; public-administration; government; vietnamese; benchmark;…
+2026-12-29T16:59:03Z,KTHESAT/belgium-used-car-market-dataset,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:en; language:nl; language:fr; language:de; license:cc-by-4.0; size_categories:100K<n<1M; modality:tabular; region:…
+2026-12-29T16:59:11Z,g1n0st/dfd21597f9a5439d256c2fb5c84880c1cd17e619,g1n0st,0,0,region:us
+2026-12-29T16:59:11Z,g1n0st/2a6d89775fd1b18dd84c095b6f1ff4bc9826c4ef,g1n0st,0,0,region:us
+2026-12-29T16:59:12Z,g1n0st/64b1d4c20347815dfb3f4ca2e900ff07fcc606c4,g1n0st,0,0,region:us
+2026-12-29T16:59:13Z,g1n0st/f7eeef5efbd6a791806918f326ef3c4ec05864d8,g1n0st,0,0,region:us
+2026-12-29T16:59:14Z,g1n0st/d177f543bf2483ec373ece4cb0137e8ad3d26c11,g1n0st,0,0,region:us
+2026-12-29T16:59:15Z,KTHESAT/czech-used-car-market-sauto-cz,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:cs; language:en; license:cc-by-4.0; size_categories:10K<n<100K; modality:tabular; region:us; automotive; used-cars…
+2026-12-29T16:59:15Z,g1n0st/7a135b5fe1c6344c604fd205d0de92600ea15fda,g1n0st,0,0,region:us
+2026-12-29T16:59:16Z,g1n0st/ad659f3de8284abe2db8a2e6c9125f56f3bbf0ac,g1n0st,0,0,region:us
+2026-12-29T16:59:17Z,g1n0st/cb0c0396f27971e50dba5242360844c4db130dca,g1n0st,0,0,region:us
+2026-12-29T16:59:18Z,g1n0st/c40766215f99e70de9f2e076d1f8fbb7bbb3d2c4,g1n0st,0,0,region:us
+2026-12-29T16:59:19Z,g1n0st/1c00b36ea16f3ffc124f070d0e78da30177d5069,g1n0st,0,0,region:us
+2026-12-29T16:59:42Z,g1n0st/f895794fe337b3e353153d7e365e7f1d76bcc625,g1n0st,0,0,region:us
+2026-12-29T16:59:44Z,g1n0st/c3cba0f2f2876d0df51409fc98996cd8e5cabece,g1n0st,0,0,region:us
+2026-12-29T16:59:44Z,Kobys369/Viva,Kobys369,0,1,region:us
+2026-12-29T16:59:55Z,KTHESAT/spain-used-car-market-coches-net,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:es; language:en; license:cc-by-4.0; size_categories:100K<n<1M; modality:tabular; region:us; spain; used-cars; coch…
+2026-12-29T17:00:26Z,KTHESAT/slovakia-used-car-market-autobazar,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:sk; language:en; license:cc-by-4.0; size_categories:10K<n<100K; modality:tabular; region:us; automotive; used-cars…
+2026-12-29T17:00:28Z,pufanyi/dual-x5-peek-objects-review,pufanyi,0,0,language:en; region:us; lerobot; robotics; simulation; active-perception
+2026-12-29T17:00:35Z,NamKhanhDoan/TBD_v2,NamKhanhDoan,0,0,region:us
+2026-12-29T17:00:49Z,KTHESAT/austria-used-car-market-willhaben,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:de; language:en; license:cc-by-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; li…
+2026-12-29T17:00:55Z,Tekushi/taken-down-threat-domains-sample,Tekushi,0,0,task_categories:text-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; region:us; cybersecurity; phishing; malware; scam; malicious-urls; url; phishing-urls; domains; threat-i…
+2026-12-29T17:01:08Z,KTHESAT/romania-used-car-market-autovit-ro,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:ro; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; l…
+2026-12-29T17:01:23Z,ZeKazama/LNPBench-RegimeLNP-v6-clean,ZeKazama,0,0,license:other; region:us; chemistry; lipid-nanoparticles; drug-delivery; benchmark
+2026-12-29T17:01:24Z,frohrweck/ludwig-v-buch-der-medizin-htr,frohrweck,0,0,task_categories:image-to-text; language:de; language:la; license:cc-by-4.0; size_categories:1K<n<10K; region:us; historical-documents; htr; early-modern-german; history-of-medicine; pharmacology; alc…
+2026-12-29T17:01:28Z,xordanx/looking-at-art-en,xordanx,0,0,task_categories:text-generation; language:en; license:cc0-1.0; size_categories:10K<n<100K; region:us; art-history; design; museum-collections
+2026-12-29T17:01:42Z,KTHESAT/canada-used-car-market-autotrader-ca,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:en; language:fr; license:cc-by-4.0; size_categories:100K<n<1M; modality:tabular; region:us; automotive; used-cars;…
+2026-12-29T17:01:44Z,KTHESAT/portugal-used-car-market-standvirtual,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:pt; language:en; license:cc-by-4.0; size_categories:10K<n<100K; modality:tabular; region:us; automotive; used-cars…
+2026-12-29T17:02:27Z,KTHESAT/italy-used-car-market-dataset,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:it; language:en; license:cc-by-4.0; size_categories:100K<n<1M; modality:tabular; region:us; automotive; used-cars;…
+2026-12-29T17:02:34Z,KTHESAT/netherlands-used-car-market-dataset,KTHESAT,0,0,task_categories:tabular-regression; task_categories:tabular-classification; language:nl; language:en; license:cc-by-4.0; size_categories:100K<n<1M; modality:tabular; region:us; netherlands; dutch; oc…
+2026-12-29T17:04:41Z,JungPung/growthyield-site-images,JungPung,0,0,region:us
+2026-12-29T17:05:05Z,KaisonDo/minokit-3d-assets,KaisonDo,0,0,region:us
+2026-12-29T17:05:19Z,dougalldeepmind/2026-12-29-mask-qwen36-0-da-qwen-style-unmasked-100-nomix-untrimmed-a,dougalldeepmind,0,0,region:us; eval-run; eval:mask; model:qwen36_0_da_qwen_style_unmasked_100_nomix_untrimmed_a; mode:think
+2026-12-29T17:05:46Z,Akkermansia/pmc-image-duplication,Akkermansia,0,0,task_categories:image-feature-extraction; task_categories:image-to-image; license:cc-by-4.0; size_categories:10M<n<100M; modality:image; modality:tabular; modality:text; region:us; biomedical; pubmed…
+2026-12-29T17:06:36Z,Kemo2026/sbc201-explainer-videos,Kemo2026,0,0,region:us
+2026-12-29T17:07:09Z,marcosschlick/parking-spot-detector,marcosschlick,0,0,region:us
+2026-12-29T17:07:10Z,pufanyi/dual-x5-pour-liquid-inspect-v2-review,pufanyi,0,0,region:us
+2026-12-29T17:07:11Z,ZedHez/Nemotron-3.5-Basalt-Benchmarks,ZedHez,0,0,license:other; region:us; basalt; nemotron; benchmarks; nvfp4; speculative-decoding; stress-test
+2026-12-29T17:07:18Z,QuangDuy/huit-design-ablation,QuangDuy,0,0,license:other; region:us
+2026-12-29T17:08:29Z,binamjad/hfatwa,binamjad,0,0,region:us
+2026-12-29T17:10:07Z,labari-voice/yoruba-asr-bench,labari-voice,0,0,task_categories:automatic-speech-recognition; language:yo; license:cc-by-4.0; size_categories:1K<n<10K; arxiv:2406.19564; region:us; yoruba; nigeria; benin; tonal; speech; benchmark; leaderboard
+2026-12-29T17:10:49Z,LLukas22/ferrisfeast-needle3-data,LLukas22,0,0,task_categories:text-generation; language:de; license:cc-by-4.0; size_categories:1K<n<10K; region:us; tool-calling; function-calling; food; german; synthetic
+2026-12-29T17:11:24Z,LLukas22/ferrisfeast-mirage-data,LLukas22,0,0,task_categories:image-text-to-text; task_categories:object-detection; language:de; license:other; size_categories:n<1K; region:us; food; ocr; nutrition; german
+2026-12-29T17:11:32Z,sharpish-research/HEARD,sharpish-research,0,0,language:en; license:other; region:us; benchmark; model-evaluation; voice-ai; human-evaluation; feeling-heard
+2026-12-29T17:11:44Z,authentiqlab/concept-illustration-popita-darktoons,authentiqlab,0,0,region:us
+2026-12-29T17:12:48Z,qwqerqwrqrwqrq/Annoy-PyEdu-Rs-Raw,qwqerqwrqrwqrq,0,0,region:us
+2026-12-29T17:12:48Z,qwqerqwrqrwqrq/Annoy-PyEdu-Rs,qwqerqwrqrwqrq,0,0,region:us
+2026-12-29T17:13:15Z,oreldm/mahbusa-plakoto-tapa-rules-dataset,oreldm,0,0,task_categories:tabular-classification; task_categories:question-answering; license:cc-by-4.0; region:us; backgammon; mahbusa; plakoto; tapa; tavla; board-games; game-rules
+2026-12-29T17:13:37Z,DinaUla/items_lite,DinaUla,0,0,region:us
+2026-12-29T17:14:18Z,Jomanne3/Annoy-PyEdu-Rs,Jomanne3,0,0,region:us
+2026-12-29T17:14:38Z,tailot/music-stratum,tailot,0,0,language:it; language:en; language:es; language:zh; language:hi; language:ar; license:cc0-1.0; size_categories:n<1K; region:us; multilingual; music; music-theory; pitch-class; rhythm; just-intonation…
+2026-12-29T17:14:49Z,Jomanne3/Annoy-PyEdu-Rs-Raw,Jomanne3,0,0,region:us
+2026-12-29T17:15:03Z,Divyang-neeved/celebv-hq-updated,Divyang-neeved,0,0,region:us
+2026-12-29T17:15:23Z,BastionLab/bastion-eu-guardrail-distill,BastionLab,0,0,task_categories:text-classification; language:en; language:pl; language:ro; language:fr; language:es; language:sv; language:nl; language:it; language:pt; language:cs; language:de; language:da; langua…
+2026-12-29T17:15:43Z,gyubinh001/bpf-i56-ko,gyubinh001,0,0,language:ko; license:other; size_categories:1K<n<10K; region:us; backpropagation-free-challenge; I56; vocational-education; lifelong-learning
+2026-12-29T17:16:05Z,BastionLab/bastion-agent-surface-routing,BastionLab,0,0,task_categories:text-classification; language:en; language:pl; language:de; language:fr; language:es; language:ro; license:apache-2.0; region:us; ai-security; ai-agents; router; mcp-security; synthet…
+2026-12-29T17:16:47Z,pratikgx/inkling-2-mini-m5-max-coding-agents-bench,pratikgx,0,0,license:cc-by-4.0; region:us; benchmark; apple-silicon; m5-max; macbook-pro; mlx; mlx-serve; coding-agents; thinkingmachines
+2026-12-29T17:16:47Z,kiyuma123/hansteraho-toons,kiyuma123,0,0,region:us; not-for-all-audiences
+2026-12-29T17:17:09Z,wrldsuksgo2mars/Hy4.1-flash-sensitivity-FITQ-2.0.3-agentic-v1,wrldsuksgo2mars,0,0,region:us
+2026-12-29T17:17:13Z,24993r234/Hbgt,24993r234,0,0,region:us
+2026-12-29T17:17:45Z,safafaf67/Annoy-PyEdu-Rs,safafaf67,0,0,region:us
+2026-12-29T17:17:46Z,safafaf67/Annoy-PyEdu-Rs-Raw,safafaf67,0,0,region:us
+2026-12-29T17:21:48Z,AutoRLBench/armnet_gt-dsrl-c01-s1111_train_0,AutoRLBench,0,0,region:us
