@@ -1,0 +1,69 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-29T21:24:54Z,Amr-185/dent-model-slicer-automated-dental-tools,Amr-185,0,0,license:other; region:us; dental; medical-ai; verbatim-archive
+2026-12-29T21:25:06Z,Amr185/med-medical-segmenta-model-mrsegmentator,Amr185,0,0,license:apache-2.0; region:us; medical; medical-ai; verbatim-archive
+2026-12-29T21:25:14Z,Amr-185/dent-model-slicer-dental-segmentator,Amr-185,0,0,license:apache-2.0; region:us; dental; medical-ai; verbatim-archive
+2026-12-29T21:25:16Z,lhz7891444/Annoy-PyEdu-Rs,lhz7891444,0,0,region:us
+2026-12-29T21:25:31Z,ahmedElidrissy/raid,ahmedElidrissy,0,0,task_categories:text-classification; language:en; language:cs; language:de; license:mit; size_categories:1M<n<10M; format:csv; modality:text; library:datasets; library:pandas; library:polars; library…
+2026-12-29T21:25:47Z,lhz7891444/Annoy-PyEdu-Rs-Raw,lhz7891444,0,0,region:us
+2026-12-29T21:25:56Z,toolathlon-eval-16/Annoy-PyEdu-Rs,toolathlon-eval-16,0,0,region:us
+2026-12-29T21:26:22Z,toolathlon-eval-16/Annoy-PyEdu-Rs-Raw,toolathlon-eval-16,0,0,region:us
+2026-12-29T21:27:10Z,g1n0st/ca0c768bbb268f2babd127fc17d19030c3656a7a,g1n0st,0,0,region:us
+2026-12-29T21:27:10Z,g1n0st/1a7c68e63e9d2abd0cf8360b0b66c4fae54954f2,g1n0st,0,0,region:us
+2026-12-29T21:27:12Z,g1n0st/d1051f27e2bab317979e7494bccc79a5f641abb1,g1n0st,0,0,region:us
+2026-12-29T21:27:12Z,g1n0st/bf58ed3dfc39b0dbeea0b16087b0ac32727d8348,g1n0st,0,0,region:us
+2026-12-29T21:27:13Z,g1n0st/33747450f5d9ecc7117ad6504e074ec08e0d3a58,g1n0st,0,0,region:us
+2026-12-29T21:27:13Z,g1n0st/bdfcc97742a97ab5be7e49cc217b62332678a68e,g1n0st,0,0,region:us
+2026-12-29T21:27:15Z,g1n0st/37106c222e0f6f143a62b1aa450eaa467924faa2,g1n0st,0,0,region:us
+2026-12-29T21:27:15Z,g1n0st/25618d139047c9a0d867a8e9359de11c48bff77f,g1n0st,0,0,region:us
+2026-12-29T21:28:49Z,dronefreak/Canine-Tumour-Cytology,dronefreak,0,0,task_categories:image-classification; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; medical; veterinary; cytology; dog; cancer; tumour; pathology; microscopy; whole-slide-ima…
+2026-12-29T21:29:05Z,banbento01/backprop-i59-performing-arts-sports-en,banbento01,0,0,region:us
+2026-12-29T21:32:26Z,tradefloordev/tradefloor-bench,tradefloordev,0,0,task_categories:time-series-forecasting; language:en; license:other; size_categories:100K<n<1M; region:us; finance; trading; benchmark; llm-agents; simulation; synthetic; market-simulation
+2026-12-29T21:32:33Z,wikoho/constraint-tamp-benchmarks-media,wikoho,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-29T21:33:51Z,dronefreak/Micro-Ultrasound-Prostate,dronefreak,0,0,task_categories:image-segmentation; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:image; modality:text; modality:video; library:datasets; library:dask; library:po…
+2026-12-29T21:34:44Z,ebairmn/ulaanbaatar-apartment-prices-2027-q1,ebairmn,0,0,region:us
+2026-12-29T21:35:38Z,MoMarzouk/FaseehLM-Arabic-Reasoning-Vault-V0.2,MoMarzouk,0,0,language:ar; license:apache-2.0; region:us; pretraining; arabic-math; reasoning; uint16; faseehlm
+2026-12-29T21:35:55Z,Meddies/meddies-ocr-filling,Meddies,0,0,region:us
+2026-12-29T21:36:45Z,karim-arginbayev-research/vidraft-a15-mathematics-standard-v51,karim-arginbayev-research,0,0,language:en; license:other; region:us; mathematics; training-dataset
+2026-12-29T21:39:20Z,Adel-Moumen/mimi-dim32-aligned-speech-text,Adel-Moumen,0,0,region:us
+2026-12-29T21:39:44Z,KrynexLabs/KrynexAI-Instruct-Dataset,KrynexLabs,0,0,region:us
+2026-12-29T21:39:48Z,KrynexAI/KrynexAI-Instruct-Dataset,KrynexAI,0,0,region:us
+2026-12-29T21:39:51Z,mteb/CAMEOEmotionClassification,mteb,0,0,task_categories:audio-classification; task_ids:sentiment-classification; annotations_creators:human-annotated; multilinguality:multilingual; source_datasets:vnahata/CAMEO-emotion-classification; lang…
+2026-12-29T21:42:12Z,ememdev/field-memory-desk,ememdev,0,0,language:en; license:cc-by-4.0; modality:geospatial; region:us; reinforcement-learning; agents; sentinel-2; remote-sensing; agriculture
+2026-12-29T21:44:10Z,jjack9/food-data,jjack9,0,0,size_categories:1M<n<10M; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T21:46:38Z,AutoRLBench/armnet_gt-dsrl-c03-s1111_train_332,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-29T21:46:47Z,flintglass/PrismSQLite-Hard-Corpus,flintglass,0,0,task_categories:text-generation; language:en; license:apache-2.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:u…
+2026-12-29T21:46:53Z,AutoRLBench/armnet_gt-rlt-c01-s1111_train_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-29T21:47:25Z,dronefreak/GLASS-AI-Mouse-Lung-Tumours,dronefreak,0,0,task_categories:image-segmentation; task_categories:image-classification; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; medical; histopathology; h-and-e; lung; cancer; adenoc…
+2026-12-29T21:51:35Z,Dario-Shit101/dataset-ad3c29f8ed661cc7fda1543909c4cb82,Dario-Shit101,0,0,region:us
+2026-12-29T21:52:04Z,Dario-Shit101/dataset-2b77c5eb5068c2f22ac9ac639d5e41dc,Dario-Shit101,0,0,region:us
+2026-12-29T21:52:19Z,ronak14p/avon-inkling2-mini-inference-rsi-benchmarks,ronak14p,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:document; modality:tabular; modality:text; library…
+2026-12-29T21:52:21Z,ronak14p/avon-qwen3-4b-weight-space-benchmarks,ronak14p,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:document; modality:tabular; modality:text; library:datasets; library:pandas; library:polar…
+2026-12-29T21:52:32Z,nassimjp/Alif-Be-Te,nassimjp,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T21:53:46Z,dronefreak/PlaTiF-Tibial-Plateau-Fractures,dronefreak,0,0,task_categories:image-classification; task_categories:image-segmentation; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; medical; radiology; x-ray; ct; knee; bone; fracture; orthope…
+2026-12-29T21:55:37Z,Bartholomheow/lpc-v3-2x2-staging,Bartholomheow,0,0,region:us
+2026-12-29T21:56:02Z,hussein-mimo-tv/tinydroid-pkg,hussein-mimo-tv,0,0,region:us
+2026-12-29T21:59:16Z,mohamedfathy1313/witr-quranenc,mohamedfathy1313,0,0,region:us
+2026-12-29T21:59:18Z,banbento01/backprop-i44-real-estate-en,banbento01,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-29T22:00:52Z,Amoriml04/recomeco-3d-entrada,Amoriml04,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-29T22:02:09Z,ThalisAI/solstice-eldritch-monsters-lora-dataset,ThalisAI,0,0,task_categories:text-to-image; license:apache-2.0; region:us; pixel-art; sprites; solstice; monsters; eldritch
+2026-12-29T22:02:48Z,dronefreak/Sequential-Mammograms,dronefreak,0,0,region:us
+2026-12-29T22:03:15Z,digital-cyber/31016,digital-cyber,0,0,region:us
+2026-12-29T22:03:26Z,AutoRLBench/armnet_gt-dsrl-c03-s1111_train_380,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-29T22:04:46Z,mohamedfathy1313/witr-shamela-books,mohamedfathy1313,0,0,region:us
+2026-12-29T22:07:44Z,blmq/Annoy-PyEdu-Rs,blmq,0,0,region:us
+2026-12-29T22:07:45Z,blmq/Annoy-PyEdu-Rs-Raw,blmq,0,0,region:us
+2026-12-29T22:07:58Z,mevlanayalcin/bpf-i40-en-standard-hybrid,mevlanayalcin,0,0,task_categories:text-generation; language:en; region:us
+2026-12-29T22:08:16Z,mevlanayalcin/bpf-i45-en-standard-hybrid,mevlanayalcin,0,0,task_categories:text-generation; language:en; region:us
+2026-12-29T22:08:35Z,ThalisAI/solstice-floppy-disk-lora-dataset,ThalisAI,0,0,task_categories:text-to-image; license:apache-2.0; region:us; pixel-art; sprites; solstice; floppy-disk; retro
+2026-12-29T22:08:41Z,ShotaKaji/terminal-rl-competition-phase1-5,ShotaKaji,0,0,language:en; language:ja; license:other; region:us; reinforcement-learning; terminal; apptainer; code
+2026-12-29T22:09:53Z,AutoRLBench/armnet_gt-rlt-c01-s1111_train_46,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-29T22:12:17Z,TheAIdude303/qwen4-35b-ra-fineweb-edu-v1,TheAIdude303,0,0,region:us
+2026-12-29T22:12:29Z,sukhi-script2cut/script2cut-assets,sukhi-script2cut,0,0,license:cc0-1.0; region:us
+2026-12-29T22:13:16Z,Zeuscabanass/narracao-voz-ref,Zeuscabanass,0,0,region:us
+2026-12-29T22:15:09Z,TinyOlive/OliveCorpus-HQ-Balanced-25M,TinyOlive,0,0,region:us
+2026-12-29T22:16:17Z,david123TJP/Annoy-PyEdu-Rs,david123TJP,0,0,region:us
+2026-12-29T22:16:50Z,david123TJP/Annoy-PyEdu-Rs-Raw,david123TJP,0,0,region:us
+2026-12-29T22:17:08Z,dronefreak/HyCervix-Hyperspectral,dronefreak,0,0,region:us
+2026-12-29T22:18:16Z,hyz-is/arandu,hyz-is,0,0,language:pt; language:en; license:mit; region:us; code; golang; not-training-ready
+2026-12-29T22:18:51Z,hyz-is/ypy,hyz-is,0,0,language:pt; language:en; license:mit; region:us; code; golang; not-training-ready
+2026-12-29T22:18:55Z,hyz-is/arandu-modules,hyz-is,0,0,language:pt; language:en; license:mit; region:us; code; golang; not-training-ready
