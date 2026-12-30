@@ -1,0 +1,256 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-30T08:21:51Z,wintermutecore/romania-fidelis-government-bonds,wintermutecore,0,0,language:en; language:ro; license:other; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; f…
+2026-12-30T08:21:51Z,wintermutecore/romania-tezaur-government-bonds,wintermutecore,0,0,language:en; language:ro; license:other; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; f…
+2026-12-30T08:21:51Z,wintermutecore/sp500-members-and-changes,wintermutecore,0,0,language:en; license:cc-by-sa-4.0; size_categories:1K<n<10K; format:parquet; modality:text; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; finance…
+2026-12-30T08:21:51Z,wintermutecore/romanian-bank-deposit-rates,wintermutecore,0,0,language:en; language:ro; license:other; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; b…
+2026-12-30T08:22:40Z,ncai-official/Everyday-Household-Human-Motion-Capture,ncai-official,0,0,task_categories:robotics; language:ko; language:en; license:cc-by-nc-4.0; size_categories:1K<n<10K; region:us; motion-capture; humanoid; human-motion; object-manipulation; mobile-manipulation; imitat…
+2026-12-30T08:23:36Z,everxcloud/pytorch-ready-gpu-prices-dec-2026,everxcloud,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:ml…
+2026-12-30T08:23:41Z,adhithyan15/neural-vm-000,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:24:22Z,adhithyan15/neural-vm-001,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:24:33Z,adhithyan15/neural-vm-002,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:24:43Z,adhithyan15/neural-vm-003,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:24:52Z,adhithyan15/neural-vm-004,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:24:55Z,oopus/astrolab-z21-sphere-of-geometric-distances,oopus,0,0,language:en; language:zh; license:other; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:2612.0…
+2026-12-30T08:26:03Z,adhithyan15/neural-vm-005,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:26:03Z,Treeezzij/treezzing-client,Treeezzij,0,0,region:us
+2026-12-30T08:26:42Z,adhithyan15/neural-vm-006,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:27:22Z,adhithyan15/neural-vm-007,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:27:46Z,YuanZhou123xin/CAE-Dataset,YuanZhou123xin,0,0,region:us
+2026-12-30T08:27:47Z,adhithyan15/neural-vm-008,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:27:57Z,adhithyan15/neural-vm-009,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:28:14Z,amitashwini/brakes-benchmark,amitashwini,0,0,task_categories:text-classification; task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:p…
+2026-12-30T08:28:38Z,adhithyan15/neural-vm-010,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:28:39Z,adhithyan15/neural-vm-011,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:28:49Z,adhithyan15/neural-vm-012,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:29:18Z,adhithyan15/neural-vm-013,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:29:29Z,adhithyan15/neural-vm-014,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:29:39Z,adhithyan15/neural-vm-015,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:29:53Z,nanghtikeaung/myanmar-traditional-clothing,nanghtikeaung,0,0,language:en; language:my; license:other; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; myanmar; burmese; traditional-clothing; longyi; ac…
+2026-12-30T08:30:02Z,fitokhan/indonesian-news-analytics-124,fitokhan,0,0,language:id; license:cc-by-nc-4.0; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; news; indonesia; analyt…
+2026-12-30T08:30:27Z,adhithyan15/neural-vm-016,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:30:34Z,adhithyan15/neural-vm-017,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:30:44Z,adhithyan15/neural-vm-018,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:30:54Z,adhithyan15/neural-vm-019,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:31:03Z,adhithyan15/neural-vm-020,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:31:07Z,adhithyan15/neural-vm-021,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:31:13Z,adhithyan15/neural-vm-022,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:31:16Z,adhithyan15/neural-vm-023,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:31:53Z,adhithyan15/neural-vm-024,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:32:02Z,adhithyan15/neural-vm-025,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:32:13Z,adhithyan15/neural-vm-026,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:32:26Z,adhithyan15/neural-vm-027,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:32:35Z,mojishajan/synthetic_cards,mojishajan,0,0,task_categories:visual-question-answering; task_categories:image-to-text; task_categories:object-detection; task_categories:document-question-answering; task_categories:image-text-to-text; language:e…
+2026-12-30T08:32:36Z,adhithyan15/neural-vm-028,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:32:45Z,adhithyan15/neural-vm-029,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:32:53Z,adhithyan15/neural-vm-030,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:32:55Z,g1n0st/59b8741f0728591bedec5ef32673e17fdb5f145a,g1n0st,0,0,region:us
+2026-12-30T08:32:55Z,adhithyan15/neural-vm-031,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:33:02Z,adhithyan15/neural-vm-032,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:33:04Z,adhithyan15/neural-vm-033,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:33:32Z,RiceFriedrice/steam-review-and-bundle-dataset,RiceFriedrice,0,0,size_categories:100M<n<1B; region:us; Bundle; Review; Steam
+2026-12-30T08:33:41Z,gk221032/PotatoHHData,gk221032,0,0,language:en; license:apache-2.0; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; defect; hollow_hearts; potatoes; classification
+2026-12-30T08:33:54Z,adhithyan15/neural-vm-034,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:33:56Z,adhithyan15/neural-vm-035,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:34:37Z,adhithyan15/neural-vm-036,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:34:40Z,adhithyan15/neural-vm-037,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:35:18Z,Mehedi1137/bpf-L19-en-standard,Mehedi1137,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:35:26Z,adhithyan15/neural-vm-038,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:35:28Z,adhithyan15/neural-vm-039,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:35:54Z,Mehedi1137/bpf-L20-en-standard,Mehedi1137,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:36:06Z,adhithyan15/neural-vm-040,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:36:07Z,adhithyan15/neural-vm-041,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:36:21Z,Mehedi1137/bpf-I09-en-standard,Mehedi1137,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:36:22Z,Mehedi1137/bpf-L01-en-standard,Mehedi1137,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:36:38Z,david123TJP/Annoy-PyEdu-Rs,david123TJP,0,0,region:us
+2026-12-30T08:36:40Z,david123TJP/Annoy-PyEdu-Rs-Raw,david123TJP,0,0,region:us
+2026-12-30T08:37:12Z,adhithyan15/neural-vm-042,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:37:13Z,adhithyan15/neural-vm-043,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:37:22Z,adhithyan15/neural-vm-044,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:37:23Z,lanceKong/australia-ev-cost-benchmarks-fy2026-27,lanceKong,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:…
+2026-12-30T08:37:33Z,adhithyan15/neural-vm-045,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:37:37Z,Z-Pengcheng/GeoDiff-DC-Datasets,Z-Pengcheng,0,0,license:apache-2.0; region:us
+2026-12-30T08:37:52Z,adhithyan15/neural-vm-046,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:38:02Z,adhithyan15/neural-vm-047,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:38:11Z,averqw/pulse_client,averqw,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-30T08:38:13Z,adhithyan15/neural-vm-048,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:38:22Z,adhithyan15/neural-vm-049,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:38:32Z,adhithyan15/neural-vm-050,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:38:32Z,g1n0st/2d49fabb4ca7d80f5ae7a5cc2c5d7c604d8b6e4c,g1n0st,0,0,region:us
+2026-12-30T08:38:42Z,adhithyan15/neural-vm-051,adhithyan15,0,0,license:mit; size_categories:n<1K; format:json; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; regression
+2026-12-30T08:39:12Z,adhithyan15/neural-vm-052,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:39:23Z,adhithyan15/neural-vm-053,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:39:26Z,Lilkremxxx/FinSTAR-HOSE48,Lilkremxxx,0,0,task_categories:text-classification; task_categories:text-generation; language:vi; license:cc-by-nc-4.0; size_categories:100K<n<1M; format:parquet; modality:tabular; modality:text; modality:timeserie…
+2026-12-30T08:39:51Z,dalsuum/pdf-library-catalog,dalsuum,0,0,task_categories:text-classification; task_categories:other; language:en; language:my; license:other; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; modality:document; libr…
+2026-12-30T08:40:02Z,adhithyan15/neural-vm-054,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:40:23Z,adhithyan15/neural-vm-055,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:40:25Z,hexbuild/ai-video-effects-motion-specs,hexbuild,0,0,task_categories:image-to-video; task_categories:video-classification; license:mit; region:us; ai-video; motion-transfer; photo-to-video; short-form-video; video-effects
+2026-12-30T08:40:32Z,adhithyan15/neural-vm-056,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:40:59Z,adhithyan15/neural-vm-057,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:41:08Z,adhithyan15/neural-vm-058,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:41:12Z,adhithyan15/neural-vm-059,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:41:18Z,adhithyan15/neural-vm-060,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:41:36Z,huangquan666/vidraft-i12,huangquan666,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:41:38Z,adhithyan15/neural-vm-061,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:41:58Z,adhithyan15/neural-vm-062,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:42:08Z,adhithyan15/neural-vm-063,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:42:09Z,Vanshx999/blood-v0.0.25-sft-rl-eval,Vanshx999,0,1,task_categories:text-generation; language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; blood; cod…
+2026-12-30T08:42:10Z,adhithyan15/adj-inventory-pool-of-experts,adhithyan15,0,0,language:en; license:mit; region:us; synthetic-data; information-extraction; inventory; byte-offsets; jsonl
+2026-12-30T08:42:15Z,Astra98/astra-geren-nexus-results,Astra98,0,0,region:us
+2026-12-30T08:42:34Z,adhithyan15/neural-vm-064,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:42:43Z,adhithyan15/neural-vm-065,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:42:48Z,adhithyan15/neural-vm-066,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:42:53Z,adhithyan15/neural-vm-067,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:42:58Z,adhithyan15/neural-vm-068,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:43:03Z,adhithyan15/neural-vm-069,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:43:19Z,minchau/OCRSynth-evaluation-artifacts,minchau,0,0,language:vi; license:cc-by-nc-4.0; region:us; post-ocr-correction; evaluation
+2026-12-30T08:43:21Z,g1n0st/28995ddce3e2208cedffc86742d7e2c9248bdfd2,g1n0st,0,0,region:us
+2026-12-30T08:44:09Z,adhithyan15/neural-vm-070,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:44:10Z,adhithyan15/neural-vm-071,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:44:15Z,Ahmed-rasol/Ct5,Ahmed-rasol,0,0,region:us
+2026-12-30T08:44:19Z,adhithyan15/neural-vm-072,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:44:41Z,liyan20262026/lamp-state-detection,liyan20262026,0,0,task_categories:object-detection; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:text; modality:image; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-30T08:44:51Z,0xA50C1A1/Kimi-K3.2-Flash-WritingPrompts,0xA50C1A1,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us…
+2026-12-30T08:44:59Z,adhithyan15/neural-vm-073,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:45:20Z,adhithyan15/neural-vm-074,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:45:38Z,h1meow/pet-notes-tiny,h1meow,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:46:00Z,adhithyan15/neural-vm-075,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:46:08Z,adhithyan15/neural-vm-076,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:46:18Z,adhithyan15/neural-vm-077,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:46:56Z,adhithyan15/neural-vm-078,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:46:58Z,adhithyan15/neural-vm-079,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:47:02Z,Mehedi1137/bpf-A16-en-standard,Mehedi1137,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:47:25Z,Mehedi1137/bpf-A17-en-standard,Mehedi1137,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:47:47Z,porterly/regbench,porterly,0,0,task_categories:tabular-classification; task_categories:text-retrieval; license:mit; size_categories:n<1K; region:us; privacy; gdpr; data-protection; compliance; saas; digital-vat; merchant-of-record…
+2026-12-30T08:47:50Z,adhithyan15/neural-vm-080,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:47:52Z,adhithyan15/neural-vm-081,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:48:00Z,adhithyan15/neural-vm-082,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:48:26Z,adhithyan15/neural-vm-083,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:48:36Z,adhithyan15/neural-vm-084,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:49:00Z,adhithyan15/neural-vm-085,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:49:28Z,Seeun-Park/rebot-letters-dirmarkers-nota-d3flash-20261230,Seeun-Park,0,0,task_categories:robotics; size_categories:1K<n<10K; format:parquet; modality:image; modality:tabular; modality:text; modality:timeseries; library:datasets; library:dask; library:polars; library:mlcro…
+2026-12-30T08:49:37Z,adhithyan15/neural-vm-086,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:49:37Z,pluto2060/bpf-open-a33-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:49:38Z,goktugozkanmd/embeddinggemma-biomed-clinical-rag-audit,goktugozkanmd,0,0,language:en; language:tr; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-30T08:49:40Z,adhithyan15/neural-vm-087,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:50:05Z,varmin714/bd2-game-assets,varmin714,0,0,size_categories:n<1K; format:audiofolder; modality:audio; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-30T08:50:37Z,adhithyan15/neural-vm-088,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:50:41Z,adhithyan15/neural-vm-089,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:50:47Z,adhithyan15/neural-vm-090,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:50:51Z,adhithyan15/neural-vm-091,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:50:56Z,adhithyan15/neural-vm-092,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:51:01Z,InfronAI/ThetaBench,InfronAI,0,1,language:en; license:mit; size_categories:n<1K; library:harbor; region:us; harbor; benchmark; agents; training-control; reinforcement-learning; machine-learning
+2026-12-30T08:51:06Z,adhithyan15/neural-vm-093,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:51:26Z,jernej-crnko/project-files,jernej-crnko,0,0,region:us
+2026-12-30T08:51:31Z,adhithyan15/neural-vm-094,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:51:46Z,adhithyan15/neural-vm-095,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:52:00Z,Dario-Shit101/dataset-d39aba4aa6b03bbd350d5e0ec030d245,Dario-Shit101,0,0,region:us
+2026-12-30T08:52:17Z,pluto2060/bpf-open-a36-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:52:18Z,jtingnail/hema-free-gel-nail-polish-compliance-specs,jtingnail,0,0,license:cc-by-4.0; size_categories:n<1K; modality:document; library:datasets; library:mlcroissant; region:us
+2026-12-30T08:52:36Z,adhithyan15/neural-vm-096,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:52:48Z,adhithyan15/neural-vm-097,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:52:54Z,anak10thn/smallcoder-id-minerva-cti-rl,anak10thn,0,0,task_categories:question-answering; task_categories:text-generation; language:en; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:parquet; modality:text; library:datasets; library:pandas; li…
+2026-12-30T08:52:58Z,adhithyan15/neural-vm-098,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:53:32Z,adhithyan15/neural-vm-099,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:54:12Z,adhithyan15/neural-vm-100,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:54:13Z,adhithyan15/neural-vm-101,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:54:21Z,pluto2060/bpf-open-a38-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:54:23Z,adhithyan15/neural-vm-102,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:54:24Z,adhithyan15/neural-vm-103,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:54:33Z,adhithyan15/neural-vm-104,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:54:57Z,thoragent29/thor-agent-releases,thoragent29,0,0,region:us
+2026-12-30T08:55:07Z,Karmane/solana-smart-money-swap-tape-dec-2026,Karmane,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datase…
+2026-12-30T08:55:29Z,adhithyan15/neural-vm-105,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:55:38Z,adhithyan15/neural-vm-106,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:55:43Z,adhithyan15/neural-vm-107,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:55:50Z,dalichudali/bpf-L21-en-standard,dalichudali,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:56:03Z,pluto2060/bpf-open-a39-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:56:19Z,chihyungwang/Pick_up_the_bobbin_minus5degree_place,chihyungwang,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; libr…
+2026-12-30T08:56:28Z,pbasheerabad/egnium-a11-psychology-en-v1-standard,pbasheerabad,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; region:us
+2026-12-30T08:56:46Z,adhithyan15/neural-vm-108,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:56:50Z,VeiMester/norwegian-english-traffic-glossary,VeiMester,0,0,task_categories:translation; language:nb; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2026-12-30T08:56:50Z,adhithyan15/neural-vm-109,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:57:30Z,Karmane/solana-smart-money-swap-tape-dec-2026-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; solana; memeco…
+2026-12-30T08:57:57Z,adhithyan15/neural-vm-110,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:58:00Z,adhithyan15/neural-vm-111,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:58:07Z,adhithyan15/neural-vm-112,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:58:10Z,adhithyan15/neural-vm-113,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:58:17Z,fanghaoran/test,fanghaoran,0,0,license:mit; region:us
+2026-12-30T08:58:32Z,adhithyan15/neural-vm-114,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:58:33Z,pluto2060/bpf-open-a44-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T08:59:05Z,adhithyan15/neural-vm-115,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:59:15Z,adhithyan15/neural-vm-116,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:59:21Z,adhithyan15/neural-vm-117,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T08:59:25Z,adhithyan15/neural-vm-118,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:00:16Z,pluto2060/bpf-open-a34-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T09:00:16Z,adhithyan15/neural-vm-119,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:00:20Z,Maksanigilator/Agrobot,Maksanigilator,0,0,size_categories:n<1K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-30T09:00:24Z,adhithyan15/neural-vm-120,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:00:31Z,adhithyan15/neural-vm-121,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:00:55Z,binterizwan678/pakistan-v6-multiscale-satellite-dataset,binterizwan678,0,0,region:us
+2026-12-30T09:01:01Z,woozziam/deux_folding_laundry_tactile_gr00t_261229_30_valid,woozziam,0,0,region:us
+2026-12-30T09:01:02Z,woozziam/deux_folding_laundry_tactile_gr00t_261229_30_train,woozziam,0,0,region:us
+2026-12-30T09:01:02Z,woozziam/deux_folding_laundry_tactile_gr00t_261229_30_regrasp,woozziam,0,0,region:us
+2026-12-30T09:01:02Z,woozziam/deux_folding_laundry_tactile_gr00t_261229_30_miss,woozziam,0,0,region:us
+2026-12-30T09:01:11Z,adhithyan15/neural-vm-122,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:01:17Z,g1n0st/6c49e95ef88524ea51ae06756013b138a033e524,g1n0st,0,0,region:us
+2026-12-30T09:01:18Z,adhithyan15/neural-vm-123,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:01:23Z,adhithyan15/neural-vm-124,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:01:34Z,adhithyan15/neural-vm-125,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:02:02Z,adhithyan15/neural-vm-126,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:02:14Z,adhithyan15/neural-vm-127,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:02:24Z,adhithyan15/neural-vm-128,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:02:38Z,adhithyan15/neural-vm-129,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:02:44Z,pluto2060/bpf-open-i18-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T09:03:18Z,adhithyan15/neural-vm-130,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:03:19Z,adhithyan15/neural-vm-131,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:03:30Z,adhithyan15/neural-vm-132,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:03:50Z,rtrim/solace-hero-ref,rtrim,0,0,region:us
+2026-12-30T09:03:58Z,adhithyan15/neural-vm-133,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:04:10Z,collabo-tech/lansy-asr-assets,collabo-tech,0,0,license:other; region:us
+2026-12-30T09:04:26Z,pluto2060/bpf-open-l05-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T09:04:56Z,adhithyan15/neural-vm-134,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:05:08Z,adhithyan15/neural-vm-135,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:05:37Z,adhithyan15/neural-vm-136,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:06:07Z,xordanx/the-essay-shelf-en,xordanx,0,0,task_categories:text-generation; language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; es…
+2026-12-30T09:06:17Z,adhithyan15/neural-vm-137,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:06:18Z,adhithyan15/neural-vm-138,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:06:30Z,adhithyan15/neural-vm-139,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:06:41Z,adhithyan15/neural-vm-140,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:06:49Z,grimmy22/krea-caption-pack,grimmy22,0,0,size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-30T09:06:51Z,adhithyan15/neural-vm-141,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:07:00Z,adhithyan15/neural-vm-142,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:07:12Z,pluto2060/bpf-open-a11-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T09:07:14Z,undefined-ux/stellasora-tower-yolov11,undefined-ux,0,0,license:cc-by-nc-4.0; region:us
+2026-12-30T09:07:24Z,adhithyan15/neural-vm-143,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:08:02Z,adhithyan15/neural-vm-144,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:08:04Z,adhithyan15/neural-vm-145,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:08:12Z,adhithyan15/neural-vm-146,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:08:15Z,megzhuchen/openlet-task1-stage3-canonical,megzhuchen,0,0,region:us
+2026-12-30T09:08:44Z,adhithyan15/neural-vm-147,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:08:54Z,adhithyan15/neural-vm-148,adhithyan15,0,0,license:mit; region:us; synthetic; regression
+2026-12-30T09:08:57Z,pluto2060/bpf-open-i06-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T09:09:34Z,g1n0st/057b508b09c0c1370f42e644d6d736c303e9bbc3,g1n0st,0,0,region:us
+2026-12-30T09:09:34Z,pbasheerabad/egnium-i19-power-generation-en-v1-standard,pbasheerabad,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; region:us
+2026-12-30T09:09:38Z,kshitijrajsharma/validate-test-answers,kshitijrajsharma,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T09:10:11Z,HaydenNoiz/media-archive-08,HaydenNoiz,0,0,region:us
+2026-12-30T09:10:14Z,Leo123abc/quiet-harbor-archive,Leo123abc,0,0,region:us
+2026-12-30T09:10:39Z,pluto2060/bpf-open-i01-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T09:10:42Z,Paulwang999/xinan-chinese-calendar-and-true-solar-time,Paulwang999,0,0,language:en; language:zh; license:cc-by-4.0; region:us; chinese-calendar; true-solar-time; bazi; astronomy; sexagenary-cycle; open-data
+2026-12-30T09:11:04Z,jixiang2016/RSGR-HDR,jixiang2016,0,0,license:mit; region:us
+2026-12-30T09:11:23Z,ffy2000/AnySlider-bench,ffy2000,0,0,license:apache-2.0; region:us
+2026-12-30T09:12:20Z,Jun1119/cup_v3,Jun1119,0,0,region:us
+2026-12-30T09:12:51Z,pluto2060/bpf-open-i20-en-p-2,pluto2060,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T09:13:19Z,TroveVault/cost-of-living-world-cities,TroveVault,0,0,license:other; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; cost-of-living; cities
+2026-12-30T09:14:00Z,shahabk10/pakistani-grocery-voice-orders,shahabk10,0,0,task_categories:token-classification; language:en; language:ur; language:ps; language:sd; language:skr; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; libr…
+2026-12-30T09:14:08Z,academicquant/put-call-parity-table,academicquant,0,0,task_categories:table-question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; library:datasets; library:pandas; library:polars; library:mlcroissant; re…
+2026-12-30T09:14:31Z,S0YVILLA/paquete-temporal,S0YVILLA,0,0,region:us
+2026-12-30T09:15:28Z,g1n0st/eb374b9e4e6db6648b0a296d9fad5e1c164dbaf7,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-30T09:15:35Z,AutoRLBench/armnet_gt-dit-c01-s1111_train_100,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-30T09:15:49Z,Jawsba/priism-31b-q12-20261231,Jawsba,0,0,region:us
+2026-12-30T09:15:50Z,blmq/Annoy-PyEdu-Rs,blmq,0,0,region:us
+2026-12-30T09:15:50Z,blmq/Annoy-PyEdu-Rs-Raw,blmq,0,0,region:us
+2026-12-30T09:16:21Z,Alistaire-1/verifiable-agent-harness-results,Alistaire-1,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-30T09:16:58Z,En0dr/sourcecodeforcoordandticket,En0dr,0,0,region:us
+2026-12-30T09:17:00Z,Puchki2026/lora-training-artifacts-evidence-1,Puchki2026,0,0,region:us
+2026-12-30T09:17:23Z,Nguon/CamStore-Conversations,Nguon,0,0,language:en; language:km; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; cambodia; romanized-khmer
+2026-12-30T09:18:26Z,largek/bpf-i60-repair-personal-en-v1,largek,0,0,region:us
