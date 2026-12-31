@@ -1,0 +1,85 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-31T22:25:58Z,g1n0st/cfc4863ce2aa6f079857d7345ea8b9e23752aa25,g1n0st,0,0,region:us
+2026-12-31T22:27:05Z,sandip-chaudhari/xrobo_pilot_2_20261231_142405,sandip-chaudhari,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; robotics; lerobot; LeLab
+2026-12-31T22:29:15Z,hamad-mohamed-bh/bpf-A30-industrial-engineering-en-small-v1,hamad-mohamed-bh,0,0,region:us
+2026-12-31T22:29:26Z,williamblakedev/misread-clinical-numbers,williamblakedev,0,0,task_categories:image-to-text; task_categories:image-classification; language:en; license:cc-by-4.0; size_categories:10K<n<100K; region:us; ocr; error-detection; document-ai; healthcare; synthetic
+2026-12-31T22:30:09Z,airportbuyplan/us-airport-equipment-budgets,airportbuyplan,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; modality:tabular; region:us; airports; aviation; public-procurement; infrastructure; construction-costs; tabular
+2026-12-31T22:31:13Z,Manognya86/new-car-prices,Manognya86,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:100K<n<1M; modality:tabular; region:us; automotive; cars; car-prices; price-prediction; electric-vehicles; netherla…
+2026-12-31T22:33:37Z,bytecraft9/bpf-L17-ko-standard-v4,bytecraft9,0,0,task_categories:text-generation; language:ko; license:other; size_categories:1K<n<10K; region:us; backpropagation-free-challenge; L17; korean; kogl-1; korea.kr; press-release; encyclopedia
+2026-12-31T22:34:07Z,NULLFORM/bpf-I27-en,NULLFORM,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; final-bench; backpropagation-free-challenge; english; railways; rail-transport; railroad
+2026-12-31T22:36:58Z,social-jev/data-contributions,social-jev,0,0,region:us
+2026-12-31T22:37:06Z,hamad-mohamed-bh/bpf-I25-ecommerce-en-small-v1,hamad-mohamed-bh,0,0,region:us
+2026-12-31T22:37:14Z,robot-midtraining1/baihu_gr2,robot-midtraining1,0,0,size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-31T22:37:40Z,tonythunder/bpf-I11-en-v3,tonythunder,0,0,region:us
+2026-12-31T22:38:13Z,g1n0st/4fcb4ffa09d816dfd37c6d7775a588acaa2b4351,g1n0st,0,0,region:us
+2026-12-31T22:38:44Z,tonythunder/bpf-I35-en-v3,tonythunder,0,0,region:us
+2026-12-31T22:38:49Z,geenmab/japanese-keigo-business-email-sample,geenmab,0,0,task_categories:text-generation; language:ja; license:cc-by-4.0; size_categories:n<1K; region:us; japanese; keigo; business-email; instruction
+2026-12-31T22:38:50Z,bytecraft9/bpf-I56-ko-standard-v2,bytecraft9,0,0,task_categories:text-generation; language:ko; license:other; size_categories:1K<n<10K; region:us; final-bench; backpropagation-free-challenge; I56; korean; kogl-1; korean-law; press-release; lifelong…
+2026-12-31T22:39:43Z,g1n0st/d8b2524d62da06ef5718bfe10ca6744db2a6323e,g1n0st,0,0,region:us
+2026-12-31T22:39:50Z,tonythunder/bpf-A17-en-v3,tonythunder,0,0,region:us
+2026-12-31T22:40:58Z,Rooowww/bpf-I35-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:40:59Z,Rooowww/bpf-I12-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:40:59Z,Rooowww/bpf-A16-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:41:00Z,Rooowww/bpf-A17-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:41:30Z,Rooowww/bpf-A27-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:41:31Z,Rooowww/bpf-I23-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:41:54Z,tonythunder/bpf-A22-en-v5,tonythunder,0,0,region:us
+2026-12-31T22:44:16Z,ilikeapplesandbananas/swe-agent-failure-audit,ilikeapplesandbananas,0,0,task_categories:tabular-classification; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant…
+2026-12-31T22:44:27Z,ilikeapplesandbananas/tabular-calibration-shift-audit,ilikeapplesandbananas,0,0,task_categories:tabular-classification; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissa…
+2026-12-31T22:44:40Z,banbento01/backprop-i42-insurance-en,banbento01,0,0,region:us
+2026-12-31T22:45:39Z,ilikeapplesandbananas/rolling-drift-retraining-audit,ilikeapplesandbananas,0,0,task_categories:tabular-classification; license:cc-by-4.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissa…
+2026-12-31T22:46:59Z,g1n0st/9a5c401bb2f6b3c6726b65834e3c5038cf72d3df,g1n0st,0,0,region:us
+2026-12-31T22:47:28Z,g1n0st/a738639fc80ca6bf64ce4d9accb3581a2c04179d,g1n0st,0,0,region:us
+2026-12-31T22:49:02Z,hamad-mohamed-bh/bpf-A24-computer-science-en-small-v1,hamad-mohamed-bh,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T22:49:45Z,nmnrathi/temp-photo-edit,nmnrathi,0,0,region:us
+2026-12-31T22:49:59Z,g1n0st/76e9d44ff79918ccdb4a8c573e4d66ec45d352ea,g1n0st,0,0,region:us
+2026-12-31T22:50:23Z,JUNGU/bpf-I15-en-v9,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; I15
+2026-12-31T22:51:44Z,JUNGU/bpf-A18-en-v9,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; A18
+2026-12-31T22:52:29Z,hamad-mohamed-bh/bpf-A25-artificial-intelligence-en-small-v1,hamad-mohamed-bh,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T22:53:00Z,AutoRLBench/armnet_gt-dit-c03-s1111-ep300-on-c03-night_all_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-31T22:53:05Z,JUNGU/bpf-A05-en-v9,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; A05
+2026-12-31T22:54:51Z,JUNGU/bpf-A23-en-v9,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; A23
+2026-12-31T22:55:23Z,nicefarm82/bpf-I35-ko-small,nicefarm82,0,0,task_categories:text-generation; language:ko; license:other; size_categories:1K<n<10K; region:us; backpropagation-free-challenge; synthetic; telecom; networking
+2026-12-31T22:55:47Z,JUNGU/bpf-A04-en-v9,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; A04
+2026-12-31T22:55:54Z,hamad-mohamed-bh/bpf-I33-food-service-cooking-en-small-v1,hamad-mohamed-bh,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T22:56:12Z,JUNGU/bpf-A31-en-v9,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; A31
+2026-12-31T22:56:31Z,JUNGU/bpf-I27-en-v9,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; I27
+2026-12-31T22:57:19Z,g1n0st/91c5ac4a59414440e596d2eedda418af23792e6c,g1n0st,0,0,region:us
+2026-12-31T22:57:34Z,dylanpulver/us-contractor-licenses-sample,dylanpulver,0,0,task_categories:tabular-classification; language:en; license:pddl; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-31T22:58:36Z,AutoRLBench/armnet_gt-rlt-c01-s1111-q2-ep300-on-c01-night_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-31T22:58:40Z,JUNGU/bpf-I47-en-v9,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; I47
+2026-12-31T22:59:22Z,designmastersolutions/bpf-l06-en-v1,designmastersolutions,0,0,language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T23:00:18Z,hamad-mohamed-bh/bpf-L07-travel-en-small-v1,hamad-mohamed-bh,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T23:00:39Z,JUNGU/bpf-L04-en-v9,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; L04
+2026-12-31T23:02:51Z,gumball-watterson-videos/SUPER,gumball-watterson-videos,0,0,task_categories:object-detection; region:us; roboflow; roboflow2huggingface; Self Driving; Anpr
+2026-12-31T23:03:00Z,designmastersolutions/bpf-l06-en-v2,designmastersolutions,0,0,language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T23:03:03Z,quirkwatt/media,quirkwatt,0,0,size_categories:n<1K; format:imagefolder; modality:image; modality:video; library:datasets; library:mlcroissant; region:us
+2026-12-31T23:04:57Z,g1n0st/c1849daad643272c769d5b425bb1680a0de769cf,g1n0st,0,0,region:us
+2026-12-31T23:05:00Z,g1n0st/6784b4cc61f3cbe064cca05ecabdd71278cc9003,g1n0st,0,0,region:us
+2026-12-31T23:05:04Z,g1n0st/6b8708d639bca4adccc2ad41e71ff4b1a743e6d3,g1n0st,0,0,region:us
+2026-12-31T23:05:52Z,NULLFORM/bpf-L19-ko-v3,NULLFORM,0,0,task_categories:text-generation; language:ko; license:other; size_categories:1K<n<10K; region:us; final-bench; backpropagation-free-challenge; korean; childrens-stories; folklore; fairy-tales; public…
+2026-12-31T23:06:43Z,Vangile/znxl-media,Vangile,0,0,region:us
+2026-12-31T23:06:44Z,designmastersolutions/bpf-l17-en-v1,designmastersolutions,0,0,language:en; license:other; region:us
+2026-12-31T23:06:58Z,regbase/jp-invoice-registrant-check-sample,regbase,0,0,language:ja; license:other; region:us; japan; invoice; qualified-invoice-issuer; corporate-registry; business-data; json
+2026-12-31T23:07:14Z,nicefarm82/bpf-I43-ko-small,nicefarm82,0,0,task_categories:text-generation; language:ko; license:other; size_categories:1K<n<10K; region:us; backpropagation-free-challenge; synthetic; fintech; payments
+2026-12-31T23:08:54Z,g1n0st/84fb56b814444458e0343bde89239dc103d4e94e,g1n0st,0,0,region:us
+2026-12-31T23:09:43Z,banbento01/backprop-i19-power-generation-en,banbento01,0,0,region:us
+2026-12-31T23:10:55Z,OpenSeismoAI/HiASTF-mini,OpenSeismoAI,0,0,license:apache-2.0; region:us
+2026-12-31T23:13:03Z,NULLFORM/bpf-I14-en,NULLFORM,0,0,task_categories:text-generation; language:en; license:other; size_categories:1K<n<10K; region:us; final-bench; backpropagation-free-challenge; automotive; vehicles; auto-parts; electric-vehicles; bat…
+2026-12-31T23:13:29Z,g1n0st/434b19ef510102f87b1f44ac4b0b2a618473ef2d,g1n0st,0,0,region:us
+2026-12-31T23:13:29Z,totoandpip-studio/reset30-audio,totoandpip-studio,0,0,region:us
+2026-12-31T23:13:45Z,everxcloud/b300-mig-slice-prices-jan-2027,everxcloud,0,0,task_categories:tabular-regression; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; gpu; nvidia-b300; mig; gpu-rental; llm-inference; pricing
+2026-12-31T23:14:45Z,asvs/calendar-agent-train-v1,asvs,0,0,task_categories:text-generation; language:en; size_categories:n<1K; region:us; function-calling; tool-use; agent; synthetic
+2026-12-31T23:14:46Z,asvs/calendar-agent-eval-v1,asvs,0,0,task_categories:text-generation; language:en; size_categories:n<1K; region:us; function-calling; tool-use; agent; evaluation
+2026-12-31T23:14:52Z,openrsi-robotics/OpenRSI-Robotics,openrsi-robotics,0,0,region:us
+2026-12-31T23:15:19Z,Asiedua/open-funding-africa,Asiedua,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; region:us; africa; grants; funding; tenders; scholarships; open-data
+2026-12-31T23:17:29Z,toolathlon-eval-04/Annoy-PyEdu-Rs-Raw,toolathlon-eval-04,0,0,region:us
+2026-12-31T23:17:29Z,toolathlon-eval-04/Annoy-PyEdu-Rs,toolathlon-eval-04,0,0,region:us
+2026-12-31T23:17:30Z,g1n0st/ca7c78886cc85e146297a513ebc3451e80b2ece0,g1n0st,0,0,region:us
+2026-12-31T23:17:31Z,g1n0st/8be96a8c94bac8576c01483f47c12dd634f42d06,g1n0st,0,0,region:us
+2026-12-31T23:17:49Z,chinarailgrid/china-railway-power-oem-supply-chain-map,chinarailgrid,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; language:zh; license:cc-by-4.0; size_categories:1K<n<10K; region:us; railway; power-grid; supply-chain; crcc; chin…
+2026-12-31T23:18:58Z,monkeybibi/jaide,monkeybibi,0,0,region:us
+2026-12-31T23:19:31Z,g1n0st/a7bc46c93a199fbb7f689486a3a273496450b96f,g1n0st,0,0,region:us
+2026-12-31T23:19:32Z,g1n0st/348db2c0358051ae9537bc6591904395232640d9,g1n0st,0,0,region:us
+2026-12-31T23:21:04Z,openrsi-robotics/OpenRSI-Robotics-runs,openrsi-robotics,0,0,region:us
+2026-12-31T23:22:27Z,g1n0st/4a52bfb94797e68c987adec7b46813a02653a28d,g1n0st,0,0,region:us
