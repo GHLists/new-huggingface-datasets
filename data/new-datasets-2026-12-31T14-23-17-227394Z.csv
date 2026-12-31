@@ -1,0 +1,158 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-31T13:20:40Z,Gggghy888uhgg/Jxsi8,Gggghy888uhgg,0,0,region:us
+2026-12-31T13:20:45Z,mr-ikromov/chess-stockfish-lessons,mr-ikromov,0,0,task_categories:reinforcement-learning; license:cc0-1.0; size_categories:100M<n<1B; format:parquet; modality:tabular; modality:text; modality:timeseries; library:datasets; library:dask; library:polar…
+2026-12-31T13:21:25Z,olivia43/okx-referral-code-2027-6iqmcp34-know-the-available-trading-options-and-exchange-services,olivia43,0,0,region:us
+2026-12-31T13:21:49Z,JUNGU/bpf-I15-en-v2,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; I15
+2026-12-31T13:22:13Z,rkrnetworks/RKR-TB-TARGET-10B,rkrnetworks,0,0,license:cc-by-nc-4.0; size_categories:1M<n<10M; doi:10.57967/hf/12972; region:us; biology; chemistry; drug-discovery; tuberculosis; protein; binding; physics; benchmark
+2026-12-31T13:22:31Z,rkrnetworks/RKR-CROHNS-TARGET-10B,rkrnetworks,0,0,license:cc-by-nc-4.0; size_categories:1M<n<10M; doi:10.57967/hf/12973; region:us; biology; chemistry; drug-discovery; crohns; ibd; protein; binding; physics; benchmark
+2026-12-31T13:22:34Z,olivia43/5paisa-referral-code-2027-55456810-learn-the-demat-registration-process-and-investment-account-b,olivia43,0,0,region:us
+2026-12-31T13:23:19Z,Rooowww/bpf-A14-en-standard,Rooowww,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:23:20Z,Rooowww/bpf-I36-en-standard,Rooowww,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:23:21Z,Rooowww/bpf-A24-en-standard-v3,Rooowww,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:23:21Z,Rooowww/bpf-L21-en-standard-v2,Rooowww,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:24:55Z,JolinXu/bpf-a01-language-literature-en-v2,JolinXu,0,0,language:en; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; arxiv:1809.01060; arxiv:2204.01166; arxiv:2604.19189; arxiv:2…
+2026-12-31T13:25:07Z,makseong/bpf-l19-childrens-stories-en-standard-v1,makseong,0,0,language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:25:15Z,makseong/bpf-l20-poetry-essays-en-standard-v1,makseong,0,0,language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:25:23Z,makseong/bpf-l21-hobbies-en-standard-v1,makseong,0,0,language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:25:41Z,olivia43/coinbase-referral-code-2027-zpukfzu-discover-trading-fee-details-and-exchange-account-functions,olivia43,0,0,region:us
+2026-12-31T13:26:33Z,sanggusti/dev-medpool-en-rft-teacher,sanggusti,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:28:02Z,olivia43/airalo-esim-referral-code-raj6378-learn-about-global-esim-services-and-mobile-internet-plans,olivia43,0,0,region:us
+2026-12-31T13:28:19Z,JolinXu/bpf-i24-building-services-interiors-en-v2,JolinXu,0,0,language:en; license:other; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:29:06Z,olivia43/airalo-esim-referral-code-rohit8240-understand-travel-connectivity-and-international-data-packag,olivia43,0,0,region:us
+2026-12-31T13:29:45Z,ChangyuLiu/DIV8K,ChangyuLiu,0,0,region:us
+2026-12-31T13:29:46Z,Samanbe/opencode-agent-traces-sample,Samanbe,0,0,language:uz; language:en; license:cc-by-nc-4.0; size_categories:n<1K; format:json; format:agent-traces; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcr…
+2026-12-31T13:30:18Z,olivia43/airalo-esim-referral-code-jack8380-explore-international-esim-plans-and-mobile-data-services,olivia43,0,0,region:us
+2026-12-31T13:30:24Z,deetersa1234/picbrowser-1231-d,deetersa1234,0,0,region:us
+2026-12-31T13:30:33Z,Amr-185/med-parkinson-s-disease-classification-data-set,Amr-185,0,0,license:other; region:us
+2026-12-31T13:31:02Z,AutoRLBench/armnet_gt-dit-c01-s1111-ep200-on-c01-day_ood_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-31T13:31:30Z,Amr-185/med-parkinson-speech-dataset-with-multiple-types-of-sound-record,Amr-185,0,0,license:other; region:us
+2026-12-31T13:31:42Z,titenkov/chessn-vision-test,titenkov,0,0,task_categories:image-to-text; language:en; license:cc-by-sa-4.0; size_categories:n<1K; format:parquet; modality:image; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2026-12-31T13:31:46Z,titenkov/chessn-vision-train,titenkov,0,0,task_categories:image-to-text; language:en; license:cc-by-sa-4.0; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets; library:dask; library:polars; library:ml…
+2026-12-31T13:32:07Z,Amr-185/med-kaggle-arafathussain-monkeypox-skin-image-dataset-2022,Amr-185,0,0,license:other; region:us
+2026-12-31T13:32:16Z,reactive-labs/hapi-fhir-clinical-interop,reactive-labs,0,0,task_categories:reinforcement-learning; task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; l…
+2026-12-31T13:32:27Z,alhb-hka/vdki,alhb-hka,0,0,region:us
+2026-12-31T13:32:38Z,trshen925/rua-sft-vqa40,trshen925,0,0,task_categories:visual-question-answering; task_categories:image-text-to-text; language:en; license:other; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; library:datasets;…
+2026-12-31T13:32:57Z,olivia43/liquid-trade-referral-code-save-learn-about-trading-services-and-platform-cost-structures,olivia43,0,0,region:us
+2026-12-31T13:33:48Z,bytecraft9/bpf-A02-ko-standard-v2,bytecraft9,0,0,task_categories:text-generation; language:ko; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ba…
+2026-12-31T13:34:05Z,yuwy-thu/clause-v2-agent-1119,yuwy-thu,0,0,region:us
+2026-12-31T13:34:19Z,olivia43/tabs-chocolate-promo-code-love867401-learn-about-product-collections-and-applicable-discounts,olivia43,0,0,region:us
+2026-12-31T13:34:38Z,Amr-185/med-ddsm-mammography,Amr-185,0,0,license:other; region:us
+2026-12-31T13:35:31Z,olivia43/tabs-chocolate-coupon-code-love032250-explore-chocolate-products-and-available-purchase-offers,olivia43,0,0,region:us
+2026-12-31T13:35:47Z,zx-Wu/ProMSA-EVQA-SFT-Full,zx-Wu,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:36:19Z,zx-Wu/ProMSA-EVQA-RL-Train,zx-Wu,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:36:20Z,zx-Wu/ProMSA-EVQA-RL-Full,zx-Wu,0,0,region:us
+2026-12-31T13:36:37Z,banbento01/backprop-a36-nursing-en,banbento01,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:37:04Z,frsswq/almanak,frsswq,0,0,size_categories:10M<n<100M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-31T13:37:36Z,olivia43/cal-ai-referral-code-webstore-euz4-understand-subscription-features-and-pricing-benefits,olivia43,0,0,region:us
+2026-12-31T13:38:16Z,olivia43/gamsgo-promo-code-2027-wqqxb-explore-subscription-services-and-applicable-savings,olivia43,0,0,region:us
+2026-12-31T13:38:34Z,ThuraAung1601/reform-dafny-multitask7,ThuraAung1601,0,0,task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regi…
+2026-12-31T13:38:51Z,unikai/bpf-L04-en-v1,unikai,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge
+2026-12-31T13:38:57Z,ThuraAung1601/reform-dafny-multitask7-aug,ThuraAung1601,0,0,task_categories:text-generation; language:en; license:cc-by-nc-4.0; size_categories:100K<n<1M; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2026-12-31T13:39:20Z,vuongdfbdf/bpf-i31-en-standard-v2,vuongdfbdf,0,0,language:en; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; warehousing; logistics; fulfillment
+2026-12-31T13:39:31Z,ThuraAung1601/reform-dafny-multitask7-aug-combine,ThuraAung1601,0,0,task_categories:text-generation; language:en; license:cc-by-nc-4.0; region:us; code; dafny; formal-verification; vericoding; loop-invariant-synthesis; specification-generation; proof-repair
+2026-12-31T13:39:56Z,unikai/bpf-L19-en-v1,unikai,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge
+2026-12-31T13:39:59Z,olivia43/pumpfun-referral-code-join100-learn-about-account-registration-and-platform-features,olivia43,0,0,region:us
+2026-12-31T13:40:49Z,hyu-nlp-eva-team-63/20261231_grpo-partial-only_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to400,hyu-nlp-eva-team-63,0,0,region:us
+2026-12-31T13:40:49Z,hyu-nlp-eva-team-63/20261231_grpo-partial-only_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to400-artifacts,hyu-nlp-eva-team-63,0,0,region:us
+2026-12-31T13:41:03Z,unikai/bpf-A22-en-v1,unikai,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge
+2026-12-31T13:41:05Z,NULLFORM/bpf-L02-ko,NULLFORM,0,0,task_categories:text-generation; language:ko; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2026-12-31T13:41:19Z,olivia43/pumpfun-referral-code-best100-understand-trading-options-and-available-platform-tools,olivia43,0,0,region:us
+2026-12-31T13:41:53Z,unikai/bpf-I59-en-v1,unikai,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge
+2026-12-31T13:42:11Z,huynhtancuongrus/amodal-beerlab-assets,huynhtancuongrus,0,0,region:us
+2026-12-31T13:42:30Z,unikai/bpf-A40-en-v1,unikai,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge
+2026-12-31T13:43:07Z,unikai/bpf-L20-en-v1,unikai,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge
+2026-12-31T13:44:56Z,unikai/bpf-A02-en-v1,unikai,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge
+2026-12-31T13:45:27Z,vuongdfbdf/bpf-l09-en-small-v1,vuongdfbdf,0,0,language:en; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:45:34Z,exaone-share/Annoy-PyEdu-Rs,exaone-share,0,0,region:us
+2026-12-31T13:45:35Z,exaone-share/Annoy-PyEdu-Rs-Raw,exaone-share,0,0,region:us
+2026-12-31T13:46:22Z,aqxlogistics/global-v8-4x4-auto-workshop-hs8708-and-rockauto-abc-ship7-repack-benchmark-2026-2027,aqxlogistics,0,0,language:en; language:ar; language:de; language:fr; language:nl; language:es; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; l…
+2026-12-31T13:46:31Z,ttakplayer/bpf-I21-en-small-v2,ttakplayer,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:46:45Z,unikai/bpf-A15-en-v1,unikai,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge
+2026-12-31T13:47:58Z,pbasheerabad/egnium-a26-chemical-engineering-en-v1-standard,pbasheerabad,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; region:us
+2026-12-31T13:48:42Z,makseong/bpf-a02-foreign-languages-literature-en-standard-v1,makseong,0,0,language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T13:49:47Z,AutoRLBench/armnet_gt-dsrl-c01-s1111-ep300-on-c01-day_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; l…
+2026-12-31T13:50:42Z,AutoRLBench/armnet_gt-dsrl-c03-s1111-ep300-on-c03-day_all_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant;…
+2026-12-31T13:50:44Z,nesoai-qa-org/DSFFGFG456-fable-5-coding-and-debugging-traces,nesoai-qa-org,0,0,task_categories:text-generation; annotations_creators:machine-generated; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets;…
+2026-12-31T13:51:26Z,gggff123/Qwen_GLM_Deepseek,gggff123,0,0,size_categories:1K<n<10K; format:csv; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2026-12-31T13:53:19Z,ushah/YawOrbit-Bench,ushah,0,0,task_categories:visual-question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; panorama; sp…
+2026-12-31T13:53:24Z,Amr-185/med-plethora,Amr-185,0,0,license:other; size_categories:n<1K; library:datasets; library:mlcroissant; region:us
+2026-12-31T13:55:20Z,chclaude/portrait-ref-temp,chclaude,0,0,region:us
+2026-12-31T13:55:24Z,jin010511/bpf-L21-en-standard-v2,jin010511,0,0,language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge; L…
+2026-12-31T13:56:52Z,BaraaAl/veriops-bench,BaraaAl,0,0,task_categories:text-generation; language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; rlvr; gr…
+2026-12-31T13:57:05Z,olivia43/pumpfun-referral-code-flat100-explore-account-setup-and-basic-trading-functions,olivia43,0,0,region:us
+2026-12-31T13:57:11Z,unikai/bpf-I12-en-v2,unikai,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge
+2026-12-31T13:58:15Z,13fragments/wehrmacht-unit-register,13fragments,0,0,language:de; license:cc0-1.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; history; arc…
+2026-12-31T13:58:19Z,unikai/bpf-I09-en-v2,unikai,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge
+2026-12-31T13:58:24Z,olivia43/pumpfun-referral-code-cashback100-learn-about-registration-and-account-configuration,olivia43,0,0,region:us
+2026-12-31T13:58:59Z,ducido/r2w2r_200eps_stack_from_20demos,ducido,0,0,task_categories:robotics; size_categories:100K<n<1M; region:us; LeRobot; so101; simulation; synthetic; mimicgen
+2026-12-31T13:59:09Z,Dario-Shit0/dataset-365b44be2a3cb5e785f6a140e68fae79,Dario-Shit0,0,0,region:us
+2026-12-31T13:59:27Z,olivia43/pumpfun-referral-code-gift100-understand-how-to-find-trending-tokens-and-explore-market-data,olivia43,0,0,region:us
+2026-12-31T13:59:53Z,SimAIHub/PhysicalAI-G1-Dex3-Pinch-Side-Datasets-Sample,SimAIHub,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; LeRobot; lerobot; robotics; unitree-g1; dex3; is…
+2026-12-31T14:00:50Z,olivia43/pumpfun-referral-code-fun100-explore-different-trading-tools-and-platform-functions,olivia43,0,0,region:us
+2026-12-31T14:01:02Z,g1n0st/3c8d03862ddcc7ecf505a90ab1199d5a076914e2,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T14:01:20Z,JarvisAicz/model-evaluation-results,JarvisAicz,0,0,language:cs; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; czech; evaluation; benchmark-results…
+2026-12-31T14:01:46Z,SimAIHub/PhysicalAI-G1-Dex3-Power-Envelop-Datasets-Sample,SimAIHub,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; LeRobot; lerobot; robotics; unitree-g1; dex3; is…
+2026-12-31T14:01:50Z,deetersa1234/whomounts-1231-dr,deetersa1234,0,0,region:us
+2026-12-31T14:01:53Z,deetersa1234/whomounts-1231-dv,deetersa1234,0,0,region:us
+2026-12-31T14:01:59Z,zhanxuan1222/bpf-l09-en-home-notes-s1,zhanxuan1222,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; synthetic; text; housing; egnium
+2026-12-31T14:02:04Z,Muhammedzubair10/Deepseek-v4.1-flash-1214-30k-Distilled-16-benchmarks,Muhammedzubair10,0,0,region:us
+2026-12-31T14:02:29Z,Akahsizrr/ftl-blood-pretrain-126m,Akahsizrr,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:dask; library:polars; library:mlcro…
+2026-12-31T14:03:05Z,karim-arginbayev-research/vidraft-i27-railways-standard-r5a,karim-arginbayev-research,0,0,language:en; license:other; modality:text; region:us
+2026-12-31T14:03:15Z,SimAIHub/PhysicalAI-G1-Dex5-Pinch-Side-Datasets-Sample,SimAIHub,0,0,task_categories:robotics; license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; LeRobot; lerobot; robotics; unitree-g1; dex5; is…
+2026-12-31T14:04:00Z,mojoz/pcguy_r,mojoz,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-31T14:04:28Z,Ngoctai/tbus-video-hoi-dap,Ngoctai,0,0,region:us
+2026-12-31T14:04:34Z,Dario-Shit0/dataset-4bbe7790eea883a4691624ac0ae6bc49,Dario-Shit0,0,0,region:us
+2026-12-31T14:05:58Z,karim-arginbayev-research/vidraft-i50-patents-standard-r5-auditfix,karim-arginbayev-research,0,0,language:en; license:other; region:us
+2026-12-31T14:06:00Z,SimAIHub/PhysicalAI-G1-Dex5-Power-Envelop-Datasets-Sample,SimAIHub,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; lerobot; robotics; unitree-g1; dex5; isaac-sim; simulation; dexterous-manipulation; pick-and-place
+2026-12-31T14:06:17Z,olivia43/pumpfun-referral-code-cut100-learn-the-process-of-connecting-your-crypto-wallet,olivia43,0,0,region:us
+2026-12-31T14:06:53Z,banbento01/backprop-a28-civil-environmental-en,banbento01,0,0,region:us
+2026-12-31T14:07:12Z,olivia43/pumpfun-referral-code-get10-understand-account-registration-and-platform-navigation,olivia43,0,0,region:us
+2026-12-31T14:07:40Z,trshen925/rua-sft-vqa40-v2,trshen925,0,0,task_categories:visual-question-answering; task_categories:image-text-to-text; language:en; license:other; size_categories:10K<n<100K; region:us; embodied-ai; robotics; spatial-reasoning; video-qa
+2026-12-31T14:08:03Z,lottopredictions/health-lottery-results,lottopredictions,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:tabular; region:us; lottery; lottery-results; health-lottery; tabular; csv; time-series; open-data; europe
+2026-12-31T14:08:08Z,olivia43/pumpfun-referral-code-get25-learn-how-to-monitor-token-prices-and-market-changes,olivia43,0,0,region:us
+2026-12-31T14:08:43Z,imicot/gecici-3261a65c,imicot,0,0,region:us
+2026-12-31T14:09:01Z,makseong/bpf-a14-geography-area-studies-en-standard-v1,makseong,0,0,language:en; license:other; region:us
+2026-12-31T14:09:09Z,karim-arginbayev-research/vidraft-a17-physics-standard-r5-auditfix,karim-arginbayev-research,0,0,language:en; license:other; region:us
+2026-12-31T14:09:10Z,ringky-bd/retinal-dr-longitudinal,ringky-bd,0,1,task_categories:image-to-image; language:en; license:cc-by-nc-4.0; size_categories:1K<n<10K; region:us; diabetic-retinopathy; retinal-fundus; longitudinal; medical-imaging; ophthalmology; paired-imag…
+2026-12-31T14:09:20Z,richenrique2004/lipsync-teste,richenrique2004,0,0,region:us
+2026-12-31T14:09:21Z,olivia43/pumpfun-referral-code-new2027-explore-pumpfun-services-and-understand-its-main-features,olivia43,0,0,region:us
+2026-12-31T14:10:38Z,olivia43/pumpfun-referral-code-get5-learn-about-essential-platform-tools-and-account-functions,olivia43,0,0,region:us
+2026-12-31T14:10:41Z,deetersa1234/tn1231-viscopy-pub-1e9679,deetersa1234,0,0,region:us
+2026-12-31T14:10:48Z,karim-arginbayev-research/vidraft-a26-chemical-engineering-standard-r3-auditfix,karim-arginbayev-research,0,0,language:en; license:other; region:us
+2026-12-31T14:11:13Z,Dario-Shit0/dataset-22b2012e598f8550db8863259f06364a,Dario-Shit0,0,0,region:us
+2026-12-31T14:11:32Z,karim-arginbayev-research/vidraft-i05-mining-standard-r5a,karim-arginbayev-research,0,0,language:en; license:other; region:us
+2026-12-31T14:11:38Z,deetersa1234/tn1231-gsrc-372c0c,deetersa1234,0,0,region:us
+2026-12-31T14:11:46Z,JarvisAicz/czech-language-challenges,JarvisAicz,0,0,language:cs; license:cc-by-4.0; size_categories:n<1K; region:us; czech; evaluation; synthetic; multiple-choice; grammar; spelling
+2026-12-31T14:12:15Z,JarvisAicz/czech-real-world-tasks,JarvisAicz,0,0,language:cs; license:cc-by-4.0; size_categories:n<1K; region:us; czech; evaluation; synthetic; instruction-following; reading-comprehension
+2026-12-31T14:12:26Z,olivia43/fomo-referral-code-cashback-understand-the-account-creation-and-registration-process,olivia43,0,0,region:us
+2026-12-31T14:12:33Z,toolathlon-eval-17/Annoy-PyEdu-Rs,toolathlon-eval-17,0,0,region:us
+2026-12-31T14:13:27Z,JarvisAicz/czech-coding-challenges,JarvisAicz,0,0,language:cs; license:cc-by-4.0; size_categories:n<1K; region:us; czech; evaluation; synthetic; coding; python; php
+2026-12-31T14:13:45Z,deetersa1234/tn1231-gcopy-ca2796,deetersa1234,0,0,region:us
+2026-12-31T14:13:59Z,olivia43/fomo-referral-code-invest50-explore-platform-features-and-account-management-settings,olivia43,0,0,region:us
+2026-12-31T14:14:03Z,navoda001/sri-lanka-low-country-vegetable-prices,navoda001,0,0,region:us
+2026-12-31T14:14:25Z,Mehedi1137/bpf-L18-en-small,Mehedi1137,0,0,license:cc-by-4.0; region:us
+2026-12-31T14:14:26Z,Mehedi1137/bpf-I26-en-small,Mehedi1137,0,0,license:cc-by-4.0; region:us
+2026-12-31T14:14:26Z,Mehedi1137/bpf-I32-en-small,Mehedi1137,0,0,license:cc-by-4.0; region:us
+2026-12-31T14:14:53Z,Dario-Shit0/dataset-ee27db4597df6ae90eecca96a5ba3470,Dario-Shit0,0,0,region:us
+2026-12-31T14:15:18Z,olivia43/fomo-referral-code-invest20-learn-about-trading-fees-and-transaction-charges,olivia43,0,0,region:us
+2026-12-31T14:15:48Z,aixk/kr-lotto645-dataset,aixk,0,0,task_categories:tabular-classification; language:ko; license:mit; region:us; lotto; korea-lotto-645; time-series; statistics
+2026-12-31T14:15:55Z,aqxlogistics/multilingual-direct-us-storefront-skincare-wellness-retail-8-corridor-benchmark-2026-2027,aqxlogistics,0,0,language:en; language:ar; language:nl; language:sv; language:de; language:fr; license:cc-by-4.0; size_categories:n<1K; region:us; ecommerce; skincare; logistics; cross-border
+2026-12-31T14:16:22Z,WarpifyRobotics/facade-cleaning-robot-packaging,WarpifyRobotics,0,0,size_categories:1K<n<10K; modality:tabular; region:us; robotics; synthetic; tabular; waste-prevention; facilities-management
+2026-12-31T14:16:22Z,eiaalliance/a-partner-is-not-a-contact-three-tests-2027,eiaalliance,0,0,region:us
+2026-12-31T14:16:59Z,olivia43/fomo-referral-code-invest30-understand-account-configuration-and-profile-management,olivia43,0,0,region:us
+2026-12-31T14:17:58Z,olivia43/fomo-referral-code-invest40-explore-reward-programs-and-membership-options,olivia43,0,0,region:us
+2026-12-31T14:18:30Z,sparkiy/blender-colab-mirror,sparkiy,0,0,region:us
+2026-12-31T14:18:57Z,noctlume/app,noctlume,0,0,region:us
+2026-12-31T14:19:03Z,Eriximander/so101_pick_the_red_cube_20261231_231748,Eriximander,0,0,region:us
+2026-12-31T14:19:13Z,alarik343243/mirror-update-games,alarik343243,0,0,license:unknown; region:us
+2026-12-31T14:19:35Z,olivia43/fomo-referral-code-rohit40-learn-about-chart-reading-and-technical-market-analysis,olivia43,0,0,region:us
+2026-12-31T14:19:47Z,JolinXu/bpf-i36-games-en-v2,JolinXu,0,0,language:en; license:other; region:us
+2026-12-31T14:19:55Z,hyu-nlp-eva-team-65/20261231_grpo-partial-only_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to400,hyu-nlp-eva-team-65,0,0,region:us
+2026-12-31T14:19:55Z,hyu-nlp-eva-team-65/20261231_grpo-partial-only_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to400-artifacts,hyu-nlp-eva-team-65,0,0,region:us
+2026-12-31T14:20:25Z,qu4cklabs/local-token-saver-profiles,qu4cklabs,0,0,license:mit; region:us; ollama; local-llm; coding-agents; token-optimization; benchmarks
+2026-12-31T14:20:53Z,olivia43/fomo-referral-code-rebate50-understand-trading-tools-and-platform-operations,olivia43,0,0,region:us
+2026-12-31T14:21:05Z,AutoRLBench/armnet_gt-dsrl-c01-s1111-ep300-on-c01-day_id_14,AutoRLBench,0,0,region:us
+2026-12-31T14:22:03Z,Dario-Shit0/dataset-cfcb845963d17fc3ef7042be8b21ee85,Dario-Shit0,0,0,region:us
+2026-12-31T14:22:16Z,olivia43/phantom-referral-code-reward100-learn-the-process-of-creating-and-setting-up-a-crypto-wallet,olivia43,0,0,region:us
+2026-12-31T14:22:45Z,SnakeTn/test,SnakeTn,0,0,region:us
+2026-12-31T14:22:56Z,echo-dynamics/adaptive-memory-same-history-branching,echo-dynamics,0,0,license:cc-by-4.0; region:us
