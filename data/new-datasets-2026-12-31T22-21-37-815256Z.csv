@@ -1,0 +1,65 @@
+created_at,dataset,author,downloads,likes,tags
+2026-12-31T21:21:03Z,Koushik919/mrbunnyai-windows,Koushik919,0,0,region:us
+2026-12-31T21:21:32Z,TEARS774/Ybot,TEARS774,0,0,region:us
+2026-12-31T21:21:36Z,AutoRLBench/armnet_gt-rlt-c01-s1111-q2-ep300-on-c01-night_id_0,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot
+2026-12-31T21:22:06Z,EricSpencer00/earthcraft-shard-5,EricSpencer00,0,0,license:odbl; modality:geospatial; region:us; minecraft; geospatial
+2026-12-31T21:22:31Z,InterloperJerome/us-government-ufo-uap-records,InterloperJerome,0,0,task_categories:text-retrieval; task_categories:question-answering; language:en; license:other; size_categories:100K<n<1M; format:json; modality:tabular; modality:text; library:datasets; library:dask…
+2026-12-31T21:22:44Z,AutoRLBench/armnet_gt-rlt-c03-s1111-ep300-on-c03-night_all_0,AutoRLBench,0,0,region:us
+2026-12-31T21:27:16Z,canonset/expense-approvals,canonset,0,0,license:cc-by-4.0; size_categories:n<1K; library:harbor; region:us; rl-environment; harbor; finance; mcp; agents; tool-use
+2026-12-31T21:27:27Z,canonset/coding-tasks,canonset,0,0,license:cc-by-4.0; size_categories:n<1K; library:harbor; region:us; rl-environment; harbor; coding; code-generation; agents
+2026-12-31T21:33:09Z,yuval852/AspireVibez,yuval852,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2026-12-31T21:33:36Z,naturalinc/foreknown,naturalinc,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; benchmark;…
+2026-12-31T21:34:03Z,reactive-labs/robotics-scene-engineering,reactive-labs,0,0,task_categories:robotics; task_categories:reinforcement-learning; language:en; license:apache-2.0; size_categories:n<1K; modality:3d; modality:text; library:datasets; library:harbor; library:mlcroiss…
+2026-12-31T21:34:14Z,WadeHo/steam-ai-radar-public,WadeHo,0,0,region:us
+2026-12-31T21:34:27Z,GodFather-Jay/yt-donghua-samples,GodFather-Jay,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2026-12-31T21:34:40Z,nicklaren/cereb-grille,nicklaren,0,0,language:en; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; evaluation; local-llm; agent
+2026-12-31T21:34:53Z,alextito23/bpf-bpf-a15-en-small-v2,alextito23,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T21:35:54Z,AutoRLBench/armnet_gt-rlt-c03-s1111-ep300-on-c03-night_all_107,AutoRLBench,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; l…
+2026-12-31T21:36:30Z,apexinfrastructure369/recomputed-filings-benchmark,apexinfrastructure369,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; financial-filings; recomputa…
+2026-12-31T21:37:43Z,alextito23/bpf-bpf-a41-en-small-v2,alextito23,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T21:38:32Z,NULLFORM/bpf-A22-en,NULLFORM,0,0,task_categories:text-generation; language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; fi…
+2026-12-31T21:38:51Z,MonirBounadi/diet-of-estates-pages,MonirBounadi,0,0,language:sv; license:cc0-1.0; size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; history; sweden; parliament; ocr
+2026-12-31T21:40:46Z,alextito23/bpf-bpf-i27-en-small-v2,alextito23,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T21:41:09Z,mrrledger/yahoo-finance-movers-2026-12-31,mrrledger,0,0,task_categories:tabular-regression; language:en; license:other; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissan…
+2026-12-31T21:43:34Z,alextito23/bpf-bpf-l21-en-small-v1,alextito23,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T21:43:41Z,banbento01/backprop-a25-artificial-intelligence-en,banbento01,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2026-12-31T21:44:57Z,pufanyi/dual-x5-pour-liquid-into-cup-v3,pufanyi,0,0,language:en; modality:video; region:us; lerobot; robotics; simulation; manipulation; bimanual; fluid
+2026-12-31T21:49:18Z,namanthanki/chal-selfplay,namanthanki,0,0,license:cc-by-4.0; region:us; chess; nnue; self-play; bullet
+2026-12-31T21:49:57Z,styal/rlenv-bench-results,styal,0,0,region:us
+2026-12-31T21:51:08Z,ToolAthlon001/Annoy-PyEdu-Rs,ToolAthlon001,0,0,region:us
+2026-12-31T21:51:08Z,ToolAthlon001/Annoy-PyEdu-Rs-Raw,ToolAthlon001,0,0,region:us
+2026-12-31T21:52:14Z,omnidoc/OmniDocStructBench-LargePDF,omnidoc,0,0,task_categories:translation; task_categories:image-to-text; task_categories:document-question-answering; language:en; license:apache-2.0; size_categories:n<1K; region:us; pdf-translation; large-pdf;…
+2026-12-31T21:53:56Z,g1n0st/85bcba8fff1d792e68d513e063aa63117c470ab6,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2026-12-31T21:55:03Z,pufanyi/dual-x5-general-pickup-v3,pufanyi,0,0,language:en; modality:video; region:us; lerobot; robotics; simulation; manipulation; bimanual
+2026-12-31T21:55:12Z,uidomains/domain-registration-statistics,uidomains,0,0,language:en; license:cc-by-4.0; region:us; domains; dns; tld; cybersecurity; statistics
+2026-12-31T21:56:10Z,jamesPalmer2000/phase2c-stage2-outputs,jamesPalmer2000,0,0,region:us
+2026-12-31T21:57:04Z,usinedefrance/annuaire-usines-france,usinedefrance,0,0,language:fr; license:other; region:us; industrie; france; annuaire
+2026-12-31T21:59:20Z,NULLFORM/bpf-I52-en,NULLFORM,0,0,task_categories:text-generation; language:en; license:other; size_categories:1K<n<10K; region:us; final-bench; backpropagation-free-challenge; facility-management; physical-security; access-control;…
+2026-12-31T21:59:21Z,tingcc01/VCR_resample,tingcc01,0,0,region:us
+2026-12-31T22:00:10Z,chakkdeainews/cpu-roadtests,chakkdeainews,0,0,license:cc-by-4.0; size_categories:n<1K; region:us; local-ai; cpu; benchmark; no-gpu
+2026-12-31T22:01:24Z,Backspacz/Prompt,Backspacz,0,0,license:cc-by-4.0; region:us
+2026-12-31T22:02:09Z,MugishaTheProgrammer/Street-Bound-Box,MugishaTheProgrammer,0,0,license:mit; region:us
+2026-12-31T22:04:42Z,adamjb111/soa-s1n48-27b-any-layer-nla-start-layer48-on-d13-true-state-data-20261231,adamjb111,0,0,region:us
+2026-12-31T22:05:07Z,hansolotoro/mx-agents,hansolotoro,0,0,license:apache-2.0; region:us
+2026-12-31T22:05:24Z,Pungpungi/bpf-L21-en-std-v1,Pungpungi,0,0,task_categories:text-generation; language:en; license:other; size_categories:1K<n<10K; region:us; backpropagation-free-challenge; hobbies; games; english; standard; synthetic
+2026-12-31T22:10:15Z,banbento01/backprop-l16-rural-life-en,banbento01,0,0,region:us
+2026-12-31T22:10:23Z,g1n0st/a764027df579ee87bb1910a49c77ee17dce0b3dc,g1n0st,0,0,region:us
+2026-12-31T22:10:28Z,seermer/SkillWBench-Rain-NavSkill,seermer,0,0,region:us
+2026-12-31T22:10:30Z,seermer/SkillWBench-AnimalAppear-NavSkill,seermer,0,0,region:us
+2026-12-31T22:11:02Z,seermer/SkillWBench-PickUp-NavSkill,seermer,0,0,region:us
+2026-12-31T22:11:04Z,seermer/SkillWBench-ObjectTransform-NavSkill,seermer,0,0,region:us
+2026-12-31T22:11:43Z,HereticEvalBench/heretic-eval-bench,HereticEvalBench,0,0,language:en; language:fr; license:agpl-3.0; license:cc-by-4.0; license:cc-by-sa-3.0; license:gfdl; region:us; benchmark; evaluation; refusal; over-refusal; abliteration; llm
+2026-12-31T22:11:44Z,hamad-mohamed-bh/bpf-A32-medicine-en-standard-v1,hamad-mohamed-bh,0,0,region:us
+2026-12-31T22:11:50Z,Ehnoon/Art,Ehnoon,0,0,region:us
+2026-12-31T22:11:58Z,Rooowww/bpf-I48-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:11:59Z,Rooowww/bpf-I21-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:11:59Z,Rooowww/bpf-I47-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:12:00Z,Rooowww/bpf-I57-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:12:00Z,Rooowww/bpf-L05-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:12:01Z,Rooowww/bpf-I45-en-standard,Rooowww,0,0,region:us
+2026-12-31T22:13:06Z,tikitikum/agent-failure-atlas,tikitikum,0,0,language:ru; language:en; region:us; ai-agents; coding-agents; troubleshooting; bilingual
+2026-12-31T22:13:32Z,tikitikum/agent-benchmark,tikitikum,0,0,language:ru; language:en; region:us; mcp; agents; benchmark; regression-testing
+2026-12-31T22:17:21Z,PureOne/Narieul-VI-Superphantom-Lattice-3D-Ising,PureOne,0,0,language:en; size_categories:1K<n<10K; arxiv:2612.31314; region:us; mathematical-physics; ising-model; statistical-mechanics; combinatorics; formal-verification; lean4; exact-arithmetic
+2026-12-31T22:18:22Z,duckking032/fineweb-edu-5b-bpe32k,duckking032,0,0,region:us
+2026-12-31T22:19:27Z,g1n0st/a49910d088ba6fe78fb7eb48ce9258daaed23a84,g1n0st,0,0,region:us
+2026-12-31T22:21:29Z,hamad-mohamed-bh/bpf-I26-retail-operations-en-small-v1,hamad-mohamed-bh,0,0,region:us
