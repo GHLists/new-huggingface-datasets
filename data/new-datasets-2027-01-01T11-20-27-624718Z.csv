@@ -1,0 +1,135 @@
+created_at,dataset,author,downloads,likes,tags
+2027-01-01T10:19:42Z,mojoz/pcguy_r,mojoz,0,0,modality:text; region:us
+2027-01-01T10:19:52Z,everyinfra/dilemmabench-crossculture,everyinfra,0,0,task_categories:text-classification; task_categories:text-generation; language:en; language:zh; license:cc-by-nc-4.0; size_categories:100K<n<1M; format:json; modality:document; modality:tabular; moda…
+2027-01-01T10:20:41Z,Mehedi1137/bpf-I39-en-standard-v3,Mehedi1137,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:21:11Z,Mehedi1137/bpf-I42-en-standard-v3,Mehedi1137,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:22:11Z,JUNGU/bpf-L16-en-v30,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:1K<n<10K; region:us; backpropagation-free-challenge; L16
+2027-01-01T10:22:20Z,g1n0st/7e730386d3d695d5ff021960786e51f5ee9a89a0,g1n0st,0,0,region:us
+2027-01-01T10:23:02Z,Vwusiwiwisjsb3/fahh-midi-videos,Vwusiwiwisjsb3,0,0,region:us
+2027-01-01T10:23:18Z,g1n0st/0745cc7ec24a704ee6e369764f5df24da047251d,g1n0st,0,0,region:us
+2027-01-01T10:23:27Z,Rax000a/coco2017-noncrowd-rz12,Rax000a,0,0,region:us
+2027-01-01T10:24:07Z,karim-arginbayev-research/vidraft-a27-materials-engineering-standard-wave2-patch1,karim-arginbayev-research,0,0,language:en; license:other; size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2027-01-01T10:24:48Z,Denow/garbage-classification-demo,Denow,0,0,size_categories:10K<n<100K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2027-01-01T10:25:07Z,Regulski/bpf-A15-en-small-v11,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:25:51Z,Regulski/bpf-L21-en-small-v2,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:26:19Z,globalrobotindex/robot-statistics,globalrobotindex,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; robotics; statisti…
+2027-01-01T10:26:33Z,Regulski/bpf-I29-en-small-v4,Regulski,0,0,language:en; license:other; region:us
+2027-01-01T10:26:48Z,Mio525/vidraft-i36-games-en-v2,Mio525,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:26:50Z,Regulski/bpf-I53-en-small-v3,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:27:26Z,Regulski/bpf-A03-en-small-v3,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:27:33Z,JUNGU/bpf-L22-en-v30,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; L22
+2027-01-01T10:27:52Z,Regulski/bpf-A21-en-small-v3,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:27:55Z,Rooowww/bpf-I09-en-standard-sniper2,Rooowww,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:27:56Z,Rooowww/bpf-I35-en-standard-sniper2,Rooowww,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:28:06Z,Openwist/open-atlas-maths,Openwist,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:po…
+2027-01-01T10:28:08Z,4567kp/global-saas-trust-directory,4567kp,0,0,task_categories:tabular-classification; language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:tabular; modality:text; doi:10.57967/hf/13007; region:us; tabular; security; compliance; tru…
+2027-01-01T10:28:13Z,surajkumarmallick/HardTurns,surajkumarmallick,0,1,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; llm; post-training; fine-tuning; sft; reinforcement-learning; multi-turn; seed-prompts; evaluation;…
+2027-01-01T10:28:18Z,Openwist/open-atlas-maths-error-fix,Openwist,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:po…
+2027-01-01T10:28:19Z,Rooowww/bpf-I54-en-standard-sniper2,Rooowww,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:28:24Z,Rooowww/bpf-I11-en-standard-sniper2,Rooowww,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:28:24Z,Rooowww/bpf-I43-en-standard-sniper2,Rooowww,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:28:49Z,Regulski/bpf-L01-en-small-v6,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:29:00Z,karim-arginbayev-research/vidraft-a30-industrial-engineering-standard-wave2-b,karim-arginbayev-research,0,0,language:en; license:other; size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2027-01-01T10:29:05Z,Openwist/open-atlas-physics,Openwist,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:text; region:us; physics; stem; reasoning; error-correction; fi…
+2027-01-01T10:29:09Z,Openwist/open-atlas-physics-error-fix,Openwist,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:po…
+2027-01-01T10:29:41Z,MahdiFattahi/postgres-migration-lock-hazards,MahdiFattahi,0,0,task_categories:text-classification; task_categories:text-generation; language:en; license:mit; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; lib…
+2027-01-01T10:29:42Z,Regulski/bpf-L16-en-small-v2,Regulski,0,0,language:en; license:other; region:us
+2027-01-01T10:29:52Z,Openwist/open-atlas-engineering,Openwist,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:po…
+2027-01-01T10:29:57Z,Regulski/bpf-A08-en-small-v4,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:30:12Z,Regulski/bpf-A04-en-small-v3,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:30:26Z,Regulski/bpf-A37-en-small-v2,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:30:36Z,Openwist/open-atlas-engineering-error-fix,Openwist,0,0,task_categories:text-generation; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:po…
+2027-01-01T10:31:11Z,sandworld/agent-trajectories,sandworld,0,0,task_categories:text-generation; task_categories:reinforcement-learning; language:en; license:cc-by-nc-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; lib…
+2027-01-01T10:31:21Z,Regulski/bpf-I45-en-small-v4,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:32:21Z,Regulski/bpf-A16-en-small-v2,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:33:04Z,Regulski/bpf-A06-en-small-v4,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:33:07Z,sandworld/agent-preferences,sandworld,0,0,task_categories:text-generation; task_categories:reinforcement-learning; language:en; license:cc-by-nc-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library…
+2027-01-01T10:33:16Z,sandworld/task-learnability,sandworld,0,0,task_categories:tabular-classification; language:en; license:cc-by-nc-4.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library…
+2027-01-01T10:33:25Z,pkumar0075/bpf-A14-en-standard-world-atlas-prose,pkumar0075,0,0,task_categories:text-generation; language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; ba…
+2027-01-01T10:33:49Z,Regulski/bpf-A09-en-small-v3,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:34:11Z,LLukas22/ferrisfeast-plate-lens-data,LLukas22,0,0,task_categories:image-classification; language:de; license:other; size_categories:10K<n<100K; format:parquet; modality:image; modality:text; modality:timeseries; library:datasets; library:dask; libra…
+2027-01-01T10:34:12Z,redherring21/IWM-Unified-Datasets,redherring21,0,0,region:us
+2027-01-01T10:34:27Z,hongcsd/china-travel-open-data,hongcsd,0,0,task_categories:tabular-classification; task_categories:question-answering; language:en; license:cc-by-4.0; size_categories:n<1K; region:us; china-travel; visa-policy; transit-ports; public-transit;…
+2027-01-01T10:34:31Z,Regulski/bpf-A01-en-small-v3,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:35:26Z,Regulski/bpf-A07-en-small-v3,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:35:26Z,JUNGU/bpf-L09-en-v30,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:1K<n<10K; region:us; backpropagation-free-challenge; L09
+2027-01-01T10:35:43Z,Regulski/bpf-A11-en-small-v3,Regulski,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:35:58Z,Shaunak02/langgrasp-pick-mug,Shaunak02,0,0,region:us
+2027-01-01T10:37:30Z,NULLFORM/bpf-I34-en,NULLFORM,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2027-01-01T10:38:35Z,karmen-beatapi/grok-5-beta-prompts-and-benchmarks,karmen-beatapi,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; gr…
+2027-01-01T10:38:40Z,karim-arginbayev-research/vidraft-a24-computer-science-standard-wave1,karim-arginbayev-research,0,0,region:us
+2027-01-01T10:39:32Z,askcrawl/doubao-app-vs-official-api,askcrawl,0,0,language:zh; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; t…
+2027-01-01T10:40:31Z,askcrawl/how-ai-finds-export-factories,askcrawl,0,0,language:en; language:zh; license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; t…
+2027-01-01T10:41:05Z,rvc-fan-7284/miaoyin-rvc-models,rvc-fan-7284,0,0,language:zh; language:en; license:other; modality:audio; region:us; rvc; voice-conversion; audio; voice-models
+2027-01-01T10:41:06Z,g1n0st/d23306c5581b8135017cbdb051a585bcdd531c05,g1n0st,0,0,region:us
+2027-01-01T10:41:07Z,frohrweck/gwalther-simler-zurich-htr,frohrweck,0,0,language:la; language:de; license:cc-by-4.0; region:us; historical-manuscripts; htr; ocr; kraken; reformation; zurich; rudolf-gwalther; wickiana; digital-humanities
+2027-01-01T10:41:59Z,frohrweck/gwalther-simler-zurich-enrichment,frohrweck,0,0,language:en; language:de; language:la; license:cc-by-4.0; region:us
+2027-01-01T10:43:17Z,Souta30903/NPC-Valence-Arousal,Souta30903,0,0,license:apache-2.0; size_categories:10K<n<100K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:43:30Z,OpenPhysLab/SmolRUA-VL-2B-SFT-LIBERO-eval-results,OpenPhysLab,0,0,modality:image; region:us; rua-leaderboard; robotics; evaluation; libero
+2027-01-01T10:44:52Z,g1n0st/95fdd2886928d73bd93997061776c5b81928fa1e,g1n0st,0,0,region:us
+2027-01-01T10:44:52Z,g1n0st/a328600dff3ff703b6415508babb977711e4d210,g1n0st,0,0,region:us
+2027-01-01T10:44:59Z,spattinson/simple-simulated-3d-printing-factories,spattinson,0,0,license:cc-by-4.0; size_categories:1K<n<10K; format:csv; modality:tabular; modality:timeseries; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; tabular; timeseries;…
+2027-01-01T10:45:16Z,Nitech1/kafria-images,Nitech1,0,0,modality:image; region:us
+2027-01-01T10:46:33Z,directdataset/sephora-canada-products-free-dataset,directdataset,0,0,language:en; license:other; size_categories:n<1K; format:parquet; modality:image; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; se…
+2027-01-01T10:47:19Z,rvc-fan-7284/miaoyin-store-guide,rvc-fan-7284,0,0,region:us
+2027-01-01T10:47:27Z,VanaLabs/quran-audio,VanaLabs,0,0,size_categories:1K<n<10K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2027-01-01T10:49:09Z,rvc-fan-7284/what-is-rvc,rvc-fan-7284,0,0,region:us
+2027-01-01T10:49:15Z,SaiKrishna2404/Cynaptics_Spring_Inductions_2027,SaiKrishna2404,0,0,task_categories:image-classification; language:en; license:other; size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us; campus; iit-indore; image…
+2027-01-01T10:49:27Z,g1n0st/35f5015afa5fa56a122699cf52cf326e07ca7af7,g1n0st,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:50:05Z,g1n0st/0556116dc65ebcbc816eb51145166d8527aa324c,g1n0st,0,0,region:us
+2027-01-01T10:50:46Z,huowudi/hcphotos-images,huowudi,0,0,region:us
+2027-01-01T10:51:09Z,Rooowww/bpf-A21-en-standard-sniper2,Rooowww,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:51:18Z,Madgo123/bpf-l21-hobbies-en-standard,Madgo123,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:51:48Z,LesTableaux/marches-publics-france-mensuel,LesTableaux,0,0,task_categories:tabular-classification; task_categories:text-classification; language:fr; license:etalab-2.0; size_categories:n<1K; region:us; marchés publics; commande publique; DECP; Sirene; public…
+2027-01-01T10:52:17Z,unikai/bpf-I27-en-v3,unikai,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge
+2027-01-01T10:53:24Z,Madgo123/bpf-a24-computer-science-en-standard,Madgo123,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:53:53Z,masar77/hekayat-audio,masar77,0,0,region:us
+2027-01-01T10:54:22Z,PureOne/Crimson-Spike-IV-Programmable-Matter,PureOne,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; programmable-matter; mechanical-compu…
+2027-01-01T10:54:44Z,Madgo123/bpf-a02-foreign-languages-en-standard,Madgo123,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:55:19Z,Gazurduy/bpf-I36-games-mix-en,Gazurduy,0,0,region:us
+2027-01-01T10:55:41Z,unikai/bpf-L18-en-small1,unikai,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:55:57Z,g1n0st/065013f1fbd40e5d11fac6f25d77abc9f8340e56,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2027-01-01T10:56:08Z,eclectic-harness-packs/packs,eclectic-harness-packs,0,0,license:other; region:us
+2027-01-01T10:56:39Z,zuhri025/ur-pokka-mixrefs,zuhri025,0,0,task_categories:text-to-speech; language:ur; size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; t…
+2027-01-01T10:57:04Z,JUNGU/bpf-L01-en-v30,JUNGU,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; L01
+2027-01-01T10:57:11Z,Madgo123/bpf-i51-hr-recruiting-en-standard,Madgo123,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:57:45Z,unikai/bpf-I32-en-small1,unikai,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T10:58:48Z,Mio525/vidraft-a24-computer-science-en-v2,Mio525,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:00:03Z,Alabsgold/ClimateWatch-ARIA-Lagos,Alabsgold,0,1,region:us
+2027-01-01T11:00:08Z,DxAthing-contests/bpf-i35-en-v6,DxAthing-contests,0,0,language:en; license:other; region:us; telecommunications; networking; backpropagation-free-challenge
+2027-01-01T11:03:08Z,Ankitverma353/noria-input,Ankitverma353,0,0,region:us
+2027-01-01T11:03:08Z,hamad-mohamed-bh/bpf-I49-rd-services-en-standard-v1,hamad-mohamed-bh,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:03:17Z,prabhuswamiji/indian-food-nutrition,prabhuswamiji,0,0,task_categories:tabular-classification; task_categories:tabular-regression; language:en; language:hi; license:cc0-1.0; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datas…
+2027-01-01T11:05:00Z,Lilambd/bpf-a15-ko,Lilambd,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:05:26Z,Lilambd/bpf-a17-ko,Lilambd,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:05:54Z,Lilambd/bpf-a22-ko,Lilambd,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:09:04Z,Mehedi1137/bpf-A24-en-standard-v6,Mehedi1137,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:09:21Z,Mehedi1137/bpf-I41-en-standard-v6,Mehedi1137,0,0,license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:09:39Z,ntp140205/W-JEPA-artifacts,ntp140205,0,0,license:mit; modality:tabular; region:us; w-jepa; jepa; optimal-transport; sliced-wasserstein; uncertainty; tabular; graph; icwm-2027
+2027-01-01T11:10:14Z,Niswarathh/BrazilianE-commerceanalysis,Niswarathh,0,0,region:us
+2027-01-01T11:10:36Z,pufanyi/dual-x5-pour-by-language-v3,pufanyi,0,0,region:us
+2027-01-01T11:10:49Z,Karmane/fda-drug-patent-exclusivity-expiry-2027,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; fda; ora…
+2027-01-01T11:11:58Z,zuhri025/ur-pokka-batched,zuhri025,0,0,task_categories:text-to-speech; language:ur; size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us; t…
+2027-01-01T11:12:16Z,NULLFORM/bpf-I02-en,NULLFORM,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2027-01-01T11:13:13Z,Lucas12122002/stardew-valley-field,Lucas12122002,0,0,license:apache-2.0; size_categories:n<1K; modality:video; library:datasets; library:mlcroissant; region:us; robotics; simulation; mujoco
+2027-01-01T11:13:44Z,yuewuyin/Infinigen-Light,yuewuyin,0,0,license:cc-by-4.0; region:us
+2027-01-01T11:13:53Z,Rooowww/bpf-A18-en-standard-sniper2,Rooowww,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:14:11Z,Rooowww/bpf-I45-en-standard-sniper2,Rooowww,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:14:13Z,NotYus/gta6,NotYus,0,0,region:us
+2027-01-01T11:14:28Z,Karmane/fda-drug-patent-exclusivity-expiry-2027-sample,Karmane,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; fda; orange-bo…
+2027-01-01T11:14:37Z,Rooowww/bpf-I50-en-standard-sniper2,Rooowww,0,0,region:us
+2027-01-01T11:14:42Z,Rooowww/bpf-A05-en-standard-sniper2,Rooowww,0,0,size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:14:42Z,Rooowww/bpf-I07-en-standard-sniper2,Rooowww,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:14:42Z,Rooowww/bpf-I15-en-standard-sniper2,Rooowww,0,0,region:us
+2027-01-01T11:15:23Z,Onlarda/ehlitahkik-sfz-enstrumanlar,Onlarda,0,0,size_categories:n<1K; format:audiofolder; modality:audio; library:datasets; library:mlcroissant; region:us
+2027-01-01T11:16:13Z,berilanadut/beril-kimlik-dataset,berilanadut,0,0,size_categories:n<1K; format:parquet; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:16:18Z,Jalina/lanka-crop-yield,Jalina,0,1,task_categories:tabular-regression; language:en; license:other; size_categories:1K<n<10K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroi…
+2027-01-01T11:17:16Z,NULLFORM/bpf-I33-en,NULLFORM,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; final-bench; backpropagation-free-challenge; food-service; cooking; culinary; food-safety; haccp; f…
+2027-01-01T11:17:29Z,Musab6969/flutter-issue-rag-artifacts,Musab6969,0,0,size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-01T11:18:08Z,archivum-project/bpf-I27-railways-en-standard-v1,archivum-project,0,0,region:us
+2027-01-01T11:18:10Z,testbot2022/cyber,testbot2022,0,0,region:us
+2027-01-01T11:18:26Z,shjkv/ftm-msha-statutory-check,shjkv,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2027-01-01T11:18:46Z,shjkv/peppol-uk-waste-epr,shjkv,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2027-01-01T11:18:54Z,shjkv/e1-law-review-msha-temporal,shjkv,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2027-01-01T11:19:00Z,shjkv/e2-medical-org-npi-ccn,shjkv,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2027-01-01T11:19:07Z,shjkv/e3-audit-eia-uk-waste-negative-space,shjkv,0,0,region:us
