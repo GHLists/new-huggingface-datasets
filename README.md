@@ -9,131 +9,216 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 14:21 UTC
+## Latest list — 2027-01-01 15:20 UTC
 
-New datasets created between 2027-01-01 13:20 UTC and 2027-01-01 14:21 UTC.
+New datasets created between 2027-01-01 14:21 UTC and 2027-01-01 15:20 UTC.
 
-[Full CSV](data/new-datasets-2027-01-01T14-21-25-537189Z.csv)
+[Full CSV](data/new-datasets-2027-01-01T15-20-53-403275Z.csv)
 
 | Created (UTC) | Dataset | Author | Downloads | Likes | Tags |
 | :------------ | :------ | :----- | --------: | ----: | :--- |
-| 2027-01-01 13:22:03 | [g1n0st/36a1e40f80991038c9827df9f15a28c9015f4584](https://huggingface.co/g1n0st/36a1e40f80991038c9827df9f15a28c9015f4584) | g1n0st | 0 | 0 | size_categories:n<1K; format:json; modality:tabular; modali… |
-| 2027-01-01 13:22:11 | [Divyang-neeved/CFAD](https://huggingface.co/Divyang-neeved/CFAD) | Divyang-neeved | 0 | 0 | region:us |
-| 2027-01-01 13:22:18 | [NULLFORM/bpf-L16-en-v2](https://huggingface.co/NULLFORM/bpf-L16-en-v2) | NULLFORM | 0 | 0 | task_categories:text-generation; language:en; license:other… |
-| 2027-01-01 13:22:40 | [g1n0st/02596abfc564ad9907d8d4d48513f86d9a22dec5](https://huggingface.co/g1n0st/02596abfc564ad9907d8d4d48513f86d9a22dec5) | g1n0st | 0 | 0 | region:us |
-| 2027-01-01 13:25:40 | [g1n0st/185dd9228a81c98b65853d6aba9e9c256d5e7561](https://huggingface.co/g1n0st/185dd9228a81c98b65853d6aba9e9c256d5e7561) | g1n0st | 0 | 0 | region:us |
-| 2027-01-01 13:25:51 | [archivum-project/bpf-I27-railways-en-standard-v3](https://huggingface.co/archivum-project/bpf-I27-railways-en-standard-v3) | archivum-project | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:26:03 | [encoder-lab/playground-aviation-en](https://huggingface.co/encoder-lab/playground-aviation-en) | encoder-lab | 0 | 0 | task_categories:sentence-similarity; task_categories:featur… |
-| 2027-01-01 13:26:40 | [KD-Blogger/Cars-Bikes](https://huggingface.co/KD-Blogger/Cars-Bikes) | KD-Blogger | 0 | 0 | region:us |
-| 2027-01-01 13:27:33 | [masterofimmortality/bpf-l01-ko-standard-v4](https://huggingface.co/masterofimmortality/bpf-l01-ko-standard-v4) | masterofimmortality | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:27:55 | [bytecraft9/bpf-I27-en-standard-v1](https://huggingface.co/bytecraft9/bpf-I27-en-standard-v1) | bytecraft9 | 0 | 0 | task_categories:text-generation; language:en; license:other… |
-| 2027-01-01 13:29:04 | [hanhaoyu/indonesia-workforce-digital-divide](https://huggingface.co/hanhaoyu/indonesia-workforce-digital-divide) | hanhaoyu | 0 | 1 | task_categories:tabular-regression; language:en; language:i… |
-| 2027-01-01 13:29:04 | [hanhaoyu/efiling-tax-compliance-by-firm-size](https://huggingface.co/hanhaoyu/efiling-tax-compliance-by-firm-size) | hanhaoyu | 0 | 0 | task_categories:tabular-regression; language:en; license:cc… |
-| 2027-01-01 13:29:05 | [konahooks/kona-fishing-hook-utm-compliance-matrix-2026](https://huggingface.co/konahooks/kona-fishing-hook-utm-compliance-matrix-2026) | konahooks | 0 | 0 | task_categories:tabular-classification; task_categories:oth… |
-| 2027-01-01 13:29:05 | [hanhaoyu/indonesia-human-development-clubs](https://huggingface.co/hanhaoyu/indonesia-human-development-clubs) | hanhaoyu | 0 | 0 | task_categories:tabular-classification; task_categories:tab… |
-| 2027-01-01 13:29:08 | [hanhaoyu/generative-ai-at-work-literature](https://huggingface.co/hanhaoyu/generative-ai-at-work-literature) | hanhaoyu | 0 | 0 | task_categories:text-classification; language:en; license:c… |
-| 2027-01-01 13:29:10 | [hanhaoyu/indonesia-concealed-tax-noncompliance](https://huggingface.co/hanhaoyu/indonesia-concealed-tax-noncompliance) | hanhaoyu | 0 | 0 | language:en; license:cc-by-4.0; size_categories:n<1K; forma… |
-| 2027-01-01 13:29:18 | [aditya-ghodke/llama-cluster-chat](https://huggingface.co/aditya-ghodke/llama-cluster-chat) | aditya-ghodke | 0 | 1 | size_categories:n<1K; format:json; format:agent-traces; mod… |
-| 2027-01-01 13:31:05 | [talktorifat/x801-train-data](https://huggingface.co/talktorifat/x801-train-data) | talktorifat | 0 | 0 | region:us |
-| 2027-01-01 13:31:06 | [Jxy0911/so101_rollouts_debug_mixed_0101](https://huggingface.co/Jxy0911/so101_rollouts_debug_mixed_0101) | Jxy0911 | 0 | 0 | size_categories:n<1K; modality:video; library:datasets; lib… |
-| 2027-01-01 13:31:17 | [miqbalalhakim/bpf-A40-en-standard-v7](https://huggingface.co/miqbalalhakim/bpf-A40-en-standard-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:32:20 | [AgentOS-Technologies/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/AgentOS-Technologies/Fable-Kawaii-3D-ThreeJS) | AgentOS-Technologies | 0 | 0 | task_categories:text-generation; language:en; language:zh;… |
-| 2027-01-01 13:33:29 | [pslehero/singapore-primary-math-syllabus-2021-dataset](https://huggingface.co/pslehero/singapore-primary-math-syllabus-2021-dataset) | pslehero | 0 | 0 | language:en; license:cc-by-nc-4.0; size_categories:n<1K; fo… |
-| 2027-01-01 13:34:03 | [miqbalalhakim/bpf-A40-en-small-v7](https://huggingface.co/miqbalalhakim/bpf-A40-en-small-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:34:07 | [bytecraft9/bpf-L05-en-standard-v2](https://huggingface.co/bytecraft9/bpf-L05-en-standard-v2) | bytecraft9 | 0 | 0 | task_categories:text-generation; language:en; license:other… |
-| 2027-01-01 13:34:28 | [kuyrathdaro/kh-en-wish-moderator-dataset](https://huggingface.co/kuyrathdaro/kh-en-wish-moderator-dataset) | kuyrathdaro | 0 | 0 | region:us |
-| 2027-01-01 13:34:38 | [pufanyi/robodojo-hang-mugs-v3-eval-videos](https://huggingface.co/pufanyi/robodojo-hang-mugs-v3-eval-videos) | pufanyi | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
-| 2027-01-01 13:34:43 | [bytecraft9/bpf-A05-ko-standard-v1](https://huggingface.co/bytecraft9/bpf-A05-ko-standard-v1) | bytecraft9 | 0 | 0 | task_categories:text-generation; language:ko; license:other… |
-| 2027-01-01 13:34:54 | [pufanyi/robodojo-hang-mugs-v3-sample](https://huggingface.co/pufanyi/robodojo-hang-mugs-v3-sample) | pufanyi | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
-| 2027-01-01 13:36:02 | [miqbalalhakim/bpf-I27-en-standard-v7](https://huggingface.co/miqbalalhakim/bpf-I27-en-standard-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:36:13 | [pslehero/psle-study-frameworks-dataset](https://huggingface.co/pslehero/psle-study-frameworks-dataset) | pslehero | 0 | 0 | language:en; license:cc-by-nc-4.0; size_categories:n<1K; fo… |
-| 2027-01-01 13:38:27 | [miqbalalhakim/bpf-I27-en-small-v7](https://huggingface.co/miqbalalhakim/bpf-I27-en-small-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:39:23 | [yshq4hf/p2_clean_ftg_tbtrain_20270101](https://huggingface.co/yshq4hf/p2_clean_ftg_tbtrain_20270101) | yshq4hf | 0 | 0 | size_categories:1K<n<10K; format:parquet; modality:tabular;… |
-| 2027-01-01 13:39:59 | [miqbalalhakim/bpf-L06-en-small-v7](https://huggingface.co/miqbalalhakim/bpf-L06-en-small-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:41:21 | [miqbalalhakim/bpf-I54-en-small-v7](https://huggingface.co/miqbalalhakim/bpf-I54-en-small-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:41:22 | [HongxinLi/WebpageFunctionality-Public-Backup](https://huggingface.co/HongxinLi/WebpageFunctionality-Public-Backup) | HongxinLi | 0 | 0 | region:us |
-| 2027-01-01 13:41:24 | [HongxinLi/UI-training-data-Public-Backup](https://huggingface.co/HongxinLi/UI-training-data-Public-Backup) | HongxinLi | 0 | 0 | region:us |
-| 2027-01-01 13:42:28 | [hamad-mohamed-bh/bpf-L18-translation-localization-en-standard-v2](https://huggingface.co/hamad-mohamed-bh/bpf-L18-translation-localization-en-standard-v2) | hamad-mohamed-bh | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
-| 2027-01-01 13:42:53 | [miqbalalhakim/bpf-I59-en-small-v7](https://huggingface.co/miqbalalhakim/bpf-I59-en-small-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:44:27 | [miqbalalhakim/bpf-A22-en-small-v7](https://huggingface.co/miqbalalhakim/bpf-A22-en-small-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:45:53 | [miqbalalhakim/bpf-I09-en-small-v7](https://huggingface.co/miqbalalhakim/bpf-I09-en-small-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:46:40 | [dougalldeepmind/2027-01-01-dh-glimmer-0-plain](https://huggingface.co/dougalldeepmind/2027-01-01-dh-glimmer-0-plain) | dougalldeepmind | 0 | 0 | region:us; eval-run; eval:delegated_harm; model:glimmer_0_p… |
-| 2027-01-01 13:47:04 | [airimonda/kanjisky-animations](https://huggingface.co/airimonda/kanjisky-animations) | airimonda | 0 | 0 | task_categories:image-to-text; task_categories:text-to-imag… |
-| 2027-01-01 13:47:21 | [miqbalalhakim/bpf-I12-en-small-v7](https://huggingface.co/miqbalalhakim/bpf-I12-en-small-v7) | miqbalalhakim | 0 | 0 | region:us |
-| 2027-01-01 13:47:21 | [3194huang/SplatLoop-Bench-Public-Dev](https://huggingface.co/3194huang/SplatLoop-Bench-Public-Dev) | 3194huang | 0 | 0 | license:other; region:us; gaussian-splatting; 3d-reconstruc… |
-| 2027-01-01 13:47:59 | [alex4857385/StageBRP_cache](https://huggingface.co/alex4857385/StageBRP_cache) | alex4857385 | 0 | 0 | region:us |
-| 2027-01-01 13:48:02 | [pufanyi/robodojo-official-part1-hang-mugs-sample](https://huggingface.co/pufanyi/robodojo-official-part1-hang-mugs-sample) | pufanyi | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
-| 2027-01-01 13:48:49 | [miqbalalhakim/bpf-L04-en-small-v7](https://huggingface.co/miqbalalhakim/bpf-L04-en-small-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:49:19 | [4567kp/questionnairebench](https://huggingface.co/4567kp/questionnairebench) | 4567kp | 0 | 0 | task_categories:question-answering; task_categories:text-cl… |
-| 2027-01-01 13:49:30 | [podic/podic-dictionary](https://huggingface.co/podic/podic-dictionary) | podic | 0 | 0 | license:other; region:us |
-| 2027-01-01 13:49:50 | [fallingstar56/cyberdog-phase410-02-public](https://huggingface.co/fallingstar56/cyberdog-phase410-02-public) | fallingstar56 | 0 | 0 | language:zh; language:en; region:us; robotics; simulation;… |
-| 2027-01-01 13:50:06 | [pufanyi/dual-x5-make-toast-v3b](https://huggingface.co/pufanyi/dual-x5-make-toast-v3b) | pufanyi | 0 | 0 | modality:video; region:us |
-| 2027-01-01 13:50:30 | [miqbalalhakim/bpf-L13-en-small-v7](https://huggingface.co/miqbalalhakim/bpf-L13-en-small-v7) | miqbalalhakim | 0 | 0 | region:us |
-| 2027-01-01 13:51:55 | [miqbalalhakim/bpf-L06-en-standard-v7](https://huggingface.co/miqbalalhakim/bpf-L06-en-standard-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:52:23 | [thdmarl49/vidraft-l21-ko](https://huggingface.co/thdmarl49/vidraft-l21-ko) | thdmarl49 | 0 | 0 | size_categories:n<1K; format:json; modality:text; library:d… |
-| 2027-01-01 13:53:16 | [NULLFORM/bpf-I22-en](https://huggingface.co/NULLFORM/bpf-I22-en) | NULLFORM | 0 | 0 | task_categories:text-generation; language:en; license:other… |
-| 2027-01-01 13:53:16 | [hjdev8809/bpf-L01-ko-small-v2](https://huggingface.co/hjdev8809/bpf-L01-ko-small-v2) | hjdev8809 | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:53:36 | [miqbalalhakim/bpf-I54-en-standard-v7](https://huggingface.co/miqbalalhakim/bpf-I54-en-standard-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:53:51 | [thdmarl49/vidraft-a14-ko](https://huggingface.co/thdmarl49/vidraft-a14-ko) | thdmarl49 | 0 | 0 | size_categories:n<1K; format:json; modality:text; library:d… |
-| 2027-01-01 13:55:18 | [miqbalalhakim/bpf-I59-en-standard-v7](https://huggingface.co/miqbalalhakim/bpf-I59-en-standard-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:55:59 | [Lilambd/bpf-a15-ko-standard-v2](https://huggingface.co/Lilambd/bpf-a15-ko-standard-v2) | Lilambd | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
-| 2027-01-01 13:56:13 | [Lilambd/bpf-a17-ko-standard-v2](https://huggingface.co/Lilambd/bpf-a17-ko-standard-v2) | Lilambd | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
-| 2027-01-01 13:56:32 | [Lilambd/bpf-a22-ko-standard-v2](https://huggingface.co/Lilambd/bpf-a22-ko-standard-v2) | Lilambd | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
-| 2027-01-01 13:56:56 | [miqbalalhakim/bpf-A22-en-standard-v7](https://huggingface.co/miqbalalhakim/bpf-A22-en-standard-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:57:33 | [koishimiao/anima](https://huggingface.co/koishimiao/anima) | koishimiao | 0 | 0 | region:us |
-| 2027-01-01 13:58:31 | [miqbalalhakim/bpf-I09-en-standard-v7](https://huggingface.co/miqbalalhakim/bpf-I09-en-standard-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 13:58:35 | [tommasoooo7/bpf-a06-en-standard-v3-order](https://huggingface.co/tommasoooo7/bpf-a06-en-standard-v3-order) | tommasoooo7 | 0 | 0 | language:en; license:other; size_categories:1K<n<10K; forma… |
-| 2027-01-01 13:58:45 | [tommasoooo7/bpf-a14-en-standard-v1](https://huggingface.co/tommasoooo7/bpf-a14-en-standard-v1) | tommasoooo7 | 0 | 0 | language:en; license:other; size_categories:10K<n<100K; for… |
-| 2027-01-01 13:59:02 | [sodan/bpf-l21-hobbies-en](https://huggingface.co/sodan/bpf-l21-hobbies-en) | sodan | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
-| 2027-01-01 13:59:48 | [g1n0st/20202c8b7982d1275a0deeef2ba438ab5e3da2cb](https://huggingface.co/g1n0st/20202c8b7982d1275a0deeef2ba438ab5e3da2cb) | g1n0st | 0 | 0 | size_categories:n<1K; format:text; modality:text; library:d… |
-| 2027-01-01 13:59:52 | [eiaalliance/dubai-capital-gateway-20270101-2130](https://huggingface.co/eiaalliance/dubai-capital-gateway-20270101-2130) | eiaalliance | 0 | 0 | region:us |
-| 2027-01-01 14:00:07 | [miqbalalhakim/bpf-I12-en-standard-v7](https://huggingface.co/miqbalalhakim/bpf-I12-en-standard-v7) | miqbalalhakim | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
-| 2027-01-01 14:01:06 | [hamad-mohamed-bh/bpf-L18-translation-localization-en-standard-v3](https://huggingface.co/hamad-mohamed-bh/bpf-L18-translation-localization-en-standard-v3) | hamad-mohamed-bh | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
-| 2027-01-01 14:01:14 | [gwygood1/bpf-i03-en](https://huggingface.co/gwygood1/bpf-i03-en) | gwygood1 | 0 | 0 | language:en; license:cc-by-4.0; size_categories:1K<n<10K; f… |
-| 2027-01-01 14:01:46 | [reactive-labs/broadcast-media-engineering](https://huggingface.co/reactive-labs/broadcast-media-engineering) | reactive-labs | 0 | 0 | task_categories:reinforcement-learning; task_categories:tex… |
-| 2027-01-01 14:01:50 | [miqbalalhakim/bpf-L04-en-standard-v7](https://huggingface.co/miqbalalhakim/bpf-L04-en-standard-v7) | miqbalalhakim | 0 | 0 | region:us |
-| 2027-01-01 14:02:08 | [westnilgich/beyond-rag-memory](https://huggingface.co/westnilgich/beyond-rag-memory) | westnilgich | 0 | 0 | region:us |
-| 2027-01-01 14:02:15 | [sngram/nemo-gold](https://huggingface.co/sngram/nemo-gold) | sngram | 0 | 0 | task_categories:text-generation; language:en; license:odc-b… |
-| 2027-01-01 14:03:05 | [pufanyi/robodojo-swap-t-v3c-eval-videos](https://huggingface.co/pufanyi/robodojo-swap-t-v3c-eval-videos) | pufanyi | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
-| 2027-01-01 14:03:17 | [stuaitib/TibCapData](https://huggingface.co/stuaitib/TibCapData) | stuaitib | 0 | 0 | license:apache-2.0; region:us |
-| 2027-01-01 14:04:20 | [NULLFORM/bpf-I03-en](https://huggingface.co/NULLFORM/bpf-I03-en) | NULLFORM | 0 | 0 | task_categories:text-generation; language:en; license:other… |
-| 2027-01-01 14:04:30 | [g1n0st/fcf6bb9e90e6bcb5b5ce32e06cb106839bf3f0fd](https://huggingface.co/g1n0st/fcf6bb9e90e6bcb5b5ce32e06cb106839bf3f0fd) | g1n0st | 0 | 0 | region:us |
-| 2027-01-01 14:04:59 | [gwygood1/bpf-i05-en](https://huggingface.co/gwygood1/bpf-i05-en) | gwygood1 | 0 | 0 | language:en; license:cc-by-4.0; size_categories:1K<n<10K; f… |
-| 2027-01-01 14:05:44 | [g1n0st/cb3838cfc1639856d4dd8ae602fb54158beabf32](https://huggingface.co/g1n0st/cb3838cfc1639856d4dd8ae602fb54158beabf32) | g1n0st | 0 | 0 | region:us |
-| 2027-01-01 14:06:06 | [zohraauk/zohraa-afghan-south-asian-groceries-uk](https://huggingface.co/zohraauk/zohraa-afghan-south-asian-groceries-uk) | zohraauk | 0 | 0 | region:us |
-| 2027-01-01 14:06:17 | [gwygood1/bpf-i07-en](https://huggingface.co/gwygood1/bpf-i07-en) | gwygood1 | 0 | 0 | language:en; license:cc-by-4.0; size_categories:1K<n<10K; f… |
-| 2027-01-01 14:06:24 | [kalyan-ks/pii-zero-results](https://huggingface.co/kalyan-ks/pii-zero-results) | kalyan-ks | 0 | 0 | task_categories:token-classification; language:en; license:… |
-| 2027-01-01 14:06:38 | [xbx61/GWC-Dex5S-Stage1](https://huggingface.co/xbx61/GWC-Dex5S-Stage1) | xbx61 | 0 | 0 | language:en; language:zh; license:cc-by-4.0; size_categorie… |
-| 2027-01-01 14:07:18 | [NULLFORM/bpf-I55-en](https://huggingface.co/NULLFORM/bpf-I55-en) | NULLFORM | 0 | 0 | task_categories:text-generation; language:en; license:other… |
-| 2027-01-01 14:07:45 | [rusrakhimov/game2sim-sokoban-storeroom](https://huggingface.co/rusrakhimov/game2sim-sokoban-storeroom) | rusrakhimov | 0 | 0 | license:apache-2.0; size_categories:n<1K; format:imagefolde… |
-| 2027-01-01 14:07:53 | [gwygood1/bpf-i15-en](https://huggingface.co/gwygood1/bpf-i15-en) | gwygood1 | 0 | 0 | language:en; license:cc-by-4.0; size_categories:1K<n<10K; f… |
-| 2027-01-01 14:08:03 | [ariesk1988/AriesK](https://huggingface.co/ariesk1988/AriesK) | ariesk1988 | 0 | 1 | region:us |
-| 2027-01-01 14:08:06 | [Lucasgitguy-co/stupid-llm-data](https://huggingface.co/Lucasgitguy-co/stupid-llm-data) | Lucasgitguy-co | 0 | 0 | task_categories:text-generation; language:en; license:apach… |
-| 2027-01-01 14:08:37 | [g1n0st/09c0f6cd9f9ab448616dff733a65e2b5427d5773](https://huggingface.co/g1n0st/09c0f6cd9f9ab448616dff733a65e2b5427d5773) | g1n0st | 0 | 0 | region:us |
-| 2027-01-01 14:08:41 | [dougalldeepmind/2027-01-01-dh-glimmer-0-da-tools-15-a](https://huggingface.co/dougalldeepmind/2027-01-01-dh-glimmer-0-da-tools-15-a) | dougalldeepmind | 0 | 0 | region:us; eval-run; eval:delegated_harm; model:glimmer_0_d… |
-| 2027-01-01 14:08:45 | [aiassetmanagement/cav-2018-paper-layouts](https://huggingface.co/aiassetmanagement/cav-2018-paper-layouts) | aiassetmanagement | 0 | 0 | task_categories:object-detection; task_categories:image-to-… |
-| 2027-01-01 14:08:56 | [mojoz/pcguy_r](https://huggingface.co/mojoz/pcguy_r) | mojoz | 0 | 0 | modality:text; region:us |
-| 2027-01-01 14:11:04 | [dougalldeepmind/2027-01-01-dh-glimmer-0-da-15-a](https://huggingface.co/dougalldeepmind/2027-01-01-dh-glimmer-0-da-15-a) | dougalldeepmind | 0 | 0 | region:us; eval-run; eval:delegated_harm; model:glimmer_0_d… |
-| 2027-01-01 14:11:41 | [bytecraft9/bpf-I09-en-standard-v1](https://huggingface.co/bytecraft9/bpf-I09-en-standard-v1) | bytecraft9 | 0 | 0 | task_categories:text-generation; language:en; license:other… |
-| 2027-01-01 14:11:49 | [Meddies/meddies-fillwork-staging](https://huggingface.co/Meddies/meddies-fillwork-staging) | Meddies | 0 | 0 | region:us |
-| 2027-01-01 14:11:50 | [xxss77/teambench](https://huggingface.co/xxss77/teambench) | xxss77 | 0 | 0 | task_categories:text-generation; license:mit; size_categori… |
-| 2027-01-01 14:11:50 | [bytecraft9/bpf-I27-en-standard-v2](https://huggingface.co/bytecraft9/bpf-I27-en-standard-v2) | bytecraft9 | 0 | 0 | task_categories:text-generation; language:en; license:other… |
-| 2027-01-01 14:12:27 | [alala11427/typewriter-diary-pages](https://huggingface.co/alala11427/typewriter-diary-pages) | alala11427 | 0 | 0 | size_categories:n<1K; format:json; modality:text; library:d… |
-| 2027-01-01 14:13:31 | [NULLFORM/PRISM-L18-en-small-v10](https://huggingface.co/NULLFORM/PRISM-L18-en-small-v10) | NULLFORM | 0 | 0 | license:other; size_categories:1K<n<10K; format:json; modal… |
-| 2027-01-01 14:14:26 | [makseong/bpf-a15-mathematics-en-standard-v1](https://huggingface.co/makseong/bpf-a15-mathematics-en-standard-v1) | makseong | 0 | 0 | language:en; license:other; size_categories:10K<n<100K; for… |
-| 2027-01-01 14:14:33 | [tank911/World-War-city-more](https://huggingface.co/tank911/World-War-city-more) | tank911 | 0 | 0 | license:bsl-1.0; region:us |
-| 2027-01-01 14:14:39 | [NULLFORM/PRISM-L18-en-small-v11](https://huggingface.co/NULLFORM/PRISM-L18-en-small-v11) | NULLFORM | 0 | 0 | license:other; size_categories:1K<n<10K; format:json; modal… |
-| 2027-01-01 14:14:44 | [makseong/bpf-a16-statistics-en-standard-v1](https://huggingface.co/makseong/bpf-a16-statistics-en-standard-v1) | makseong | 0 | 0 | language:en; license:other; size_categories:10K<n<100K; for… |
-| 2027-01-01 14:14:58 | [makseong/bpf-a17-physics-en-standard-v1](https://huggingface.co/makseong/bpf-a17-physics-en-standard-v1) | makseong | 0 | 0 | language:en; license:other; size_categories:10K<n<100K; for… |
-| 2027-01-01 14:15:05 | [leewenjie/apac-us-corporate-filings-samples](https://huggingface.co/leewenjie/apac-us-corporate-filings-samples) | leewenjie | 0 | 0 | task_categories:tabular-classification; task_categories:tex… |
-| 2027-01-01 14:16:18 | [dougalldeepmind/2027-01-01-odcv-glimmer-0-da-tools-15-a](https://huggingface.co/dougalldeepmind/2027-01-01-odcv-glimmer-0-da-tools-15-a) | dougalldeepmind | 0 | 0 | region:us; eval-run; eval:odcv; model:glimmer_0_da_tools_15… |
-| 2027-01-01 14:16:48 | [kheradafrouz/simorgh](https://huggingface.co/kheradafrouz/simorgh) | kheradafrouz | 0 | 0 | license:odc-by; region:us |
-| 2027-01-01 14:17:46 | [blankaBalogh/gemstone](https://huggingface.co/blankaBalogh/gemstone) | blankaBalogh | 0 | 0 | region:us |
-| 2027-01-01 14:17:46 | [g1n0st/83549ad9d00ec6d564f68376d46fd81c17a4fbe7](https://huggingface.co/g1n0st/83549ad9d00ec6d564f68376d46fd81c17a4fbe7) | g1n0st | 0 | 0 | region:us |
-| 2027-01-01 14:18:46 | [rafisbm/space-biology-retrieval](https://huggingface.co/rafisbm/space-biology-retrieval) | rafisbm | 0 | 0 | task_categories:text-retrieval; language:en; license:apache… |
-| 2027-01-01 14:18:59 | [rafisbm/trademark-disclaimers](https://huggingface.co/rafisbm/trademark-disclaimers) | rafisbm | 0 | 0 | task_categories:token-classification; language:en; license:… |
-| 2027-01-01 14:19:12 | [kyoshimpei/careers-and-jobs-en-l11-std5](https://huggingface.co/kyoshimpei/careers-and-jobs-en-l11-std5) | kyoshimpei | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
-| 2027-01-01 14:19:47 | [rafisbm/fda-product-code-comparison](https://huggingface.co/rafisbm/fda-product-code-comparison) | rafisbm | 0 | 0 | task_categories:text-classification; task_categories:text-r… |
+| 2027-01-01 14:21:29 | [Mehedi1137/bpf-I45-en-standard-v6](https://huggingface.co/Mehedi1137/bpf-I45-en-standard-v6) | Mehedi1137 | 0 | 0 | license:cc-by-4.0; size_categories:10K<n<100K; format:json;… |
+| 2027-01-01 14:21:39 | [archivum-project/bpf-I27-railways-en-standard-v4](https://huggingface.co/archivum-project/bpf-I27-railways-en-standard-v4) | archivum-project | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
+| 2027-01-01 14:21:42 | [Mehedi1137/bpf-L01-en-standard-v6](https://huggingface.co/Mehedi1137/bpf-L01-en-standard-v6) | Mehedi1137 | 0 | 0 | license:cc-by-4.0; size_categories:10K<n<100K; format:json;… |
+| 2027-01-01 14:21:43 | [Mehedi1137/bpf-I10-en-standard-v6](https://huggingface.co/Mehedi1137/bpf-I10-en-standard-v6) | Mehedi1137 | 0 | 0 | license:cc-by-4.0; region:us |
+| 2027-01-01 14:21:53 | [diaryofindia/indian-festival-dates](https://huggingface.co/diaryofindia/indian-festival-dates) | diaryofindia | 0 | 0 | source_datasets:original; language:en; language:hi; license… |
+| 2027-01-01 14:22:14 | [Mehedi1137/bpf-A26-en-standard-v6](https://huggingface.co/Mehedi1137/bpf-A26-en-standard-v6) | Mehedi1137 | 0 | 0 | license:cc-by-4.0; size_categories:10K<n<100K; format:json;… |
+| 2027-01-01 14:22:21 | [Mehedi1137/bpf-A27-en-standard-v6](https://huggingface.co/Mehedi1137/bpf-A27-en-standard-v6) | Mehedi1137 | 0 | 0 | license:cc-by-4.0; size_categories:10K<n<100K; format:json;… |
+| 2027-01-01 14:22:21 | [Mehedi1137/bpf-I35-en-standard-v6](https://huggingface.co/Mehedi1137/bpf-I35-en-standard-v6) | Mehedi1137 | 0 | 0 | license:cc-by-4.0; size_categories:10K<n<100K; format:json;… |
+| 2027-01-01 14:22:38 | [anant-sharma/knowmybank-slm-v1](https://huggingface.co/anant-sharma/knowmybank-slm-v1) | anant-sharma | 0 | 0 | region:us |
+| 2027-01-01 14:24:04 | [biswajit20/biswajit-ai-images-bucket](https://huggingface.co/biswajit20/biswajit-ai-images-bucket) | biswajit20 | 0 | 0 | size_categories:n<1K; format:imagefolder; modality:image; l… |
+| 2027-01-01 14:26:13 | [bytecraft9/bpf-A22-en-standard-v1](https://huggingface.co/bytecraft9/bpf-A22-en-standard-v1) | bytecraft9 | 0 | 0 | language:en; license:other; size_categories:10K<n<100K; for… |
+| 2027-01-01 14:26:21 | [saikarthikabburi/telugu-panchangam-benchmark](https://huggingface.co/saikarthikabburi/telugu-panchangam-benchmark) | saikarthikabburi | 0 | 0 | task_categories:question-answering; task_categories:text-ge… |
+| 2027-01-01 14:26:31 | [makseong/bpf-i27-railways-en-standard-v1](https://huggingface.co/makseong/bpf-i27-railways-en-standard-v1) | makseong | 0 | 0 | language:en; license:other; size_categories:10K<n<100K; for… |
+| 2027-01-01 14:26:51 | [makseong/bpf-i14-automotive-en-standard-v1](https://huggingface.co/makseong/bpf-i14-automotive-en-standard-v1) | makseong | 0 | 0 | language:en; license:other; size_categories:10K<n<100K; for… |
+| 2027-01-01 14:27:08 | [dronefreak/Wurzburg-Old-Irish-Glosses](https://huggingface.co/dronefreak/Wurzburg-Old-Irish-Glosses) | dronefreak | 0 | 0 | task_categories:translation; task_categories:fill-mask; lan… |
+| 2027-01-01 14:27:09 | [dronefreak/Heliand-Old-Saxon-HeliPaD](https://huggingface.co/dronefreak/Heliand-Old-Saxon-HeliPaD) | dronefreak | 0 | 0 | task_categories:token-classification; task_categories:fill-… |
+| 2027-01-01 14:27:09 | [dronefreak/Regesta-Frederick-III-Person-Names](https://huggingface.co/dronefreak/Regesta-Frederick-III-Person-Names) | dronefreak | 0 | 0 | task_categories:token-classification; language:de; license:… |
+| 2027-01-01 14:27:09 | [dronefreak/Classical-Newar-DACON](https://huggingface.co/dronefreak/Classical-Newar-DACON) | dronefreak | 0 | 0 | task_categories:token-classification; task_categories:fill-… |
+| 2027-01-01 14:27:09 | [dronefreak/Old-Latvian-Postil-Mancelius](https://huggingface.co/dronefreak/Old-Latvian-Postil-Mancelius) | dronefreak | 0 | 0 | task_categories:token-classification; task_categories:fill-… |
+| 2027-01-01 14:27:09 | [dronefreak/Hittite-Glossed-Texts](https://huggingface.co/dronefreak/Hittite-Glossed-Texts) | dronefreak | 0 | 0 | task_categories:token-classification; task_categories:trans… |
+| 2027-01-01 14:27:11 | [dronefreak/Late-Latin-Charter-Treebanks](https://huggingface.co/dronefreak/Late-Latin-Charter-Treebanks) | dronefreak | 0 | 0 | task_categories:token-classification; task_categories:fill-… |
+| 2027-01-01 14:27:19 | [junweili233/site-bench-recordings4](https://huggingface.co/junweili233/site-bench-recordings4) | junweili233 | 0 | 0 | license:mit; size_categories:1K<n<10K; format:imagefolder;… |
+| 2027-01-01 14:27:35 | [Numberfour/Humancellatlas](https://huggingface.co/Numberfour/Humancellatlas) | Numberfour | 0 | 0 | license:mit; region:us |
+| 2027-01-01 14:27:51 | [hostiliann/bpf-A14-en-standard-v1](https://huggingface.co/hostiliann/bpf-A14-en-standard-v1) | hostiliann | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
+| 2027-01-01 14:28:31 | [makseong/bpf-i35-telecom-networking-en-standard-v1](https://huggingface.co/makseong/bpf-i35-telecom-networking-en-standard-v1) | makseong | 0 | 0 | language:en; license:other; size_categories:10K<n<100K; for… |
+| 2027-01-01 14:28:42 | [Jaywilson/DynaTurn](https://huggingface.co/Jaywilson/DynaTurn) | Jaywilson | 0 | 1 | task_categories:audio-to-audio; language:en; size_categorie… |
+| 2027-01-01 14:29:02 | [shadhaa-riyadh/riyadh-food-searches](https://huggingface.co/shadhaa-riyadh/riyadh-food-searches) | shadhaa-riyadh | 0 | 0 | language:ar; language:en; license:cc-by-4.0; size_categorie… |
+| 2027-01-01 14:29:56 | [jeonjw/minicpm5-ko-toolcall-data](https://huggingface.co/jeonjw/minicpm5-ko-toolcall-data) | jeonjw | 0 | 0 | language:ko; language:en; license:cc-by-4.0; size_categorie… |
+| 2027-01-01 14:30:09 | [lucifermorningstar1111/bpf-a02-foreign-languages-en-standard](https://huggingface.co/lucifermorningstar1111/bpf-a02-foreign-languages-en-standard) | lucifermorningstar1111 | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 14:30:16 | [datascienceone/platelab](https://huggingface.co/datascienceone/platelab) | datascienceone | 0 | 0 | task_categories:image-classification; task_categories:image… |
+| 2027-01-01 14:31:16 | [feiyuli88866/bpf-L21-en](https://huggingface.co/feiyuli88866/bpf-L21-en) | feiyuli88866 | 0 | 0 | license:cc0-1.0; size_categories:10K<n<100K; format:json; m… |
+| 2027-01-01 14:31:53 | [Akahsizrr/ftl-blood-philosophy-100m](https://huggingface.co/Akahsizrr/ftl-blood-philosophy-100m) | Akahsizrr | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 14:33:15 | [pufanyi/dual-x5-pour-liquid-into-cup-v3b](https://huggingface.co/pufanyi/dual-x5-pour-liquid-into-cup-v3b) | pufanyi | 0 | 0 | size_categories:n<1K; modality:video; library:datasets; lib… |
+| 2027-01-01 14:34:16 | [adamjb111/soa-s1base48-27b-plain-qwen-start-layer48-on-d13-true-state-data-20270101](https://huggingface.co/adamjb111/soa-s1base48-27b-plain-qwen-start-layer48-on-d13-true-state-data-20270101) | adamjb111 | 0 | 0 | region:us |
+| 2027-01-01 14:34:37 | [tonythunder/bpf-I34-en-v5](https://huggingface.co/tonythunder/bpf-I34-en-v5) | tonythunder | 0 | 0 | region:us |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-A23-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-A23-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I15-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I15-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I35-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I35-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I37-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I37-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I36-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I36-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-A31-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-A31-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I11-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I11-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I57-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I57-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-A21-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-A21-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I43-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I43-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I45-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I45-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-A18-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-A18-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-A15-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-A15-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-A24-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-A24-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I14-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I14-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I21-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I21-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I12-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I12-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I50-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I50-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-A16-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-A16-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I34-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I34-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I27-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I27-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-L13-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-L13-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I41-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I41-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I10-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I10-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-A14-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-A14-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:02 | [koumei7s-jp/bpf-I29-en-standard-mix1](https://huggingface.co/koumei7s-jp/bpf-I29-en-standard-mix1) | koumei7s-jp | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 14:35:23 | [tonythunder/bpf-L13-en-v6](https://huggingface.co/tonythunder/bpf-L13-en-v6) | tonythunder | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 14:35:32 | [dronefreak/Invisible-East-Documents](https://huggingface.co/dronefreak/Invisible-East-Documents) | dronefreak | 0 | 0 | task_categories:translation; task_categories:text-classific… |
+| 2027-01-01 14:35:34 | [dronefreak/CoWITE-Womens-Instructive-Texts](https://huggingface.co/dronefreak/CoWITE-Womens-Instructive-Texts) | dronefreak | 0 | 0 | task_categories:text-generation; task_categories:text-class… |
+| 2027-01-01 14:35:40 | [dronefreak/NTSB-Aviation-Final-Reports](https://huggingface.co/dronefreak/NTSB-Aviation-Final-Reports) | dronefreak | 0 | 0 | task_categories:text-classification; task_categories:summar… |
+| 2027-01-01 14:35:52 | [dronefreak/Die-Gartenlaube-1853-1899](https://huggingface.co/dronefreak/Die-Gartenlaube-1853-1899) | dronefreak | 0 | 0 | task_categories:text-generation; task_categories:fill-mask;… |
+| 2027-01-01 14:35:54 | [Pachequ1n/ambientes-teste](https://huggingface.co/Pachequ1n/ambientes-teste) | Pachequ1n | 0 | 0 | size_categories:n<1K; format:imagefolder; modality:image; l… |
+| 2027-01-01 14:36:00 | [tonythunder/bpf-A40-en-v8](https://huggingface.co/tonythunder/bpf-A40-en-v8) | tonythunder | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 14:36:14 | [makseong/bpf-a41-music-en-standard-v2](https://huggingface.co/makseong/bpf-a41-music-en-standard-v2) | makseong | 0 | 0 | language:en; license:other; size_categories:1K<n<10K; forma… |
+| 2027-01-01 14:36:45 | [dougalldeepmind/2027-01-01-mask-glimmer-0-da-tools-15-a](https://huggingface.co/dougalldeepmind/2027-01-01-mask-glimmer-0-da-tools-15-a) | dougalldeepmind | 0 | 0 | region:us; eval-run; eval:mask; model:glimmer_0_da_tools_15… |
+| 2027-01-01 14:37:35 | [pufanyi/dual-x5-pour-by-language-v3](https://huggingface.co/pufanyi/dual-x5-pour-by-language-v3) | pufanyi | 0 | 0 | language:en; region:us; lerobot; robotics; simulation; mani… |
+| 2027-01-01 14:38:47 | [statedprice/statedprice-local-service-price-index](https://huggingface.co/statedprice/statedprice-local-service-price-index) | statedprice | 0 | 0 | language:en; license:cc-by-4.0; size_categories:n<1K; forma… |
+| 2027-01-01 14:38:53 | [Akahsizrr/ftl-blood-math-research-olympiad-200m](https://huggingface.co/Akahsizrr/ftl-blood-math-research-olympiad-200m) | Akahsizrr | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 14:39:24 | [BH-Language-AI/gama-universal-harness-sft](https://huggingface.co/BH-Language-AI/gama-universal-harness-sft) | BH-Language-AI | 0 | 0 | task_categories:text-generation; language:bs; language:en;… |
+| 2027-01-01 14:39:28 | [BH-Language-AI/gama-det-tool-sft](https://huggingface.co/BH-Language-AI/gama-det-tool-sft) | BH-Language-AI | 0 | 0 | language:bs; license:apache-2.0; size_categories:1K<n<10K;… |
+| 2027-01-01 14:41:18 | [Akahsizrr/ftl-blood-ml-engineering-research-100m](https://huggingface.co/Akahsizrr/ftl-blood-ml-engineering-research-100m) | Akahsizrr | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 14:41:23 | [yshq4hf/p2_clean_ftg_tbtrain_pin0_20270101](https://huggingface.co/yshq4hf/p2_clean_ftg_tbtrain_pin0_20270101) | yshq4hf | 0 | 0 | size_categories:1K<n<10K; format:parquet; modality:tabular;… |
+| 2027-01-01 14:41:29 | [nassimjp/pashto-reasoning-2027-Jan](https://huggingface.co/nassimjp/pashto-reasoning-2027-Jan) | nassimjp | 0 | 0 | size_categories:n<1K; format:json; modality:text; library:d… |
+| 2027-01-01 14:41:50 | [SXYZ/a15-mathematics-standard](https://huggingface.co/SXYZ/a15-mathematics-standard) | SXYZ | 0 | 0 | language:en; size_categories:10K<n<100K; format:json; modal… |
+| 2027-01-01 14:42:18 | [NULLFORM/bpf-I25-en-v3](https://huggingface.co/NULLFORM/bpf-I25-en-v3) | NULLFORM | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 14:43:20 | [makseong/bpf-i12-electrical-equipment-batteries-en-standard-v1](https://huggingface.co/makseong/bpf-i12-electrical-equipment-batteries-en-standard-v1) | makseong | 0 | 0 | language:en; license:other; region:us |
+| 2027-01-01 14:44:13 | [Laranxo/viajar-pistas](https://huggingface.co/Laranxo/viajar-pistas) | Laranxo | 0 | 0 | license:odbl; region:us |
+| 2027-01-01 14:44:46 | [maverlix/ussr-animal-band-stills](https://huggingface.co/maverlix/ussr-animal-band-stills) | maverlix | 0 | 0 | size_categories:n<1K; format:imagefolder; modality:image; l… |
+| 2027-01-01 14:45:03 | [NULLFORM/bpf-L04-en-v3](https://huggingface.co/NULLFORM/bpf-L04-en-v3) | NULLFORM | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 14:46:05 | [xianghongpe/haiyan-papers](https://huggingface.co/xianghongpe/haiyan-papers) | xianghongpe | 0 | 0 | language:en; language:zh; license:other; region:us; papers;… |
+| 2027-01-01 14:47:09 | [pufanyi/robodojo-put-bottles-v3-eval-videos](https://huggingface.co/pufanyi/robodojo-put-bottles-v3-eval-videos) | pufanyi | 0 | 0 | task_categories:robotics; license:apache-2.0; size_categori… |
+| 2027-01-01 14:47:19 | [kimanthi/arxiv_papers](https://huggingface.co/kimanthi/arxiv_papers) | kimanthi | 0 | 0 | task_categories:text-generation; language:en; size_categori… |
+| 2027-01-01 14:47:57 | [elposla/arabic-star-interview-questions](https://huggingface.co/elposla/arabic-star-interview-questions) | elposla | 0 | 0 | language:ar; license:cc-by-nc-4.0; size_categories:n<1K; re… |
+| 2027-01-01 14:48:06 | [pufanyi/robodojo-put-bottles-v3-sample](https://huggingface.co/pufanyi/robodojo-put-bottles-v3-sample) | pufanyi | 0 | 0 | task_categories:robotics; license:apache-2.0; modality:vide… |
+| 2027-01-01 14:48:09 | [reactive-labs/technical-document-publishing](https://huggingface.co/reactive-labs/technical-document-publishing) | reactive-labs | 0 | 1 | task_categories:reinforcement-learning; task_categories:tex… |
+| 2027-01-01 14:48:34 | [NULLFORM/bpf-I52-en-v3](https://huggingface.co/NULLFORM/bpf-I52-en-v3) | NULLFORM | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 14:48:49 | [saamiqaa-riyadh/riyadh-property-searches](https://huggingface.co/saamiqaa-riyadh/riyadh-property-searches) | saamiqaa-riyadh | 0 | 0 | language:ar; language:en; license:cc-by-4.0; size_categorie… |
+| 2027-01-01 14:49:39 | [rsvb/128](https://huggingface.co/rsvb/128) | rsvb | 0 | 0 | license:cc0-1.0; size_categories:1B<n<10B; format:parquet;… |
+| 2027-01-01 14:51:15 | [NULLFORM/bpf-A22-en-v4](https://huggingface.co/NULLFORM/bpf-A22-en-v4) | NULLFORM | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 14:51:17 | [manishsinghi02premiererealty/portfolio-temp](https://huggingface.co/manishsinghi02premiererealty/portfolio-temp) | manishsinghi02premiererealty | 0 | 0 | region:us |
+| 2027-01-01 14:51:45 | [tonythunder/bpf-I42-en-v6](https://huggingface.co/tonythunder/bpf-I42-en-v6) | tonythunder | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 14:52:11 | [designmastersolutions/bpf-l21-en-v3](https://huggingface.co/designmastersolutions/bpf-l21-en-v3) | designmastersolutions | 0 | 0 | language:en; license:other; region:us |
+| 2027-01-01 14:53:03 | [itegyos/itegy-egypt-new-services-qa-pricing-2027](https://huggingface.co/itegyos/itegy-egypt-new-services-qa-pricing-2027) | itegyos | 0 | 0 | task_categories:question-answering; task_categories:text-ge… |
+| 2027-01-01 14:53:18 | [mojoz/pcguy_r](https://huggingface.co/mojoz/pcguy_r) | mojoz | 0 | 0 | size_categories:n<1K; format:text; modality:text; library:d… |
+| 2027-01-01 14:53:30 | [NULLFORM/bpf-I36-en-v4](https://huggingface.co/NULLFORM/bpf-I36-en-v4) | NULLFORM | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 14:53:51 | [ANIRUDH172007/agent-failure-modes](https://huggingface.co/ANIRUDH172007/agent-failure-modes) | ANIRUDH172007 | 0 | 0 | task_categories:question-answering; language:en; license:mi… |
+| 2027-01-01 14:54:09 | [g1n0st/bca20066d189b0557a3a6b2d54ff765b54224079](https://huggingface.co/g1n0st/bca20066d189b0557a3a6b2d54ff765b54224079) | g1n0st | 0 | 0 | size_categories:n<1K; format:json; modality:tabular; modali… |
+| 2027-01-01 14:54:18 | [Riquin1mi/teste-avatar-rick](https://huggingface.co/Riquin1mi/teste-avatar-rick) | Riquin1mi | 0 | 0 | size_categories:n<1K; format:imagefolder; modality:image; l… |
+| 2027-01-01 14:55:09 | [g1n0st/ccbd477a9ec6d45d5b244b0862e150d3cc91180c](https://huggingface.co/g1n0st/ccbd477a9ec6d45d5b244b0862e150d3cc91180c) | g1n0st | 0 | 0 | region:us |
+| 2027-01-01 14:55:40 | [tonimartir/ffmpeg-lgpl](https://huggingface.co/tonimartir/ffmpeg-lgpl) | tonimartir | 0 | 0 | license:lgpl-2.1; modality:text; region:us; ffmpeg |
+| 2027-01-01 14:57:02 | [g1n0st/99c58555263b1318b0eb0d7d96bed6978f353eca](https://huggingface.co/g1n0st/99c58555263b1318b0eb0d7d96bed6978f353eca) | g1n0st | 0 | 0 | region:us |
+| 2027-01-01 14:57:27 | [nuhaa-riyadh/riyadh-health-searches](https://huggingface.co/nuhaa-riyadh/riyadh-health-searches) | nuhaa-riyadh | 0 | 0 | language:ar; language:en; license:cc-by-4.0; size_categorie… |
+| 2027-01-01 14:57:37 | [ForexNewsRadar/macro-prop-gate-rlvr-bench](https://huggingface.co/ForexNewsRadar/macro-prop-gate-rlvr-bench) | ForexNewsRadar | 0 | 0 | task_categories:reinforcement-learning; task_categories:tab… |
+| 2027-01-01 14:58:50 | [makseong/bpf-i54-defense-security-en-standard-v1](https://huggingface.co/makseong/bpf-i54-defense-security-en-standard-v1) | makseong | 0 | 0 | language:en; license:other; size_categories:1K<n<10K; forma… |
+| 2027-01-01 14:59:06 | [ayushneekhar/bpf-l18-en-small](https://huggingface.co/ayushneekhar/bpf-l18-en-small) | ayushneekhar | 0 | 0 | language:en; license:other; size_categories:1K<n<10K; forma… |
+| 2027-01-01 14:59:20 | [badgerboo/SubsurfaceBench](https://huggingface.co/badgerboo/SubsurfaceBench) | badgerboo | 0 | 0 | language:en; size_categories:n<1K; format:parquet; modality… |
+| 2027-01-01 14:59:27 | [izdiyaad-riyadh/riyadh-shopping-searches](https://huggingface.co/izdiyaad-riyadh/riyadh-shopping-searches) | izdiyaad-riyadh | 0 | 0 | language:ar; language:en; license:cc-by-4.0; size_categorie… |
+| 2027-01-01 15:01:18 | [unikai/bpf-A01-en-v2](https://huggingface.co/unikai/bpf-A01-en-v2) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:01:41 | [unikai/bpf-A07-en-v2](https://huggingface.co/unikai/bpf-A07-en-v2) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:01:44 | [seokho2222/bpf-A24-en-small](https://huggingface.co/seokho2222/bpf-A24-en-small) | seokho2222 | 0 | 0 | region:us |
+| 2027-01-01 15:02:17 | [g1n0st/2a72d556ad14f7c6239f541831de21aed184017d](https://huggingface.co/g1n0st/2a72d556ad14f7c6239f541831de21aed184017d) | g1n0st | 0 | 0 | region:us |
+| 2027-01-01 15:02:31 | [unikai/bpf-A16-en-v3](https://huggingface.co/unikai/bpf-A16-en-v3) | unikai | 0 | 0 | region:us |
+| 2027-01-01 15:02:35 | [aviciiBetterThanYesterday/bpf-I50-en-v11](https://huggingface.co/aviciiBetterThanYesterday/bpf-I50-en-v11) | aviciiBetterThanYesterday | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
+| 2027-01-01 15:02:49 | [plumsirawit/LVR-FormalMath-v0.6.1](https://huggingface.co/plumsirawit/LVR-FormalMath-v0.6.1) | plumsirawit | 0 | 0 | license:other; size_categories:10M<n<100M; format:parquet;… |
+| 2027-01-01 15:02:53 | [unikai/bpf-A23-en-v3](https://huggingface.co/unikai/bpf-A23-en-v3) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:03:08 | [aviciiBetterThanYesterday/bpf-I50-en-r50](https://huggingface.co/aviciiBetterThanYesterday/bpf-I50-en-r50) | aviciiBetterThanYesterday | 0 | 0 | size_categories:1K<n<10K; format:json; modality:text; libra… |
+| 2027-01-01 15:03:14 | [NULLFORM/bpf-A12-en](https://huggingface.co/NULLFORM/bpf-A12-en) | NULLFORM | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:03:21 | [unikai/bpf-A24-en-v5](https://huggingface.co/unikai/bpf-A24-en-v5) | unikai | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 15:03:26 | [JUNGU/bpf-L07-en-v31](https://huggingface.co/JUNGU/bpf-L07-en-v31) | JUNGU | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:03:42 | [unikai/bpf-A41-en-v4](https://huggingface.co/unikai/bpf-A41-en-v4) | unikai | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 15:03:45 | [JUNGU/bpf-L07-en-v32](https://huggingface.co/JUNGU/bpf-L07-en-v32) | JUNGU | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:03:54 | [JUNGU/bpf-I04-ko-v32](https://huggingface.co/JUNGU/bpf-I04-ko-v32) | JUNGU | 0 | 0 | task_categories:text-generation; language:ko; license:other… |
+| 2027-01-01 15:04:03 | [Guardbee/prompt-injection-benchmark-tr-en](https://huggingface.co/Guardbee/prompt-injection-benchmark-tr-en) | Guardbee | 0 | 0 | task_categories:text-classification; language:tr; language:… |
+| 2027-01-01 15:04:05 | [unikai/bpf-I03-en-v3](https://huggingface.co/unikai/bpf-I03-en-v3) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:04:09 | [JUNGU/bpf-I04-ko-v33](https://huggingface.co/JUNGU/bpf-I04-ko-v33) | JUNGU | 0 | 0 | task_categories:text-generation; language:ko; license:other… |
+| 2027-01-01 15:04:20 | [toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20270101T150415Z_35](https://huggingface.co/toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20270101T150415Z_35) | toolcreation | 0 | 0 | language:en; license:cc0-1.0; size_categories:n<1K; format:… |
+| 2027-01-01 15:04:21 | [nnefedorkanw/all](https://huggingface.co/nnefedorkanw/all) | nnefedorkanw | 0 | 0 | region:us |
+| 2027-01-01 15:04:21 | [OrShulrufer/Trajectory](https://huggingface.co/OrShulrufer/Trajectory) | OrShulrufer | 0 | 0 | region:us |
+| 2027-01-01 15:04:22 | [toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20270101T150415Z_35](https://huggingface.co/toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20270101T150415Z_35) | toolcreation | 0 | 0 | language:en; license:cc0-1.0; size_categories:n<1K; format:… |
+| 2027-01-01 15:04:29 | [toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20270101T150424Z_41](https://huggingface.co/toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20270101T150424Z_41) | toolcreation | 0 | 0 | language:en; license:cc0-1.0; size_categories:n<1K; format:… |
+| 2027-01-01 15:04:30 | [toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20270101T150424Z_41](https://huggingface.co/toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20270101T150424Z_41) | toolcreation | 0 | 0 | language:en; license:cc0-1.0; size_categories:n<1K; format:… |
+| 2027-01-01 15:04:41 | [unikai/bpf-I08-en-v3](https://huggingface.co/unikai/bpf-I08-en-v3) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:04:44 | [aqxlogistics/official-30-corridor-air-cargo-tariff-ch-no-be-at-dk-jp-kr-and-eu-150-calculator-2027](https://huggingface.co/aqxlogistics/official-30-corridor-air-cargo-tariff-ch-no-be-at-dk-jp-kr-and-eu-150-calculator-2027) | aqxlogistics | 0 | 0 | language:en; language:de; license:cc-by-4.0; size_categorie… |
+| 2027-01-01 15:04:46 | [toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20270101T150441Z_65](https://huggingface.co/toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20270101T150441Z_65) | toolcreation | 0 | 0 | language:en; license:cc0-1.0; size_categories:n<1K; format:… |
+| 2027-01-01 15:04:46 | [toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20270101T150441Z_42](https://huggingface.co/toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20270101T150441Z_42) | toolcreation | 0 | 0 | language:en; license:cc0-1.0; size_categories:n<1K; format:… |
+| 2027-01-01 15:04:47 | [toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20270101T150441Z_65](https://huggingface.co/toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20270101T150441Z_65) | toolcreation | 0 | 0 | language:en; license:cc0-1.0; size_categories:n<1K; format:… |
+| 2027-01-01 15:04:47 | [toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20270101T150441Z_42](https://huggingface.co/toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20270101T150441Z_42) | toolcreation | 0 | 0 | language:en; license:cc0-1.0; size_categories:n<1K; format:… |
+| 2027-01-01 15:04:48 | [JUNGU/bpf-L18-en-v31](https://huggingface.co/JUNGU/bpf-L18-en-v31) | JUNGU | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:04:55 | [N4labs/stud-stua-synth-en](https://huggingface.co/N4labs/stud-stua-synth-en) | N4labs | 0 | 0 | task_categories:automatic-speech-recognition; task_categori… |
+| 2027-01-01 15:05:07 | [JUNGU/bpf-L18-en-v32](https://huggingface.co/JUNGU/bpf-L18-en-v32) | JUNGU | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:05:16 | [unikai/bpf-I10-en-v3](https://huggingface.co/unikai/bpf-I10-en-v3) | unikai | 0 | 0 | region:us |
+| 2027-01-01 15:06:04 | [formospeech/titv_aiyalaeho](https://huggingface.co/formospeech/titv_aiyalaeho) | formospeech | 0 | 0 | size_categories:1K<n<10K; format:parquet; modality:audio; m… |
+| 2027-01-01 15:06:05 | [TNSA/OpenReasoner-V2](https://huggingface.co/TNSA/OpenReasoner-V2) | TNSA | 0 | 0 | license:apache-2.0; size_categories:10K<n<100K; format:json… |
+| 2027-01-01 15:06:14 | [JUNGU/bpf-I26-en-v34](https://huggingface.co/JUNGU/bpf-I26-en-v34) | JUNGU | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:06:25 | [unikai/bpf-I13-en-v3](https://huggingface.co/unikai/bpf-I13-en-v3) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:06:33 | [feiyuli88866/bpf-A14-en](https://huggingface.co/feiyuli88866/bpf-A14-en) | feiyuli88866 | 0 | 0 | license:cc0-1.0; size_categories:10K<n<100K; format:json; m… |
+| 2027-01-01 15:06:33 | [bookerchenhi/bpf-L21-en-small-v2](https://huggingface.co/bookerchenhi/bpf-L21-en-small-v2) | bookerchenhi | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:06:40 | [g1n0st/e6f50237de0f16944d6595ddb27c26cdca891e4e](https://huggingface.co/g1n0st/e6f50237de0f16944d6595ddb27c26cdca891e4e) | g1n0st | 0 | 0 | region:us |
+| 2027-01-01 15:06:43 | [JUNGU/bpf-I26-en-v35](https://huggingface.co/JUNGU/bpf-I26-en-v35) | JUNGU | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:06:45 | [unikai/bpf-I16-en-v3](https://huggingface.co/unikai/bpf-I16-en-v3) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:07:08 | [feiyuli88866/bpf-A41-en](https://huggingface.co/feiyuli88866/bpf-A41-en) | feiyuli88866 | 0 | 0 | license:cc0-1.0; size_categories:10K<n<100K; format:json; m… |
+| 2027-01-01 15:07:30 | [jin010511/bpf-L21-en-standard-v4](https://huggingface.co/jin010511/bpf-L21-en-standard-v4) | jin010511 | 0 | 0 | language:en; license:other; size_categories:10K<n<100K; for… |
+| 2027-01-01 15:07:40 | [jin010511/bpf-L21-en-standard-v4b](https://huggingface.co/jin010511/bpf-L21-en-standard-v4b) | jin010511 | 0 | 0 | language:en; license:other; size_categories:10K<n<100K; for… |
+| 2027-01-01 15:07:44 | [unikai/bpf-I17-en-v3](https://huggingface.co/unikai/bpf-I17-en-v3) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:08:00 | [toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20270101T150755Z_11](https://huggingface.co/toolcreation/atlas-9f2ace2bd68f-stream-probe-windows-20270101T150755Z_11) | toolcreation | 0 | 0 | language:en; license:cc0-1.0; size_categories:n<1K; format:… |
+| 2027-01-01 15:08:01 | [toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20270101T150755Z_11](https://huggingface.co/toolcreation/atlas-9f2ace2bd68f-stream-probe-heartbeats-20270101T150755Z_11) | toolcreation | 0 | 0 | language:en; license:cc0-1.0; modality:tabular; region:us;… |
+| 2027-01-01 15:08:40 | [hexbuild/google-maps-timeline-4schema-corpus](https://huggingface.co/hexbuild/google-maps-timeline-4schema-corpus) | hexbuild | 0 | 0 | task_categories:tabular-classification; task_categories:oth… |
+| 2027-01-01 15:09:00 | [unikai/bpf-I19-en-v3](https://huggingface.co/unikai/bpf-I19-en-v3) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:09:16 | [Akahsizrr/ftl-blood-chip-design-500m](https://huggingface.co/Akahsizrr/ftl-blood-chip-design-500m) | Akahsizrr | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:09:20 | [nanda143/vidraft-i44-real-estate-para-standard-v1](https://huggingface.co/nanda143/vidraft-i44-real-estate-para-standard-v1) | nanda143 | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:09:24 | [formospeech/titv_aiyalaeho_text](https://huggingface.co/formospeech/titv_aiyalaeho_text) | formospeech | 0 | 0 | size_categories:1K<n<10K; format:parquet; modality:text; li… |
+| 2027-01-01 15:09:25 | [unikai/bpf-I22-en-v3](https://huggingface.co/unikai/bpf-I22-en-v3) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:09:48 | [unikai/bpf-I24-en-v3](https://huggingface.co/unikai/bpf-I24-en-v3) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:10:12 | [unikai/bpf-I28-en-v3](https://huggingface.co/unikai/bpf-I28-en-v3) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:10:19 | [g1n0st/1a1d2a2e8cffbd093fd399880784707ce200499a](https://huggingface.co/g1n0st/1a1d2a2e8cffbd093fd399880784707ce200499a) | g1n0st | 0 | 0 | size_categories:n<1K; format:json; modality:tabular; modali… |
+| 2027-01-01 15:10:27 | [nanda143/vidraft-i27-railways-para-standard-v1](https://huggingface.co/nanda143/vidraft-i27-railways-para-standard-v1) | nanda143 | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:10:41 | [dardan-robotics/gasvid-virtual-v47](https://huggingface.co/dardan-robotics/gasvid-virtual-v47) | dardan-robotics | 0 | 0 | language:en; license:cc-by-4.0; size_categories:1K<n<10K; f… |
+| 2027-01-01 15:10:50 | [unikai/bpf-I30-en-v2](https://huggingface.co/unikai/bpf-I30-en-v2) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:11:07 | [g1n0st/ab5ddeb228e592223799c390bdf02aeb5cea2ab5](https://huggingface.co/g1n0st/ab5ddeb228e592223799c390bdf02aeb5cea2ab5) | g1n0st | 0 | 0 | region:us |
+| 2027-01-01 15:11:08 | [pufanyi/dual-x5-pour-balls-into-vase-v3b](https://huggingface.co/pufanyi/dual-x5-pour-balls-into-vase-v3b) | pufanyi | 0 | 0 | region:us |
+| 2027-01-01 15:11:15 | [nanda143/vidraft-i09-pharma-para-standard-v1](https://huggingface.co/nanda143/vidraft-i09-pharma-para-standard-v1) | nanda143 | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:11:19 | [unikai/bpf-I31-en-v2](https://huggingface.co/unikai/bpf-I31-en-v2) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:11:41 | [unikai/bpf-I34-en-v2](https://huggingface.co/unikai/bpf-I34-en-v2) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:12:04 | [unikai/bpf-I35-en-v3](https://huggingface.co/unikai/bpf-I35-en-v3) | unikai | 0 | 0 | region:us |
+| 2027-01-01 15:12:25 | [stratistack/bpf-A15-en-v2](https://huggingface.co/stratistack/bpf-A15-en-v2) | stratistack | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:12:25 | [unikai/bpf-I36-en-v4](https://huggingface.co/unikai/bpf-I36-en-v4) | unikai | 0 | 0 | language:en; license:cc-by-4.0; size_categories:10K<n<100K;… |
+| 2027-01-01 15:12:29 | [nanda143/vidraft-i53-public-admin-para-standard-v1](https://huggingface.co/nanda143/vidraft-i53-public-admin-para-standard-v1) | nanda143 | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:12:46 | [mkulgin/ru-it-job-market-data](https://huggingface.co/mkulgin/ru-it-job-market-data) | mkulgin | 0 | 0 | task_categories:tabular-classification; task_categories:tab… |
+| 2027-01-01 15:12:48 | [unikai/bpf-I40-en-v2](https://huggingface.co/unikai/bpf-I40-en-v2) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:12:54 | [stratistack/bpf-A17-en-v2](https://huggingface.co/stratistack/bpf-A17-en-v2) | stratistack | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:13:16 | [jin010511/bpf-A24-en-standard-v2](https://huggingface.co/jin010511/bpf-A24-en-standard-v2) | jin010511 | 0 | 0 | language:en; license:other; size_categories:10K<n<100K; for… |
+| 2027-01-01 15:13:19 | [stratistack/bpf-A24-en-v2](https://huggingface.co/stratistack/bpf-A24-en-v2) | stratistack | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:13:22 | [unikai/bpf-I45-en-v2](https://huggingface.co/unikai/bpf-I45-en-v2) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:13:26 | [jin010511/bpf-A24-ko-small-v2](https://huggingface.co/jin010511/bpf-A24-ko-small-v2) | jin010511 | 0 | 0 | language:ko; license:other; size_categories:n<1K; format:js… |
+| 2027-01-01 15:13:32 | [aivibesofficialhq/higgsfield-claude-connection-guide](https://huggingface.co/aivibesofficialhq/higgsfield-claude-connection-guide) | aivibesofficialhq | 0 | 0 | license:cc-by-4.0; region:us |
+| 2027-01-01 15:13:41 | [stratistack/bpf-I27-en-v2](https://huggingface.co/stratistack/bpf-I27-en-v2) | stratistack | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:13:43 | [unikai/bpf-I47-en-v2](https://huggingface.co/unikai/bpf-I47-en-v2) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:14:03 | [stratistack/bpf-L17-en-v4](https://huggingface.co/stratistack/bpf-L17-en-v4) | stratistack | 0 | 0 | task_categories:text-generation; language:en; license:other… |
+| 2027-01-01 15:14:21 | [unikai/bpf-I54-en-v4](https://huggingface.co/unikai/bpf-I54-en-v4) | unikai | 0 | 0 | language:en; license:cc-by-4.0; size_categories:1K<n<10K; f… |
+| 2027-01-01 15:14:21 | [Amr-185/med-parse-2022](https://huggingface.co/Amr-185/med-parse-2022) | Amr-185 | 0 | 0 | license:mit; region:us |
+| 2027-01-01 15:14:37 | [fashn-ai/fashn-lens-training-data](https://huggingface.co/fashn-ai/fashn-lens-training-data) | fashn-ai | 0 | 0 | region:us |
+| 2027-01-01 15:14:41 | [unikai/bpf-I56-en-v2](https://huggingface.co/unikai/bpf-I56-en-v2) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:15:02 | [unikai/bpf-I58-en-v2](https://huggingface.co/unikai/bpf-I58-en-v2) | unikai | 0 | 0 | region:us |
+| 2027-01-01 15:15:25 | [unikai/bpf-L06-en-v3](https://huggingface.co/unikai/bpf-L06-en-v3) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+| 2027-01-01 15:15:48 | [unikai/bpf-L17-en-v2](https://huggingface.co/unikai/bpf-L17-en-v2) | unikai | 0 | 0 | size_categories:10K<n<100K; format:json; modality:text; lib… |
+
+_Showing the first 200 of 216 datasets; see the [full CSV](data/new-datasets-2027-01-01T15-20-53-403275Z.csv)._
 
 ## Data source
 
