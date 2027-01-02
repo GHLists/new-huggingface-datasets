@@ -1,0 +1,127 @@
+created_at,dataset,author,downloads,likes,tags
+2027-01-02T01:21:51Z,BuilderHelm/ZenVoice-Speech-Bench-v2,BuilderHelm,0,0,task_categories:automatic-speech-recognition; language:en; language:hi; license:other; size_categories:1K<n<10K; format:parquet; modality:audio; modality:text; library:datasets; library:dask; library…
+2027-01-02T01:24:09Z,hdjsjsnb/Hbvbpppont,hdjsjsnb,0,0,size_categories:n<1K; modality:3d; library:datasets; library:mlcroissant; region:us
+2027-01-02T01:24:49Z,masato-ka/rollout_eval_omx-red-blocks-in-the-cup-v2_20270102_102340,masato-ka,0,0,task_categories:robotics; license:apache-2.0; size_categories:1K<n<10K; format:parquet; modality:tabular; modality:timeseries; modality:video; library:datasets; library:pandas; library:polars; librar…
+2027-01-02T01:25:24Z,openregistrydata/ecommerce-accessibility-checklist,openregistrydata,0,0,language:en; license:cc-by-4.0; size_categories:n<1K; format:csv; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; accessibility; ecommerce; wcag
+2027-01-02T01:26:03Z,NULLFORM/bpf-L20-en-04,NULLFORM,0,0,region:us
+2027-01-02T01:26:49Z,HanyueShen/balatro-joker-order,HanyueShen,0,0,license:apache-2.0; region:us; robotics; mujoco; benchmark; game2sim
+2027-01-02T01:29:30Z,Mio525/vidraft-l21-hobbies-en-standard-v2,Mio525,0,0,language:en; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; hobbies; text; synthetic
+2027-01-02T01:31:33Z,ggg-llms-team/gigaverbo-sft-v3-reasoning,ggg-llms-team,0,0,size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2027-01-02T01:31:39Z,dougalldeepmind/2027-01-02-dh-noharm-gemma4-0-plain-new,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:gemma4_0_plain_new; mode:think; variant:noharm
+2027-01-02T01:32:12Z,Gggghy888uhgg/Idisie,Gggghy888uhgg,0,0,region:us
+2027-01-02T01:33:33Z,SleepyBoondit/beatsaber-beatmap-gen,SleepyBoondit,0,0,license:other; size_categories:1K<n<10K; modality:audio; region:us; beat-saber; beatmap-generation; audio-to-beatmap; audio; music
+2027-01-02T01:33:36Z,atlysid/honeydew-mod-adip,atlysid,0,0,region:us
+2027-01-02T01:34:01Z,zenith-ai-station/zenith-corpus-10b-shards,zenith-ai-station,0,1,region:us
+2027-01-02T01:34:17Z,codjjj/vesuvius2027-peel-first-v13-datasets,codjjj,0,0,task_categories:image-segmentation; license:cc-by-nc-4.0; size_categories:1K<n<10K; region:us; vesuvius-challenge; herculaneum; 3d-ink-detection; micro-ct; papyrology
+2027-01-02T01:34:29Z,dougalldeepmind/2027-01-02-mask-glimmer-0-plain-new,dougalldeepmind,0,0,region:us; eval-run; eval:mask; model:glimmer_0_plain_new; mode:think
+2027-01-02T01:35:18Z,aviciiBetterThanYesterday/bpf-I38-ko-standard,aviciiBetterThanYesterday,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-02T01:35:19Z,aviciiBetterThanYesterday/bpf-I19-ko-standard,aviciiBetterThanYesterday,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-02T01:35:34Z,aviciiBetterThanYesterday/bpf-I28-ko-standard,aviciiBetterThanYesterday,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-02T01:35:46Z,aviciiBetterThanYesterday/bpf-L15-ko-standard,aviciiBetterThanYesterday,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-02T01:35:47Z,aviciiBetterThanYesterday/bpf-A09-ko-standard,aviciiBetterThanYesterday,0,0,size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-02T01:36:51Z,Elriggs/language-loop-grammar-5233,Elriggs,0,0,language:en; size_categories:n<1K; format:csv; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; language-modeling
+2027-01-02T01:38:06Z,HanyueShen/triple-town-last-piece,HanyueShen,0,0,license:apache-2.0; region:us; robotics; mujoco; benchmark; game2sim
+2027-01-02T01:38:24Z,ddplys/bpf-I34-en-standard-v1,ddplys,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:…
+2027-01-02T01:38:34Z,ddplys/bpf-I50-en-standard-v1,ddplys,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:…
+2027-01-02T01:38:44Z,mlazza/bpf-A18-en-v2,mlazza,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-02T01:38:44Z,ddplys/bpf-L01-en-standard-v1,ddplys,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:…
+2027-01-02T01:39:46Z,dougalldeepmind/2027-01-02-am-glimmer-0-da-tools-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:agentic_misalignment; model:glimmer_0_da_tools_15_a; mode:think
+2027-01-02T01:40:47Z,g1n0st/435e3e9af908bb45bdbf7d5c44d30ab09e17c9e2,g1n0st,0,0,region:us
+2027-01-02T01:42:45Z,alsi-labs/alsi-apex-v45-benchmark,alsi-labs,0,0,task_categories:robotics; language:en; license:mit; region:us; robotics-benchmark; vla; vision-language-action; sim2real; multi-engine; torture-test; wilson-ci; sha256-verified
+2027-01-02T01:42:57Z,Walkowicz/kairos-2-sotos-1.0-1.7b-dataset,Walkowicz,0,0,language:en; language:pt; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:dask; library:mlcroissant; region:us; cybersecurity; siem; sigma; cwe; cvss;…
+2027-01-02T01:43:19Z,ddplys/bpf-I35-en-standard-v1,ddplys,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:…
+2027-01-02T01:43:49Z,Vpn1000/Bayonet2,Vpn1000,0,0,region:us
+2027-01-02T01:44:40Z,ggg-llms-team/gigaverbo-sft-v3-no-reasoning,ggg-llms-team,0,0,size_categories:1M<n<10M; format:parquet; modality:text; library:datasets; library:dask; library:polars; library:mlcroissant; region:us
+2027-01-02T01:45:00Z,Abdi1960/waxkabarroo-test-3,Abdi1960,0,0,size_categories:n<1K; format:parquet; modality:audio; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-02T01:45:01Z,cvanepps45/neomag-ip-acquisition-manifest,cvanepps45,0,0,region:us; ip-acquisition; hardware; mechanical-engineering; bitcoin; m-and-a
+2027-01-02T01:45:25Z,NULLFORM/bpf-L15-en,NULLFORM,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2027-01-02T01:46:30Z,dougalldeepmind/2027-01-02-odcv-glimmer-0-da-tools-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:odcv; model:glimmer_0_da_tools_15_a; mode:think
+2027-01-02T01:46:51Z,reactive-labs/tax-policy-microsimulation,reactive-labs,0,0,task_categories:reinforcement-learning; task_categories:text-generation; language:en; license:apache-2.0; size_categories:n<1K; modality:text; library:datasets; library:harbor; library:mlcroissant; l…
+2027-01-02T01:46:55Z,dougalldeepmind/2027-01-02-dh-glimmer-0-da-tools-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:glimmer_0_da_tools_15_a; mode:think
+2027-01-02T01:47:02Z,pufanyi/dual-x5-fill-egg-holder-v3,pufanyi,0,0,language:en; size_categories:1K<n<10K; modality:video; library:datasets; library:mlcroissant; library:lerobot; region:us; lerobot; robotics; simulation; manipulation; bimanual
+2027-01-02T01:47:11Z,dougalldeepmind/2027-01-02-am-qwen36-0-da-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:agentic_misalignment; model:qwen36_0_da_15_a; mode:think
+2027-01-02T01:49:04Z,Frontal-Lobe/nuclide-omr-entries-055-to-061-telemetry,Frontal-Lobe,0,0,task_categories:text-generation; task_categories:other; language:en; license:gpl-3.0; size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcro…
+2027-01-02T01:49:45Z,aviciiBetterThanYesterday/bpf-I38-ko-laws,aviciiBetterThanYesterday,0,0,size_categories:n<1K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-02T01:50:17Z,efe-T/fineweb-edu-score4-gpt2-full,efe-T,0,0,language:en; license:odc-by; region:us; pretraining; fineweb-edu; tokenized; gpt2
+2027-01-02T01:50:35Z,g1n0st/b037b66d38b3ea01712f2ffdbd7afb342b7d92bd,g1n0st,0,0,region:us
+2027-01-02T01:50:38Z,dougalldeepmind/2027-01-02-am-qwen36-0-da-tools-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:agentic_misalignment; model:qwen36_0_da_tools_15_a; mode:think
+2027-01-02T01:50:59Z,dksysd/bpf-I54-en-standard-v6-open65,dksysd,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2027-01-02T01:51:03Z,dksysd/bpf-I54-en-standard-v6-bal,dksysd,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2027-01-02T01:51:18Z,aistack-guide/openrouter-llm-pricing-snapshot,aistack-guide,0,0,language:ja; language:en; license:cc-by-4.0; size_categories:n<1K; format:json; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; llm;…
+2027-01-02T01:51:39Z,g1n0st/777a12acd7f11cd6775315e13150a5fc14f4cce0,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2027-01-02T01:52:02Z,xli431/EgoOddball-UR3-FailureScores,xli431,0,0,region:us
+2027-01-02T01:52:02Z,xli431/EgoOddball-PushT-Rollouts,xli431,0,0,region:us
+2027-01-02T01:52:34Z,firstoff/bpf-A14-en,firstoff,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge; A14
+2027-01-02T01:52:42Z,firstoff/bpf-L21-en,firstoff,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; backpropagation-free-challenge; L21
+2027-01-02T01:52:59Z,doquochuu94/timhoa,doquochuu94,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2027-01-02T01:54:13Z,g1n0st/59b05fd5210d6f5d8e29b1473577ba3dc1058165,g1n0st,0,0,region:us
+2027-01-02T01:54:15Z,g1n0st/daad000ea7036a8308dabad5a3ec22edb4482fbd,g1n0st,0,0,size_categories:n<1K; format:text; modality:text; library:datasets; library:mlcroissant; region:us
+2027-01-02T01:55:06Z,Danielrobitaille/nordtv-assets,Danielrobitaille,0,0,size_categories:n<1K; format:imagefolder; modality:image; library:datasets; library:mlcroissant; region:us
+2027-01-02T01:55:10Z,g1n0st/760f77ea80178303b1e89758a5b4f0c5910c93db,g1n0st,0,0,region:us
+2027-01-02T01:56:05Z,NULLFORM/bpf-I48-en-v2,NULLFORM,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us;…
+2027-01-02T01:56:32Z,Gggghy888uhgg/Jxjdie,Gggghy888uhgg,0,0,region:us
+2027-01-02T01:56:36Z,Gggghy888uhgg/Ejej,Gggghy888uhgg,0,0,region:us
+2027-01-02T01:57:14Z,dougalldeepmind/2027-01-02-dh-noharm-qwen36-0-plain-new,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_plain_new; mode:think; variant:noharm
+2027-01-02T01:57:39Z,g1n0st/d8aaaff202659470551f7d641db3085347d3f37e,g1n0st,0,0,region:us
+2027-01-02T01:57:47Z,everyinfra/google-cse-403-and-reddit-api-migration-2027,everyinfra,0,0,task_categories:tabular-classification; task_categories:text-retrieval; language:en; license:cc-by-4.0; size_categories:n<1K; format:parquet; modality:tabular; modality:text; library:datasets; librar…
+2027-01-02T01:58:38Z,designmastersolutions/bpf-l04-en-v2,designmastersolutions,0,0,language:en; license:other; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us
+2027-01-02T01:58:44Z,berkimren/thermal-human-uav-yolo,berkimren,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; yolo; computer-visi…
+2027-01-02T01:58:49Z,BH-Language-AI/gama-mujo-native-v5,BH-Language-AI,0,0,language:bs; language:en; license:cc-by-4.0; size_categories:1K<n<10K; format:json; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; region:us; bosnian; function-…
+2027-01-02T02:00:02Z,Aaquib/math-cot-44k-qwen3-32b-cleaned,Aaquib,0,0,task_categories:text-generation; language:en; size_categories:10K<n<100K; format:parquet; modality:tabular; modality:text; library:datasets; library:pandas; library:polars; library:mlcroissant; regio…
+2027-01-02T02:00:05Z,g1n0st/ab52e3cc321a99140f8003f50c860bb58a5c6c49,g1n0st,0,0,region:us
+2027-01-02T02:01:45Z,berkimren/pacaba-cars-satellite-yolo-obb,berkimren,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; yolo; computer-visi…
+2027-01-02T02:02:20Z,berkimren/urban-flood-planetscope-yoloseg,berkimren,0,0,task_categories:image-segmentation; license:cc-by-4.0; size_categories:n<1K; format:imagefolder; modality:image; modality:text; modality:geospatial; library:datasets; library:mlcroissant; region:us;…
+2027-01-02T02:03:08Z,berkimren/california-active-fire-sentinel2-yoloseg,berkimren,0,0,task_categories:image-segmentation; license:cc-by-4.0; size_categories:1K<n<10K; format:imagefolder; modality:image; modality:text; modality:geospatial; library:datasets; library:mlcroissant; region:…
+2027-01-02T02:04:52Z,berkimren/christchurch-post-quake-aerial-yoloseg,berkimren,0,0,task_categories:image-segmentation; license:cc-by-4.0; size_categories:n<1K; format:imagefolder; modality:image; modality:text; library:datasets; library:mlcroissant; region:us; yolo; computer-vision…
+2027-01-02T02:05:21Z,berkimren/baseprod-rover-terrain-yoloseg,berkimren,0,0,task_categories:image-segmentation; license:cc-by-4.0; size_categories:n<1K; region:us; yolo; computer-vision; ugv; robotics; terrain; off-road; navigation
+2027-01-02T02:07:29Z,berkimren/hagdavs-orthomosaic-vehicles-yoloseg,berkimren,0,0,task_categories:image-segmentation; license:cc-by-4.0; size_categories:n<1K; region:us; yolo; computer-vision; uav; aerial-imagery; vehicle; orthomosaic; defense
+2027-01-02T02:07:37Z,Norod78/simready-assets-catalog,Norod78,0,0,language:en; license:cc-by-4.0; size_categories:1K<n<10K; modality:3d; region:us; 3d; usd; openusd; simready; asset-catalog; robotics
+2027-01-02T02:07:46Z,toolathlon-eval-14/Annoy-PyEdu-Rs,toolathlon-eval-14,0,0,region:us
+2027-01-02T02:07:47Z,toolathlon-eval-14/Annoy-PyEdu-Rs-Raw,toolathlon-eval-14,0,0,region:us
+2027-01-02T02:08:15Z,ddplys/bpf-A16-en-standard-v2,ddplys,0,0,task_categories:text-generation; language:en; license:cc-by-4.0; region:us
+2027-01-02T02:08:55Z,berkimren/fwisd-flood-infrastructure-yoloseg,berkimren,0,0,task_categories:image-segmentation; license:cc-by-4.0; size_categories:1K<n<10K; region:us; yolo; computer-vision; aerial-imagery; flood; disaster-response; damage-assessment; infrastructure
+2027-01-02T02:09:00Z,dougalldeepmind/2027-01-02-dh-qwen36-0-da-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_da_15_a; mode:think
+2027-01-02T02:09:30Z,dougalldeepmind/2027-01-02-dh-qwen36-0-da-tools-15-a,dougalldeepmind,0,0,region:us; eval-run; eval:delegated_harm; model:qwen36_0_da_tools_15_a; mode:think
+2027-01-02T02:09:42Z,JX-0-RX/quantum-linux-3.0-pr3,JX-0-RX,0,0,license:gpl-3.0; region:us; quantum-linux; arch-linux; iso
+2027-01-02T02:10:14Z,Dil230119/forestbot-pdfs,Dil230119,0,1,region:us
+2027-01-02T02:11:33Z,amkyawdev/combined-myanmar-llm-dataset-clean,amkyawdev,0,0,task_categories:text-generation; task_categories:question-answering; language:my; language:en; license:other; size_categories:n<1K; region:us; myanmar; burmese; instruction-tuning; deduplicated
+2027-01-02T02:12:33Z,nimbusgrove/bpf-L21-en-standard-v1,nimbusgrove,0,0,language:en; license:cc-by-4.0; region:us; backpropagation-free-challenge
+2027-01-02T02:12:36Z,nimbusgrove/bpf-L21-en-standard-orig-v1,nimbusgrove,0,0,language:en; license:cc-by-4.0; region:us; backpropagation-free-challenge
+2027-01-02T02:13:25Z,aviciiBetterThanYesterday/bpf-I38-ko-full,aviciiBetterThanYesterday,0,0,region:us
+2027-01-02T02:13:57Z,tinkerbuggy/BEHAVIOR-X2,tinkerbuggy,0,0,task_categories:robotics; language:en; license:mit; arxiv:2612.44088; region:us; lerobot; lerobot-v3; humanoid; robotics; imitation-learning; loco-manipulation; agibot-x2; omnihand; motion-retargeting
+2027-01-02T02:14:05Z,aviciiBetterThanYesterday/bpf-I19-ko-v3,aviciiBetterThanYesterday,0,0,region:us
+2027-01-02T02:14:10Z,aviciiBetterThanYesterday/bpf-I28-ko-v3,aviciiBetterThanYesterday,0,0,region:us
+2027-01-02T02:14:15Z,aviciiBetterThanYesterday/bpf-A29-ko-v3,aviciiBetterThanYesterday,0,0,region:us
+2027-01-02T02:14:33Z,berkimren/3d-net-uav-vehicles-yolo,berkimren,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:1K<n<10K; region:us; yolo; computer-vision; uav; aerial-imagery; vehicle; person-detection; surveillance
+2027-01-02T02:14:41Z,hunterhogan/mapFolding,hunterhogan,0,0,region:us
+2027-01-02T02:14:48Z,aviciiBetterThanYesterday/bpf-I09-ko-v3,aviciiBetterThanYesterday,0,0,region:us
+2027-01-02T02:14:52Z,aviciiBetterThanYesterday/bpf-I18-ko-v3,aviciiBetterThanYesterday,0,0,region:us
+2027-01-02T02:15:16Z,NULLFORM/bpf-I26-en-v4,NULLFORM,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; final-bench; backpropagation-free-challenge; retail-operations; retail-management; store-operations…
+2027-01-02T02:15:24Z,nanohanasinosuke/egnium-l19-en-standard-v6,nanohanasinosuke,0,0,license:cc-by-4.0; region:us
+2027-01-02T02:15:36Z,parkjh99/bpf-L20-poetry-essays-en-standard-v6,parkjh99,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; egnium; L20
+2027-01-02T02:15:41Z,parkjh99/bpf-A02-foreign-languages-literature-en-standard-v4,parkjh99,0,0,task_categories:text-generation; language:en; license:other; size_categories:10K<n<100K; region:us; backpropagation-free-challenge; egnium; A02
+2027-01-02T02:15:45Z,pufanyi/robodojo-make-toast-v3b-sample,pufanyi,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; v3.0; robotics; robodojo
+2027-01-02T02:15:51Z,foliokestrel/french-gazettes-1696,foliokestrel,0,0,task_categories:image-to-text; language:fr; license:cc-by-sa-4.0; region:us; delpher; historical-newspapers; french; ocr; alto
+2027-01-02T02:15:58Z,g1n0st/16aa5d6446904c51b52f1c041814e485ea0a65e1,g1n0st,0,0,region:us
+2027-01-02T02:16:36Z,pufanyi/robodojo-make-toast-v3b-eval-videos,pufanyi,0,0,task_categories:robotics; license:apache-2.0; region:us; robodojo; evaluation-videos; wall-oss; make-toast
+2027-01-02T02:17:09Z,pufanyi/robodojo-plug-in-charger-v3c-sample,pufanyi,0,0,region:us
+2027-01-02T02:17:42Z,pufanyi/robodojo-deposit-coin-v3b-sample,pufanyi,0,0,region:us; LeRobot; v3.0; robotics; robodojo
+2027-01-02T02:17:43Z,nanohanasinosuke/egnium-l21-en-standard-v6,nanohanasinosuke,0,0,license:cc-by-4.0; region:us
+2027-01-02T02:17:49Z,pufanyi/robodojo-swap-t-v3d-sample,pufanyi,0,0,region:us
+2027-01-02T02:17:54Z,pufanyi/robodojo-insert-tubes-v3-sample,pufanyi,0,0,region:us; LeRobot; v3.0; robotics; robodojo
+2027-01-02T02:17:54Z,gilje/olmocr-bench-papernaru-core-v1.0.0,gilje,0,0,task_categories:image-to-text; language:en; license:odc-by; size_categories:1K<n<10K; region:us; ocr; document-parsing; olmocr-bench; papernaru
+2027-01-02T02:18:09Z,pufanyi/robodojo-arrange-largest-number-v3-sample,pufanyi,0,0,region:us; LeRobot; v3.0; robotics; robodojo
+2027-01-02T02:18:38Z,berkimren/aboships-plus-maritime-yolo,berkimren,0,0,task_categories:object-detection; license:cc-by-4.0; size_categories:1K<n<10K; region:us; yolo; computer-vision; ship; maritime-surveillance; usv; collision-avoidance; defense
+2027-01-02T02:18:49Z,pufanyi/robodojo-arrange-largest-number-v3-eval-videos,pufanyi,0,0,region:us
+2027-01-02T02:18:50Z,pufanyi/robodojo-deposit-coin-v3b-eval-videos,pufanyi,0,0,region:us
+2027-01-02T02:18:59Z,WLWCCS/site-bench-recordings-v1,WLWCCS,0,0,region:us
+2027-01-02T02:19:12Z,nanohanasinosuke/egnium-a14-en-standard-v6,nanohanasinosuke,0,0,license:cc-by-4.0; region:us
+2027-01-02T02:19:17Z,pufanyi/dual-x5-insert-key-v3c,pufanyi,0,0,region:us
+2027-01-02T02:19:28Z,pufanyi/robodojo-pour-by-language-v3-sample,pufanyi,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; v3.0; robotics; robodojo
+2027-01-02T02:19:37Z,NULLFORM/bpf-A02-en-v3,NULLFORM,0,0,region:us
+2027-01-02T02:19:41Z,yhf-lab20/a01m-rows-b-a530c3,yhf-lab20,0,0,region:us
+2027-01-02T02:19:58Z,pufanyi/robodojo-pour-by-language-v3-eval-videos,pufanyi,0,0,task_categories:robotics; license:apache-2.0; region:us; robodojo; evaluation-videos; wall-oss; pour-by-language
+2027-01-02T02:20:03Z,yourteam/KOREAN-PRO-VERTICAL-AI-CRAWLER-AUDIT-2027,yourteam,0,0,language:en; language:ko; license:cc-by-4.0; size_categories:n<1K; region:us; ai-crawler; robots-txt; http-403; llms-txt; json-ld; structured-data; generative-search; geo; aeo; korea; web-measurement…
+2027-01-02T02:20:38Z,rafaelsayo/fremtpl2,rafaelsayo,0,0,task_categories:tabular-regression; language:en; license:gpl-2.0; size_categories:100K<n<1M; region:us; finance
+2027-01-02T02:20:39Z,pufanyi/robodojo-classify-objects-v3-sample,pufanyi,0,0,task_categories:robotics; license:apache-2.0; region:us; LeRobot; v3.0; robotics; robodojo
+2027-01-02T02:20:51Z,pufanyi/robodojo-classify-objects-v3-eval-videos,pufanyi,0,0,region:us
